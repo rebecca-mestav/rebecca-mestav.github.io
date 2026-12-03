@@ -85,7 +85,7 @@ WAGGER	(form of wag) To move one way and the other with quick turns; to shake to
 WAGGERIES	(noun, form of waggery) waggish behavior
 WAGGERY	(noun) waggish behavior
 WAGGING	(verb, form of wag) move from side to side
-WAGGISH	(adjective) witty or joking; - James Fenimore Cooper
+WAGGISH	(adjective) witty or joking
 WAGGISHLY	(adverb) in a waggish manner
 WAGGISHNESS	(noun) waggish behavior
 WAGGISHNESSES	(noun, form of waggishness) waggish behavior
@@ -122,7 +122,7 @@ WAIL	(noun) a cry of sorrow and grief\n(verb) emit long loud cries
 WAILED	(verb, form of wail) emit long loud cries
 WAILER	(noun) a mourner who utters long loud high-pitched cries
 WAILERS	(noun, form of wailer) a mourner who utters long loud high-pitched cries
-WAILFUL	(adjective) vocally expressing grief or sorrow or resembling such expression; ; ; ; ; - Shakespeare
+WAILFUL	(adjective) vocally expressing grief or sorrow or resembling such expression
 WAILFULLY	(form of wailful) Sorrowful; mournful. " Like wailful widows." Spenser. "Wailful sonnets." Shak.
 WAILING	(noun) loud cries made while weeping\n(verb, form of wail) emit long loud cries
 WAILS	(noun, form of wail) a cry of sorrow and grief\n(verb, form of wail) emit long loud cries
@@ -321,7 +321,7 @@ WANTERS	(noun, form of wanter) a person who wants or needs something
 WANTING	(verb, form of want) feel or have a desire for; want strongly\n(adjective) nonexistent
 WANTON	(noun) lewd or lascivious woman\n(verb) waste time; spend one's time idly or inefficiently
 WANTONED	(verb, form of wanton) waste time; spend one's time idly or inefficiently
-WANTONER	(adjective, form of wanton) occurring without motivation or provocation; ; - F.D.Roosevelt
+WANTONER	(adjective, form of wanton) occurring without motivation or provocation
 WANTONING	(verb, form of wanton) waste time; spend one's time idly or inefficiently
 WANTONLY	(adverb) in a wanton manner
 WANTONNESS	(noun) the trait of lacking restraint or control; reckless freedom from inhibition or worry
@@ -765,7 +765,7 @@ WAXINESS	(noun) the quality of being made of wax or covered with wax
 WAXINESSES	(noun, form of waxiness) the quality of being made of wax or covered with wax
 WAXING	(noun) the application of wax to a surface\n(verb, form of wax) cover with wax
 WAXINGS	(noun, form of waxing) the application of wax to a surface
-WAXLIKE	(adjective) having the paleness of wax; - Bram Stoker
+WAXLIKE	(adjective) having the paleness of wax
 WAXWING	(noun) brown velvety-plumaged songbirds of the northern hemisphere having crested heads and red waxy wing tips
 WAXWINGS	(noun, form of waxwing) brown velvety-plumaged songbirds of the northern hemisphere having crested heads and red waxy wing tips
 WAXWORK	(noun) twining shrub of North America having yellow capsules enclosing scarlet seeds
@@ -840,7 +840,7 @@ WEARABLE	(noun) a covering designed to be worn on a person's body\n(adjective) s
 WEARABLES	(noun, form of wearable) a covering designed to be worn on a person's body
 WEARER	(noun) a person who wears or carries or displays something as a body covering or accessory
 WEARERS	(noun, form of wearer) a person who wears or carries or displays something as a body covering or accessory
-WEARIED	(verb, form of weary) exhaust or get tired through overuse or great strain or stress\n(adjective) exhausted; - William Styron
+WEARIED	(verb, form of weary) exhaust or get tired through overuse or great strain or stress\n(adjective) exhausted
 WEARIER	(adjective, form of weary) physically and mentally fatigued
 WEARIES	(verb, form of weary) exhaust or get tired through overuse or great strain or stress
 WEARIEST	(adjective, form of weary) physically and mentally fatigued
@@ -854,7 +854,7 @@ WEARINESSES	(noun, form of weariness) temporary loss of strength and energy resu
 WEARING	(noun) (geology) the mechanical process of wearing or grinding something down (as by particles washing over it)\n(verb, form of wear) be dressed in
 WEARINGLY	(form of wearing) 1. The act of one who wears; the manner in which a thing wears; use; conduct; consumption. Belike he meant to ward, and there to see his wearing. Latimer. 2. That which is worn; clothes; garments. [Obs.] Give me my nightly wearing and adieu. Shak. Pertaining to, or designed for, wear; as, wearing apparel.
 WEARISH	1. Weak; withered; shrunk. [Obs.] "A wearish hand." Ford. A little, wearish old man, very melancholy by nature. Burton. 2. Insipid; tasteless; unsavory. [Obs.] Wearish as meat is that is not well tasted. Palsgrave.
-WEARISOME	(adjective) so lacking in interest as to cause mental weariness; ; ; ; ; ; - Edmund Burke; ; - Mark Twain
+WEARISOME	(adjective) so lacking in interest as to cause mental weariness
 WEARISOMELY	(form of wearisome) Causing weariness; tiresome; tedious; weariful; as, a wearisome march; a wearisome day's work; a wearisome book. These high wild hills and rough uneven ways Draws out our miles, and makes them wearisome. Shak. Syn. -- Irksome; tiresome; tedious; fatiguing; annoying; vexatious. See Irksome. -- Wea"ri*some*ly, adv. -- Wea"ri*some*ness, n.
 WEARS	(noun, form of wear) impairment resulting from long use\n(verb, form of wear) be dressed in
 WEARY	(verb) exhaust or get tired through overuse or great strain or stress\n(adjective) physically and mentally fatigued
@@ -1038,9 +1038,9 @@ WEIGHTY	(adjective) having relatively great weight; heavy
 WEIMARANER	(noun) large breed of hound having a smooth greyish coat; originated in Germany
 WEIMARANERS	(noun, form of weimaraner) large breed of hound having a smooth greyish coat; originated in Germany
 WEIR	(noun) a low dam built across a stream to raise its level or divert its flow
-WEIRD	(noun) fate personified; any one of the three Weird Sisters\n(adjective) suggesting the operation of supernatural influences; ; ; - John Galsworthy; ; - Henry Kingsley
-WEIRDER	(adjective, form of weird) suggesting the operation of supernatural influences; ; ; - John Galsworthy; ; - Henry Kingsley
-WEIRDEST	(adjective, form of weird) suggesting the operation of supernatural influences; ; ; - John Galsworthy; ; - Henry Kingsley
+WEIRD	(noun) fate personified; any one of the three Weird Sisters\n(adjective) suggesting the operation of supernatural influences
+WEIRDER	(adjective, form of weird) suggesting the operation of supernatural influences
+WEIRDEST	(adjective, form of weird) suggesting the operation of supernatural influences
 WEIRDIE	(noun) someone unpleasantly strange or eccentric
 WEIRDIES	(noun, form of weirdie) someone unpleasantly strange or eccentric
 WEIRDLY	(adverb) in a weird manner
@@ -1846,7 +1846,7 @@ WILILY	(form of wily) Full of wiles, tricks, or stratagems; using craft or strat
 WILINESS	(noun) shrewdness as demonstrated by being skilled in deception
 WILINESSES	(noun, form of wiliness) shrewdness as demonstrated by being skilled in deception
 WILING	(form of wile) A trick or stratagem practiced for insnaring or deception; a sly, insidious; artifice; a beguilement; an allurement. Put on the whole armor of God, that ye may be able to stand against the wiles of the devil. Eph. vi. 11. Not more almighty to resist our might, Than wise to frustrate all our plots and wiles. Milton. 1. To practice artifice upon; to deceive; to beguile; to allure. [R.] Spenser. 2. To draw or turn away, as by diversion; to while or while away; to cause to pass pleasantly. Tennyson.
-WILL	(noun) the capability of conscious choice and decision and intention; - George Meredith\n(verb) decree or ordain
+WILL	(noun) the capability of conscious choice and decision and intention\n(verb) decree or ordain
 WILLED	(verb, form of will) decree or ordain
 WILLEMITE	A silicate of zinc, usually occurring massive and of a greenish yellow color, also in reddish crystals (troostite) containing manganese.
 WILLEMITES	(form of willemite) A silicate of zinc, usually occurring massive and of a greenish yellow color, also in reddish crystals (troostite) containing manganese.
@@ -1881,7 +1881,7 @@ WILLOWWARES	(noun, form of willowware) chinaware decorated with a blue Chinese d
 WILLOWY	(adjective) slender and graceful
 WILLPOWER	(noun) the trait of resolutely controlling your own behavior
 WILLPOWERS	(noun, form of willpower) the trait of resolutely controlling your own behavior
-WILLS	(noun, form of will) the capability of conscious choice and decision and intention; - George Meredith\n(verb, form of will) decree or ordain
+WILLS	(noun, form of will) the capability of conscious choice and decision and intention\n(verb, form of will) decree or ordain
 WILLY	1. A large wicker basket. [Prov. Eng.] Halliwell. 2. (Textile Manuf.) Same as 1st Willow, 2.
 WILLYING	The process of cleansing wool, cotton, or the like, with a willy, or willow. Willying machine. Same as 1st Willow, 2
 WILLYWAW	A whirlwind, or whirlwind squall, encountered in the Straits of Magellan. W. C. Russell.
@@ -2184,12 +2184,12 @@ WISHING	(noun) a specific feeling of desire\n(verb, form of wish) hope for; have
 WISING	(form of wis) Certainly; really; indeed. [Obs.] "As wis God helpe me." Chaucer. To think; to suppose; to imagine; -- used chiefly in the first person sing. present tense, I wis. See the Note under Ywis. [Obs. or Poetic] "Howe'er you wis." R. Browning. Nor do I know how long it is (For I have lain entranced, I wis). Coleridge.
 WISP	(noun) a small tuft or lock
 WISPED	(form of wisp) 1. A small bundle, as of straw or other like substance. In a small basket, on a wisp of hay. Dryden. 2. A whisk, or small broom. 3. A Will-o'-the-wisp; an ignis fatuus. The wisp that flickers where no foot can tread. Tennyson. 1. To brush or dress, an with a wisp. 2. To rumple. [Prov. Eng.] Halliwell.
-WISPIER	(adjective, form of wispy) thin and weak; - Edmund Wilson
-WISPIEST	(adjective, form of wispy) thin and weak; - Edmund Wilson
+WISPIER	(adjective, form of wispy) thin and weak
+WISPIEST	(adjective, form of wispy) thin and weak
 WISPING	(form of wisp) 1. A small bundle, as of straw or other like substance. In a small basket, on a wisp of hay. Dryden. 2. A whisk, or small broom. 3. A Will-o'-the-wisp; an ignis fatuus. The wisp that flickers where no foot can tread. Tennyson. 1. To brush or dress, an with a wisp. 2. To rumple. [Prov. Eng.] Halliwell.
-WISPLIKE	(adjective) thin and weak; - Edmund Wilson
+WISPLIKE	(adjective) thin and weak
 WISPS	(noun, form of wisp) a small tuft or lock
-WISPY	(adjective) thin and weak; - Edmund Wilson
+WISPY	(adjective) thin and weak
 WISS	(form of wis) Certainly; really; indeed. [Obs.] "As wis God helpe me." Chaucer. To think; to suppose; to imagine; -- used chiefly in the first person sing. present tense, I wis. See the Note under Ywis. [Obs. or Poetic] "Howe'er you wis." R. Browning. Nor do I know how long it is (For I have lain entranced, I wis). Coleridge.
 WISSED	(form of wisse) To show; to teach; to inform; to guide; to direct. [Obs.] Ere we depart I shall thee so well wisse That of mine house ne shalt thou never misse. Chaucer.
 WISSES	(form of wisse) To show; to teach; to inform; to guide; to direct. [Obs.] Ere we depart I shall thee so well wisse That of mine house ne shalt thou never misse. Chaucer.
@@ -2300,8 +2300,8 @@ WIVERS	(form of wiver) 1. (Her.) A fabulous two-legged, winged creature, like a 
 WIVES	(noun, form of wife) a married woman; a man's partner in marriage\n(verb, form of wive) take (someone) as a wife
 WIVING	(verb, form of wive) take (someone) as a wife
 WIZ	(noun) someone who is dazzlingly skilled in any field
-WIZARD	(noun) someone who is dazzlingly skilled in any field\n(adjective) possessing or using or characteristic of or appropriate to supernatural powers; ; ; ; - Shakespeare
-WIZARDLY	(adjective) possessing or using or characteristic of or appropriate to supernatural powers; ; ; ; - Shakespeare
+WIZARD	(noun) someone who is dazzlingly skilled in any field\n(adjective) possessing or using or characteristic of or appropriate to supernatural powers
+WIZARDLY	(adjective) possessing or using or characteristic of or appropriate to supernatural powers
 WIZARDRIES	(noun, form of wizardry) exceptional creative ability
 WIZARDRY	(noun) exceptional creative ability
 WIZARDS	(noun, form of wizard) someone who is dazzlingly skilled in any field
@@ -2325,7 +2325,7 @@ WOBBLING	(verb, form of wobble) move unsteadily\n(adjective) (of sound) fluctuat
 WOBBLY	(noun) a member of the Industrial Workers of the World\n(adjective) inclined to shake as from weakness or defect
 WOE	(noun) misery resulting from affliction
 WOEBEGONE	(adjective) worn and broken down by hard use
-WOEFUL	(adjective) affected by or full of grief or woe; - George du Maurier
+WOEFUL	(adjective) affected by or full of grief or woe
 WOEFULLER	(form of woeful) 1. Full of woe; sorrowful; distressed with grief or calamity; afflicted; wretched; unhappy; sad. How many woeful widows left to bow To sad disgrace! Daniel. 2. Bringing calamity, distress, or affliction; as, a woeful event; woeful want. O woeful day! O day of woe! Philips. 3. Wretched; paltry; miserable; poor. What woeful stuff this madrigal would be! Pope.
 WOEFULLEST	(form of woeful) 1. Full of woe; sorrowful; distressed with grief or calamity; afflicted; wretched; unhappy; sad. How many woeful widows left to bow To sad disgrace! Daniel. 2. Bringing calamity, distress, or affliction; as, a woeful event; woeful want. O woeful day! O day of woe! Philips. 3. Wretched; paltry; miserable; poor. What woeful stuff this madrigal would be! Pope.
 WOEFULLY	(adverb) in an unfortunate or deplorable manner
@@ -2423,10 +2423,10 @@ WONDERWORKS	(form of wonderwork) A wonderful work or act; a prodigy; a miracle. 
 WONDROUS	(adjective) extraordinarily good or great ; used especially as intensifiers\n(adverb) (used as an intensifier) extremely well
 WONDROUSLY	(adverb) (used as an intensifier) extremely well
 WONK	(noun) an insignificant student who is ridiculed as being affected or boringly studious
-WONKIER	(adjective, form of wonky) turned or twisted toward one side; - G.K.Chesterton
-WONKIEST	(adjective, form of wonky) turned or twisted toward one side; - G.K.Chesterton
+WONKIER	(adjective, form of wonky) turned or twisted toward one side
+WONKIEST	(adjective, form of wonky) turned or twisted toward one side
 WONKS	(noun, form of wonk) an insignificant student who is ridiculed as being affected or boringly studious
-WONKY	(adjective) turned or twisted toward one side; - G.K.Chesterton
+WONKY	(adjective) turned or twisted toward one side
 WONNED	(form of won) imp. & p. p. of Win. To dwell or abide. [Obs. or Scot.] " Where he wans in forest wild." Milton. This land where I have woned thus long. Spenser. Dwelling; wone. [Obs.] Spenser.
 WONNER	(form of won) imp. & p. p. of Win. To dwell or abide. [Obs. or Scot.] " Where he wans in forest wild." Milton. This land where I have woned thus long. Spenser. Dwelling; wone. [Obs.] Spenser.
 WONNING	(form of won) imp. & p. p. of Win. To dwell or abide. [Obs. or Scot.] " Where he wans in forest wild." Milton. This land where I have woned thus long. Spenser. Dwelling; wone. [Obs.] Spenser.
@@ -2571,9 +2571,9 @@ WORDIEST	(adjective, form of wordy) using or containing too many words
 WORDILY	(adverb) in a verbose manner
 WORDINESS	(noun) boring verbosity
 WORDINESSES	(noun, form of wordiness) boring verbosity
-WORDING	(noun) the manner in which something is expressed in words; - G.S.Patton\n(verb, form of word) put into words or an expression
-WORDINGS	(noun, form of wording) the manner in which something is expressed in words; - G.S.Patton
-WORDLESS	(adjective) expressed without speech; ; ; - Emily Dickinson; ; ; - Thomas Wolfe
+WORDING	(noun) the manner in which something is expressed in words\n(verb, form of word) put into words or an expression
+WORDINGS	(noun, form of wording) the manner in which something is expressed in words
+WORDLESS	(adjective) expressed without speech
 WORDLESSLY	(adverb) without speaking
 WORDMONGER	(noun) a writer who uses language carelessly or pretentiously with little regard for meaning
 WORDMONGERS	(noun, form of wordmonger) a writer who uses language carelessly or pretentiously with little regard for meaning
@@ -2586,7 +2586,7 @@ WORDY	(adjective) using or containing too many words
 WORE	(verb, form of wear) be dressed in
 WORK	(noun) activity directed toward making or doing something\n(verb) exert oneself by doing mental or physical work for a purpose or out of necessity
 WORKABLE	(adjective) capable of being done with means at hand and circumstances as they are
-WORKADAY	(adjective) found in the ordinary course of events; ; ; - Anita Diamant
+WORKADAY	(adjective) found in the ordinary course of events
 WORKAHOLIC	(noun) person with a compulsive need to work
 WORKAHOLICS	(noun, form of workaholic) person with a compulsive need to work
 WORKAHOLISM	(noun) compulsiveness about working
@@ -2765,7 +2765,7 @@ WRACKFUL	Ruinous; destructive. [Obs.]
 WRACKING	(verb, form of wrack) smash or break forcefully
 WRACKS	(noun, form of wrack) dried seaweed especially that cast ashore\n(verb, form of wrack) smash or break forcefully
 WRAITH	(noun) a mental representation of some haunting experience
-WRAITHLIKE	(adjective) lacking in substance; - W.A.Butler
+WRAITHLIKE	(adjective) lacking in substance
 WRAITHS	(noun, form of wraith) a mental representation of some haunting experience
 WRANGLE	(noun) an angry dispute\n(verb) to quarrel noisily, angrily or disruptively
 WRANGLED	(verb, form of wrangle) to quarrel noisily, angrily or disruptively
@@ -2895,8 +2895,8 @@ WRITERLY	(form of writer) 1. One who writes, or has written; a scribe; a clerk. 
 WRITERS	(noun, form of writer) writes (books or stories or articles or the like) professionally (for pay)
 WRITES	(verb, form of write) produce a literary work
 WRITHE	(verb) to move in a twisting or contorted motion, (especially when struggling)
-WRITHED	(verb, form of writhe) to move in a twisting or contorted motion, (especially when struggling)\n(adjective) twisted (especially as in pain or struggle); ; ; - Walter scott
-WRITHEN	(adjective) twisted (especially as in pain or struggle); ; ; - Walter scott
+WRITHED	(verb, form of writhe) to move in a twisting or contorted motion, (especially when struggling)\n(adjective) twisted (especially as in pain or struggle)
+WRITHEN	(adjective) twisted (especially as in pain or struggle)
 WRITHER	(form of writhe) 1. To twist; to turn; now, usually, to twist or turn so as to distort; to wring. "With writhing [turning] of a pin." Chaucer. Then Satan first knew pain, And writhed him to and fro. Milton. Her mouth she writhed, her forehead taught to frown. Dryden. His battle-writhen arms, and mighty hands. Tennyson. 2. To wrest; to distort; to pervert. The reason which he yieldeth showeth the least part of his meaning to be that whereunto his words are writhed. Hooker. 3. To extort; to wring; to wrest. [R.] The nobility hesitated not to follow the example of their sovereign in writhing money from them by every species of oppression. Sir W. Scott. To twist or contort the body; to be distorted; as, to writhe with agony. Also used figuratively. After every attempt, he felt that he had failed, and writhed with shame and vexation. Macaulay.
 WRITHES	(verb, form of writhe) to move in a twisting or contorted motion, (especially when struggling)
 WRITHING	(verb, form of writhe) to move in a twisting or contorted motion, (especially when struggling)\n(adjective) moving in a twisting or snake-like or wormlike fashion
@@ -2920,7 +2920,7 @@ WRONGFULNESSES	(noun, form of wrongfulness) that which is contrary to the princi
 WRONGHEADED	(adjective) obstinately perverse in judgment or opinion
 WRONGHEADEDLY	(adverb) in a wrongheaded manner
 WRONGING	(verb, form of wrong) treat unjustly; do wrong to
-WRONGLY	(adverb) without justice or fairness; - Shakespeare
+WRONGLY	(adverb) without justice or fairness
 WRONGNESS	(noun) inappropriate conduct
 WRONGNESSES	(noun, form of wrongness) inappropriate conduct
 WRONGS	(noun, form of wrong) that which is contrary to the principles of justice or law\n(verb, form of wrong) treat unjustly; do wrong to

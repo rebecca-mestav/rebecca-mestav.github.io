@@ -64,7 +64,7 @@ ULNAR	(adjective) relating to or near the ulna
 ULNAS	(noun, form of ulna) the inner and longer of the two bones of the human forearm
 ULSTER	(noun) a historic division of Ireland located in the northeastern part of the island; six of Ulster's nine counties are in Northern Ireland
 ULSTERS	(noun, form of ulster) a historic division of Ireland located in the northeastern part of the island; six of Ulster's nine counties are in Northern Ireland
-ULTERIOR	(adjective) lying beyond what is openly revealed or avowed (especially being kept in the background or deliberately concealed); ; - Bertrand Russell
+ULTERIOR	(adjective) lying beyond what is openly revealed or avowed (especially being kept in the background or deliberately concealed)
 ULTERIORLY	(adverb) in an ulterior manner
 ULTIMA	(noun) the last syllable in a word
 ULTIMACIES	(noun, form of ultimacy) the state or degree of being ultimate; the final or most extreme in degree or size or time or distance,
@@ -184,7 +184,7 @@ UMPS	(noun, form of ump) an official at a baseball game
 UMPTEEN	(adjective) innumerable but many
 UMPTEENTH	(adjective) last in an indefinitely numerous series
 UMTEENTH	(adjective) last in an indefinitely numerous series
-UNABASHED	(adjective) not embarrassed; - Jerome Stone
+UNABASHED	(adjective) not embarrassed
 UNABASHEDLY	(adverb) in an unabashed manner
 UNABATED	(adjective) continuing at full strength or intensity
 UNABLE	(adjective) (usually followed by `to') not having the necessary means or skill or know-how
@@ -243,7 +243,7 @@ UNALTERABILITY	(noun) the quality of not being alterable
 UNALTERABLE	(adjective) not capable of being changed or altered
 UNALTERABLY	(adverb) in an unalterable and unchangeable manner
 UNALTERED	(adjective) remaining in an original state
-UNAMBIGUOUS	(adjective) having or exhibiting a single clearly defined meaning; - Mario Vargas Llosa
+UNAMBIGUOUS	(adjective) having or exhibiting a single clearly defined meaning
 UNAMBIGUOUSLY	(adverb) in an unambiguous manner
 UNAMBITIOUS	(adjective) having little desire for success or achievement
 UNAMENDED	(adjective) (of legislation) not amended
@@ -259,12 +259,12 @@ UNANIMITIES	(noun, form of unanimity) everyone being of one mind
 UNANIMITY	(noun) everyone being of one mind
 UNANIMOUS	(adjective) in complete agreement
 UNANIMOUSLY	(adverb) of one mind; without dissent
-UNANNOUNCED	(adjective) without warning or announcement; ; - M.A.D.Howe
+UNANNOUNCED	(adjective) without warning or announcement
 UNANSWERABILITIES	(form of unanswerability) The quality of being unanswerable; unanswerableness.
 UNANSWERABILITY	The quality of being unanswerable; unanswerableness.
 UNANSWERABLE	(adjective) impossible to answer
 UNANSWERED	(adjective) not returned in kind
-UNANTICIPATED	(adjective) not anticipated; - H.W.Glidden
+UNANTICIPATED	(adjective) not anticipated
 UNAPOLOGETIC	(adjective) unwilling to make or express an apology
 UNAPPARENT	(adjective) not readily apparent
 UNAPPEALABLE	(adjective) not subject to appeal
@@ -464,7 +464,7 @@ UNBUNDLED	(form of unbundle) To release, as from a bundle; to disclose.
 UNBUNDLES	(form of unbundle) To release, as from a bundle; to disclose.
 UNBUNDLING	(form of unbundle) To release, as from a bundle; to disclose.
 UNBURDEN	(verb) free or relieve (someone) of a burden
-UNBURDENED	(verb, form of unburden) free or relieve (someone) of a burden\n(adjective) not burdened with difficulties or responsibilities; - Alex Inkeles
+UNBURDENED	(verb, form of unburden) free or relieve (someone) of a burden\n(adjective) not burdened with difficulties or responsibilities
 UNBURDENING	(verb, form of unburden) free or relieve (someone) of a burden
 UNBURDENS	(verb, form of unburden) free or relieve (someone) of a burden
 UNBURIED	(adjective) not buried
@@ -479,7 +479,7 @@ UNCAGING	(form of uncage) To loose, or release, from, or as from, a cage.
 UNCANNIER	(form of uncanny) Not canny; unsafe; strange; weird; ghostly. Sir W. Scott. -- Un*can"ni*ness, n. G. Eliot.
 UNCANNIEST	(form of uncanny) Not canny; unsafe; strange; weird; ghostly. Sir W. Scott. -- Un*can"ni*ness, n. G. Eliot.
 UNCANNILY	(adverb) in an uncanny manner
-UNCANNY	(adjective) suggesting the operation of supernatural influences; ; ; - John Galsworthy; ; - Henry Kingsley
+UNCANNY	(adjective) suggesting the operation of supernatural influences
 UNCAP	To remove a cap or cover from.
 UNCAPPED	(adjective) used especially of front teeth
 UNCAPPING	(form of uncap) To remove a cap or cover from.
@@ -529,7 +529,7 @@ UNCHARGE	1. To free from a charge or load; to unload. Wyclif. 2. To free from an
 UNCHARGED	(adjective) of a particle or body or system; having no charge
 UNCHARGES	(form of uncharge) 1. To free from a charge or load; to unload. Wyclif. 2. To free from an accusation; to make no charge against; to acquit. Shak.
 UNCHARGING	(form of uncharge) 1. To free from a charge or load; to unload. Wyclif. 2. To free from an accusation; to make no charge against; to acquit. Shak.
-UNCHARITABLE	(adjective) lacking love and generosity; - Charles Reade
+UNCHARITABLE	(adjective) lacking love and generosity
 UNCHARMING	(form of uncharm) To release from a charm, fascination, or secret power; to disenchant. Beau. & Fl.
 UNCHARTED	(adjective) (of unknown regions) not yet surveyed or investigated
 UNCHARTERED	(adjective) not chartered
@@ -561,7 +561,7 @@ UNCINUS	One of the peculiar minute chitinous hooks found in large numbers in the
 UNCIRCUMCISED	Not circumcised; hence, not of the Israelites. "This uncircumcised Philistine." 1 Sam. xvii. 26.
 UNCIRCUMCISION	1. The absence or want of circumcision. 2. (Script.) People not circumcised; the Gentiles.
 UNCIRCUMCISIONS	(form of uncircumcision) 1. The absence or want of circumcision. 2. (Script.) People not circumcised; the Gentiles.
-UNCIVIL	(adjective) lacking civility or good manners; - Willa Cather
+UNCIVIL	(adjective) lacking civility or good manners
 UNCIVILIZED	(adjective) without civilizing influences; ; ; ; -Margaret Meade
 UNCIVILLY	(adverb) in an uncivil manner
 UNCLAD	(verb, form of unclothe) strip\n(adjective) having removed clothing
@@ -642,7 +642,7 @@ UNCOMBINED	(adjective) not joined or united into one
 UNCOMELY	(adjective) not in keeping with accepted standards of what is right or proper in polite society
 UNCOMFORTABLE	(adjective) conducive to or feeling mental discomfort
 UNCOMFORTABLY	(adverb) in physical discomfort
-UNCOMMERCIAL	(adjective) not conducive to commercial success; - H.E.Clurman
+UNCOMMERCIAL	(adjective) not conducive to commercial success
 UNCOMMERCIALIZED	(adjective) not having been commercialized
 UNCOMMITTED	(adjective) not bound or pledged
 UNCOMMON	(adjective) not common or ordinarily encountered; unusually great in amount or remarkable in character or kind
@@ -652,7 +652,7 @@ UNCOMMONLY	(adverb) exceptionally
 UNCOMMONNESS	(noun) extraordinariness as a consequence of being marked by an uncommon or superlative quality
 UNCOMMONNESSES	(noun, form of uncommonness) extraordinariness as a consequence of being marked by an uncommon or superlative quality
 UNCOMMUNICATIVE	(adjective) not inclined to talk or give information or express opinions
-UNCOMPASSIONATE	(adjective) lacking compassion or feeling for others; - Shakespeare
+UNCOMPASSIONATE	(adjective) lacking compassion or feeling for others
 UNCOMPENSATED	(adjective) not paying a salary
 UNCOMPETITIVE	(adjective) not inclined to compete
 UNCOMPLAINING	(adjective) not complaining
@@ -686,7 +686,7 @@ UNCONGENIAL	(adjective) not suitable to your tastes or needs
 UNCONGENIALITIES	(noun, form of uncongeniality) a disposition not to be congenial
 UNCONGENIALITY	(noun) a disposition not to be congenial
 UNCONNECTED	(adjective) not joined or linked together
-UNCONQUERABLE	(adjective) not capable of being conquered or vanquished or overcome; - R.E.Danielson
+UNCONQUERABLE	(adjective) not capable of being conquered or vanquished or overcome
 UNCONQUERED	(adjective) not conquered
 UNCONSCIONABLE	(adjective) lacking a conscience
 UNCONSCIOUS	(noun) that part of the mind wherein psychic activity takes place of which the person is unaware\n(adjective) not conscious; lacking awareness and the capacity for sensory perception as if asleep or dead
@@ -780,7 +780,7 @@ UNCTUOUS	(adjective) unpleasantly and excessively suave or ingratiating in manne
 UNCTUOUSLY	(adverb) in an unctuous manner
 UNCTUOUSNESS	(noun) smug self-serving earnestness
 UNCTUOUSNESSES	(noun, form of unctuousness) smug self-serving earnestness
-UNCULTIVABLE	(adjective) not suitable for cultivation or tilling; - C.B.Palmer
+UNCULTIVABLE	(adjective) not suitable for cultivation or tilling
 UNCULTIVATED	(adjective) (of land or fields) not prepared for raising crops
 UNCULTURED	(adjective) (of persons) lacking art or knowledge
 UNCURBED	(adjective) not restrained or controlled
@@ -936,9 +936,9 @@ UNDERGROUNDER	(adjective, form of underground) under the level of the ground
 UNDERGROUNDS	(noun, form of underground) a secret group organized to overthrow a government or occupation force
 UNDERGROWTH	(noun) the brush (small trees and bushes and ferns etc.) growing beneath taller trees in a wood or forest
 UNDERGROWTHS	(noun, form of undergrowth) the brush (small trees and bushes and ferns etc.) growing beneath taller trees in a wood or forest
-UNDERHAND	(adjective) with hand brought forward and up from below shoulder level\n(adverb) slyly and secretly; - John Donne; - C.G.Bowers
+UNDERHAND	(adjective) with hand brought forward and up from below shoulder level\n(adverb) slyly and secretly
 UNDERHANDED	(adjective) marked by deception
-UNDERHANDEDLY	(adverb) slyly and secretly; - John Donne; - C.G.Bowers
+UNDERHANDEDLY	(adverb) slyly and secretly
 UNDERJAW	The lower jaw. Paley.
 UNDERJAWS	(form of underjaw) The lower jaw. Paley.
 UNDERLAID	(verb, form of underlay) raise or support (the level of printing) by inserting a piece of paper or cardboard under the type
@@ -1123,7 +1123,7 @@ UNDETECTABLE	(adjective) not easily seen
 UNDETECTED	(adjective) not perceived or discerned
 UNDETERMINABLE	(adjective) not capable of being definitely decided or ascertained
 UNDETERMINED	(adjective) not yet having been ascertained or determined
-UNDETERRED	(adjective) not deterred; - Osbert Sitwell
+UNDETERRED	(adjective) not deterred
 UNDEVELOPED	(adjective) not developed
 UNDEVIATING	(adjective) going directly ahead from one point to another without veering or turning aside
 UNDIAGNOSABLE	(adjective) not possible to diagnose
@@ -1145,7 +1145,7 @@ UNDIRECTED	(adjective) aimlessly drifting
 UNDISCHARGED	(adjective) owed as a debt
 UNDISCIPLINED	(adjective) not subjected to discipline
 UNDISCLOSED	(adjective) not made known
-UNDISCOURAGED	(adjective) not deterred; - Osbert Sitwell
+UNDISCOURAGED	(adjective) not deterred
 UNDISCOVERABLE	(adjective) not able to be ascertained; resisting discovery
 UNDISCOVERED	(adjective) not discovered
 UNDISCRIMINATING	(adjective) not discriminating
@@ -1240,7 +1240,7 @@ UNEDIFYING	(adjective) not edifying
 UNEDITED	(adjective) not changed by editing
 UNEDUCATED	(adjective) not having a good education
 UNELABORATE	(adjective) not elaborate; lacking rich or complex detail
-UNEMBARRASSED	(adjective) not embarrassed; - Jerome Stone
+UNEMBARRASSED	(adjective) not embarrassed
 UNEMBELLISHED	(adjective) lacking embellishment or ornamentation
 UNEMOTIONAL	(adjective) unsusceptible to or destitute of or showing no emotion
 UNEMOTIONALLY	(adverb) in an unemotional manner
@@ -1308,7 +1308,7 @@ UNEXPLOITED	(adjective) undeveloped or unused
 UNEXPLORED	(adjective) not yet discovered
 UNEXPRESSED	(adjective) not made explicit
 UNEXPRESSIVE	(adjective) deliberately impassive in manner
-UNEXPURGATED	(adjective) not having material deleted; - Havelock Ellis
+UNEXPURGATED	(adjective) not having material deleted
 UNFADING	(adjective) of an imaginary flower that never fades
 UNFAILING	(adjective) not liable to failure
 UNFAILINGLY	(adverb) without fail
@@ -1396,7 +1396,7 @@ UNFOLDMENTS	(form of unfoldment) The acct of unfolding, or the state of being un
 UNFOLDS	(verb, form of unfold) develop or come to a promising stage
 UNFORCED	(adjective) not brought about by coercion or force
 UNFORESEEABLE	(adjective) incapable of being anticipated
-UNFORESEEN	(adjective) not anticipated; - H.W.Glidden
+UNFORESEEN	(adjective) not anticipated
 UNFORESTED	(adjective) not covered with forest
 UNFORGETTABLE	(adjective) impossible to forget
 UNFORGETTABLY	(adverb) in a memorable manner
@@ -1444,7 +1444,7 @@ UNGAINLINESS	(noun) the carriage of someone whose movements and posture are extr
 UNGAINLINESSES	(noun, form of ungainliness) the carriage of someone whose movements and posture are extremely ungainly and inelegant
 UNGAINLY	(adjective) lacking grace in movement or posture
 UNGALLANT	(adjective) offensively discourteous
-UNGENEROUS	(adjective) lacking in magnanimity; - Times Litt. Sup.
+UNGENEROUS	(adjective) lacking in magnanimity
 UNGENEROUSLY	In an ungenerous manner.
 UNGENTLE	(adjective) not of the nobility
 UNGENTLEMANLY	(adjective) not befitting a gentleman
@@ -1472,7 +1472,7 @@ UNGOT	1. Not gotten; not acquired. 2. Not begotten. [Obs. or Poetic] "His loins 
 UNGOTTEN	1. Not gotten; not acquired. 2. Not begotten. [Obs. or Poetic] "His loins yet full of ungot princes." Waller.
 UNGOVERNABLE	(adjective) of persons
 UNGOWNED	1. Etym: [1 st pref. un- + gown.] Stripped of a gown; unfrocked. 2. Etym: [Pref. un- not + gowned.] Not having, or not wearing, a gown.
-UNGRACEFUL	(adjective) lacking grace; clumsy; ; - Sir Walter Scott
+UNGRACEFUL	(adjective) lacking grace; clumsy
 UNGRACEFULLY	(adverb) without grace; rigidly
 UNGRACIOUS	(adjective) lacking charm and good taste
 UNGRACIOUSLY	(adverb) without grace; rigidly
@@ -1480,7 +1480,7 @@ UNGRACIOUSNESS	(noun) an offensive lack of good manners
 UNGRACIOUSNESSES	(noun, form of ungraciousness) an offensive lack of good manners
 UNGRADED	(adjective) (of roads) not leveled or drained; unsuitable for all year travel
 UNGRAMMATICAL	(adjective) not grammatical; not conforming to the rules of grammar or accepted usage
-UNGRATEFUL	(adjective) not feeling or showing gratitude; ; - Shakespeare
+UNGRATEFUL	(adjective) not feeling or showing gratitude
 UNGRATEFULLY	(adverb) in an ungrateful manner
 UNGRATEFULNESS	(noun) a lack of gratitude
 UNGRATEFULNESSES	(noun, form of ungratefulness) a lack of gratitude
@@ -1554,7 +1554,7 @@ UNHELMING	(form of unhelm) To deprive of the helm or helmet. Sir W. Scott.
 UNHELMS	(form of unhelm) To deprive of the helm or helmet. Sir W. Scott.
 UNHELPFUL	(adjective) providing no assistance
 UNHELPFULLY	(adverb) in an unhelpful manner
-UNHERALDED	(adjective) without warning or announcement; ; - M.A.D.Howe
+UNHERALDED	(adjective) without warning or announcement
 UNHESITATING	(adjective) characterized by quickness and firmness
 UNHESITATINGLY	(adverb) without hesitation
 UNHEWN	(adjective) (of stone especially) not given a finished form by or as if by hewing
@@ -1594,7 +1594,7 @@ UNHOUSELED	Not having received the sacrament. [Obs.] [Written also unhouselled.]
 UNHOUSES	(form of unhouse) To drive from a house or habitation; to dislodge; hence, to deprive of shelter.
 UNHOUSING	(form of unhouse) To drive from a house or habitation; to dislodge; hence, to deprive of shelter.
 UNHUMAN	(adjective) divested of human qualities or attributes
-UNHUMOROUS	(adjective) lacking humor; - Truman Capote
+UNHUMOROUS	(adjective) lacking humor
 UNHURRIED	(adjective) relaxed and leisurely; without hurry or haste
 UNHURRIEDLY	(adverb) without haste
 UNHURT	(adjective) not injured
@@ -1614,7 +1614,7 @@ UNIDEAED	Having no ideas; senseless; frivolous. "Unideaed girls." Mrs. Hemans. H
 UNIDEAL	1. Not ideal; real; unimaginative. 2. Unideaed. [R.] Johnson.
 UNIDENTIFIABLE	(adjective) impossible to identify
 UNIDENTIFIED	(adjective) not yet identified
-UNIDIMENSIONAL	(adjective) relating to a single dimension or aspect; having no depth or scope; - Mary Sheehan
+UNIDIMENSIONAL	(adjective) relating to a single dimension or aspect; having no depth or scope
 UNIDIOMATIC	Not idiomatic. [R.] Landor.
 UNIDIRECTIONAL	(adjective) operating or moving or allowing movement in one direction only
 UNIFIC	Making one or unity; unifying.
@@ -1667,7 +1667,7 @@ UNINCORPORATED	(adjective) not organized and maintained as a legal corporation
 UNINDUSTRIALIZED	(adjective) not converted to industrialism
 UNINFECTED	(adjective) free from sepsis or infection
 UNINFLECTED	(adjective) (of the voice) not inflected
-UNINFLUENCED	(adjective) not influenced or affected; - V.L.Parrington
+UNINFLUENCED	(adjective) not influenced or affected
 UNINFORMATIVE	(adjective) lacking information
 UNINFORMATIVELY	(adverb) in an uninformative manner
 UNINFORMED	(adjective) not informed; lacking in knowledge or information
@@ -1692,7 +1692,7 @@ UNINTELLIGIBILITY	(noun) nonsense that is simply incoherent and unintelligible
 UNINTELLIGIBLE	(adjective) poorly articulated or enunciated, or drowned by noise
 UNINTELLIGIBLY	(adverb) in an unintelligible manner
 UNINTENDED	(adjective) not deliberate
-UNINTENTIONAL	(adjective) without deliberate intent; - George Macdonald
+UNINTENTIONAL	(adjective) without deliberate intent
 UNINTENTIONALLY	(adverb) without intention; in an unintentional manner
 UNINTERESTED	(adjective) not having or showing interest
 UNINTERESTING	(adjective) arousing no interest or attention or curiosity or excitement
@@ -1767,7 +1767,7 @@ UNIVALENT	(adjective) used of a chromosome that is not paired or united with its
 UNIVALENTS	(form of univalent) Having a valence of one; capable of combining with, or of being substituted for, one atom of hydrogen; monovalent; -- said of certain atoms and radicals.
 UNIVALVE	(noun) a class of mollusks typically having a one-piece coiled shell and flattened muscular foot with a head bearing stalked eyes\n(adjective) used of mollusks, especially gastropods, as snails etc.
 UNIVALVES	(noun, form of univalve) a class of mollusks typically having a one-piece coiled shell and flattened muscular foot with a head bearing stalked eyes
-UNIVERSAL	(noun) (linguistics) a grammatical rule (or other linguistic feature) that is found in all languages\n(adjective) of worldwide scope or applicability; ; - Christopher Morley
+UNIVERSAL	(noun) (linguistics) a grammatical rule (or other linguistic feature) that is found in all languages\n(adjective) of worldwide scope or applicability
 UNIVERSALISM	(noun) the theological doctrine that all people will eventually be saved
 UNIVERSALISMS	(noun, form of universalism) the theological doctrine that all people will eventually be saved
 UNIVERSALIST	(adjective) of or relating to or tending toward universalism
@@ -1895,7 +1895,7 @@ UNLIMBER	To detach the limber from; as, to unlimber a gun.
 UNLIMBERED	(form of unlimber) To detach the limber from; as, to unlimber a gun.
 UNLIMBERING	(form of unlimber) To detach the limber from; as, to unlimber a gun.
 UNLIMBERS	(form of unlimber) To detach the limber from; as, to unlimber a gun.
-UNLIMITED	(adjective) having no limits in range or scope; - Philip Rahv
+UNLIMITED	(adjective) having no limits in range or scope
 UNLIMITEDLY	(form of unlimited) 1. Not limited; having no bounds; boundless; as, an unlimited expanse of ocean. 2. Undefined; indefinite; not bounded by proper exceptions; as, unlimited terms. "Nothing doth more prevail than unlimited generalities." Hooker. 3. Unconfined; not restrained; unrestricted. Ascribe not unto God such an unlimited exercise of mercy as may destroy his justice. Rogers. Unlimited problem (Math.), a problem which is capable of an infinite number of solutions. -- Unlimited pump, a kind of deep-well pump placed at the level of the water, and operated from above ground. -- Un*lim"it*ed*ly, adv. -- Un*lim"it*ed*ness, n.
 UNLINED	(adjective) not having a lining or liner
 UNLINK	To separate or undo, as links; to uncoil; to unfasten. Shak.
@@ -1904,7 +1904,7 @@ UNLINKING	(form of unlink) To separate or undo, as links; to uncoil; to unfasten
 UNLINKS	(form of unlink) To separate or undo, as links; to uncoil; to unfasten. Shak.
 UNLISTED	(adjective) not on a list
 UNLIT	(adjective) not set afire or burning
-UNLITERARY	(adjective) marked by lack of affectation or pedantry; - W.D.Howells
+UNLITERARY	(adjective) marked by lack of affectation or pedantry
 UNLIVABLE	(adjective) unfit or unsuitable to live in or with
 UNLIVE	(verb) live so as to annul some previous behavior
 UNLIVED	(verb, form of unlive) live so as to annul some previous behavior
@@ -1977,7 +1977,7 @@ UNMEANING	1. Having no meaning or signification; as, unmeaning words. 2. Not ind
 UNMEANT	Not meant or intended; unintentional. Dryden.
 UNMEASURABLE	(adjective) impossible to measure
 UNMEASURED	(adjective) impossible to measure
-UNMECHANIZED	(adjective) not mechanized; - Gordon Russell
+UNMECHANIZED	(adjective) not mechanized
 UNMEDIATED	(adjective) having no intervening persons, agents, conditions
 UNMEET	Not meet or fit; not proper; unbecoming; unsuitable; -- usually followed by for. "Unmeet for a wife." Tennyson. And all unmeet our carpet floors. Emerson. -- Un*meet"ly, adv. -- Un*meet"ness, n.
 UNMEETLY	(form of unmeet) Not meet or fit; not proper; unbecoming; unsuitable; -- usually followed by for. "Unmeet for a wife." Tennyson. And all unmeet our carpet floors. Emerson. -- Un*meet"ly, adv. -- Un*meet"ness, n.
@@ -1995,7 +1995,7 @@ UNMEWED	(form of unmew) To release from confinement or restraint. Keats.
 UNMEWING	(form of unmew) To release from confinement or restraint. Keats.
 UNMEWS	(form of unmew) To release from confinement or restraint. Keats.
 UNMILITARY	(adjective) not associated with soldiers or the military
-UNMINDFUL	(adjective) not mindful or attentive; - G.B.Shaw
+UNMINDFUL	(adjective) not mindful or attentive
 UNMINED	(adjective) not mined
 UNMINGLE	To separate, as things mixed. Bacon.
 UNMINGLED	(adjective) not mixed with extraneous elements
@@ -2057,7 +2057,7 @@ UNNEEDED	(adjective) not necessary
 UNNERVE	(verb) disturb the composure of
 UNNERVED	(verb, form of unnerve) disturb the composure of\n(adjective) deprived of courage and strength
 UNNERVES	(verb, form of unnerve) disturb the composure of
-UNNERVING	(verb, form of unnerve) disturb the composure of\n(adjective) inspiring fear; ; - G.H.Johnston
+UNNERVING	(verb, form of unnerve) disturb the composure of\n(adjective) inspiring fear
 UNNEUROTIC	(adjective) not neurotic
 UNNILQUADIUM	(noun) a radioactive transuranic element which has been synthesized
 UNNILQUADIUMS	(noun, form of unnilquadium) a radioactive transuranic element which has been synthesized
@@ -2084,7 +2084,7 @@ UNOPENED	(adjective) not yet opened or unsealed
 UNOPPOSED	(adjective) not having opposition or an opponent
 UNORDERED	(adjective) not arranged in order
 UNORGANIZED	(adjective) not having or belonging to a structured whole
-UNORIGINAL	(adjective) not original; not being or productive of something fresh and unusual; ; - Gwethalyn Graham
+UNORIGINAL	(adjective) not original; not being or productive of something fresh and unusual
 UNORNAMENTED	(adjective) lacking embellishment or ornamentation
 UNORTHODOX	(adjective) independent in behavior or thought
 UNORTHODOXIES	(noun, form of unorthodoxy) any opinions or doctrines at variance with the official or orthodox position
@@ -2134,7 +2134,7 @@ UNPERSON	(noun) a person regarded as nonexistent and having no rights; a person 
 UNPERSONS	(noun, form of unperson) a person regarded as nonexistent and having no rights; a person whose existence is systematically ignored (especially for ideological or political reasons)
 UNPERSUADED	(adjective) not converted
 UNPERSUASIVE	(adjective) not capable of persuading
-UNPERTURBED	(adjective) free from emotional agitation or nervous tension; ; - Anthony Trollope
+UNPERTURBED	(adjective) free from emotional agitation or nervous tension
 UNPICK	(verb) become or cause to become undone by separating the fibers or threads of
 UNPICKED	(verb, form of unpick) become or cause to become undone by separating the fibers or threads of
 UNPICKING	(verb, form of unpick) become or cause to become undone by separating the fibers or threads of
@@ -2179,7 +2179,7 @@ UNPREDICTABLE	(adjective) not capable of being foretold
 UNPREDICTABLY	(adverb) in an erratic unpredictable manner
 UNPREJUDICED	(adjective) free from undue bias or preconceived opinions
 UNPREMEDITATED	(adjective) not prepared or planned in advance
-UNPREPARED	(adjective) without preparation; not prepared for; ; ; - R.E.Danielson
+UNPREPARED	(adjective) without preparation; not prepared for
 UNPREPOSSESSING	(adjective) creating an unfavorable or neutral first impression
 UNPRESSED	(adjective) (of clothing) not smoothed with heat
 UNPRETENDING	(adjective) not ostentatious
@@ -2188,7 +2188,7 @@ UNPRETENTIOUSLY	(adverb) in an unpretentious manner
 UNPRETENTIOUSNESS	(noun) the quality of being natural and without pretensions
 UNPRETENTIOUSNESSES	(noun, form of unpretentiousness) the quality of being natural and without pretensions
 UNPRICED	Not priced; being without a fixed or certain value; also, priceless. "Amethyst unpriced." Neale (Rhythm of St. Bernard).
-UNPRINCIPLED	(adjective) lacking principles or moral scruples; - A.E.Stevenson
+UNPRINCIPLED	(adjective) lacking principles or moral scruples
 UNPRINTABLE	(adjective) unfit for print because morally or legally objectionable or offensive to good taste
 UNPROBLEMATIC	(adjective) easy and not involved or complicated
 UNPROCESSED	(adjective) not refined or processed
@@ -2207,7 +2207,7 @@ UNPROTECTED	(adjective) lacking protection or defense
 UNPROVABLE	(adjective) not provable
 UNPROVED	(adjective) not proved
 UNPROVEN	(adjective) not proved
-UNPROVOKED	(adjective) occurring without motivation or provocation; ; - F.D.Roosevelt
+UNPROVOKED	(adjective) occurring without motivation or provocation
 UNPUBLISHABLE	(adjective) not suitable for publication
 UNPUBLISHED	(adjective) not published
 UNPUCKER	To smooth away the puckers or wrinkles of.
@@ -2240,7 +2240,7 @@ UNRAVELLING	(verb, form of unravel) become or cause to become undone by separati
 UNRAVELS	(verb, form of unravel) become or cause to become undone by separating the fibers or threads of
 UNREACHABLE	(adjective) inaccessibly located or situated
 UNREACHED	(adjective) inaccessibly located or situated
-UNREAD	(adjective) not informed through reading; - V.L.Parrington
+UNREAD	(adjective) not informed through reading
 UNREADABLE	(adjective) not easily deciphered
 UNREADIER	(form of unready) 1. Not ready or prepared; not prompt; slow; awkward; clumsy. Dryden. Nor need the unready virgin strike her breast. Keble. 2. Not dressed; undressed. [Obs.] To undress. [Obs.] Sir P. Sidney.
 UNREADIEST	(form of unready) 1. Not ready or prepared; not prompt; slow; awkward; clumsy. Dryden. Nor need the unready virgin strike her breast. Keble. 2. Not dressed; undressed. [Obs.] To undress. [Obs.] Sir P. Sidney.
@@ -2290,7 +2290,7 @@ UNREGISTERED	(adjective) (of animals) not recorded with or certified by an offic
 UNREGULATED	(adjective) not regulated; not subject to rule or discipline
 UNREHEARSED	(adjective) with little or no preparation or forethought
 UNRELATED	(adjective) lacking a logical or causal relation
-UNRELAXED	(adjective) nor relaxed; - U.B.Phillips
+UNRELAXED	(adjective) nor relaxed
 UNRELENTING	(adjective) not to be placated or appeased or moved by entreaty
 UNRELENTINGLY	(adverb) in a relentless manner
 UNRELIABILITIES	(noun, form of unreliability) the trait of not being dependable or reliable
@@ -2298,7 +2298,7 @@ UNRELIABILITY	(noun) the trait of not being dependable or reliable
 UNRELIABLE	(adjective) liable to be erroneous or misleading
 UNRELIEVED	(adjective) not lessened or diminished
 UNRELIGIOUS	Irreligious. Wordsworth.
-UNREMARKABLE	(adjective) found in the ordinary course of events; ; ; - Anita Diamant
+UNREMARKABLE	(adjective) found in the ordinary course of events
 UNREMARKABLY	(adverb) under normal conditions
 UNREMARKED	(adjective) not perceived or commented on
 UNREMITTING	(adjective) uninterrupted in time and indefinitely long continuing
@@ -2316,8 +2316,8 @@ UNRESERVED	(adjective) not reserved
 UNRESERVEDLY	(adverb) without reservation
 UNRESERVES	(form of unreserve) Absence of reverse; frankness; freedom of communication. T. Warton.
 UNRESISTANT	(adjective) (often followed by `to') likely to be affected with
-UNRESISTING	(adjective) offering no resistance; ; - Theodore Roosevelt
-UNRESOLVABLE	(adjective) not easily solved; ; - C.L.Jones
+UNRESISTING	(adjective) offering no resistance
+UNRESOLVABLE	(adjective) not easily solved
 UNRESOLVED	(adjective) not solved
 UNRESPECTABLE	(adjective) unworthy of respect
 UNRESPONSIVE	(adjective) not responding to some influence or stimulus
@@ -2383,7 +2383,7 @@ UNROOT	To tear up by the roots; to eradicate; to uproot. To be torn up by the ro
 UNROOTED	(form of unroot) To tear up by the roots; to eradicate; to uproot. To be torn up by the roots. Beau. & Fl.
 UNROOTING	(form of unroot) To tear up by the roots; to eradicate; to uproot. To be torn up by the roots. Beau. & Fl.
 UNROOTS	(form of unroot) To tear up by the roots; to eradicate; to uproot. To be torn up by the roots. Beau. & Fl.
-UNRUFFLED	(adjective) free from emotional agitation or nervous tension; ; - Anthony Trollope
+UNRUFFLED	(adjective) free from emotional agitation or nervous tension
 UNRULED	1. Not governed or controlled. "Unruled and undirected." Spenser. 2. Not ruled or marked with lines; as, unruled paper.
 UNRULIER	(adjective, form of unruly) noisy and lacking in restraint or discipline
 UNRULIEST	(adjective, form of unruly) noisy and lacking in restraint or discipline
@@ -2570,10 +2570,10 @@ UNSOLDERING	(verb, form of unsolder) remove the soldering from
 UNSOLDERS	(verb, form of unsolder) remove the soldering from
 UNSOLDIERLY	(adjective) not conforming to military standards
 UNSOLICITED	(adjective) not asked for
-UNSOLVABLE	(adjective) not easily solved; ; - C.L.Jones
+UNSOLVABLE	(adjective) not easily solved
 UNSOLVED	(adjective) not solved
 UNSONSY	Not soncy (sonsy); not fortunate. [Scot.]
-UNSOPHISTICATED	(adjective) not wise in the ways of the world; ; - Kate O'Brien
+UNSOPHISTICATED	(adjective) not wise in the ways of the world
 UNSORTED	(adjective) not arranged according to size
 UNSOUGHT	(adjective) not desired
 UNSOUND	(adjective) not in good condition; damaged or decayed
@@ -2604,7 +2604,7 @@ UNSPHERING	(form of unsphere) To remove, as a planet, from its sphere or orb. Sh
 UNSPILT	Not spilt or wasted; not shed.
 UNSPOILED	(adjective) not left to spoil
 UNSPOILT	(adjective) not left to spoil
-UNSPOKEN	(adjective) expressed without speech; ; ; - Emily Dickinson; ; ; - Thomas Wolfe
+UNSPOKEN	(adjective) expressed without speech
 UNSPORTSMANLIKE	(adjective) violating accepted standards or rules
 UNSPOTTED	(adjective) without soil or spot or stain
 UNSTABLE	(adjective) lacking stability or fixity or firmness
@@ -2697,7 +2697,7 @@ UNSWATHE	To take a swathe from; to relieve from a bandage; to unswaddle. Addison
 UNSWATHED	(form of unswathe) To take a swathe from; to relieve from a bandage; to unswaddle. Addison.
 UNSWATHES	(form of unswathe) To take a swathe from; to relieve from a bandage; to unswaddle. Addison.
 UNSWATHING	(form of unswathe) To take a swathe from; to relieve from a bandage; to unswaddle. Addison.
-UNSWAYED	(adjective) not influenced or affected; - V.L.Parrington
+UNSWAYED	(adjective) not influenced or affected
 UNSWEAR	To recant or recall, as an oath; to recall after having sworn; to abjure. J. Fletcher. To recall an oath. Spenser.
 UNSWEARING	(form of unswear) To recant or recall, as an oath; to recall after having sworn; to abjure. J. Fletcher. To recall an oath. Spenser.
 UNSWEARS	(form of unswear) To recant or recall, as an oath; to recall after having sworn; to abjure. J. Fletcher. To recall an oath. Spenser.
@@ -2786,7 +2786,7 @@ UNTIRING	(adjective) characterized by hard work and perseverance
 UNTITLED	(adjective) not of the nobility
 UNTO	1. To; -- now used only in antiquated, formal, or scriptural style. See To. 2. Until; till. [Obs.] "He shall abide it unto the death of the priest." Num. xxxv. 25. Until; till. [Obs.] "Unto this year be gone." Chaucer.
 UNTOLD	(adjective) of an incalculable amount
-UNTOUCHABLE	(noun) belongs to lowest social and ritual class in India\n(adjective) beyond the reach of criticism or attack or impeachment; - Newsweek
+UNTOUCHABLE	(noun) belongs to lowest social and ritual class in India\n(adjective) beyond the reach of criticism or attack or impeachment
 UNTOUCHABLES	(noun, form of untouchable) belongs to lowest social and ritual class in India
 UNTOUCHED	(adjective) still full
 UNTOWARD	(adjective) not in keeping with accepted standards of what is right or proper in polite society
@@ -2794,7 +2794,7 @@ UNTOWARDLY	Perverse; froward; untoward. "Untowardly tricks and vices." Locke.
 UNTRACEABLE	(adjective) incapable of being traced or tracked down
 UNTRADITIONAL	(adjective) not conforming to or in accord with tradition
 UNTRAINED	(adjective) not disciplined or conditioned or made adept by training
-UNTRAMMELED	(adjective) not confined or limited; - Russell Lord; - Farley Mowat
+UNTRAMMELED	(adjective) not confined or limited
 UNTRANSLATABLE	(adjective) not capable of being put into another form or style or language
 UNTRAVELED	(adjective) not traveled over or through
 UNTRAVERSED	(adjective) not traveled over or through
@@ -2881,7 +2881,7 @@ UNWARPED	Not warped; hence, not biased; impartial.
 UNWARRANTABLE	(adjective) incapable of being justified or explained
 UNWARRANTABLY	(adverb) in an unwarrantable manner or to an unwarranted degree
 UNWARRANTED	(adjective) incapable of being justified or explained
-UNWARY	(adjective) not alert to danger or deception; ; ; - O.J.Campbell
+UNWARY	(adjective) not alert to danger or deception
 UNWASHED	(adjective) of or associated with the great masses of people
 UNWASHEDS	(form of unwashed) Not washed or cleansed; filthy; unclean.
 UNWAVERING	(adjective) marked by firm determination or resolution; not shakable
@@ -2910,7 +2910,7 @@ UNWIELDILY	(form of unwieldy) Not easily wielded or carried; unmanageable; bulky
 UNWIELDINESS	(noun) the quality of being difficult to direct or control by reason of complexity
 UNWIELDINESSES	(noun, form of unwieldiness) the quality of being difficult to direct or control by reason of complexity
 UNWIELDY	(adjective) difficult to use or handle or manage because of size or weight or shape
-UNWILLED	(adjective) without deliberate intent; - George Macdonald
+UNWILLED	(adjective) without deliberate intent
 UNWILLING	(adjective) not disposed or inclined toward
 UNWILLINGLY	(adverb) in an unwilling manner
 UNWILLINGNESS	(noun) the trait of being unwilling
@@ -2940,7 +2940,7 @@ UNWONTEDLY	(adverb) in an unusual manner
 UNWOODED	(adjective) not wooded
 UNWORKABLE	(adjective) not capable of being carried out or put into practice
 UNWORKED	(form of unwork) To undo or destroy, as work previously done.
-UNWORLDLY	(adjective) not concerned with the temporal world or swayed by mundane considerations; - Sheldon Cheney
+UNWORLDLY	(adjective) not concerned with the temporal world or swayed by mundane considerations
 UNWORRIED	(adjective) free of trouble and worry and care
 UNWORTHIER	(form of unworthy) Not worthy; wanting merit, value, or fitness; undeserving; worthless; unbecoming; -- often with of. -- Un*wor"thi*ly, adv. -- Un*wor"thi*ness, n.
 UNWORTHIES	(form of unworthy) Not worthy; wanting merit, value, or fitness; undeserving; worthless; unbecoming; -- often with of. -- Un*wor"thi*ly, adv. -- Un*wor"thi*ness, n.
@@ -2960,8 +2960,8 @@ UNWREATHE	To untwist, uncoil, or untwine, as anything wreathed.
 UNWREATHED	(form of unwreathe) To untwist, uncoil, or untwine, as anything wreathed.
 UNWREATHES	(form of unwreathe) To untwist, uncoil, or untwine, as anything wreathed.
 UNWREATHING	(form of unwreathe) To untwist, uncoil, or untwine, as anything wreathed.
-UNWRITTEN	(adjective) based on custom rather than documentation; ; - J.L.T.C.Spence
-UNYIELDING	(adjective) stubbornly unyielding; ; ; ; - T.S.Eliot
+UNWRITTEN	(adjective) based on custom rather than documentation
+UNYIELDING	(adjective) stubbornly unyielding
 UNYOKE	(verb) remove the yoke from
 UNYOKED	(verb, form of unyoke) remove the yoke from
 UNYOKES	(verb, form of unyoke) remove the yoke from
@@ -3099,7 +3099,7 @@ UPLOAD	(verb) transfer a file or program to a central computer from a smaller co
 UPLOADED	(verb, form of upload) transfer a file or program to a central computer from a smaller computer or a computer at a remote location
 UPLOADING	(verb, form of upload) transfer a file or program to a central computer from a smaller computer or a computer at a remote location
 UPLOADS	(verb, form of upload) transfer a file or program to a central computer from a smaller computer or a computer at a remote location
-UPMARKET	(adjective) designed for consumers with high incomes; - New Yorker
+UPMARKET	(adjective) designed for consumers with high incomes
 UPMOST	(adjective) at or nearest to the top
 UPON	On; -- used in all the senses of that word, with which it is interchangeable. "Upon an hill of flowers." Chaucer. Our host upon his stirrups stood anon. Chaucer. Thou shalt take of the blood that is upon the altar. Ex. xxix. 21. The Philistines be upon thee, Samson. Judg. xvi. 9. As I did stand my watch upon the hill. Shak. He made a great difference between people that did rebel upon wantonness, and them that did rebel upon want. Bacon. This advantage we lost upon the invention of firearms. Addison. Upon the whole, it will be necessary to avoid that perpetual repetition of the same epithets which we find in Homer. Pope. He had abandoned the frontiers, retiring upon Glasgow. Sir. W. Scott. Philip swore upon the Evangelists to abstain from aggression in my absence. Landor. Note: Upon conveys a more distinct notion that on carries with it of something that literally or metaphorically bears or supports. It is less employed than it used to be, on having for the most part taken its place. Some expressions formed with it belong only to old style; as, upon pity they were taken away; that is, in consequence of pity: upon the rate of thirty thousand; that is, amounting to the rate: to die upon the hand; that is, by means of the hand: he had a garment upon; that is, upon himself: the time is coming fast upon; that is, upon the present time. By the omission of its object, upon acquires an adverbial sense, as in the last two examples. To assure upon (Law), to promise; to undertake. -- To come upon. See under Come. -- To take upon, to assume.
 UPPED	(verb, form of up) raise
@@ -3119,7 +3119,7 @@ UPPISH	(adjective) (used colloquially) overly conceited or arrogant; -Laurent Le
 UPPISHLY	(adverb) in a snobbish manner
 UPPISHNESS	(noun) assumption of airs beyond one's station
 UPPISHNESSES	(noun, form of uppishness) assumption of airs beyond one's station
-UPPITY	(adjective) presumptuously arrogant; ; - S.V.Benet; - NY Times
+UPPITY	(adjective) presumptuously arrogant
 UPPITYNESS	(noun) assumption of airs beyond one's station
 UPPITYNESSES	(noun, form of uppityness) assumption of airs beyond one's station
 UPPROP	To prop up. Donne.
@@ -3177,7 +3177,7 @@ UPSET	(noun) an unhappy and worried mental state\n(verb) disturb the balance or 
 UPSETS	(noun, form of upset) an unhappy and worried mental state\n(verb, form of upset) disturb the balance or stability of
 UPSETTER	(noun) an unexpected winner; someone who defeats the favorite competitor
 UPSETTERS	(noun, form of upsetter) an unexpected winner; someone who defeats the favorite competitor
-UPSETTING	(verb, form of upset) disturb the balance or stability of\n(adjective) causing an emotional disturbance; - Herb Caen
+UPSETTING	(verb, form of upset) disturb the balance or stability of\n(adjective) causing an emotional disturbance
 UPSHOOT	To shoot upward. "Trees upshooting high." Spenser.
 UPSHOOTING	(form of upshoot) To shoot upward. "Trees upshooting high." Spenser.
 UPSHOOTS	(form of upshoot) To shoot upward. "Trees upshooting high." Spenser.
@@ -3423,7 +3423,7 @@ USANCE	(noun) the period of time permitted by commercial usage for the payment o
 USANCES	(noun, form of usance) the period of time permitted by commercial usage for the payment of a bill of exchange (especially a foreign bill of exchange)
 USE	(noun) the act of using\n(verb) put into service; make work or employ for a particular purpose or for its inherent or natural purpose
 USEABLE	(adjective) fit or ready for use or service
-USED	(verb, form of use) put into service; make work or employ for a particular purpose or for its inherent or natural purpose\n(adjective) employed in accomplishing something; - H.H.Arnold & I.C.Eaker
+USED	(verb, form of use) put into service; make work or employ for a particular purpose or for its inherent or natural purpose\n(adjective) employed in accomplishing something
 USEFUL	(adjective) being of use or service
 USEFULLY	(adverb) in a useful manner
 USEFULNESS	(noun) the quality of being of practical use

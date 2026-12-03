@@ -1452,7 +1452,7 @@ PASSIONFLOWER	(noun) any of various chiefly tropical American vines some bearing
 PASSIONFLOWERS	(noun, form of passionflower) any of various chiefly tropical American vines some bearing edible fruit
 PASSIONLESS	(adjective) not passionate
 PASSIONS	(noun, form of passion) a strong feeling or emotion
-PASSIVE	(noun) the voice used to indicate that the grammatical subject of the verb is the recipient (not the source) of the action denoted by the verb\n(adjective) lacking in energy or will; - George Meredith
+PASSIVE	(noun) the voice used to indicate that the grammatical subject of the verb is the recipient (not the source) of the action denoted by the verb\n(adjective) lacking in energy or will
 PASSIVELY	(adverb) in a passive manner
 PASSIVENESS	(noun) submission to others or to outside influences
 PASSIVENESSES	(noun, form of passiveness) submission to others or to outside influences
@@ -1604,7 +1604,7 @@ PATERNOSTERS	(noun, form of paternoster) (Roman Catholic Church) the Lord's Pray
 PATERS	(noun, form of pater) an informal use of the Latin word for father; sometimes used by British schoolboys or used facetiously
 PATES	(noun, form of pate) liver or meat or fowl finely minced or ground and variously seasoned\n(verb, form of pat) pat or squeeze fondly or playfully, especially under the chin
 PATH	(noun) a course of conduct
-PATHETIC	(adjective) deserving or inciting pity; ; ; - Galsworthy
+PATHETIC	(adjective) deserving or inciting pity
 PATHETICAL	Pathetic. [R.] -- Pa*thet"ic*al*ly, adv. -- Pa*thet"ic*al*ness, n.
 PATHETICALLY	(adverb) in a manner arousing sympathy and compassion
 PATHFINDER	(noun) someone who can find paths through unexplored territory
@@ -1813,10 +1813,10 @@ PAWED	(verb, form of paw) scrape with the paws
 PAWER	(noun) a person who handles or caresses in a clumsy or overfamiliar manner
 PAWERS	(noun, form of pawer) a person who handles or caresses in a clumsy or overfamiliar manner
 PAWING	(verb, form of paw) scrape with the paws
-PAWKIER	(adjective, form of pawky) cunning and sly; - Punch
-PAWKIEST	(adjective, form of pawky) cunning and sly; - Punch
+PAWKIER	(adjective, form of pawky) cunning and sly
+PAWKIEST	(adjective, form of pawky) cunning and sly
 PAWKILY	(form of pawky) Arch; cunning; sly. [Scot.] Jamieson.
-PAWKY	(adjective) cunning and sly; - Punch
+PAWKY	(adjective) cunning and sly
 PAWL	(noun) a hinged catch that fits into a notch of a ratchet to move a wheel forward or prevent it from moving backward
 PAWLS	(noun, form of pawl) a hinged catch that fits into a notch of a ratchet to move a wheel forward or prevent it from moving backward
 PAWN	(noun) an article deposited as security\n(verb) leave as a guarantee in return for money
@@ -1992,13 +1992,13 @@ PEBBLING	(form of pebble) 1. A small roundish stone or bowlder; especially, a st
 PEBBLY	(adjective) abounding in small stones
 PECAN	(noun) wood of a pecan tree
 PECANS	(noun, form of pecan) wood of a pecan tree
-PECCABLE	(adjective) liable to sin; - Sir Walter Scott
+PECCABLE	(adjective) liable to sin
 PECCADILLO	(noun) a petty misdeed
 PECCADILLOES	(noun, form of peccadillo) a petty misdeed
 PECCADILLOS	(noun, form of peccadillo) a petty misdeed
 PECCANCIES	(form of peccancy) 1. The quality or state of being peccant. 2. A sin; an offense. W. Montagu.
 PECCANCY	1. The quality or state of being peccant. 2. A sin; an offense. W. Montagu.
-PECCANT	(adjective) liable to sin; - Sir Walter Scott
+PECCANT	(adjective) liable to sin
 PECCANTLY	In a peccant manner.
 PECCARIES	(noun, form of peccary) nocturnal gregarious pig-like wild animals of North America and South America
 PECCARY	(noun) nocturnal gregarious pig-like wild animals of North America and South America
@@ -2042,7 +2042,7 @@ PECULATORS	(noun, form of peculator) someone who violates a trust by taking (mon
 PECULIAR	(adjective) beyond or deviating from the usual or expected
 PECULIARITIES	(noun, form of peculiarity) an odd or unusual characteristic
 PECULIARITY	(noun) an odd or unusual characteristic
-PECULIARLY	(adverb) uniquely or characteristically; ; ; - John Knowles
+PECULIARLY	(adverb) uniquely or characteristically
 PECULIARS	(form of peculiar) 1. One's own; belonging solely or especially to an individual; not possessed by others; of private, personal, or characteristic possession and use; not owned in common or in participation. And purify unto himself a peculiar people. Titus ii. 14. Hymns . . . that Christianity hath peculiar unto itself. Hooker. 2. Particular; individual; special; appropriate. While each peculiar power forgoes his wonted seat. Milton. My fate is Juno's most peculiar care. Dryden. 3. Unusual; singular; rare; strange; as, the sky had a peculiarappearance. Syn. -- Peculiar, Special, Especial. Peculiar is from the Roman peculium, which was a thing emphatically and distinctively one's own, and hence was dear. The former sense always belongs to peculiar (as, a peculiar style, peculiar manners, etc.), and usually so much of the latter as to involve feelings of interest; as, peculiar care, watchfulness, satisfaction, etc. Nothing of this kind belongs to special and especial. They mark simply the relation of species to genus, and denote that there is something in this case more than ordinary; as, a special act of Congress; especial pains, etc. Beauty, which, either walking or asleep, Shot forth peculiar graces. Milton. For naught so vile that on the earth doth live, But to the earth some special good doth give. Shak. 1. That which is peculiar; a sole or exclusive property; a prerogative; a characteristic. Revenge is . . . the peculiar of Heaven. South. 2. (Eng. Canon Law) A particular parish or church which is exempt from the jurisdiction of the ordinary. Court of Peculiars (Eng. Law), a branch of the Court of Arches having cognizance of the affairs of peculiars. Blackstone. -- Dean of peculiars. See under Dean, 1.
 PECULIUM	1. (Rom. Law) The saving of a son or a slave with the father's or master's consent; a little property or stock of one's own; any exclusive personal or separate property. Burrill. 2. A special fund for private and personal uses. A slight peculium only subtracted to supply his snuff box and tobacco pouch. Sir W. Scott.
 PECUNIARILY	In a pecuniary manner; as regards money.
@@ -3058,7 +3058,7 @@ PERPETRATIONS	(noun, form of perpetration) the act of committing a crime
 PERPETRATOR	(noun) someone who perpetrates wrongdoing
 PERPETRATORS	(noun, form of perpetrator) someone who perpetrates wrongdoing
 PERPETUAL	(adjective) continuing forever or indefinitely
-PERPETUALLY	(adverb) everlastingly; for all time; - Stuart Chase
+PERPETUALLY	(adverb) everlastingly; for all time
 PERPETUATE	(verb) cause to continue or prevail
 PERPETUATED	(verb, form of perpetuate) cause to continue or prevail
 PERPETUATES	(verb, form of perpetuate) cause to continue or prevail
@@ -3181,7 +3181,7 @@ PERSPICACITIES	(noun, form of perspicacity) intelligence manifested by being ast
 PERSPICACITY	(noun) intelligence manifested by being astute (as in business dealings)
 PERSPICUITIES	(noun, form of perspicuity) clarity as a consequence of being perspicuous
 PERSPICUITY	(noun) clarity as a consequence of being perspicuous
-PERSPICUOUS	(adjective) (of language) transparently clear; easily understandable; ; ; - Robert Burton
+PERSPICUOUS	(adjective) (of language) transparently clear; easily understandable
 PERSPICUOUSLY	(adverb) in a clear and lucid manner
 PERSPICUOUSNESS	(noun) clarity as a consequence of being perspicuous
 PERSPICUOUSNESSES	(noun, form of perspicuousness) clarity as a consequence of being perspicuous
@@ -3213,7 +3213,7 @@ PERTAINING	(verb, form of pertain) be relevant to
 PERTAINS	(verb, form of pertain) be relevant to
 PERTER	(adjective, form of pert) characterized by a lightly pert and exuberant quality
 PERTEST	(adjective, form of pert) characterized by a lightly pert and exuberant quality
-PERTINACIOUS	(adjective) stubbornly unyielding; ; ; ; - T.S.Eliot
+PERTINACIOUS	(adjective) stubbornly unyielding
 PERTINACIOUSLY	(adverb) in a dogged and pertinacious manner
 PERTINACITIES	(noun, form of pertinacity) persistent determination
 PERTINACITY	(noun) persistent determination
@@ -3310,12 +3310,12 @@ PESTHOUSE	(noun) hospital for persons with infectious diseases (especially lepro
 PESTHOUSES	(noun, form of pesthouse) hospital for persons with infectious diseases (especially leprosy)
 PESTICIDE	(noun) a chemical used to kill pests (as rodents or insects)
 PESTICIDES	(noun, form of pesticide) a chemical used to kill pests (as rodents or insects)
-PESTIFEROUS	(adjective) contaminated with infecting organisms; ; - Jane Austen
+PESTIFEROUS	(adjective) contaminated with infecting organisms
 PESTIFEROUSLY	In a pestiferuos manner.
 PESTILENCE	(noun) a serious (sometimes fatal) infection of rodents caused by Yersinia pestis and accidentally transmitted to humans by the bite of a flea that has bitten an infected animal
 PESTILENCES	(noun, form of pestilence) a serious (sometimes fatal) infection of rodents caused by Yersinia pestis and accidentally transmitted to humans by the bite of a flea that has bitten an infected animal
 PESTILENT	(adjective) exceedingly harmful
-PESTILENTIAL	(adjective) likely to spread and cause an epidemic disease; - Jonathan Swift
+PESTILENTIAL	(adjective) likely to spread and cause an epidemic disease
 PESTILENTIALLY	Pestilently.
 PESTILENTLY	In a pestilent manner; mischievously; destructively. "Above all measure pestilently noisome." Dr. H. More.
 PESTLE	(noun) machine consisting of a heavy bar that moves vertically for pounding or crushing ores\n(verb) grind, mash or pulverize in a mortar
@@ -3964,10 +3964,10 @@ PHRASALLY	(form of phrasal) Of the nature of a phrase; consisting of a phrase; a
 PHRASE	(noun) an expression consisting of one or more words forming a grammatical constituent of a sentence\n(verb) put into words or an expression
 PHRASED	(verb, form of phrase) put into words or an expression
 PHRASEOLOGICAL	Of or pertaining to phraseology; consisting of a peculiar form of words. "This verbal or phraseological answer." Bp. Pearson.
-PHRASEOLOGIES	(noun, form of phraseology) the manner in which something is expressed in words; - G.S.Patton
+PHRASEOLOGIES	(noun, form of phraseology) the manner in which something is expressed in words
 PHRASEOLOGIST	A collector or coiner of phrases.
 PHRASEOLOGISTS	(form of phraseologist) A collector or coiner of phrases.
-PHRASEOLOGY	(noun) the manner in which something is expressed in words; - G.S.Patton
+PHRASEOLOGY	(noun) the manner in which something is expressed in words
 PHRASES	(noun, form of phrase) an expression consisting of one or more words forming a grammatical constituent of a sentence\n(verb, form of phrase) put into words or an expression
 PHRASING	(noun) the grouping of musical phrases in a melodic line\n(verb, form of phrase) put into words or an expression
 PHRASINGS	(noun, form of phrasing) the grouping of musical phrases in a melodic line
@@ -4841,7 +4841,7 @@ PITCHING	(noun) (baseball) playing the position of pitcher on a baseball team\n(
 PITCHMAN	(noun) an aggressive salesman who uses a fast line of talk to sell something
 PITCHMEN	(noun, form of pitchman) an aggressive salesman who uses a fast line of talk to sell something
 PITCHY	(adjective) of the blackest black; similar to the color of jet or coal
-PITEOUS	(adjective) deserving or inciting pity; ; ; - Galsworthy
+PITEOUS	(adjective) deserving or inciting pity
 PITEOUSLY	(adverb) in a piteous manner
 PITFALL	(noun) an unforeseen or unexpected or surprising difficulty
 PITFALLS	(noun, form of pitfall) an unforeseen or unexpected or surprising difficulty
@@ -4851,15 +4851,15 @@ PITHEADS	(noun, form of pithead) the entrance to a coal mine
 PITHECANTHROPI	(noun, form of pithecanthropus) former genus of primitive apelike men now Homo erectus
 PITHECANTHROPUS	(noun) former genus of primitive apelike men now Homo erectus
 PITHED	(verb, form of pith) remove the pith from (a plant)
-PITHIER	(adjective, form of pithy) concise and full of meaning; ; - Hervey Allen
-PITHIEST	(adjective, form of pithy) concise and full of meaning; ; - Hervey Allen
+PITHIER	(adjective, form of pithy) concise and full of meaning
+PITHIEST	(adjective, form of pithy) concise and full of meaning
 PITHILY	(adverb) in a pithy sententious manner
 PITHINESS	(noun) terseness and economy in writing and speaking achieved by expressing a great deal in just a few words
 PITHINESSES	(noun, form of pithiness) terseness and economy in writing and speaking achieved by expressing a great deal in just a few words
 PITHING	(verb, form of pith) remove the pith from (a plant)
 PITHLESS	Destitute of pith, or of strength; feeble. Dryden. "Pithless argumentation." Glandstone.
 PITHS	(noun, form of pith) soft spongelike central cylinder of the stems of most flowering plants\n(verb, form of pith) remove the pith from (a plant)
-PITHY	(adjective) concise and full of meaning; ; - Hervey Allen
+PITHY	(adjective) concise and full of meaning
 PITIABLE	(adjective) inspiring mixed contempt and pity
 PITIABLY	(adverb) in a manner arousing sympathy and compassion
 PITIED	(verb, form of pity) share the suffering of
@@ -4895,7 +4895,7 @@ PITYINGLY	(adverb) in a compassionate manner
 PITYRIASIS	(noun) any of several skin disorders characterized by shedding dry flakes of skin
 PIU	A little more; as, più allegro, a little more briskly.
 PIVOT	(noun) the person in a rank around whom the others wheel and maneuver\n(verb) turn on a pivot
-PIVOTAL	(adjective) being of crucial importance; ; - Henry Kissinger
+PIVOTAL	(adjective) being of crucial importance
 PIVOTALLY	(form of pivotal) Of or pertaining to a pivot or turning point; belonging to, or constituting, a pivot; of the nature of a pivot; as, the pivotalopportunity of a career; the pivotal position in a battle.
 PIVOTED	(verb, form of pivot) turn on a pivot
 PIVOTING	(verb, form of pivot) turn on a pivot
@@ -5001,7 +5001,7 @@ PLAGUED	(verb, form of plague) cause to suffer a blight
 PLAGUER	One who plagues or annoys.
 PLAGUERS	(form of plaguer) One who plagues or annoys.
 PLAGUES	(noun, form of plague) a serious (sometimes fatal) infection of rodents caused by Yersinia pestis and accidentally transmitted to humans by the bite of a flea that has bitten an infected animal\n(verb, form of plague) cause to suffer a blight
-PLAGUEY	(adjective) likely to spread and cause an epidemic disease; - Jonathan Swift\n(adverb) in a disagreeable manner
+PLAGUEY	(adjective) likely to spread and cause an epidemic disease\n(adverb) in a disagreeable manner
 PLAGUILY	(adverb) in a disagreeable manner
 PLAGUING	(verb, form of plague) cause to suffer a blight
 PLAGUY	(adjective) causing irritation or annoyance\n(adverb) in a disagreeable manner
@@ -5275,7 +5275,7 @@ PLAUSIBLY	(adverb) easy to believe on the basis of available evidence
 PLAUSIVE	(adjective) expressing or manifesting praise or approval
 PLAY	(noun) a dramatic work intended for performance by actors on a stage\n(verb) participate in games or sport
 PLAYA	A beach; a strand; in the plains and deserts of Texas, New Mexico, and Arizona, a broad, level spot, on which subsequently becomes dry by evaporation. Bartlett.
-PLAYABLE	(adjective) capable of or suitable for being played or played on; ; ; ; - P.H.Lang
+PLAYABLE	(adjective) capable of or suitable for being played or played on
 PLAYACT	(verb) perform on a stage or theater
 PLAYACTED	(verb, form of playact) perform on a stage or theater
 PLAYACTING	(noun) the performance of a part or role in a drama\n(verb, form of playact) perform on a stage or theater
@@ -5452,7 +5452,7 @@ PLEOMORPHISM	(noun) (chemistry) the existence of different kinds of crystal of t
 PLEOMORPHISMS	(noun, form of pleomorphism) (chemistry) the existence of different kinds of crystal of the same chemical compound
 PLEONASM	(noun) using more words than necessary
 PLEONASMS	(noun, form of pleonasm) using more words than necessary
-PLEONASTIC	(adjective) repetition of same sense in different words; ; ; - J.B.Conant
+PLEONASTIC	(adjective) repetition of same sense in different words
 PLEONASTICALLY	In a pleonastic manner.
 PLEOPOD	(noun) one of the paired abdominal appendages of certain aquatic crustaceans that function primarily for carrying the eggs in females and are usually adapted for swimming
 PLEOPODS	(noun, form of pleopod) one of the paired abdominal appendages of certain aquatic crustaceans that function primarily for carrying the eggs in females and are usually adapted for swimming
@@ -6016,7 +6016,7 @@ POLITESSE	(noun) courtesy towards women
 POLITESSES	(noun, form of politesse) courtesy towards women
 POLITEST	(adjective, form of polite) showing regard for others in manners, speech, behavior, etc.
 POLITIC	(adjective) marked by artful prudence, expedience, and shrewdness
-POLITICAL	(adjective) involving or characteristic of politics or parties or politicians; - Daniel Goleman
+POLITICAL	(adjective) involving or characteristic of politics or parties or politicians
 POLITICALLY	(adverb) with regard to social relationships involving authority
 POLITICIAN	(noun) a leader engaged in civil administration
 POLITICIANS	(noun, form of politician) a leader engaged in civil administration
@@ -6343,7 +6343,7 @@ POMPON	(noun) decoration consisting of a ball of tufted wool or silk; usually wo
 POMPONS	(noun, form of pompon) decoration consisting of a ball of tufted wool or silk; usually worn on a hat
 POMPOSITIES	(noun, form of pomposity) lack of elegance as a consequence of being pompous and puffed up with vanity
 POMPOSITY	(noun) lack of elegance as a consequence of being pompous and puffed up with vanity
-POMPOUS	(adjective) puffed up with vanity; ; ; ; - Newsweek
+POMPOUS	(adjective) puffed up with vanity
 POMPOUSLY	(adverb) in a pompous manner
 POMPOUSNESS	(noun) lack of elegance as a consequence of being pompous and puffed up with vanity
 POMPOUSNESSES	(noun, form of pompousness) lack of elegance as a consequence of being pompous and puffed up with vanity
@@ -6356,7 +6356,7 @@ PONCHOS	(noun, form of poncho) a blanket-like cloak with a hole in the center fo
 POND	(noun) a small lake
 PONDED	(form of pond) A body of water, naturally or artificially confined, and usually of less extent than a lake. "Through pond or pool." Milton. Pond hen (Zoöl.), the American coot. See Coot (a). -- Pond lily (Bot.), the water lily. See under Water, and Illust. under Nymphæa. -- Pond snail (Zoöl.), any gastropod living in fresh-water ponds or lakes. The most common kinds are air-breathing snails (Pulmonifera) belonging to Limnæa, Physa, Planorbis, and allied genera. The operculated species are pectinibranchs, belonging to Melantho, Valvata, and various other genera. -- Pond spice (Bot.), an American shrub (Tetranthera geniculata) of the Laurel family, with small oval leaves, and axillary clusters of little yellow flowers. The whole plant is spicy. It grows in ponds and swamps from Virginia to Florida. -- Pond tortoise, Pond turtle (Zoöl.), any freshwater tortoise of the family Emydidæ. Numerous species are found in North America. To make into a pond; to collect, as water, in a pond by damming. To ponder. [Obs.] Pleaseth you, pond your suppliant's plaint. Spenser.
 PONDER	(verb) reflect deeply on a subject
-PONDERABLE	(adjective) capable of being weighed or considered; - James Jeans
+PONDERABLE	(adjective) capable of being weighed or considered
 PONDERED	(verb, form of ponder) reflect deeply on a subject
 PONDERER	(noun) a reflective thinker characterized by quiet contemplation
 PONDERERS	(noun, form of ponderer) a reflective thinker characterized by quiet contemplation
@@ -6438,9 +6438,9 @@ POOP	(noun) obscene terms for feces
 POOPED	(a) Having a poop; furnished with a poop. (b) Struck on the poop.
 POOPING	The act or shock of striking a vessel's stern by a following wave or vessel.
 POOPS	(noun, form of poop) obscene terms for feces
-POOR	(noun) people without possessions or wealth (considered as a group)\n(adjective) deserving or inciting pity; ; ; - Galsworthy
-POORER	(adjective, form of poor) deserving or inciting pity; ; ; - Galsworthy
-POOREST	(adjective, form of poor) deserving or inciting pity; ; ; - Galsworthy
+POOR	(noun) people without possessions or wealth (considered as a group)\n(adjective) deserving or inciting pity
+POORER	(adjective, form of poor) deserving or inciting pity
+POOREST	(adjective, form of poor) deserving or inciting pity
 POORHOUSE	(noun) an establishment maintained at public expense in order to provide housing for the poor and homeless
 POORHOUSES	(noun, form of poorhouse) an establishment maintained at public expense in order to provide housing for the poor and homeless
 POORLY	(adjective) somewhat ill or prone to illness\n(adverb) (`ill' is often used as a combining form) in a poor or improper or unsatisfactory manner; not well
@@ -6606,7 +6606,7 @@ PORTENDED	(verb, form of portend) indicate by signs
 PORTENDING	(verb, form of portend) indicate by signs
 PORTENDS	(verb, form of portend) indicate by signs
 PORTENT	(noun) a sign of something about to happen
-PORTENTOUS	(adjective) of momentous or ominous significance; - Herman Melville
+PORTENTOUS	(adjective) of momentous or ominous significance
 PORTENTOUSLY	(adverb) in a portentous manner
 PORTENTS	(noun, form of portent) a sign of something about to happen
 PORTER	(noun) a person employed to carry luggage and supplies\n(verb) carry luggage or supplies
@@ -6666,9 +6666,9 @@ POSERS	(noun, form of poser) a person who habitually pretends to be something he
 POSES	(noun, form of pose) affected manners intended to impress others\n(verb, form of pose) introduce
 POSEUR	(noun) a person who habitually pretends to be something he is not
 POSEURS	(noun, form of poseur) a person who habitually pretends to be something he is not
-POSH	(adjective) elegant and fashionable; ; ; ; - Julia Child
-POSHER	(adjective, form of posh) elegant and fashionable; ; ; ; - Julia Child
-POSHEST	(adjective, form of posh) elegant and fashionable; ; ; ; - Julia Child
+POSH	(adjective) elegant and fashionable
+POSHER	(adjective, form of posh) elegant and fashionable
+POSHEST	(adjective, form of posh) elegant and fashionable
 POSIES	(noun, form of posy) an arrangement of flowers that is usually given as a present
 POSING	(noun) (photography) the act of assuming a certain position (as for a photograph or portrait)\n(verb, form of pose) introduce
 POSINGLY	So as to pose or puzzle.
@@ -6848,7 +6848,7 @@ POSTULATED	(verb, form of postulate) maintain or assert
 POSTULATES	(noun, form of postulate) (logic) a proposition that is accepted as true in order to provide a basis for logical reasoning\n(verb, form of postulate) maintain or assert
 POSTULATING	(verb, form of postulate) maintain or assert
 POSTULATION	(noun) (logic) a declaration of something self-evident; something that can be assumed as the basis for argument
-POSTULATIONAL	(adjective) of or relating to or derived from axioms; ; - S.S.Stevens
+POSTULATIONAL	(adjective) of or relating to or derived from axioms
 POSTULATIONS	(noun, form of postulation) (logic) a declaration of something self-evident; something that can be assumed as the basis for argument
 POSTULATOR	(noun) (Roman Catholic Church) someone who proposes or pleads for a candidate for beatification or canonization
 POSTULATORS	(noun, form of postulator) (Roman Catholic Church) someone who proposes or pleads for a candidate for beatification or canonization
@@ -7332,7 +7332,7 @@ PRECIPITANCE	(noun) the quality of happening with headlong haste or without warn
 PRECIPITANCES	(noun, form of precipitance) the quality of happening with headlong haste or without warning
 PRECIPITANCIES	(noun, form of precipitancy) the quality of happening with headlong haste or without warning
 PRECIPITANCY	(noun) the quality of happening with headlong haste or without warning
-PRECIPITANT	(noun) an agent that causes a precipitate to form\n(adjective) done with very great haste and without due deliberation; - Shakespeare; - Arthur Geddes
+PRECIPITANT	(noun) an agent that causes a precipitate to form\n(adjective) done with very great haste and without due deliberation
 PRECIPITANTLY	With rash or foolish haste; in headlong manner. Milton.
 PRECIPITANTNESS	The quality or state of being precipitant; precipitation.
 PRECIPITANTNESSES	(form of precipitantness) The quality or state of being precipitant; precipitation.
@@ -7350,7 +7350,7 @@ PRECIPITATOR	(noun) removes dust particles from gases by electrostatic precipita
 PRECIPITATORS	(noun, form of precipitator) removes dust particles from gases by electrostatic precipitation
 PRECIPITIN	(noun) an antibody that causes precipitation when it unites with its antigen
 PRECIPITINS	(noun, form of precipitin) an antibody that causes precipitation when it unites with its antigen
-PRECIPITOUS	(adjective) done with very great haste and without due deliberation; - Shakespeare; - Arthur Geddes
+PRECIPITOUS	(adjective) done with very great haste and without due deliberation
 PRECIPITOUSLY	(adverb) very suddenly and to a great degree
 PRECIPITOUSNESS	(noun) the property possessed by a slope that is very steep
 PRECIPITOUSNESSES	(noun, form of precipitousness) the property possessed by a slope that is very steep
@@ -7944,8 +7944,8 @@ PRESENTIST	(noun) a theologian who believes that the Scripture prophecies of the
 PRESENTLY	(adverb) in the near future
 PRESENTMENT	(noun) an accusation of crime made by a grand jury on its own initiative
 PRESENTMENTS	(noun, form of presentment) an accusation of crime made by a grand jury on its own initiative
-PRESENTNESS	(noun) the quality of being the present; - R.E.Spiller
-PRESENTNESSES	(noun, form of presentness) the quality of being the present; - R.E.Spiller
+PRESENTNESS	(noun) the quality of being the present
+PRESENTNESSES	(noun, form of presentness) the quality of being the present
 PRESENTS	(noun, form of present) the period of time that is happening now; any continuous stretch of time including the moment of speech\n(verb, form of present) give an exhibition of to an interested audience
 PRESERVABLE	(adjective) capable of being preserved
 PRESERVATION	(noun) the activity of protecting something from loss or danger
@@ -8033,7 +8033,7 @@ PRESTIGIOUSLY	(form of prestigious) Practicing tricks; juggling. [Obs.] Cotton M
 PRESTIGIOUSNESS	(noun) a high standing achieved through success or influence or wealth etc.
 PRESTIGIOUSNESSES	(noun, form of prestigiousness) a high standing achieved through success or influence or wealth etc.
 PRESTISSIMO	(adjective) (of tempo) as fast as possible\n(adverb) extremely fast; as fast as possible
-PRESTO	(adjective) (of tempo) very fast\n(adverb) suddenly; - Swift
+PRESTO	(adjective) (of tempo) very fast\n(adverb) suddenly
 PRESTOS	(form of presto) 1. Quickly; immediately; in haste; suddenly. Presto! begone! 'tis here again. Swift. 2. (Mus.) Quickly; rapidly; -- a direction for a quick, lively movement or performance; quicker than allegro, or any rate of time except prestissimo.
 PRESTS	(form of prest) imp. & p. p. of Press. 1. Ready; prompt; prepared. [Obs.] All prest to such battle he was. R. of Gloucester. 2. Neat; tidy; proper. [Obs.] Tusser. Prest money, money formerly paid to men when they enlisted into the British service; -- so called because it bound those that received it to be ready for service when called upon. 1. Ready money; a loan of money. [Obs.] Requiring of the city a prest of six thousand marks. Bacon. 2. (Law) A duty in money formerly paid by the sheriff on his account in the exchequer, or for money left or remaining in his hands. Cowell. To give as a loan; to lend. [Obs.] Sums of money . . . prested out in loan. E. Hall.
 PRESUMABLE	(adjective) capable of being inferred on slight grounds
@@ -8092,7 +8092,7 @@ PRETERMIT	(verb) disregard intentionally or let pass
 PRETERMITS	(verb, form of pretermit) disregard intentionally or let pass
 PRETERMITTED	(verb, form of pretermit) disregard intentionally or let pass
 PRETERMITTING	(verb, form of pretermit) disregard intentionally or let pass
-PRETERNATURAL	(adjective) surpassing the ordinary or normal; - George Will
+PRETERNATURAL	(adjective) surpassing the ordinary or normal
 PRETERNATURALLY	(adverb) in a supernatural manner
 PRETERNATURALNESS	The quality or state of being preternatural.
 PRETERNATURALNESSES	(form of preternaturalness) The quality or state of being preternatural.
@@ -8144,7 +8144,7 @@ PREVENIENTLY	(form of prevenient) Going before; preceding; hence, preventive. "P
 PREVENT	(verb) keep from happening or arising; make impossible
 PREVENTABILITIES	(form of preventability) The quality or state of being preventable.
 PREVENTABILITY	The quality or state of being preventable.
-PREVENTABLE	(adjective) capable of being prevented; - A.L.Guerard
+PREVENTABLE	(adjective) capable of being prevented
 PREVENTATIVE	(noun) remedy that prevents or slows the course of an illness or disease\n(adjective) tending to prevent or hinder
 PREVENTATIVES	(noun, form of preventative) remedy that prevents or slows the course of an illness or disease
 PREVENTED	(verb, form of prevent) keep from happening or arising; make impossible
@@ -8228,7 +8228,7 @@ PRICKY	Stiff and sharp; prickly. Holland.
 PRICY	(adjective) having a high price
 PRIDE	(noun) a feeling of self-respect and personal worth\n(verb) be proud of
 PRIDED	(verb, form of pride) be proud of
-PRIDEFUL	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
+PRIDEFUL	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy
 PRIDEFULLY	(form of prideful) Full of pride; haughty. Tennyson. -- Pride"ful*ly, adv. -- Pride"ful-ness, n.
 PRIDEFULNESS	(noun) a feeling of self-respect and personal worth
 PRIDEFULNESSES	(noun, form of pridefulness) a feeling of self-respect and personal worth
@@ -8769,7 +8769,7 @@ PROFITER	(form of profit) 1. Acquisition beyond expenditure; excess of value rec
 PROFITEROLE	(noun) a small hollow pastry that is typically filled with cream and covered with chocolate
 PROFITEROLES	(noun, form of profiterole) a small hollow pastry that is typically filled with cream and covered with chocolate
 PROFITING	(verb, form of profit) derive a benefit from
-PROFITLESS	(adjective) without profit or reward; - D.D.Eisenhower; - Shakespeare
+PROFITLESS	(adjective) without profit or reward
 PROFITS	(noun) the excess of revenues over outlays in a given period of time (including depreciation and other non-cash expenses)\n(verb, form of profit) derive a benefit from
 PROFLIGACIES	(noun, form of profligacy) the trait of spending extravagantly
 PROFLIGACY	(noun) the trait of spending extravagantly
@@ -9142,7 +9142,7 @@ PROPERS	(form of proper) 1. Belonging to one; one's own; individual. "His proper
 PROPERTIED	(adjective) owning land or securities as a principal source of revenue
 PROPERTIES	(noun, form of property) something owned; any tangible or intangible possession that is owned by someone
 PROPERTY	(noun) something owned; any tangible or intangible possession that is owned by someone
-PROPERTYLESS	(adjective) of those who work for wages especially manual or industrial laborers; - G.B.Shaw
+PROPERTYLESS	(adjective) of those who work for wages especially manual or industrial laborers
 PROPHASE	(noun) the first stage of meiosis
 PROPHASES	(noun, form of prophase) the first stage of meiosis
 PROPHECIES	(noun, form of prophecy) knowledge of the future (usually said to be obtained from a divine source)
@@ -9579,7 +9579,7 @@ PROUDEST	(adjective, form of proud) feeling self-respect or pleasure in somethin
 PROUDLY	(adverb) with pride; in a proud manner
 PROUSTITE	A sulphide of arsenic and silver of a beautiful cochineal-red color, occurring in rhombohedral crystals, and also massive; ruby silver.
 PROUSTITES	(form of proustite) A sulphide of arsenic and silver of a beautiful cochineal-red color, occurring in rhombohedral crystals, and also massive; ruby silver.
-PROVABLE	(adjective) capable of being demonstrated or proved; ; ; - Walter Bagehot
+PROVABLE	(adjective) capable of being demonstrated or proved
 PROVABLY	(adverb) in an obvious and provable manner
 PROVE	(verb) be shown or be found to be
 PROVED	(verb, form of prove) be shown or be found to be\n(adjective) established beyond doubt
@@ -9650,7 +9650,7 @@ PROVOCATEUR	(noun) a secret agent who incites suspected persons to commit illega
 PROVOCATEURS	(noun, form of provocateur) a secret agent who incites suspected persons to commit illegal acts
 PROVOCATION	(noun) unfriendly behavior that causes anger or resentment
 PROVOCATIONS	(noun, form of provocation) unfriendly behavior that causes anger or resentment
-PROVOCATIVE	(adjective) serving or tending to provoke, excite, or stimulate; stimulating discussion or exciting controversy; ; ; - Anthony Trollope
+PROVOCATIVE	(adjective) serving or tending to provoke, excite, or stimulate; stimulating discussion or exciting controversy
 PROVOCATIVELY	(adverb) in a provocative manner
 PROVOCATIVENESS	Quality of being provocative.
 PROVOCATIVENESSES	(form of provocativeness) Quality of being provocative.

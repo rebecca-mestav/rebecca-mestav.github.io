@@ -481,7 +481,7 @@ RAMOUS	(adjective) having branches
 RAMP	(noun) an inclined surface connecting two levels\n(verb) behave violently, as if in state of a great anger
 RAMPAGE	(noun) violently angry and destructive behavior\n(verb) act violently, recklessly, or destructively
 RAMPAGED	(verb, form of rampage) act violently, recklessly, or destructively
-RAMPAGEOUS	(adjective) displaying raging violence; often destructive; - W.H.Auden
+RAMPAGEOUS	(adjective) displaying raging violence; often destructive
 RAMPAGEOUSLY	(form of rampageous) Characterized by violence and passion; unruly; rampant. [Prov. or Low] In the primitive ages of a rampageous antiquity. Galt.
 RAMPAGER	(form of rampage) Violent or riotous behavior; a state of excitement, passion, or debauchery; as, to be on the rampage. [Prov. or Low.] Dickens. To leap or prance about, as an animal; to be violent; to rage. [Prov. or Low]
 RAMPAGES	(noun, form of rampage) violently angry and destructive behavior\n(verb, form of rampage) act violently, recklessly, or destructively
@@ -534,7 +534,7 @@ RANCIDNESS	(noun) the property of being rancid
 RANCIDNESSES	(noun, form of rancidness) the property of being rancid
 RANCOR	(noun) a feeling of deep and bitter anger and ill-will
 RANCORED	(form of rancor) The deepest malignity or spite; deep-seated enmity or malice; inveterate hatred. "To stint rancour and dissencioun." Chaucer. It would not be easy to conceive the passion, rancor, and malice of their tongues and hearts. Burke. Syn. -- Enmity; hatred; ill will; malice; spite; grudge; animosity; malignity. -- Rancor, Enmity. Enmity and rancor both describe hostile feelings; but enmity may be generous and open, while rancor implies personal malice of the worst and most enduring nature, and is the strongest word in our language to express hostile feelings. Rancor will out; proud prelate, in thy face I see thy fury. Shak. Rancor is that degree of malice which preys upon the possessor. Cogan.
-RANCOROUS	(adjective) showing deep-seated resentment; - Aldous Huxley
+RANCOROUS	(adjective) showing deep-seated resentment
 RANCOROUSLY	In a rancorous manner.
 RANCORS	(noun, form of rancor) a feeling of deep and bitter anger and ill-will
 RANCOUR	(noun) a feeling of deep and bitter anger and ill-will
@@ -678,9 +678,9 @@ RAPTLY	(form of rapt) imp. & p. p. of Rap, to snatch away. 1. Snatched away; hur
 RAPTOR	(noun) any of numerous carnivorous birds that hunt and kill other animals
 RAPTORIAL	(adjective) relating to or characteristic of birds of prey
 RAPTORS	(noun, form of raptor) any of numerous carnivorous birds that hunt and kill other animals
-RAPTURE	(noun) a state of being carried away by overwhelming emotion; - Charles Dickens
+RAPTURE	(noun) a state of being carried away by overwhelming emotion
 RAPTURED	(form of rapture) 1. A seizing by violence; a hurrying along; rapidity with violence. [Obs.] That 'gainst a rock, or flat, her keel did dash With headlong rapture. Chapman. 2. The state or condition of being rapt, or carried away from one's self by agreeable excitement; violence of a pleasing passion; extreme joy or pleasure; ecstasy. Music, when thus applied, raises in the mind of the hearer great conceptions; it strengthens devotion, and advances praise into rapture. Addison. You grow correct that once with rapture writ. Pope. 3. A spasm; a fit; a syncope; delirium. [Obs.] Shak. Syn. -- Bliss; ecstasy; transport; delight; exultation. To transport with excitement; to enrapture. [Poetic] Thomson.
-RAPTURES	(noun, form of rapture) a state of being carried away by overwhelming emotion; - Charles Dickens
+RAPTURES	(noun, form of rapture) a state of being carried away by overwhelming emotion
 RAPTURING	(form of rapture) 1. A seizing by violence; a hurrying along; rapidity with violence. [Obs.] That 'gainst a rock, or flat, her keel did dash With headlong rapture. Chapman. 2. The state or condition of being rapt, or carried away from one's self by agreeable excitement; violence of a pleasing passion; extreme joy or pleasure; ecstasy. Music, when thus applied, raises in the mind of the hearer great conceptions; it strengthens devotion, and advances praise into rapture. Addison. You grow correct that once with rapture writ. Pope. 3. A spasm; a fit; a syncope; delirium. [Obs.] Shak. Syn. -- Bliss; ecstasy; transport; delight; exultation. To transport with excitement; to enrapture. [Poetic] Thomson.
 RAPTUROUS	(adjective) feeling great rapture or delight
 RAPTUROUSLY	(adverb) in an ecstatic manner
@@ -720,11 +720,11 @@ RASE	(verb) tear down so as to make flat with the ground
 RASED	(verb, form of rase) tear down so as to make flat with the ground
 RASER	(form of ras) See 2d Reis.
 RASES	(noun, form of ras) the network in the reticular formation that serves an alerting or arousal function\n(verb, form of rase) tear down so as to make flat with the ground
-RASH	(noun) any red eruption of the skin\n(adjective) imprudently incurring risk; - George Meredith
-RASHER	(noun) a commercially important fish of the Pacific coast of North America\n(adjective, form of rash) imprudently incurring risk; - George Meredith
+RASH	(noun) any red eruption of the skin\n(adjective) imprudently incurring risk
+RASHER	(noun) a commercially important fish of the Pacific coast of North America\n(adjective, form of rash) imprudently incurring risk
 RASHERS	(noun, form of rasher) a commercially important fish of the Pacific coast of North America
 RASHES	(noun, form of rash) any red eruption of the skin
-RASHEST	(adjective, form of rash) imprudently incurring risk; - George Meredith
+RASHEST	(adjective, form of rash) imprudently incurring risk
 RASHLY	(adverb) in a hasty and foolhardy manner
 RASHNESS	(noun) the trait of acting rashly and without prudence
 RASHNESSES	(noun, form of rashness) the trait of acting rashly and without prudence
@@ -872,7 +872,7 @@ RATTIER	(adjective, form of ratty) of or characteristic of rats
 RATTIEST	(adjective, form of ratty) of or characteristic of rats
 RATTING	(noun) to furnish incriminating evidence to an officer of the law (usually in return for favors)\n(verb, form of rat) desert one's party or group of friends, for example, for one's personal advantage
 RATTLE	(noun) a rapid series of short loud sounds (as might be heard with a stethoscope in some types of respiratory disorders)\n(verb) make short successive sounds
-RATTLEBRAINED	(adjective) lacking sense or discretion; ; - Glenway Westcott
+RATTLEBRAINED	(adjective) lacking sense or discretion
 RATTLED	(verb, form of rattle) make short successive sounds\n(adjective) thrown into a state of agitated confusion; (`rattled' is an informal term)
 RATTLER	(noun) pit viper with horny segments at the end of the tail that rattle when shaken
 RATTLERS	(noun, form of rattler) pit viper with horny segments at the end of the tail that rattle when shaken
@@ -1115,10 +1115,10 @@ REAGENT	(noun) a chemical agent for use in chemical reactions
 REAGENTS	(noun, form of reagent) a chemical agent for use in chemical reactions
 REAGIN	(noun) an immunoglobulin E that is formed as an antibody against allergens (such as pollen); attaches to cell membranes causing the release of histamine and other substances responsible for the local inflammation characteristic of an allergy
 REAGINS	(noun, form of reagin) an immunoglobulin E that is formed as an antibody against allergens (such as pollen); attaches to cell membranes causing the release of histamine and other substances responsible for the local inflammation characteristic of an allergy
-REAL	(noun) any rational or irrational number\n(adjective) being or occurring in fact or actuality; having verified existence; not illusory; ; ; ; ; ; - Longfellow
-REALER	(adjective, form of real) being or occurring in fact or actuality; having verified existence; not illusory; ; ; ; ; ; - Longfellow
+REAL	(noun) any rational or irrational number\n(adjective) being or occurring in fact or actuality; having verified existence; not illusory
+REALER	(adjective, form of real) being or occurring in fact or actuality; having verified existence; not illusory
 REALES	(noun, form of real) any rational or irrational number
-REALEST	(adjective, form of real) being or occurring in fact or actuality; having verified existence; not illusory; ; ; ; ; ; - Longfellow
+REALEST	(adjective, form of real) being or occurring in fact or actuality; having verified existence; not illusory
 REALGAR	(noun) a rare soft orange mineral consisting of arsenic sulphide; an important ore of arsenic
 REALGARS	(noun, form of realgar) a rare soft orange mineral consisting of arsenic sulphide; an important ore of arsenic
 REALIGN	(verb) align anew or better
@@ -1871,7 +1871,7 @@ RECOURSE	(noun) act of turning to for assistance
 RECOURSES	(noun, form of recourse) act of turning to for assistance
 RECOVER	(verb) get or find back; recover the use of
 RECOVERABLE	(adjective) capable of being recovered or regained
-RECOVERED	(verb, form of recover) get or find back; recover the use of\n(adjective) freed from illness or injury; ; ; ; - Normon Cameron
+RECOVERED	(verb, form of recover) get or find back; recover the use of\n(adjective) freed from illness or injury
 RECOVERER	(noun) someone who saves something from danger or violence
 RECOVERERS	(noun, form of recoverer) someone who saves something from danger or violence
 RECOVERIES	(noun, form of recovery) return to an original state
@@ -2081,8 +2081,8 @@ REDEMPTION	(noun) (theology) the act of delivering from sin or saving from evil
 REDEMPTIONER	1. One who redeems himself, as from debt or servitude. 2. Formerly, one who, wishing to emigrate from Europe to America, sold his services for a stipulated time to pay the expenses of his passage.
 REDEMPTIONERS	(form of redemptioner) 1. One who redeems himself, as from debt or servitude. 2. Formerly, one who, wishing to emigrate from Europe to America, sold his services for a stipulated time to pay the expenses of his passage.
 REDEMPTIONS	(noun, form of redemption) (theology) the act of delivering from sin or saving from evil
-REDEMPTIVE	(adjective) of or relating to or resulting in redemption; - E.K.Brown
-REDEMPTORY	(adjective) of or relating to or resulting in redemption; - E.K.Brown
+REDEMPTIVE	(adjective) of or relating to or resulting in redemption
+REDEMPTORY	(adjective) of or relating to or resulting in redemption
 REDEPLOY	(verb) deploy anew
 REDEPLOYED	(verb, form of redeploy) deploy anew
 REDEPLOYING	(verb, form of redeploy) deploy anew
@@ -2193,7 +2193,7 @@ REDOES	(verb, form of redo) make new
 REDOING	(verb, form of redo) make new
 REDOLENCE	(noun) a pleasingly sweet olfactory property
 REDOLENCES	(noun, form of redolence) a pleasingly sweet olfactory property
-REDOLENT	(adjective) serving to bring to mind; - Wilder Hobson
+REDOLENT	(adjective) serving to bring to mind
 REDOLENTLY	(form of redolent) Diffusing odor or fragrance; spreading sweet scent; scented; odorous; smelling; -- usually followed by of. "Honey redolent of spring." Dryden. -- Red"o*lent*ly, adv. Gales . . . redolent of joy and youth. Gray.
 REDONE	(verb, form of redo) make new
 REDOS	(verb, form of redo) make new
@@ -2202,7 +2202,7 @@ REDOUBLED	(verb, form of redouble) double in magnitude, extent, or intensity\n(a
 REDOUBLES	(verb, form of redouble) double in magnitude, extent, or intensity
 REDOUBLING	(verb, form of redouble) double in magnitude, extent, or intensity
 REDOUBT	(noun) (military) a temporary or supplementary fortification; typically square or polygonal without flanking defenses
-REDOUBTABLE	(adjective) inspiring fear; ; - G.H.Johnston
+REDOUBTABLE	(adjective) inspiring fear
 REDOUBTS	(noun, form of redoubt) (military) a temporary or supplementary fortification; typically square or polygonal without flanking defenses
 REDOUND	(verb) return or recoil
 REDOUNDED	(verb, form of redound) return or recoil
@@ -2250,7 +2250,7 @@ REDUCED	(verb, form of reduce) cut down on; make a reduction in\n(adjective) mad
 REDUCER	(noun) a substance capable of bringing about the reduction of another substance as it itself is oxidized; used in photography to lessen the density of a negative or print by oxidizing some of the loose silver
 REDUCERS	(noun, form of reducer) a substance capable of bringing about the reduction of another substance as it itself is oxidized; used in photography to lessen the density of a negative or print by oxidizing some of the loose silver
 REDUCES	(verb, form of reduce) cut down on; make a reduction in
-REDUCIBLE	(adjective) capable of being reduced; - Edmund Wilson
+REDUCIBLE	(adjective) capable of being reduced
 REDUCING	(noun) any process in which electrons are added to an atom or ion (as by removing oxygen or adding hydrogen); always occurs accompanied by oxidation of the reducing agent\n(verb, form of reduce) cut down on; make a reduction in
 REDUCTANT	(noun) a substance capable of bringing about the reduction of another substance as it itself is oxidized; used in photography to lessen the density of a negative or print by oxidizing some of the loose silver
 REDUCTANTS	(noun, form of reductant) a substance capable of bringing about the reduction of another substance as it itself is oxidized; used in photography to lessen the density of a negative or print by oxidizing some of the loose silver
@@ -2261,7 +2261,7 @@ REDUCTIONISM	(noun) a theory that all complex systems can be completely understo
 REDUCTIONISMS	(noun, form of reductionism) a theory that all complex systems can be completely understood in terms of their components
 REDUCTIONIST	(adjective) of or relating to the theory of reductionism
 REDUCTIONS	(noun, form of reduction) the act of decreasing or reducing something
-REDUCTIVE	(adjective) characterized by or causing diminution or curtailment; - R.H.Rovere
+REDUCTIVE	(adjective) characterized by or causing diminution or curtailment
 REDUCTIVELY	By reduction; by consequence.
 REDUNDANCIES	(noun, form of redundancy) repetition of messages to reduce the probability of errors in transmission
 REDUNDANCY	(noun) repetition of messages to reduce the probability of errors in transmission
@@ -2951,7 +2951,7 @@ REHABILITATES	(verb, form of rehabilitate) help to readapt, as to a former state
 REHABILITATING	(verb, form of rehabilitate) help to readapt, as to a former state of health or good repute
 REHABILITATION	(noun) the restoration of someone to a useful place in society
 REHABILITATIONS	(noun, form of rehabilitation) the restoration of someone to a useful place in society
-REHABILITATIVE	(adjective) designed to accomplish rehabilitation; - J.B.Costello
+REHABILITATIVE	(adjective) designed to accomplish rehabilitation
 REHASH	(noun) old material that is slightly reworked and used again\n(verb) present or use over, with no or few changes
 REHASHED	(verb, form of rehash) present or use over, with no or few changes
 REHASHES	(noun, form of rehash) old material that is slightly reworked and used again\n(verb, form of rehash) present or use over, with no or few changes
@@ -3494,14 +3494,14 @@ REMIND	(verb) put in the mind of someone
 REMINDED	(verb, form of remind) put in the mind of someone
 REMINDER	(noun) a message that helps you remember something
 REMINDERS	(noun, form of reminder) a message that helps you remember something
-REMINDFUL	(adjective) serving to bring to mind; - Wilder Hobson
+REMINDFUL	(adjective) serving to bring to mind
 REMINDING	(verb, form of remind) put in the mind of someone
 REMINDS	(verb, form of remind) put in the mind of someone
 REMINISCE	(verb) recall the past
 REMINISCED	(verb, form of reminisce) recall the past
 REMINISCENCE	(noun) a mental impression retained and recalled from the past
 REMINISCENCES	(noun, form of reminiscence) a mental impression retained and recalled from the past
-REMINISCENT	(adjective) serving to bring to mind; - Wilder Hobson
+REMINISCENT	(adjective) serving to bring to mind
 REMINISCENTIAL	Of or pertaining to reminiscence, or remembrance. Sir T. Browne.
 REMINISCENTLY	(adverb) in a reminiscent manner
 REMINISCES	(verb, form of reminisce) recall the past
@@ -4613,8 +4613,8 @@ RESPONDING	(verb, form of respond) show a response or a reaction to something
 RESPONDS	(verb, form of respond) show a response or a reaction to something
 RESPONSE	(noun) a result
 RESPONSES	(noun, form of response) a result
-RESPONSIBILITIES	(noun, form of responsibility) the social force that binds you to the courses of action demanded by that force; ; - John D.Rockefeller Jr
-RESPONSIBILITY	(noun) the social force that binds you to the courses of action demanded by that force; ; - John D.Rockefeller Jr
+RESPONSIBILITIES	(noun, form of responsibility) the social force that binds you to the courses of action demanded by that force
+RESPONSIBILITY	(noun) the social force that binds you to the courses of action demanded by that force
 RESPONSIBLE	(adjective) worthy of or requiring responsibility or trust; or held accountable
 RESPONSIBLENESS	(noun) a form of trustworthiness; the trait of being answerable to someone for something or being responsible for one's conduct
 RESPONSIBLENESSES	(noun, form of responsibleness) a form of trustworthiness; the trait of being answerable to someone for something or being responsible for one's conduct
@@ -5143,7 +5143,7 @@ REVENANT	(noun) a person who returns after a lengthy absence\n(adjective) of or 
 REVENANTS	(noun, form of revenant) a person who returns after a lengthy absence
 REVENGE	(noun) action taken in return for an injury or offense\n(verb) take revenge for a perceived wrong
 REVENGED	(verb, form of revenge) take revenge for a perceived wrong
-REVENGEFUL	(adjective) disposed to seek revenge or intended for revenge; - Shakespeare; - M.R.Cohen
+REVENGEFUL	(adjective) disposed to seek revenge or intended for revenge
 REVENGEFULLY	(adverb) in a vindictive, revengeful manner
 REVENGER	One who revenges. Shak.
 REVENGERS	(form of revenger) One who revenges. Shak.
@@ -5450,7 +5450,7 @@ RHESUS	(noun) of southern Asia; used in medical research
 RHESUSES	(noun, form of rhesus) of southern Asia; used in medical research
 RHETOR	A rhetorician. [Obs.] Hammond.
 RHETORIC	(noun) using language effectively to please or persuade
-RHETORICAL	(adjective) of or relating to rhetoric; - W.A.White; - Lewis Mumford
+RHETORICAL	(adjective) of or relating to rhetoric
 RHETORICALLY	(adverb) in a rhetorical manner
 RHETORICIAN	(noun) a person who delivers a speech or oration
 RHETORICIANS	(noun, form of rhetorician) a person who delivers a speech or oration
@@ -5559,8 +5559,8 @@ RHYMING	(verb, form of rhyme) compose rhymes\n(adjective) having corresponding s
 RHYOLITE	(noun) very acid volcanic rock
 RHYOLITES	(noun, form of rhyolite) very acid volcanic rock
 RHYTHM	(noun) the basic rhythmic unit in a piece of music
-RHYTHMIC	(adjective) recurring with measured regularity; - John Galsworthy
-RHYTHMICAL	(adjective) recurring with measured regularity; - John Galsworthy
+RHYTHMIC	(adjective) recurring with measured regularity
+RHYTHMICAL	(adjective) recurring with measured regularity
 RHYTHMICALLY	(adverb) in a rhythmic manner
 RHYTHMICITIES	(noun, form of rhythmicity) the rhythmic property imparted by the accents and relative durations of notes in a piece of music
 RHYTHMICITY	(noun) the rhythmic property imparted by the accents and relative durations of notes in a piece of music
@@ -5714,7 +5714,7 @@ RIDICULER	(noun) a humorist who uses ridicule and irony and sarcasm
 RIDICULERS	(noun, form of ridiculer) a humorist who uses ridicule and irony and sarcasm
 RIDICULES	(noun, form of ridicule) language or behavior intended to mock or humiliate\n(verb, form of ridicule) subject to laughter or ridicule
 RIDICULING	(verb, form of ridicule) subject to laughter or ridicule
-RIDICULOUS	(adjective) inspiring scornful pity; - Dashiell Hammett
+RIDICULOUS	(adjective) inspiring scornful pity
 RIDICULOUSLY	(adverb) so as to arouse or deserve laughter
 RIDICULOUSNESS	(noun) a message whose content is at variance with reason
 RIDICULOUSNESSES	(noun, form of ridiculousness) a message whose content is at variance with reason
@@ -5774,9 +5774,9 @@ RIGGER	(noun) someone who rigs ships
 RIGGERS	(noun, form of rigger) someone who rigs ships
 RIGGING	(noun) gear consisting of ropes etc. supporting a ship's masts and sails\n(verb, form of rig) arrange the outcome of by means of deceit
 RIGGINGS	(noun, form of rigging) gear consisting of ropes etc. supporting a ship's masts and sails
-RIGHT	(noun) an abstract idea of that which is due to a person or governmental body by law or tradition or nature; ; - Eleanor Roosevelt\n(verb) make reparations or amends for
+RIGHT	(noun) an abstract idea of that which is due to a person or governmental body by law or tradition or nature\n(verb) make reparations or amends for
 RIGHTED	(verb, form of right) make reparations or amends for
-RIGHTEOUS	(adjective) characterized by or proceeding from accepted standards of morality or justice; - James 5:16
+RIGHTEOUS	(adjective) characterized by or proceeding from accepted standards of morality or justice
 RIGHTEOUSLY	(adverb) in a righteous manner
 RIGHTEOUSNESS	(noun) adhering to moral principles
 RIGHTEOUSNESSES	(noun, form of righteousness) adhering to moral principles
@@ -5796,7 +5796,7 @@ RIGHTLY	(adverb) with honesty
 RIGHTMOST	(adjective) farthest to the right
 RIGHTNESS	(noun) according with conscience or morality
 RIGHTNESSES	(noun, form of rightness) according with conscience or morality
-RIGHTS	(noun, form of right) an abstract idea of that which is due to a person or governmental body by law or tradition or nature; ; - Eleanor Roosevelt\n(verb, form of right) make reparations or amends for
+RIGHTS	(noun, form of right) an abstract idea of that which is due to a person or governmental body by law or tradition or nature\n(verb, form of right) make reparations or amends for
 RIGHTWARD	Toward the right. Rightward and leftward rise the rocks. Southey.
 RIGID	(adjective) incapable of or resistant to bending
 RIGIDIFICATION	(noun) the process of becoming stiff or rigid
@@ -6689,7 +6689,7 @@ ROUTED	(verb, form of route) send documents or materials to appropriate destinat
 ROUTER	(noun) a worker who routes shipments for distribution and delivery
 ROUTERS	(noun, form of router) a worker who routes shipments for distribution and delivery
 ROUTES	(noun, form of route) an established line of travel or access\n(verb, form of route) send documents or materials to appropriate destinations
-ROUTINE	(noun) an unvarying or habitual method or procedure\n(adjective) found in the ordinary course of events; ; ; - Anita Diamant
+ROUTINE	(noun) an unvarying or habitual method or procedure\n(adjective) found in the ordinary course of events
 ROUTINELY	(adverb) according to routine or established practice
 ROUTINES	(noun, form of routine) an unvarying or habitual method or procedure
 ROUTING	(verb, form of route) send documents or materials to appropriate destinations
@@ -7017,7 +7017,7 @@ RUMOURING	(verb, form of rumour) tell or spread rumors
 RUMOURS	(noun, form of rumour) gossip (usually a mixture of truth and untruth) passed around by word of mouth\n(verb, form of rumour) tell or spread rumors
 RUMP	(noun) the part of an animal that corresponds to the human buttocks
 RUMPLE	(verb) disturb the smoothness of
-RUMPLED	(verb, form of rumple) disturb the smoothness of\n(adjective) in disarray; extremely disorderly; ; ; ; ; - Al Spiers
+RUMPLED	(verb, form of rumple) disturb the smoothness of\n(adjective) in disarray; extremely disorderly
 RUMPLES	(verb, form of rumple) disturb the smoothness of
 RUMPLESS	Destitute of a rump.
 RUMPLIER	(form of rumply) Rumpled. Carlyle.

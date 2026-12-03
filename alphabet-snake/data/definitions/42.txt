@@ -221,7 +221,7 @@ BACKSPACING	(verb, form of backspace) hit the backspace key on a computer or typ
 BACKSPIN	(noun) spin (usually of a moving ball) that retards or reverses the forward motion
 BACKSPINS	(noun, form of backspin) spin (usually of a moving ball) that retards or reverses the forward motion
 BACKSTAGE	(noun) a stage area out of sight of the audience\n(adjective) concealed from public view or attention
-BACKSTAIRS	(noun) a second staircase at the rear of a building\n(adjective) secret and sly or sordid; ; - A.L.Guerard
+BACKSTAIRS	(noun) a second staircase at the rear of a building\n(adjective) secret and sly or sordid
 BACKSTAY	(noun) a stay that supports the back of something
 BACKSTAYS	(noun, form of backstay) a stay that supports the back of something
 BACKSTITCH	(noun) an overlapping stitch made by starting the next stitch at the middle of the preceding one\n(verb) do backstitches
@@ -925,7 +925,7 @@ BAREGE	A gauzelike fabric for ladies' dresses, veils, etc. of worsted, silk and 
 BAREGES	(form of barege) A gauzelike fabric for ladies' dresses, veils, etc. of worsted, silk and worsted, or cotton and worsted.
 BAREHEAD	Having the head uncovered; as, a bareheaded girl.
 BAREHEADED	(adjective) having the head uncovered
-BARELY	(adverb) only a very short time before; ; ; ; ; - W.B.Yeats
+BARELY	(adverb) only a very short time before
 BARENESS	(noun) a bleak and desolate atmosphere
 BARENESSES	(noun, form of bareness) a bleak and desolate atmosphere
 BARER	(adjective, form of bare) completely unclothed
@@ -1168,7 +1168,7 @@ BASHAWS	(form of bashaw) 1. A Turkish title of honor, now written pasha. See Pas
 BASHED	(verb, form of bash) hit hard
 BASHER	(form of bash) To abash; to disconcert or be disconcerted or put out of countenance. [Obs.] His countenance was bold and bashed not. Spenser.
 BASHES	(noun, form of bash) a vigorous blow\n(verb, form of bash) hit hard
-BASHFUL	(adjective) self-consciously timid; - Ezra Pound
+BASHFUL	(adjective) self-consciously timid
 BASHFULLY	(adverb) in a shy or timid or bashful manner
 BASHFULNESS	(noun) feeling embarrassed due to modesty
 BASHFULNESSES	(noun, form of bashfulness) feeling embarrassed due to modesty
@@ -1271,7 +1271,7 @@ BASTARDIZE	(verb) change something so that its value declines; for example, art 
 BASTARDIZED	(verb, form of bastardize) change something so that its value declines; for example, art forms\n(adjective) deriving from more than one source or style
 BASTARDIZES	(verb, form of bastardize) change something so that its value declines; for example, art forms
 BASTARDIZING	(verb, form of bastardize) change something so that its value declines; for example, art forms
-BASTARDLY	(adjective) born out of wedlock; - E.A.Freeman
+BASTARDLY	(adjective) born out of wedlock
 BASTARDS	(noun, form of bastard) insulting terms of address for people who are stupid or irritating or ridiculous
 BASTARDY	(noun) the status of being born to parents who were not married
 BASTE	(noun) a loose temporary sewing stitch to hold layers of fabric together\n(verb) cover with liquid before cooking
@@ -1523,7 +1523,7 @@ BEAMIER	(form of beamy) 1. Emitting beams of light; radiant; shining. "Beamy gol
 BEAMIEST	(form of beamy) 1. Emitting beams of light; radiant; shining. "Beamy gold." Tickell. 2. Resembling a beam in size and weight; massy. His double-biting ax, and beamy spear. Dryden. 3. Having horns, or antlers. Beamy stags in toils engage. Dryden.
 BEAMILY	In a beaming manner.
 BEAMING	(verb, form of beam) smile radiantly; express joy through one's facial expression\n(adjective) cheerful and bright
-BEAMISH	(adjective) smiling with happiness or optimism; - Lewis Carroll
+BEAMISH	(adjective) smiling with happiness or optimism
 BEAMLESS	1. Not having a beam. 2. Not emitting light.
 BEAMS	(noun, form of beam) a signal transmitted along a narrow path; guides airplane pilots in darkness or bad weather\n(verb, form of beam) smile radiantly; express joy through one's facial expression
 BEAMY	(adjective) broad in the beam
@@ -3583,7 +3583,7 @@ BLACKGUARDED	(verb, form of blackguard) subject to laughter or ridicule
 BLACKGUARDING	(verb, form of blackguard) subject to laughter or ridicule
 BLACKGUARDISM	The conduct or language of a blackguard; rufflanism.
 BLACKGUARDISMS	(form of blackguardism) The conduct or language of a blackguard; rufflanism.
-BLACKGUARDLY	(adjective) lacking principles or scruples; ; - W.M. Thackaray
+BLACKGUARDLY	(adjective) lacking principles or scruples
 BLACKGUARDS	(noun, form of blackguard) someone who is morally reprehensible\n(verb, form of blackguard) subject to laughter or ridicule
 BLACKHEAD	(noun) a black-tipped plug clogging a pore of the skin
 BLACKHEADS	(noun, form of blackhead) a black-tipped plug clogging a pore of the skin
@@ -3669,7 +3669,7 @@ BLAMEWORTHINESSES	(noun, form of blameworthiness) a state of guilt
 BLAMEWORTHY	(adjective) deserving blame or censure as being wrong or evil or injurious
 BLAMING	(verb, form of blame) put or pin the blame on
 BLANCH	(verb) turn pale, as if in fear
-BLANCHED	(verb, form of blanch) turn pale, as if in fear\n(adjective) anemic looking from illness or emotion; ; ; ; ; - Mary W. Shelley
+BLANCHED	(verb, form of blanch) turn pale, as if in fear\n(adjective) anemic looking from illness or emotion
 BLANCHER	One who, or that which, blanches or whitens; esp., one who anneals and cleanses money; also, a chemical preparation for this purpose. One who, or that which, frightens away or turns aside. [Obs.] And Gynecia, a blancher, which kept the dearest deer from her. Sir P. Sidney. And so even now hath he divers blanchers belonging to the market, to let and stop the light of the gospel. Latimer.
 BLANCHERS	(form of blancher) One who, or that which, blanches or whitens; esp., one who anneals and cleanses money; also, a chemical preparation for this purpose. One who, or that which, frightens away or turns aside. [Obs.] And Gynecia, a blancher, which kept the dearest deer from her. Sir P. Sidney. And so even now hath he divers blanchers belonging to the market, to let and stop the light of the gospel. Latimer.
 BLANCHES	(verb, form of blanch) turn pale, as if in fear
@@ -3811,9 +3811,9 @@ BLEACHER	(noun) a worker who bleaches (cloth or flour etc.)
 BLEACHERS	(noun) an outdoor grandstand without a roof; patrons are exposed to the sun as linens are when they are bleached
 BLEACHES	(noun, form of bleach) the whiteness that results from removing the color from something\n(verb, form of bleach) remove color from
 BLEACHING	(verb, form of bleach) remove color from
-BLEAK	(adjective) offering little or no hope; ; ; - J.M.Synge
-BLEAKER	(adjective, form of bleak) offering little or no hope; ; ; - J.M.Synge
-BLEAKEST	(adjective, form of bleak) offering little or no hope; ; ; - J.M.Synge
+BLEAK	(adjective) offering little or no hope
+BLEAKER	(adjective, form of bleak) offering little or no hope
+BLEAKEST	(adjective, form of bleak) offering little or no hope
 BLEAKLY	(adverb) without hope
 BLEAKNESS	(noun) a bleak and desolate atmosphere
 BLEAKNESSES	(noun, form of bleakness) a bleak and desolate atmosphere
@@ -4038,7 +4038,7 @@ BLOODILY	(adverb) involving a great bloodshed
 BLOODINESS	(noun) the state of being bloody
 BLOODINESSES	(noun, form of bloodiness) the state of being bloody
 BLOODING	(verb, form of blood) smear with blood, as in a hunting initiation rite, where the face of a person is smeared with the blood of the kill
-BLOODLESS	(adjective) destitute of blood or apparently so; - John Dryden
+BLOODLESS	(adjective) destitute of blood or apparently so
 BLOODLESSLY	(adverb) without bloodshed; in a bloodless manner; without shedding blood
 BLOODLETTING	(noun) formerly used as a treatment to reduce excess blood (one of the four humors of medieval medicine)
 BLOODLETTINGS	(noun, form of bloodletting) formerly used as a treatment to reduce excess blood (one of the four humors of medieval medicine)
@@ -4204,7 +4204,7 @@ BLUEHEAD	(noun) small Atlantic wrasse the male of which has a brilliant blue hea
 BLUEHEADS	(noun, form of bluehead) small Atlantic wrasse the male of which has a brilliant blue head
 BLUEING	(noun) used to whiten laundry or hair or give it a bluish tinge\n(verb, form of blue) turn blue
 BLUEINGS	(noun, form of blueing) used to whiten laundry or hair or give it a bluish tinge
-BLUEISH	(adjective) of the color intermediate between green and violet; having a color similar to that of a clear unclouded sky; - Helen Hunt Jackson
+BLUEISH	(adjective) of the color intermediate between green and violet; having a color similar to that of a clear unclouded sky
 BLUEJACKET	(noun) a serviceman in the navy
 BLUEJACKETS	(noun, form of bluejacket) a serviceman in the navy
 BLUELY	With a blue color. Swift.
@@ -4218,9 +4218,9 @@ BLUEPRINT	(noun) something intended as a guide for making something else\n(verb)
 BLUEPRINTED	(verb, form of blueprint) make a blueprint of
 BLUEPRINTING	(verb, form of blueprint) make a blueprint of
 BLUEPRINTS	(noun, form of blueprint) something intended as a guide for making something else\n(verb, form of blueprint) make a blueprint of
-BLUER	(adjective, form of blue) of the color intermediate between green and violet; having a color similar to that of a clear unclouded sky; - Helen Hunt Jackson
+BLUER	(adjective, form of blue) of the color intermediate between green and violet; having a color similar to that of a clear unclouded sky
 BLUES	(noun) a type of folksong that originated among Black Americans at the beginning of the 20th century; has a melancholy sound from repeated use of blue notes\n(verb, form of blue) turn blue
-BLUEST	(adjective, form of blue) of the color intermediate between green and violet; having a color similar to that of a clear unclouded sky; - Helen Hunt Jackson
+BLUEST	(adjective, form of blue) of the color intermediate between green and violet; having a color similar to that of a clear unclouded sky
 BLUESTEM	(noun) tall grass with smooth bluish leaf sheaths grown for hay in the United States
 BLUESTEMS	(noun, form of bluestem) tall grass with smooth bluish leaf sheaths grown for hay in the United States
 BLUESTOCKING	(noun) a woman having literary or intellectual interests
@@ -4248,7 +4248,7 @@ BLUFFNESSES	(noun, form of bluffness) good-natured frankness
 BLUFFS	(noun, form of bluff) a high steep bank (usually formed by river erosion)\n(verb, form of bluff) deceive an opponent by a bold bet on an inferior hand with the result that the opponent withdraws a winning hand
 BLUING	(noun) used to whiten laundry or hair or give it a bluish tinge\n(verb, form of blue) turn blue
 BLUINGS	(noun, form of bluing) used to whiten laundry or hair or give it a bluish tinge
-BLUISH	(adjective) of the color intermediate between green and violet; having a color similar to that of a clear unclouded sky; - Helen Hunt Jackson
+BLUISH	(adjective) of the color intermediate between green and violet; having a color similar to that of a clear unclouded sky
 BLUNDER	(noun) an embarrassing mistake\n(verb) commit a faux pas or a fault or make a serious mistake
 BLUNDERBUSS	(noun) a short musket of wide bore with a flared muzzle
 BLUNDERBUSSES	(noun, form of blunderbuss) a short musket of wide bore with a flared muzzle
@@ -4982,10 +4982,10 @@ BOSKAGES	(form of boskage) Same as Boscage. Thridding the somber boskage of the 
 BOSKER	(form of bosk) A thicket; a small wood. "Through bosk and dell." Sir W. Scott.
 BOSKET	A grove; a thicket; shrubbery; an inclosure formed by branches of trees, regularly or irregularly disposed.
 BOSKETS	(form of bosket) A grove; a thicket; shrubbery; an inclosure formed by branches of trees, regularly or irregularly disposed.
-BOSKIER	(adjective, form of bosky) covered with or consisting of bushes or thickets; ; ; - Jack Beatty
-BOSKIEST	(adjective, form of bosky) covered with or consisting of bushes or thickets; ; ; - Jack Beatty
+BOSKIER	(adjective, form of bosky) covered with or consisting of bushes or thickets
+BOSKIEST	(adjective, form of bosky) covered with or consisting of bushes or thickets
 BOSKS	(noun, form of bosk) a small wooded area
-BOSKY	(adjective) covered with or consisting of bushes or thickets; ; ; - Jack Beatty
+BOSKY	(adjective) covered with or consisting of bushes or thickets
 BOSOM	(noun) the chest considered as the place where secret thoughts are kept\n(verb) hide in one's bosom
 BOSOMED	(verb, form of bosom) hide in one's bosom\n(adjective) having a bosom as specified or having something likened to a bosom; usually used in compounds
 BOSOMING	(verb, form of bosom) hide in one's bosom
@@ -5601,11 +5601,11 @@ BRAVADOS	(noun, form of bravado) a swaggering show of courage
 BRAVE	(noun) a North American Indian warrior\n(verb) face and withstand with courage
 BRAVED	(verb, form of brave) face and withstand with courage
 BRAVELY	(adverb) in a courageous manner
-BRAVER	(adjective, form of brave) possessing or displaying courage; able to face and deal with danger or fear without flinching; - Herman Melville; - William Wordsworth
+BRAVER	(adjective, form of brave) possessing or displaying courage; able to face and deal with danger or fear without flinching
 BRAVERIES	(noun, form of bravery) a quality of spirit that enables you to face danger or pain without showing fear
 BRAVERY	(noun) a quality of spirit that enables you to face danger or pain without showing fear
 BRAVES	(noun, form of brave) a North American Indian warrior\n(verb, form of brave) face and withstand with courage
-BRAVEST	(adjective, form of brave) possessing or displaying courage; able to face and deal with danger or fear without flinching; - Herman Melville; - William Wordsworth
+BRAVEST	(adjective, form of brave) possessing or displaying courage; able to face and deal with danger or fear without flinching
 BRAVING	(verb, form of brave) face and withstand with courage
 BRAVO	(noun) a murderer (especially one who kills a prominent political figure) who kills by a surprise attack and often is hired to do the deed\n(verb) applaud with shouts of `bravo' or `brava'
 BRAVOED	(verb, form of bravo) applaud with shouts of `bravo' or `brava'
@@ -5643,7 +5643,7 @@ BRAYING	(verb, form of bray) braying characteristic of donkeys
 BRAYS	(noun, form of bray) the cry of an ass\n(verb, form of bray) braying characteristic of donkeys
 BRAZE	(verb) solder together by using hard solder with a high melting point
 BRAZED	(verb, form of braze) solder together by using hard solder with a high melting point
-BRAZEN	(verb) face with defiance or impudence\n(adjective) unrestrained by convention or propriety; ; ; - Los Angeles Times; ; ; - Bertrand Russell
+BRAZEN	(verb) face with defiance or impudence\n(adjective) unrestrained by convention or propriety
 BRAZENED	(verb, form of brazen) face with defiance or impudence
 BRAZENING	(verb, form of brazen) face with defiance or impudence
 BRAZENLY	(adverb) in a brazen manner
@@ -6305,7 +6305,7 @@ BRUISED	(verb, form of bruise) injure the underlying soft tissue or bone of
 BRUISER	(noun) a large and strong and heavyset man
 BRUISERS	(noun, form of bruiser) a large and strong and heavyset man
 BRUISES	(noun, form of bruise) an injury that doesn't break the skin but results in some discoloration\n(verb, form of bruise) injure the underlying soft tissue or bone of
-BRUISING	(verb, form of bruise) injure the underlying soft tissue or bone of\n(adjective) causing mental or emotional injury; ; - John Mason Brown
+BRUISING	(verb, form of bruise) injure the underlying soft tissue or bone of\n(adjective) causing mental or emotional injury
 BRUIT	(verb) tell or spread rumors
 BRUITED	(verb, form of bruit) tell or spread rumors
 BRUITER	(form of bruit) 1. Report; rumor; fame. The bruit thereof will bring you many friends. Shak. 2. [French pron. (Med.) An abnormal sound of several kinds, heard on auscultation. To report; to noise abroad. I find thou art no less than fame hath bruited. Shak.
@@ -6341,7 +6341,7 @@ BRUSHWOOD	(noun) the wood from bushes or small branches
 BRUSHWOODS	(noun, form of brushwood) the wood from bushes or small branches
 BRUSHWORK	(noun) an artist's distinctive technique of applying paint with a brush
 BRUSHWORKS	(noun, form of brushwork) an artist's distinctive technique of applying paint with a brush
-BRUSHY	(adjective) covered with or consisting of bushes or thickets; ; ; - Jack Beatty
+BRUSHY	(adjective) covered with or consisting of bushes or thickets
 BRUSK	(adjective) marked by rude or peremptory shortness
 BRUSKER	(adjective, form of brusk) marked by rude or peremptory shortness
 BRUSKEST	(adjective, form of brusk) marked by rude or peremptory shortness
@@ -6464,7 +6464,7 @@ BUCKRAS	(form of buckra) A white man; -- a term used by negroes of the African c
 BUCKS	(noun, form of buck) a gymnastic horse without pommels and with one end elongated; used lengthwise for vaulting\n(verb, form of buck) to strive with determination
 BUCKSAW	(noun) a saw that is set in a frame in the shape of an H; used with both hands to cut wood that is held in a sawbuck
 BUCKSAWS	(noun, form of bucksaw) a saw that is set in a frame in the shape of an H; used with both hands to cut wood that is held in a sawbuck
-BUCKSHEE	(adjective) free of charge; - Economist
+BUCKSHEE	(adjective) free of charge
 BUCKSHOT	(noun) small lead shot for shotgun shells
 BUCKSHOTS	(noun, form of buckshot) small lead shot for shotgun shells
 BUCKSKIN	(noun) horse of a light yellowish dun color with dark mane and tail
@@ -6730,7 +6730,7 @@ BUMBLED	(verb, form of bumble) make a mess of, destroy or ruin
 BUMBLER	(noun) someone who makes mistakes because of incompetence
 BUMBLERS	(noun, form of bumbler) someone who makes mistakes because of incompetence
 BUMBLES	(verb, form of bumble) make a mess of, destroy or ruin
-BUMBLING	(verb, form of bumble) make a mess of, destroy or ruin\n(adjective) lacking physical movement skills, especially with the hands; ; ; ; - Mary H. Vorse
+BUMBLING	(verb, form of bumble) make a mess of, destroy or ruin\n(adjective) lacking physical movement skills, especially with the hands
 BUMBOAT	(noun) a small boat that ferries supplies and commodities for sale to a larger ship at anchor
 BUMBOATS	(noun, form of bumboat) a small boat that ferries supplies and commodities for sale to a larger ship at anchor
 BUMF	(noun) reading materials (documents, written information) that you must read and deal with but that you think are extremely boring
@@ -7186,7 +7186,7 @@ BUTTERCUPS	(noun, form of buttercup) any of various plants of the genus Ranuncul
 BUTTERED	(verb, form of butter) spread butter on
 BUTTERFAT	(noun) the fatty substance of milk from which butter is made
 BUTTERFATS	(noun, form of butterfat) the fatty substance of milk from which butter is made
-BUTTERFINGERED	(adjective) lacking physical movement skills, especially with the hands; ; ; ; - Mary H. Vorse
+BUTTERFINGERED	(adjective) lacking physical movement skills, especially with the hands
 BUTTERFINGERS	(noun) someone who drops things (especially one who cannot catch a ball)
 BUTTERFISH	(noun) any of numerous small flat Atlantic food fish having smooth skin
 BUTTERFISHES	(noun, form of butterfish) any of numerous small flat Atlantic food fish having smooth skin

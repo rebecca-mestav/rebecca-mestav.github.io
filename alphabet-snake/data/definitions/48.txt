@@ -154,7 +154,7 @@ HAGGADAH	(noun) Talmudic literature that does not deal with law but is still par
 HAGGADAHS	(noun, form of haggadah) Talmudic literature that does not deal with law but is still part of Jewish tradition
 HAGGADAS	(noun, form of haggada) Talmudic literature that does not deal with law but is still part of Jewish tradition
 HAGGADOTH	(noun, form of haggada) Talmudic literature that does not deal with law but is still part of Jewish tradition
-HAGGARD	(noun) British writer noted for romantic adventure novels (1856-1925)\n(adjective) showing the wearing effects of overwork or care or suffering; ; ; ; - Charles Dickens
+HAGGARD	(noun) British writer noted for romantic adventure novels (1856-1925)\n(adjective) showing the wearing effects of overwork or care or suffering
 HAGGARDLY	(adverb) in a haggard manner
 HAGGARDS	(noun, form of haggard) British writer noted for romantic adventure novels (1856-1925)
 HAGGED	Like a hag; lean; ugly. [R.]
@@ -176,7 +176,7 @@ HAGIOLOGIES	(noun, form of hagiology) literature narrating the lives (and legend
 HAGIOLOGY	(noun) literature narrating the lives (and legends) of the saints
 HAGIOSCOPE	An opening made in the interior walls of a cruciform church to afford a view of the altar to those in the transepts; -- called, in architecture, a squint. Hook.
 HAGIOSCOPES	(form of hagioscope) An opening made in the interior walls of a cruciform church to afford a view of the altar to those in the transepts; -- called, in architecture, a squint. Hook.
-HAGRIDDEN	(adjective) tormented or harassed by nightmares or unreasonable fears; - C.S.Lewis
+HAGRIDDEN	(adjective) tormented or harassed by nightmares or unreasonable fears
 HAGS	(noun, form of hag) an ugly evil-looking old woman
 HAH	Same as Ha.
 HAHNIUM	(noun) a transuranic element
@@ -344,7 +344,7 @@ HALLUCINATION	(noun) illusory perception; a common symptom of severe mental diso
 HALLUCINATIONS	(noun, form of hallucination) illusory perception; a common symptom of severe mental disorder
 HALLUCINATOR	One whose judgment and acts are affected by hallucinations; one who errs on account of his hallucinations. N. Brit. Rev.
 HALLUCINATORS	(form of hallucinator) One whose judgment and acts are affected by hallucinations; one who errs on account of his hallucinations. N. Brit. Rev.
-HALLUCINATORY	(adjective) characterized by or characteristic of hallucination ; - Jean Stafford
+HALLUCINATORY	(adjective) characterized by or characteristic of hallucination
 HALLUCINOGEN	(noun) a psychoactive drug that induces hallucinations or altered sensory experiences
 HALLUCINOGENIC	(adjective) capable of producing hallucinations
 HALLUCINOGENS	(noun, form of hallucinogen) a psychoactive drug that induces hallucinations or altered sensory experiences
@@ -565,12 +565,12 @@ HANDSETS	(noun, form of handset) telephone set with the mouthpiece and earpiece 
 HANDSEWN	(adjective) sewn by hand rather than machine
 HANDSHAKE	(noun) grasping and shaking a person's hand (as to acknowledge an introduction or to agree on a contract)
 HANDSHAKES	(noun, form of handshake) grasping and shaking a person's hand (as to acknowledge an introduction or to agree on a contract)
-HANDSOME	(adjective) pleasing in appearance especially by reason of conformity to ideals of form and proportion; ; ; ; - Thackeray; - Lillian Hellman
+HANDSOME	(adjective) pleasing in appearance especially by reason of conformity to ideals of form and proportion
 HANDSOMELY	(adverb) in an attractively handsome manner
 HANDSOMENESS	(noun) the quality of having regular well-defined features (especially of a man)
 HANDSOMENESSES	(noun, form of handsomeness) the quality of having regular well-defined features (especially of a man)
-HANDSOMER	(adjective, form of handsome) pleasing in appearance especially by reason of conformity to ideals of form and proportion; ; ; ; - Thackeray; - Lillian Hellman
-HANDSOMEST	(adjective, form of handsome) pleasing in appearance especially by reason of conformity to ideals of form and proportion; ; ; ; - Thackeray; - Lillian Hellman
+HANDSOMER	(adjective, form of handsome) pleasing in appearance especially by reason of conformity to ideals of form and proportion
+HANDSOMEST	(adjective, form of handsome) pleasing in appearance especially by reason of conformity to ideals of form and proportion
 HANDSPIKE	(noun) a metal bar (or length of pipe) used as a lever
 HANDSPIKES	(noun, form of handspike) a metal bar (or length of pipe) used as a lever
 HANDSPRING	(noun) an acrobatic feat in which a person goes from a standing position to a handstand and back again
@@ -595,7 +595,7 @@ HANGAR	(noun) a large structure at an airport where aircraft can be stored and m
 HANGARS	(noun, form of hangar) a large structure at an airport where aircraft can be stored and maintained
 HANGBIRD	(noun) eastern subspecies of northern oriole
 HANGBIRDS	(noun, form of hangbird) eastern subspecies of northern oriole
-HANGDOG	(adjective) showing a sense of guilt; ; - Eric Linklater
+HANGDOG	(adjective) showing a sense of guilt
 HANGDOGS	(form of hangdog) A base, degraded person; a sneak; a gallows bird. , Low; sneaking; ashamed. The poor colonel went out of the room with a hangdog look. Thackeray.
 HANGED	(verb, form of hang) be suspended or hanging
 HANGER	(noun) a worker who hangs something
@@ -647,7 +647,7 @@ HAPHAZARDNESS	(noun) the quality of lacking any predictable order or plan
 HAPHAZARDNESSES	(noun, form of haphazardness) the quality of lacking any predictable order or plan
 HAPHAZARDS	(form of haphazard) Extra hazard; chance; accident; random. We take our principles at haphazard, upon trust. Locke.
 HAPHTAROTH	(noun, form of haphtarah) a short selection from the Prophets read on every Sabbath in a Jewish synagogue following a reading from the Torah
-HAPLESS	(adjective) deserving or inciting pity; ; ; - Galsworthy
+HAPLESS	(adjective) deserving or inciting pity
 HAPLESSLY	In a hapless, unlucky manner.
 HAPLOID	(noun) (genetics) an organism or cell having only one complete set of chromosomes\n(adjective) of a cell or organism having a single set of chromosomes
 HAPLOIDIES	(noun, form of haploidy) the condition of being haploid
@@ -748,7 +748,7 @@ HARDINESSES	(noun, form of hardiness) the property of being strong and healthy i
 HARDINGGRASS	(noun) perennial grass of Australia and South Africa; introduced in North America as forage grass
 HARDINGGRASSES	(noun, form of hardinggrass) perennial grass of Australia and South Africa; introduced in North America as forage grass
 HARDLINE	(adjective) firm and uncompromising
-HARDLY	(adverb) only a very short time before; ; ; ; ; - W.B.Yeats
+HARDLY	(adverb) only a very short time before
 HARDNESS	(noun) the property of being rigid and resistant to pressure; not easily scratched; measured on Mohs scale
 HARDNESSES	(noun, form of hardness) the property of being rigid and resistant to pressure; not easily scratched; measured on Mohs scale
 HARDPAN	(noun) crust or layer of hard subsoil encrusted with calcium-carbonate occurring in arid or semiarid regions
@@ -817,7 +817,7 @@ HARMINES	(form of harmine) An alkaloid accompanying harmaline (in the Peganum ha
 HARMING	(verb, form of harm) cause or do harm to
 HARMLESS	(adjective) not causing or capable of causing harm
 HARMLESSLY	(adverb) in a harmless manner
-HARMONIC	(noun) a tone that is a component of a complex sound\n(adjective) of or relating to harmony as distinct from melody and rhythm; - Ralph Hill
+HARMONIC	(noun) a tone that is a component of a complex sound\n(adjective) of or relating to harmony as distinct from melody and rhythm
 HARMONICA	(noun) a small rectangular free-reed instrument having a row of free reeds set back in air holes and played by blowing into the desired hole
 HARMONICALLY	(adverb) with respect to harmony
 HARMONICAS	(noun, form of harmonica) a small rectangular free-reed instrument having a row of free reeds set back in air holes and played by blowing into the desired hole
@@ -987,7 +987,7 @@ HATCHWAY	(noun) an entrance equipped with a hatch; especially a passageway betwe
 HATCHWAYS	(noun, form of hatchway) an entrance equipped with a hatch; especially a passageway between decks of a ship
 HATE	(noun) the emotion of intense dislike; a feeling of dislike so strong that it demands action\n(verb) dislike intensely; feel antipathy or aversion towards
 HATED	(verb, form of hate) dislike intensely; feel antipathy or aversion towards\n(adjective) treated with contempt
-HATEFUL	(adjective) evoking or deserving hatred; - Joseph Priestly
+HATEFUL	(adjective) evoking or deserving hatred
 HATEFULLY	(adverb) in a hateful manner
 HATEFULNESS	(noun) the quality of being hateful
 HATEFULNESSES	(noun, form of hatefulness) the quality of being hateful
@@ -1020,12 +1020,12 @@ HAUBERK	(noun) a long (usually sleeveless) tunic of chain mail formerly worn as 
 HAUBERKS	(noun, form of hauberk) a long (usually sleeveless) tunic of chain mail formerly worn as defensive armor
 HAUGH	A low-lying meadow by the side of a river. [Prov. Eng. & Scot.] On a haugh or level plain, near to a royal borough. Sir W. Scott.
 HAUGHS	(form of haugh) A low-lying meadow by the side of a river. [Prov. Eng. & Scot.] On a haugh or level plain, near to a royal borough. Sir W. Scott.
-HAUGHTIER	(adjective, form of haughty) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
-HAUGHTIEST	(adjective, form of haughty) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
+HAUGHTIER	(adjective, form of haughty) having or showing arrogant superiority to and disdain of those one views as unworthy
+HAUGHTIEST	(adjective, form of haughty) having or showing arrogant superiority to and disdain of those one views as unworthy
 HAUGHTILY	(adverb) in a haughty manner
 HAUGHTINESS	(noun) overbearing pride evidenced by a superior manner toward inferiors
 HAUGHTINESSES	(noun, form of haughtiness) overbearing pride evidenced by a superior manner toward inferiors
-HAUGHTY	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
+HAUGHTY	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy
 HAUL	(noun) the act of drawing or hauling something\n(verb) draw slowly or heavily
 HAULAGE	(noun) the act of drawing or hauling something
 HAULAGES	(noun, form of haulage) the act of drawing or hauling something
@@ -1045,7 +1045,7 @@ HAUNT	(noun) a frequently visited place\n(verb) follow stealthily or recur const
 HAUNTED	(verb, form of haunt) follow stealthily or recur constantly and spontaneously to\n(adjective) having or showing excessive or compulsive concern with something
 HAUNTER	One who, or that which, haunts.
 HAUNTERS	(form of haunter) One who, or that which, haunts.
-HAUNTING	(verb, form of haunt) follow stealthily or recur constantly and spontaneously to\n(adjective) continually recurring to the mind; ; - Claudia Cassidy
+HAUNTING	(verb, form of haunt) follow stealthily or recur constantly and spontaneously to\n(adjective) continually recurring to the mind
 HAUNTS	(noun, form of haunt) a frequently visited place\n(verb, form of haunt) follow stealthily or recur constantly and spontaneously to
 HAUSEN	(noun) valuable source of caviar and isinglass; found in Black and Caspian seas
 HAUSENS	(noun, form of hausen) valuable source of caviar and isinglass; found in Black and Caspian seas
@@ -1284,7 +1284,7 @@ HEADWORKS	(form of headwork) Mental labor.
 HEADY	(adjective) marked by the exercise of good judgment or common sense in practical matters
 HEAL	(verb) heal or recover
 HEALABLE	Capable of being healed.
-HEALED	(verb, form of heal) heal or recover\n(adjective) freed from illness or injury; ; ; ; - Normon Cameron
+HEALED	(verb, form of heal) heal or recover\n(adjective) freed from illness or injury
 HEALER	(noun) a person skilled in a particular type of therapy
 HEALERS	(noun, form of healer) a person skilled in a particular type of therapy
 HEALING	(noun) the natural process by which the body repairs itself\n(verb, form of heal) heal or recover
@@ -2623,7 +2623,7 @@ HOARILY	(form of hoary) 1. White or whitish."The hoary willows." Addison. 2. Whi
 HOARINESS	(noun) a silvery-white color
 HOARINESSES	(noun, form of hoariness) a silvery-white color
 HOARS	(noun, form of hoar) ice crystals forming a white deposit (especially on objects outside)
-HOARSE	(adjective) deep and harsh sounding as if from shouting or illness or emotion; ; ; ; - Virgil Thomson
+HOARSE	(adjective) deep and harsh sounding as if from shouting or illness or emotion
 HOARSELY	(adverb) in a hoarse or husky voice
 HOARSEN	To make hoarse. I shall be obliged to hoarsen my voice. Richardson.
 HOARSENED	(form of hoarsen) To make hoarse. I shall be obliged to hoarsen my voice. Richardson.
@@ -2631,8 +2631,8 @@ HOARSENESS	(noun) a throaty harshness
 HOARSENESSES	(noun, form of hoarseness) a throaty harshness
 HOARSENING	(form of hoarsen) To make hoarse. I shall be obliged to hoarsen my voice. Richardson.
 HOARSENS	(form of hoarsen) To make hoarse. I shall be obliged to hoarsen my voice. Richardson.
-HOARSER	(adjective, form of hoarse) deep and harsh sounding as if from shouting or illness or emotion; ; ; ; - Virgil Thomson
-HOARSEST	(adjective, form of hoarse) deep and harsh sounding as if from shouting or illness or emotion; ; ; ; - Virgil Thomson
+HOARSER	(adjective, form of hoarse) deep and harsh sounding as if from shouting or illness or emotion
+HOARSEST	(adjective, form of hoarse) deep and harsh sounding as if from shouting or illness or emotion
 HOARY	(adjective) showing characteristics of age, especially having grey or white hair; -Coleridge
 HOATZIN	(noun) crested ill-smelling South American bird whose young have claws on the first and second digits of the wings
 HOATZINES	(form of hoatzin) Same as Hoazin.
@@ -3374,7 +3374,7 @@ HOROSCOPES	(noun, form of horoscope) a prediction of someone's future based on t
 HORRENDOUS	(adjective) causing fear or dread or terror
 HORRENDOUSLY	(form of horrendous) Fearful; frightful. [Obs.] I. Watts.
 HORRENT	Standing erect, as bristles; covered with bristling points; bristled; bristling. Rough and horrent with figures in strong relief. De Quincey. With bright emblazonry and horrent arms. Milton.
-HORRIBLE	(adjective) provoking horror; ; ; ; - Winston Churchill
+HORRIBLE	(adjective) provoking horror
 HORRIBLENESS	The state or quality of being horrible; dreadfulness; hideousness. The horribleness of the mischief. Sir P. Sidney.
 HORRIBLENESSES	(form of horribleness) The state or quality of being horrible; dreadfulness; hideousness. The horribleness of the mischief. Sir P. Sidney.
 HORRIBLES	(form of horrible) Exciting, or tending to excite, horror or fear; dreadful; terrible; shocking; hideous; as, a horrible sight; a horrible story; a horrible murder. A dungeon horrible on all sides round. Milton. Syn. -- Dreadful; frightful; fearful; terrible; awful; terrific; shocking; hideous; horrid.
@@ -3387,7 +3387,7 @@ HORRIFIC	(adjective) grossly offensive to decency or morality; causing horror
 HORRIFIED	(verb, form of horrify) fill with apprehension or alarm; cause to be unpleasantly surprised\n(adjective) stricken with horror
 HORRIFIES	(verb, form of horrify) fill with apprehension or alarm; cause to be unpleasantly surprised
 HORRIFY	(verb) fill with apprehension or alarm; cause to be unpleasantly surprised
-HORRIFYING	(verb, form of horrify) fill with apprehension or alarm; cause to be unpleasantly surprised\n(adjective) provoking horror; ; ; ; - Winston Churchill
+HORRIFYING	(verb, form of horrify) fill with apprehension or alarm; cause to be unpleasantly surprised\n(adjective) provoking horror
 HORRIFYINGLY	(adverb) in a horrifying manner
 HORROR	(noun) intense and profound fear
 HORRORS	(noun, form of horror) intense and profound fear
@@ -3765,10 +3765,10 @@ HUFFISH	(adjective) sullen or moody
 HUFFS	(noun, form of huff) a state of irritation or annoyance\n(verb, form of huff) inhale recreational drugs
 HUFFY	(adjective) quick to take offense
 HUG	(noun) a tight or amorous embrace\n(verb) squeeze (someone) tightly in your arms, usually with fondness
-HUGE	(adjective) unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge
+HUGE	(adjective) unusually great in size or amount or degree or especially extent or scope
 HUGELY	(adverb) extremely
-HUGER	(adjective, form of huge) unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge
-HUGEST	(adjective, form of huge) unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge
+HUGER	(adjective, form of huge) unusually great in size or amount or degree or especially extent or scope
+HUGEST	(adjective, form of huge) unusually great in size or amount or degree or especially extent or scope
 HUGGED	(verb, form of hug) squeeze (someone) tightly in your arms, usually with fondness
 HUGGER	(noun) a person who hugs
 HUGGERS	(noun, form of hugger) a person who hugs
@@ -3813,7 +3813,7 @@ HUMANISING	(verb, form of humanise) make more humane
 HUMANISM	(noun) the doctrine that people's duty is to promote human welfare
 HUMANISMS	(noun, form of humanism) the doctrine that people's duty is to promote human welfare
 HUMANIST	(noun) a classical scholar or student of the liberal arts\n(adjective) of or pertaining to Renaissance humanism
-HUMANISTIC	(adjective) of or pertaining to a philosophy asserting human dignity and man's capacity for fulfillment through reason and scientific method and often rejecting religion; - Wendell Thomas
+HUMANISTIC	(adjective) of or pertaining to a philosophy asserting human dignity and man's capacity for fulfillment through reason and scientific method and often rejecting religion
 HUMANISTS	(noun, form of humanist) a classical scholar or student of the liberal arts
 HUMANITARIAN	(noun) someone devoted to the promotion of human welfare and to social reforms\n(adjective) marked by humanistic values and devotion to human welfare
 HUMANITARIANISM	(noun) the doctrine that people's duty is to promote human welfare
@@ -3907,7 +3907,7 @@ HUMORING	(noun) the act of indulging or gratifying a desire\n(verb, form of humo
 HUMORIST	(noun) someone who acts speaks or writes in an amusing way
 HUMORISTIC	Of, pertaining to, or resembling, a humorist.
 HUMORISTS	(noun, form of humorist) someone who acts speaks or writes in an amusing way
-HUMORLESS	(adjective) lacking humor; - Truman Capote
+HUMORLESS	(adjective) lacking humor
 HUMORLESSLY	(adverb) in a humorless manner
 HUMOROUS	(adjective) full of or characterized by humor
 HUMOROUSLY	(adverb) in a humorous manner
@@ -4675,8 +4675,8 @@ HYSTERESIS	(noun) the lagging of an effect behind its cause; especially the phen
 HYSTERETIC	Of or pert. to hysteresis. -- Hysteretic constant, the hysteretic loss in ergs per cubic centimeter per cycle.
 HYSTERIA	(noun) state of violent mental agitation
 HYSTERIAS	(noun, form of hysteria) state of violent mental agitation
-HYSTERIC	(noun) a person suffering from hysteria\n(adjective) characterized by or arising from psychoneurotic hysteria; - Morris Fishbein
-HYSTERICAL	(adjective) characterized by or arising from psychoneurotic hysteria; - Morris Fishbein
+HYSTERIC	(noun) a person suffering from hysteria\n(adjective) characterized by or arising from psychoneurotic hysteria
+HYSTERICAL	(adjective) characterized by or arising from psychoneurotic hysteria
 HYSTERICALLY	(adverb) in a hysterical manner
 HYSTERICS	(noun) an attack of hysteria
 HYSTEROTOMIES	(noun, form of hysterotomy) surgical incision into the uterus (as in cesarean section)

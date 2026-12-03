@@ -250,15 +250,15 @@ NASOPHARYNGEAL	(adjective) of or relating to or located near the nasopharynx
 NASOPHARYNGES	(noun, form of nasopharynx) cavity forming the upper part of the pharynx
 NASOPHARYNX	(noun) cavity forming the upper part of the pharynx
 NASOPHARYNXES	(noun, form of nasopharynx) cavity forming the upper part of the pharynx
-NASTIER	(adjective, form of nasty) offensive or even (of persons) malicious; ; ; ; ; ; - Ezra Pound
+NASTIER	(adjective, form of nasty) offensive or even (of persons) malicious
 NASTIES	(form of nasty) 1. Offensively filthy; very dirty, foul, or defiled; disgusting; nauseous. 2. Hence, loosely: Offensive; disagreeable; unpropitious; wet; drizzling; as, a nasty rain, day, sky. 3. Characterized by obcenity; indecent; indelicate; gross; filthy. Syn. -- Nasty, Filthy, Foul, Dirty. Anything nasty is usually wet or damp as well as filthy or dirty, and disgusts by its stickness or odor; but filthy and foul imply that a thing is filled or covered with offensive matter, while dirty describes it as defiled or sullied with dirt of any kind; as, filthy clothing, foul vapors, etc.
-NASTIEST	(adjective, form of nasty) offensive or even (of persons) malicious; ; ; ; ; ; - Ezra Pound
+NASTIEST	(adjective, form of nasty) offensive or even (of persons) malicious
 NASTILY	(adverb) in a nasty ill-tempered manner
 NASTINESS	(noun) a state characterized by foul or disgusting dirt and refuse
 NASTINESSES	(noun, form of nastiness) a state characterized by foul or disgusting dirt and refuse
 NASTURTIUM	(noun) any tropical American plant of the genus Tropaeolum having pungent juice and long-spurred yellow to red flowers
 NASTURTIUMS	(noun, form of nasturtium) any tropical American plant of the genus Tropaeolum having pungent juice and long-spurred yellow to red flowers
-NASTY	(adjective) offensive or even (of persons) malicious; ; ; ; ; ; - Ezra Pound
+NASTY	(adjective) offensive or even (of persons) malicious
 NATAL	(noun) a region of eastern South Africa on the Indian Ocean\n(adjective) relating to or accompanying birth
 NATALITIES	(noun, form of natality) the ratio of live births in an area to the population of that area; expressed per 1000 population per year
 NATALITY	(noun) the ratio of live births in an area to the population of that area; expressed per 1000 population per year
@@ -307,8 +307,8 @@ NATIVENESSES	(noun, form of nativeness) the quality of belonging to or being con
 NATIVES	(noun, form of native) an indigenous person who was born in a particular place
 NATIVISM	(noun) the policy of perpetuating native cultures (in opposition to acculturation)
 NATIVISMS	(noun, form of nativism) the policy of perpetuating native cultures (in opposition to acculturation)
-NATIVIST	(noun) a philosopher who subscribes to nativism\n(adjective) advocating the perpetuation of native societies; ; - C.K.Kluckhohn
-NATIVISTIC	(adjective) advocating the perpetuation of native societies; ; - C.K.Kluckhohn
+NATIVIST	(noun) a philosopher who subscribes to nativism\n(adjective) advocating the perpetuation of native societies
+NATIVISTIC	(adjective) advocating the perpetuation of native societies
 NATIVISTS	(noun, form of nativist) a philosopher who subscribes to nativism
 NATIVITIES	(noun, form of nativity) the event of being born
 NATIVITY	(noun) the event of being born
@@ -481,10 +481,10 @@ NEBULIZER	(noun) a dispenser that turns a liquid (such as perfume) into a fine m
 NEBULIZERS	(noun, form of nebulizer) a dispenser that turns a liquid (such as perfume) into a fine mist
 NEBULIZES	(form of nebulize) To reduce (as a liquid) to a fine spray or vapor; to atomize.
 NEBULIZING	(form of nebulize) To reduce (as a liquid) to a fine spray or vapor; to atomize.
-NEBULOSE	(adjective) lacking definite form or limits; - H.T.Moore
+NEBULOSE	(adjective) lacking definite form or limits
 NEBULOSITIES	(form of nebulosity) 1. The state or quality of being nebulous; cloudiness; hazeness; mistiness; nebulousness. The nebulosity ... of the mother idiom. I. Disraeli. 2. (Astron.) (a) The stuff of which a nebula is formed. (b) A nebula.
 NEBULOSITY	1. The state or quality of being nebulous; cloudiness; hazeness; mistiness; nebulousness. The nebulosity ... of the mother idiom. I. Disraeli. 2. (Astron.) (a) The stuff of which a nebula is formed. (b) A nebula.
-NEBULOUS	(adjective) lacking definite form or limits; - H.T.Moore
+NEBULOUS	(adjective) lacking definite form or limits
 NEBULOUSLY	(adverb) in a nebulous and indefinite manner
 NEBULY	Composed of successive short curves supposed to resemble a cloud; -- said of a heraldic line by which an ordinary or subordinary may be bounded. A line or a direction composed of successive short curves or waves supposed to resembe a cloud. See NÉbulÉ
 NECESSARIES	(noun, form of necessary) anything indispensable
@@ -1111,12 +1111,12 @@ NICAD	(noun) a rechargeable battery with a nickel cathode and a cadmium anode; o
 NICADS	(noun, form of nicad) a rechargeable battery with a nickel cathode and a cadmium anode; often used in emergency systems because of its low discharge rate when not in use
 NICCOLITE	A mineral of a copper-red color and metallic luster; an arsenide of nickel; -- called also coppernickel, kupfernickel.
 NICCOLITES	(form of niccolite) A mineral of a copper-red color and metallic luster; an arsenide of nickel; -- called also coppernickel, kupfernickel.
-NICE	(noun) a city in southeastern France on the Mediterranean; the leading resort on the French Riviera\n(adjective) pleasant or pleasing or agreeable in nature or appearance; - George Meredith
+NICE	(noun) a city in southeastern France on the Mediterranean; the leading resort on the French Riviera\n(adjective) pleasant or pleasing or agreeable in nature or appearance
 NICELY	(adverb) in a nice way
 NICENESS	(noun) a courteous manner that respects accepted social usage
 NICENESSES	(noun, form of niceness) a courteous manner that respects accepted social usage
-NICER	(adjective, form of nice) pleasant or pleasing or agreeable in nature or appearance; - George Meredith
-NICEST	(adjective, form of nice) pleasant or pleasing or agreeable in nature or appearance; - George Meredith
+NICER	(adjective, form of nice) pleasant or pleasing or agreeable in nature or appearance
+NICEST	(adjective, form of nice) pleasant or pleasing or agreeable in nature or appearance
 NICETIES	(noun, form of nicety) conformity with some esthetic standard of correctness or propriety
 NICETY	(noun) conformity with some esthetic standard of correctness or propriety
 NICHE	(noun) a position particularly well suited to the person who occupies it
@@ -1288,7 +1288,7 @@ NIMBLENESS	(noun) intelligence as revealed by quickness and alertness of mind
 NIMBLENESSES	(noun, form of nimbleness) intelligence as revealed by quickness and alertness of mind
 NIMBLER	(adjective, form of nimble) moving quickly and lightly
 NIMBLEST	(adjective, form of nimble) moving quickly and lightly
-NIMBLY	(adverb) in a nimble or agile manner; with quickness and lightness and ease; - Charles Dickens
+NIMBLY	(adverb) in a nimble or agile manner; with quickness and lightness and ease
 NIMBUS	(noun) a dark grey cloud bearing rain
 NIMBUSED	(form of nimbus) 1. (Fine Arts) A circle, or disk, or any indication of radiant light around the heads of divinities, saints, and sovereigns, upon medals, pictures, etc.; a halo. See Aureola, and Glory, n., 5. Note: "The nimbus is of pagan origin." "As an atribute of power, the nimbus is often seen attached to the heads of evil spirits." Fairholl. 2. (Meteor.) A rain cloud; one of the four principal varieties of clouds. See Cloud.
 NIMBUSES	(noun, form of nimbus) a dark grey cloud bearing rain
@@ -1521,7 +1521,7 @@ NOILS	Waste and knots of wool removed by the comb; combings.
 NOILY	(form of noy) To annoy; to vex. [Obs. or Prov. Eng.] Piers Plowman. All that noyed his heavy spright. Spenser. That which annoys. [Obs.] Piers Plowman.
 NOISE	(noun) sound of any kind (especially unintelligible or dissonant sound)\n(verb) emit a noise
 NOISED	(verb, form of noise) emit a noise
-NOISELESS	(adjective) making no sound; - Shakespeare
+NOISELESS	(adjective) making no sound
 NOISELESSLY	(adverb) without a sound
 NOISEMAKER	(noun) a device (such as a clapper or bell or horn) used to make a loud noise at a celebration
 NOISEMAKERS	(noun, form of noisemaker) a device (such as a clapper or bell or horn) used to make a loud noise at a celebration
@@ -1733,7 +1733,7 @@ NONEQUIVALENCE	(noun) not interchangeable
 NONEQUIVALENCES	(noun, form of nonequivalence) not interchangeable
 NONEQUIVALENT	(adjective) not equal or interchangeable in value, quantity, or significance
 NONES	(noun) the fifth of the seven canonical hours; about 3 p.m.
-NONESSENTIAL	(noun) anything that is not essential\n(adjective) not of prime or central importance; - Pubs.MLA
+NONESSENTIAL	(noun) anything that is not essential\n(adjective) not of prime or central importance
 NONESSENTIALS	(noun, form of nonessential) anything that is not essential
 NONESUCH	(noun) model of excellence or perfection of a kind; one having no equal
 NONESUCHES	(noun, form of nonesuch) model of excellence or perfection of a kind; one having no equal
@@ -1805,7 +1805,7 @@ NONLEXICAL	(adjective) not relating to words
 NONLINEAR	(adjective) designating or involving an equation whose terms are not of the first degree
 NONLINGUISTIC	(adjective) not consisting of or related to language
 NONLITERAL	(adjective) (used of the meanings of words or text) not literal; using figures of speech
-NONLITERARY	(adjective) marked by lack of affectation or pedantry; - W.D.Howells
+NONLITERARY	(adjective) marked by lack of affectation or pedantry
 NONLITERATE	(adjective) used of a society that has not developed writing
 NONLIVING	(adjective) not endowed with life
 NONMAGNETIC	(adjective) not capable of being magnetized
@@ -1919,7 +1919,7 @@ NONREVERSIBLE	(adjective) not reversible or capable of having either side out
 NONRIGID	(adjective) designating an airship having a shape maintained only by internal gas pressure and without a supporting structure
 NONRUMINANT	(adjective) not ruminant
 NONRUMINANTS	(form of nonruminant) Not ruminating; as, a nonruminant animal.
-NONSECTARIAN	(adjective) not restricted to one sect or school or party; ; ; - Bertrand Russell
+NONSECTARIAN	(adjective) not restricted to one sect or school or party
 NONSEGREGATED	(adjective) rid of segregation; having had segregation ended
 NONSENSE	(noun) a message that seems to convey no meaning\n(adjective) having no intelligible meaning
 NONSENSES	(noun, form of nonsense) a message that seems to convey no meaning
@@ -1940,7 +1940,7 @@ NONSPEAKING	(adjective) not capable of or especially not involving speech or spo
 NONSPECIFIC	(adjective) not caused by a specific agent; used also of staining in making microscope slides
 NONSPECIFICALLY	(adverb) without specificity
 NONSPHERICAL	(adjective) not spherical
-NONSTANDARD	(adjective) not conforming to the language usage of a prestige group within a community; ; - A.R.Dunlap
+NONSTANDARD	(adjective) not conforming to the language usage of a prestige group within a community
 NONSTARTER	(noun) a person with a record of failing; someone who loses consistently
 NONSTARTERS	(noun, form of nonstarter) a person with a record of failing; someone who loses consistently
 NONSTEROID	(noun) an organic compound that does no contain a steroid
@@ -1988,7 +1988,7 @@ NONVIOLENTLY	(adverb) without violence
 NONVISUAL	(adjective) not resulting in vision
 NONVOCAL	Not vocal; destitute of tone. -- n. A nonvocal consonant.
 NONVOLATILE	(adjective) not volatilizing readily
-NONVOLUNTARY	(adjective) not subject to the control of the will; ; ; ; - John F.Kennedy
+NONVOLUNTARY	(adjective) not subject to the control of the will
 NONWOODY	(adjective) not woody; not consisting of or resembling wood
 NONWORKER	(noun) a person who does nothing
 NONWORKERS	(noun, form of nonworker) a person who does nothing
@@ -2211,7 +2211,7 @@ NOTIFY	(verb) inform (somebody) of something
 NOTIFYING	(verb, form of notify) inform (somebody) of something
 NOTING	(verb, form of note) make mention of
 NOTION	(noun) a vague idea in which some confidence is placed
-NOTIONAL	(adjective) not based on fact; unreal; - F.D.Roosevelt
+NOTIONAL	(adjective) not based on fact; unreal
 NOTIONALITIES	(form of notionality) A notional or groundless opinion. [R.] Glanvill.
 NOTIONALITY	A notional or groundless opinion. [R.] Glanvill.
 NOTIONALLY	In mental apprehension; in conception; not in reality. Two faculties . . . notionally or really distinct. Norris.
@@ -2290,15 +2290,15 @@ NOVOBIOCINS	(noun, form of novobiocin) an antibiotic obtained from an actinomyce
 NOVOCAINE	(noun) procaine administered as a hydrochloride (trade name Novocain)
 NOVOCAINES	(noun, form of novocaine) procaine administered as a hydrochloride (trade name Novocain)
 NOW	(noun) the momentary present\n(adverb) in the historical present; at this point in the narration of a series of past events
-NOWADAYS	(noun) the period of time that is happening now; any continuous stretch of time including the moment of speech\n(adverb) in these times; - Nancy Mitford
+NOWADAYS	(noun) the period of time that is happening now; any continuous stretch of time including the moment of speech\n(adverb) in these times
 NOWAY	In no manner or degree; not at all; nowise. But Ireland will noways allow that name unto it. Fuller.
 NOWAYS	In no manner or degree; not at all; nowise. But Ireland will noways allow that name unto it. Fuller.
 NOWHERE	(noun) an insignificant place\n(adverb) not anywhere; in or at or to no place
 NOWHERES	(noun, form of nowhere) an insignificant place
 NOWHITHER	Not anywhither; in no direction; nowhere. [Archaic] "Thy servant went nowhither." 2 Kings v. 25.
 NOWISE	(adverb) in no manner
-NOWNESS	(noun) the quality of being the present; - R.E.Spiller
-NOWNESSES	(noun, form of nowness) the quality of being the present; - R.E.Spiller
+NOWNESS	(noun) the quality of being the present
+NOWNESSES	(noun, form of nowness) the quality of being the present
 NOWS	(noun, form of now) the momentary present
 NOWT	Neat cattle.
 NOWTS	(form of nowt) Neat cattle.

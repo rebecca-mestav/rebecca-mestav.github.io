@@ -639,7 +639,7 @@ QUIZZED	(verb, form of quiz) examine someone's knowledge of something
 QUIZZER	(noun) someone who administers a test to determine your qualifications
 QUIZZERS	(noun, form of quizzer) someone who administers a test to determine your qualifications
 QUIZZES	(noun, form of quiz) an examination consisting of a few short questions\n(verb, form of quiz) examine someone's knowledge of something
-QUIZZICAL	(adjective) playfully vexing (especially by ridicule); - Lawrence Durrell
+QUIZZICAL	(adjective) playfully vexing (especially by ridicule)
 QUIZZICALLY	(adverb) in a quizzical and questioning manner
 QUIZZING	(verb, form of quiz) examine someone's knowledge of something
 QUOD	A quadrangle or court, as of a prison; hence, a prison. [Slang] "Flogged or whipped in quod." T. Hughes. Quoth; said. See Quoth. [Obs.] "Let be," quod he, "it shall not be." Chaucer.
@@ -671,7 +671,7 @@ QUOTERS	(noun, form of quoter) a communicator (speaker or writer) who uses quota
 QUOTES	(noun, form of quote) a punctuation mark used to attribute the enclosed text to someone else\n(verb, form of quote) repeat a passage from
 QUOTH	Said; spoke; uttered; -- used only in the first and third persons in the past tenses, and always followed by its nominative, the word or words said being the object; as, quoth I. quoth he. "Let me not live, quoth he." Shak.
 QUOTHA	Indeed; forsooth. To affront the blessed hillside drabs and thieves With mended morals, quotha, -- fine new lives ! Mrs. Browning.
-QUOTIDIAN	(adjective) found in the ordinary course of events; ; ; - Anita Diamant
+QUOTIDIAN	(adjective) found in the ordinary course of events
 QUOTIDIANS	(form of quotidian) Occurring or returning daily; as, a quotidian fever. Anything returning daily; especially (Med.), an intermittent fever or ague which returns every day. Milton.
 QUOTIENT	(noun) the ratio of two quantities to be divided
 QUOTIENTS	(noun, form of quotient) the ratio of two quantities to be divided

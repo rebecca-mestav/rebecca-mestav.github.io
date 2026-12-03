@@ -566,12 +566,12 @@ KINDNESSES	(noun, form of kindness) the quality of being warmhearted and conside
 KINDRED	(noun) group of people related by blood or marriage\n(adjective) similar in quality or character
 KINDREDS	(noun, form of kindred) group of people related by blood or marriage
 KINDS	(noun, form of kind) a category of things distinguished by some common characteristic or quality
-KINE	(noun) domesticated bovine animals as a group regardless of sex or age; ; ; - Bible
+KINE	(noun) domesticated bovine animals as a group regardless of sex or age
 KINEMATIC	Of or pertaining to kinematics. Kinematic curves, curves produced by machinery, or a combination of motions, as distinguished from mathematical curves.
 KINEMATICAL	Of or pertaining to kinematics. Kinematic curves, curves produced by machinery, or a combination of motions, as distinguished from mathematical curves.
 KINEMATICALLY	(form of kinematical) Of or pertaining to kinematics. Kinematic curves, curves produced by machinery, or a combination of motions, as distinguished from mathematical curves.
 KINEMATICS	(noun) the branch of mechanics concerned with motion without reference to force or mass
-KINES	(noun, form of kine) domesticated bovine animals as a group regardless of sex or age; ; ; - Bible
+KINES	(noun, form of kine) domesticated bovine animals as a group regardless of sex or age
 KINESCOPE	(noun) a cathode-ray tube in a television receiver; translates the received signal into a picture on a luminescent screen
 KINESCOPES	(noun, form of kinescope) a cathode-ray tube in a television receiver; translates the received signal into a picture on a luminescent screen
 KINESIOLOGIES	(noun, form of kinesiology) the branch of physiology that studies the mechanics and anatomy in relation to human movement

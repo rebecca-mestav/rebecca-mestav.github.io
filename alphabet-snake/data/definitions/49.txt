@@ -271,12 +271,12 @@ IGNITOR	(noun) a substance used to ignite or kindle a fire
 IGNITORS	(noun, form of ignitor) a substance used to ignite or kindle a fire
 IGNOBILITIES	(noun, form of ignobility) the quality of being ignoble
 IGNOBILITY	(noun) the quality of being ignoble
-IGNOBLE	(adjective) completely lacking nobility in character or quality or purpose; ; - Oliver Wendell Holmes, Jr.
+IGNOBLE	(adjective) completely lacking nobility in character or quality or purpose
 IGNOBLENESS	(noun) the quality of being ignoble
 IGNOBLENESSES	(noun, form of ignobleness) the quality of being ignoble
 IGNOBLY	(adverb) in a currish manner; meanspiritedly
 IGNOMINIES	(noun, form of ignominy) a state of dishonor
-IGNOMINIOUS	(adjective) (used of conduct or character) deserving or bringing disgrace or shame; - Rachel Carson
+IGNOMINIOUS	(adjective) (used of conduct or character) deserving or bringing disgrace or shame
 IGNOMINIOUSLY	(adverb) in a dishonorable manner or to a dishonorable degree
 IGNOMINIOUSNESS	(noun) unworthiness meriting public disgrace and dishonor
 IGNOMINIOUSNESSES	(noun, form of ignominiousness) unworthiness meriting public disgrace and dishonor
@@ -440,10 +440,10 @@ IMAGINARIES	(noun, form of imaginary) (mathematics) a number of the form a+bi wh
 IMAGINARILY	In a imaginary manner; in imagination. B. Jonson.
 IMAGINARINESS	The state or quality of being imaginary; unreality.
 IMAGINARINESSES	(form of imaginariness) The state or quality of being imaginary; unreality.
-IMAGINARY	(noun) (mathematics) a number of the form a+bi where a and b are real numbers and i is the square root of -1\n(adjective) not based on fact; unreal; - F.D.Roosevelt
+IMAGINARY	(noun) (mathematics) a number of the form a+bi where a and b are real numbers and i is the square root of -1\n(adjective) not based on fact; unreal
 IMAGINATION	(noun) the formation of a mental image of something that is not perceived as real and is not present to the senses
 IMAGINATIONS	(noun, form of imagination) the formation of a mental image of something that is not perceived as real and is not present to the senses
-IMAGINATIVE	(adjective) (used of persons or artifacts) marked by independence and creativity in thought or action; ; - Lewis Mumford
+IMAGINATIVE	(adjective) (used of persons or artifacts) marked by independence and creativity in thought or action
 IMAGINATIVELY	(adverb) with imagination
 IMAGINATIVENESS	(noun) the formation of a mental image of something that is not perceived as real and is not present to the senses
 IMAGINATIVENESSES	(noun, form of imaginativeness) the formation of a mental image of something that is not perceived as real and is not present to the senses
@@ -599,12 +599,12 @@ IMMEDIATENESSES	(noun, form of immediateness) the quickness of action or occurre
 IMMEDICABLE	Not to be healed; incurable. "Wounds immedicable." Milton.
 IMMEMORIAL	(adjective) long past; beyond the limits of memory or tradition or recorded history
 IMMEMORIALLY	Beyond memory. Bentley.
-IMMENSE	(adjective) unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge
+IMMENSE	(adjective) unusually great in size or amount or degree or especially extent or scope
 IMMENSELY	(adverb) to an exceedingly great extent or degree
 IMMENSENESS	(noun) unusual largeness in size or extent or number
 IMMENSENESSES	(noun, form of immenseness) unusual largeness in size or extent or number
-IMMENSER	(adjective, form of immense) unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge
-IMMENSEST	(adjective, form of immense) unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge
+IMMENSER	(adjective, form of immense) unusually great in size or amount or degree or especially extent or scope
+IMMENSEST	(adjective, form of immense) unusually great in size or amount or degree or especially extent or scope
 IMMENSITIES	(noun, form of immensity) unusual largeness in size or extent or number
 IMMENSITY	(noun) unusual largeness in size or extent or number
 IMMENSURABLE	(adjective) impossible to measure
@@ -813,7 +813,7 @@ IMPALES	(verb, form of impale) pierce with a sharp stake or point
 IMPALING	(verb, form of impale) pierce with a sharp stake or point
 IMPALPABILITIES	(noun, form of impalpability) the quality of being intangible and not perceptible by touch
 IMPALPABILITY	(noun) the quality of being intangible and not perceptible by touch
-IMPALPABLE	(adjective) incapable of being perceived by the senses especially the sense of touch; - James Jeans
+IMPALPABLE	(adjective) incapable of being perceived by the senses especially the sense of touch
 IMPALPABLY	(adverb) not substantially; lacking substantial expression or fullness
 IMPANEL	(verb) enter into a list of prospective jurors
 IMPANELED	(verb, form of impanel) enter into a list of prospective jurors
@@ -948,7 +948,7 @@ IMPERFECTION	(noun) the state or an instance of being imperfect
 IMPERFECTIONS	(noun, form of imperfection) the state or an instance of being imperfect
 IMPERFECTIVE	(noun) aspect without regard to the beginning or completion of the action of the verb
 IMPERFECTIVES	(noun, form of imperfective) aspect without regard to the beginning or completion of the action of the verb
-IMPERFECTLY	(adverb) in an imperfect or faulty way; ; - Jane Austen
+IMPERFECTLY	(adverb) in an imperfect or faulty way
 IMPERFECTNESS	(noun) the state or an instance of being imperfect
 IMPERFECTNESSES	(noun, form of imperfectness) the state or an instance of being imperfect
 IMPERFECTS	(noun, form of imperfect) a tense of verbs used in describing action that is on-going
@@ -970,7 +970,7 @@ IMPERILLING	(form of imperil) To bring into peril; to endanger.
 IMPERILMENT	The act of imperiling, or the state of being imperiled.
 IMPERILMENTS	(form of imperilment) The act of imperiling, or the state of being imperiled.
 IMPERILS	(verb, form of imperil) pose a threat to; present a danger to
-IMPERIOUS	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
+IMPERIOUS	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy
 IMPERIOUSLY	(adverb) in an imperious manner
 IMPERIOUSNESS	(noun) the trait of being imperious and overbearing
 IMPERIOUSNESSES	(noun, form of imperiousness) the trait of being imperious and overbearing
@@ -986,7 +986,7 @@ IMPERMANENCE	(noun) the property of not existing for indefinitely long durations
 IMPERMANENCES	(noun, form of impermanence) the property of not existing for indefinitely long durations
 IMPERMANENCIES	(noun, form of impermanency) the property of not existing for indefinitely long durations
 IMPERMANENCY	(noun) the property of not existing for indefinitely long durations
-IMPERMANENT	(adjective) not permanent; not lasting; - James Thurber
+IMPERMANENT	(adjective) not permanent; not lasting
 IMPERMANENTLY	(form of impermanent) Not permanent.
 IMPERMEABILITIES	(noun, form of impermeability) the property of something that cannot be pervaded by a liquid
 IMPERMEABILITY	(noun) the property of something that cannot be pervaded by a liquid
@@ -1196,7 +1196,7 @@ IMPOTENCE	(noun) the quality of lacking strength or power; being weak and feeble
 IMPOTENCES	(noun, form of impotence) the quality of lacking strength or power; being weak and feeble
 IMPOTENCIES	(noun, form of impotency) the quality of lacking strength or power; being weak and feeble
 IMPOTENCY	(noun) the quality of lacking strength or power; being weak and feeble
-IMPOTENT	(adjective) lacking power or ability; - Freeman J.Dyson
+IMPOTENT	(adjective) lacking power or ability
 IMPOTENTLY	(adverb) in a helpless manner
 IMPOTENTS	(form of impotent) 1. Not potent; wanting power, strength. or vigor. whether physical, intellectual, or moral; deficient in capacity; destitute of force; weak; feeble; infirm. There sat a certain man at Lystra, impotent inhis feet. Acts xiv. 8. O most lame and impotent conclusion! Shak. Not slow to hear, Nor impotent to save. Addison. 2. Wanting the power of self-restraint; incontrolled; ungovernable; violent. Impotent of tongue, her silence broke. Dryden. 3. (Med.) Wanting the power of procreation; unable to copulate; also, sometimes, sterile; barren. One who is imoitent. [R.] Shak.
 IMPOUND	(verb) take temporary possession of as a security, by legal authority
@@ -1345,7 +1345,7 @@ IMPROVISES	(verb, form of improvise) perform without preparation
 IMPROVISING	(verb, form of improvise) perform without preparation
 IMPRUDENCE	(noun) a lack of caution in practical affairs
 IMPRUDENCES	(noun, form of imprudence) a lack of caution in practical affairs
-IMPRUDENT	(adjective) not prudent or wise; ; - A.M.Schlesinger
+IMPRUDENT	(adjective) not prudent or wise
 IMPRUDENTLY	(adverb) in an imprudent manner
 IMPS	(noun, form of imp) (folklore) fairies that are somewhat mischievous
 IMPUDENCE	(noun) an impudent statement
@@ -1582,7 +1582,7 @@ INCARNADINE	(verb) make flesh-colored
 INCARNADINED	(verb, form of incarnadine) make flesh-colored
 INCARNADINES	(verb, form of incarnadine) make flesh-colored
 INCARNADINING	(verb, form of incarnadine) make flesh-colored
-INCARNATE	(verb) make concrete and real\n(adjective) possessing or existing in bodily form; - Shakespeare
+INCARNATE	(verb) make concrete and real\n(adjective) possessing or existing in bodily form
 INCARNATED	(verb, form of incarnate) make concrete and real
 INCARNATES	(verb, form of incarnate) make concrete and real
 INCARNATING	(verb, form of incarnate) make concrete and real
@@ -1859,7 +1859,7 @@ INCONSPICUOUSNESS	(noun) the quality of being not easily seen
 INCONSPICUOUSNESSES	(noun, form of inconspicuousness) the quality of being not easily seen
 INCONSTANCIES	(noun, form of inconstancy) unfaithfulness by virtue of being unreliable or treacherous
 INCONSTANCY	(noun) unfaithfulness by virtue of being unreliable or treacherous
-INCONSTANT	(adjective) likely to change frequently often without apparent or cogent reason; variable; ; ; - Shakespeare
+INCONSTANT	(adjective) likely to change frequently often without apparent or cogent reason; variable
 INCONSTANTLY	In an inconstant manner.
 INCONSUMABLE	Not consumable; incapable of being consumed, wasted, or spent. Paley. -- In`con*sum"a*bly, adv.
 INCONTESTABILITIES	(form of incontestability) The quality or state of being incontestable.
@@ -2637,7 +2637,7 @@ INEXPRESSIVENESS	The state or quality of being inexpressive.
 INEXPRESSIVENESSES	(form of inexpressiveness) The state or quality of being inexpressive.
 INEXPUGNABLE	(adjective) incapable of being overcome, challenged or refuted
 INEXPUGNABLY	So as to be inexpugnable; in an inexpugnable manner. Dr. H. More.
-INEXPUNGIBLE	(adjective) not capable of being expunged; - Louis Auchincloss
+INEXPUNGIBLE	(adjective) not capable of being expunged
 INEXTINGUISHABLE	(adjective) difficult or impossible to extinguish
 INEXTINGUISHABLY	So as not to be extinguished; in an inextinguishable manner.
 INEXTRICABLE	(adjective) not permitting extrication; incapable of being disentangled or untied
@@ -2646,10 +2646,10 @@ INFALLIBILITIES	(noun, form of infallibility) the quality of never making an err
 INFALLIBILITY	(noun) the quality of never making an error
 INFALLIBLE	(adjective) incapable of failure or error
 INFALLIBLY	In an infallible manner; certainly; unfailingly; unerringly. Blair.
-INFAMIES	(noun, form of infamy) a state of extreme dishonor; - F.D.Roosevelt
+INFAMIES	(noun, form of infamy) a state of extreme dishonor
 INFAMOUS	(adjective) known widely and usually unfavorably
 INFAMOUSLY	In an infamous manner or degree; scandalously; disgracefully; shamefully. The sealed fountain of royal bounty which had been infamously monopolized and huckstered. Burke.
-INFAMY	(noun) a state of extreme dishonor; - F.D.Roosevelt
+INFAMY	(noun) a state of extreme dishonor
 INFANCIES	(noun, form of infancy) the early stage of growth or development
 INFANCY	(noun) the early stage of growth or development
 INFANT	(noun) a very young child (birth to 1 year) who has not yet begun to walk or talk
@@ -2978,7 +2978,7 @@ INGLE	Flame; blaze; a fire; a fireplace. [Obs. or Scot.] Burns. Ingle nock, the 
 INGLENOOK	(noun) a corner by a fireplace
 INGLENOOKS	(noun, form of inglenook) a corner by a fireplace
 INGLES	(form of ingle) Flame; blaze; a fire; a fireplace. [Obs. or Scot.] Burns. Ingle nock, the chimney corner. -- Ingle side, Ingle cheek, the fireside. A paramour; a favourite; a sweetheart; an engle. [Obs.] Toone. To cajole or coax; to wheedle. See Engle. [Obs.]
-INGLORIOUS	(adjective) (used of conduct or character) deserving or bringing disgrace or shame; - Rachel Carson
+INGLORIOUS	(adjective) (used of conduct or character) deserving or bringing disgrace or shame
 INGLORIOUSLY	(adverb) in a dishonorable manner or to a dishonorable degree
 INGLORIOUSNESS	The state of being inglorious.
 INGLORIOUSNESSES	(form of ingloriousness) The state of being inglorious.
@@ -3249,7 +3249,7 @@ INNATELY	(adverb) in an innate manner
 INNATENESS	(noun) the quality of being innate
 INNATENESSES	(noun, form of innateness) the quality of being innate
 INNED	(form of inn) 1. A place of shelter; hence, dwelling; habitation; residence; abode. [Obs.] Chaucer. Therefore with me ye may take up your inn For this same night. Spenser. 2. A house for the lodging and entertainment of travelers or wayfarers; a tavern; a public house; a hotel. Note: As distinguished from a private boarding house, an inn is a house for the entertainment of all travelers of good conduct and means of payment,as guests for a brief period,not as lodgers or boarders by contract. The miserable fare and miserable lodgment of a provincial inn. W. Irving. 3. The town residence of a nobleman or distinguished person; as, Leicester Inn. [Eng.] 4. One of the colleges (societies or buildings) in London, for students of the law barristers; as, the Inns of Court; the Inns of Chancery; Serjeants' Inns. Inns of chancery (Eng.), colleges in which young students formerly began their law studies, now occupied chiefly by attorneys, solicitors, etc. -- Inns of court (Eng.), the four societies of "students and practicers of the law of England" which in London exercise the exclusive right of admitting persons to practice at the bar; also, the buildings in which the law students and barristers have their chambers. They are the Inner Temple, the Middle Temple, Lincoln's Inn, and Gray's Inn. To take lodging; to lodge. [R.] Addison. 1. To house; to lodge. [Obs.] When he had brought them into his city And inned them, everich at his degree. Chaucer. 2. To get in; to in. See In, v. t.
-INNER	(adjective) located inward; - Leonard Bernstein; - David Denby; - A.R.Gurney,Jr.
+INNER	(adjective) located inward
 INNERLY	More within. [Obs.] Baret.
 INNERMOST	(adjective) being deepest within the self
 INNERMOSTS	(form of innermost) Farthest inward; most remote from the outward part; inmost; deepest within. Prov. xviii. 8.
@@ -3430,7 +3430,7 @@ INSCROLLING	(form of inscroll) To write on a scroll; to record. [Written also in
 INSCROLLS	(form of inscroll) To write on a scroll; to record. [Written also inscrol.] Shak.
 INSCRUTABILITIES	(noun, form of inscrutability) the quality of being impossible to investigate
 INSCRUTABILITY	(noun) the quality of being impossible to investigate
-INSCRUTABLE	(adjective) of an obscure nature; ; ; ; - Rachel Carson
+INSCRUTABLE	(adjective) of an obscure nature
 INSCRUTABLENESS	The quality or state of being inscrutable; inscrutability.
 INSCRUTABLENESSES	(form of inscrutableness) The quality or state of being inscrutable; inscrutability.
 INSCRUTABLY	(adverb) in an inscrutable manner
@@ -3588,13 +3588,13 @@ INSOLUBLE	(adjective) (of a substance) incapable of being dissolved
 INSOLUBLENESS	The quality or state of being insoluble; insolubility. Boyle.
 INSOLUBLENESSES	(form of insolubleness) The quality or state of being insoluble; insolubility. Boyle.
 INSOLUBLES	(form of insoluble) 1. Not soluble; in capable or difficult of being dissolved, as by a liquid; as, chalk is insoluble in water. 2. Not to be solved or explained; insolvable; as, an insoluble doubt, question, or difficulty. 3. Strong. "An insoluble wall." [Obs.] Holland
-INSOLVABLE	(adjective) not easily solved; ; - C.L.Jones
+INSOLVABLE	(adjective) not easily solved
 INSOLVENCIES	(noun, form of insolvency) the lack of financial resources
 INSOLVENCY	(noun) the lack of financial resources
 INSOLVENT	(noun) someone who has insufficient assets to cover their debts\n(adjective) unable to meet or discharge financial obligations
 INSOLVENTS	(noun, form of insolvent) someone who has insufficient assets to cover their debts
 INSOMNIA	(noun) an inability to sleep; chronic sleeplessness
-INSOMNIAC	(noun) someone who cannot sleep\n(adjective) experiencing or accompanied by sleeplessness; ; ; ; - Shakespeare
+INSOMNIAC	(noun) someone who cannot sleep\n(adjective) experiencing or accompanied by sleeplessness
 INSOMNIACS	(noun, form of insomniac) someone who cannot sleep
 INSOMNIAS	(noun, form of insomnia) an inability to sleep; chronic sleeplessness
 INSOMUCH	(adverb) to such an extent or degree; so
@@ -3867,7 +3867,7 @@ INSWATHED	(form of inswathe) To wrap up; to infold; to swathe. Inswathed sometim
 INSWATHES	(form of inswathe) To wrap up; to infold; to swathe. Inswathed sometimes in wandering mist. Tennyson.
 INSWATHING	(form of inswathe) To wrap up; to infold; to swathe. Inswathed sometimes in wandering mist. Tennyson.
 INSWEPT	Narrowed at the forward end; -- said of an automobile frame when the side members are closer together at the forward end than at the rear.
-INTACT	(adjective) constituting the undiminished entirety; lacking nothing essential especially not damaged; - Bacon
+INTACT	(adjective) constituting the undiminished entirety; lacking nothing essential especially not damaged
 INTACTNESS	(noun) the state of being unimpaired
 INTACTNESSES	(noun, form of intactness) the state of being unimpaired
 INTAGLI	(noun, form of intaglio) a printing process that uses an etched or engraved plate; the plate is smeared with ink and wiped clean, then the ink left in the recesses makes the print
@@ -3992,7 +3992,7 @@ INTENSIVELY	(adverb) in an intensive manner
 INTENSIVENESS	(noun) high level or degree; the property of being intense
 INTENSIVENESSES	(noun, form of intensiveness) high level or degree; the property of being intense
 INTENSIVES	(noun, form of intensive) a modifier that has little meaning except to intensify the meaning it modifies
-INTENT	(noun) an anticipated outcome that is intended or that guides your planned actions\n(adjective) giving or marked by complete attention to; ; ; - Walter de la Mare
+INTENT	(noun) an anticipated outcome that is intended or that guides your planned actions\n(adjective) giving or marked by complete attention to
 INTENTION	(noun) an anticipated outcome that is intended or that guides your planned actions
 INTENTIONAL	(adjective) characterized by conscious design or purpose
 INTENTIONALITIES	(noun, form of intentionality) expressive of intentions
@@ -4139,7 +4139,7 @@ INTEREST	(noun) a sense of concern with and curiosity about someone or something
 INTERESTED	(verb, form of interest) excite the curiosity of; engage the interest of\n(adjective) having or showing interest; especially curiosity or fascination or concern
 INTERESTEDLY	(form of interested) 1. Having the attention engaged; having emotion or passion excited; as, an interested listener. 2. Having an interest; concerned in a cause or in consequences; liable to be affected or prejudiced; as, an interested witness.
 INTERESTING	(verb, form of interest) excite the curiosity of; engage the interest of\n(adjective) arousing or holding the attention
-INTERESTINGLY	(adverb) in an interesting manner; - Time
+INTERESTINGLY	(adverb) in an interesting manner
 INTERESTINGNESS	(noun) the power of attracting or holding one's attention (because it is unusual or exciting etc.)
 INTERESTINGNESSES	(noun, form of interestingness) the power of attracting or holding one's attention (because it is unusual or exciting etc.)
 INTERESTS	(noun, form of interest) a sense of concern with and curiosity about someone or something\n(verb, form of interest) excite the curiosity of; engage the interest of
@@ -4315,8 +4315,8 @@ INTERNALISE	(verb) incorporate within oneself; make subjective or personal
 INTERNALISED	(verb, form of internalise) incorporate within oneself; make subjective or personal
 INTERNALISES	(verb, form of internalise) incorporate within oneself; make subjective or personal
 INTERNALISING	(verb, form of internalise) incorporate within oneself; make subjective or personal
-INTERNALITIES	(noun, form of internality) preoccupation with what concerns human inner nature (especially ethical or ideological values); - H.R.Finch
-INTERNALITY	(noun) preoccupation with what concerns human inner nature (especially ethical or ideological values); - H.R.Finch
+INTERNALITIES	(noun, form of internality) preoccupation with what concerns human inner nature (especially ethical or ideological values)
+INTERNALITY	(noun) preoccupation with what concerns human inner nature (especially ethical or ideological values)
 INTERNALIZATION	(noun) learning (of values or attitudes etc.) that is incorporated within yourself
 INTERNALIZATIONS	(noun, form of internalization) learning (of values or attitudes etc.) that is incorporated within yourself
 INTERNALIZE	(verb) incorporate within oneself; make subjective or personal
@@ -4585,7 +4585,7 @@ INTIMAS	(noun, form of intima) the innermost membrane of an organ (especially th
 INTIMATE	(noun) someone to whom private matters are confided\n(verb) give to understand
 INTIMATED	(verb, form of intimate) give to understand
 INTIMATELY	(adverb) in a close manner
-INTIMATER	(adjective, form of intimate) marked by close acquaintance, association, or familiarity; ; - V.L. Parrington
+INTIMATER	(adjective, form of intimate) marked by close acquaintance, association, or familiarity
 INTIMATES	(noun, form of intimate) someone to whom private matters are confided\n(verb, form of intimate) give to understand
 INTIMATING	(verb, form of intimate) give to understand
 INTIMATION	(noun) an indirect suggestion
@@ -4669,7 +4669,7 @@ INTRAMUSCULAR	(adjective) within a muscle
 INTRAMUSCULARLY	(adverb) in an intramuscular way
 INTRANSIGENCE	(noun) the trait of being intransigent; stubbornly refusing to compromise
 INTRANSIGENCES	(noun, form of intransigence) the trait of being intransigent; stubbornly refusing to compromise
-INTRANSIGENT	(adjective) impervious to pleas, persuasion, requests, reason; ; - W.Churchill
+INTRANSIGENT	(adjective) impervious to pleas, persuasion, requests, reason
 INTRANSIGENTLY	(form of intransigent) Refusing compromise; uncompromising; irreconcilable. Lond. Sat. Rev.
 INTRANSIGENTS	(form of intransigent) Refusing compromise; uncompromising; irreconcilable. Lond. Sat. Rev.
 INTRANSITIVE	(noun) a verb (or verb construction) that does not take an object\n(adjective) designating a verb that does not require or cannot take a direct object
@@ -4715,8 +4715,8 @@ INTRIGUERS	(noun, form of intriguer) a person who devises plots or intrigues
 INTRIGUES	(noun, form of intrigue) a crafty and involved plot to achieve your (usually sinister) ends\n(verb, form of intrigue) cause to be interested or curious
 INTRIGUING	(verb, form of intrigue) cause to be interested or curious\n(adjective) disturbingly provocative
 INTRIGUINGLY	By means of, or in the manner of, intrigue.
-INTRINSIC	(adjective) belonging to a thing by its very nature; - John Dewey
-INTRINSICAL	(adjective) belonging to a thing by its very nature; - John Dewey
+INTRINSIC	(adjective) belonging to a thing by its very nature
+INTRINSICAL	(adjective) belonging to a thing by its very nature
 INTRINSICALLY	(adverb) with respect to its inherent nature
 INTRO	(noun) formally making a person known to another or to the public
 INTRODUCE	(verb) cause to come to know personally
@@ -4837,7 +4837,7 @@ INUNDATION	(noun) the rising of a body of water and its overflowing onto normall
 INUNDATIONS	(noun, form of inundation) the rising of a body of water and its overflowing onto normally dry land
 INURBANE	Uncivil; unpolished; rude. M. Arnold. -- In`ur*bane"ly, adv. -- In`ur*bane"ness, n.
 INURE	(verb) cause to accept or become hardened to; habituate
-INURED	(verb, form of inure) cause to accept or become hardened to; habituate\n(adjective) made tough by habitual exposure; ; - Robert Lynd; - V.S.Pritchett
+INURED	(verb, form of inure) cause to accept or become hardened to; habituate\n(adjective) made tough by habitual exposure
 INUREMENT	Use; practice; discipline; habit; custom.
 INUREMENTS	(form of inurement) Use; practice; discipline; habit; custom.
 INURES	(verb, form of inure) cause to accept or become hardened to; habituate
@@ -4922,7 +4922,7 @@ INVENTERS	(form of inventer) One who invents.
 INVENTING	(verb, form of invent) come up with (an idea, plan, explanation, theory, or principle) after a mental effort
 INVENTION	(noun) the creation of something in the mind
 INVENTIONS	(noun, form of invention) the creation of something in the mind
-INVENTIVE	(adjective) (used of persons or artifacts) marked by independence and creativity in thought or action; ; - Lewis Mumford
+INVENTIVE	(adjective) (used of persons or artifacts) marked by independence and creativity in thought or action
 INVENTIVELY	(adverb) in an inventive manner
 INVENTIVENESS	(noun) the power of creative imagination
 INVENTIVENESSES	(noun, form of inventiveness) the power of creative imagination
@@ -4940,7 +4940,7 @@ INVENTS	(verb, form of invent) come up with (an idea, plan, explanation, theory,
 INVERNESS	A kind of full sleeveless cape, fitting closely about the neck. Robert's wind-blown head and tall form wrapped in an Inverness cape. Mrs. Humphry Ward.
 INVERNESSES	(form of inverness) A kind of full sleeveless cape, fitting closely about the neck. Robert's wind-blown head and tall form wrapped in an Inverness cape. Mrs. Humphry Ward.
 INVERSE	(noun) something inverted in sequence or character or effect\n(adjective) reversed (turned backward) in order or nature or effect
-INVERSELY	(adverb) in an inverse or contrary manner; ; - F.A.Geldard
+INVERSELY	(adverb) in an inverse or contrary manner
 INVERSES	(noun, form of inverse) something inverted in sequence or character or effect
 INVERSION	(noun) the layer of air near the earth is cooler than an overlying layer
 INVERSIONS	(noun, form of inversion) the layer of air near the earth is cooler than an overlying layer
@@ -5059,7 +5059,7 @@ INVOLUCRUM	1. (Bot.) See Involucre. 2. (Zoöl.) A sheath which surrounds the bas
 INVOLUNTARILY	(adverb) against your will
 INVOLUNTARINESS	(noun) the trait of being unwilling
 INVOLUNTARINESSES	(noun, form of involuntariness) the trait of being unwilling
-INVOLUNTARY	(adjective) not subject to the control of the will; ; ; ; - John F.Kennedy
+INVOLUNTARY	(adjective) not subject to the control of the will
 INVOLUTE	(adjective) especially of petals or leaves in bud; having margins rolled inward
 INVOLUTED	1. (Bot.) Rolled inward from the edges; -- said of leaves in vernation, or of the petals of flowers in æstivation. Gray. 2. (Zoöl.) (a) Turned inward at the margin, as the exterior lip of the Cyprea. (b) Rolled inward spirally.
 INVOLUTES	(form of involute) 1. (Bot.) Rolled inward from the edges; -- said of leaves in vernation, or of the petals of flowers in æstivation. Gray. 2. (Zoöl.) (a) Turned inward at the margin, as the exterior lip of the Cyprea. (b) Rolled inward spirally. A curve traced by the end of a string wound upon another curve, or unwound from it; -- called also evolvent. See Evolute.
@@ -5204,7 +5204,7 @@ IRK	(verb) irritate or vex
 IRKED	(verb, form of irk) irritate or vex
 IRKING	(verb, form of irk) irritate or vex
 IRKS	(verb, form of irk) irritate or vex
-IRKSOME	(adjective) so lacking in interest as to cause mental weariness; ; ; ; ; ; - Edmund Burke; ; - Mark Twain
+IRKSOME	(adjective) so lacking in interest as to cause mental weariness
 IRKSOMELY	(form of irksome) 1. Wearisome; tedious; disagreeable or troublesome by reason of long continuance or repetition; as, irksome hours; irksome tasks. For not to irksome toil, but to delight, He made us. Milton. 2. Weary; vexed; uneasy. [Obs.] Let us therefore learn not to be irksome when God layeth his cross upon us. Latimer. Syn. -- Wearisome; tedious; tiresome; vexatious; burdensome. -- Irksome, Wearisome, Tedious. These epithets describe things which give pain or disgust. Irksome is applied to something which disgusts by its nature or quality; as, an irksome task. Wearisome denotes that which wearies or wears us out by severe labor; as, wearisome employment. Tedious is applied to something which tires us out by the length of time occupied in its performance; as, a tedious speech. Wearisome nights are appointed to me. Job vii. 3. Pity only on fresh objects stays, But with the tedious sight of woes decays. Dryden. -- Irk"some*ly, adv. -- Irk"some*ness, n.
 IRON	(noun) a heavy ductile magnetic metallic element; is silver-white in pure form but readily rusts; used in construction and tools and armament; plays a role in the transport of oxygen by the blood\n(verb) press and smooth with a heated iron
 IRONBOUND	1. Bound as with iron; rugged; as, an ironbound coast. 2. Rigid; unyielding; as, ironbound traditions.
@@ -5366,7 +5366,7 @@ IRREVERSIBLE	(adjective) incapable of being reversed
 IRREVERSIBLY	(adverb) in an irreversible manner
 IRREVOCABILITIES	(form of irrevocability) The state or quality of being irrevocable; irrevocableness.
 IRREVOCABILITY	The state or quality of being irrevocable; irrevocableness.
-IRREVOCABLE	(adjective) incapable of being retracted or revoked; - Shakespeare
+IRREVOCABLE	(adjective) incapable of being retracted or revoked
 IRREVOCABLY	(adverb) in an irrevocable manner
 IRRIDENTA	(noun) a region that is related ethnically or historically to one country but is controlled politically by another
 IRRIDENTAS	(noun, form of irridenta) a region that is related ethnically or historically to one country but is controlled politically by another

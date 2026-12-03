@@ -1618,7 +1618,7 @@ GINGERBREADED	(form of gingerbread) A kind of plain sweet cake seasoned with gin
 GINGERBREADS	(noun, form of gingerbread) cake flavored with ginger
 GINGERED	(verb, form of ginger) add ginger to in order to add flavor
 GINGERING	(verb, form of ginger) add ginger to in order to add flavor
-GINGERLY	(adjective) with extreme care or delicacy; ; - W.S.White\n(adverb) in a gingerly manner
+GINGERLY	(adjective) with extreme care or delicacy\n(adverb) in a gingerly manner
 GINGERROOT	(noun) pungent rhizome of the common ginger plant; used fresh as a seasoning especially in Asian cookery
 GINGERROOTS	(noun, form of gingerroot) pungent rhizome of the common ginger plant; used fresh as a seasoning especially in Asian cookery
 GINGERS	(noun, form of ginger) perennial plants having thick branching aromatic rhizomes and leafy reedlike stems\n(verb, form of ginger) add ginger to in order to add flavor
@@ -1848,9 +1848,9 @@ GLASSFUL	(noun) the quantity a glass will hold
 GLASSFULS	(noun, form of glassful) the quantity a glass will hold
 GLASSHOUSE	(noun) a building with glass walls and roof; for the cultivation and exhibition of plants under controlled conditions
 GLASSHOUSES	(noun, form of glasshouse) a building with glass walls and roof; for the cultivation and exhibition of plants under controlled conditions
-GLASSIER	(adjective, form of glassy) resembling glass in smoothness and shininess and slickness; ; - Willa Cather
+GLASSIER	(adjective, form of glassy) resembling glass in smoothness and shininess and slickness
 GLASSIES	(form of glassy) 1. Made of glass; vitreous; as, a glassy substance. Bacon. 2. Resembling glass in its properties, as in smoothness, brittleness, or transparency; as, a glassy stream; a glassy surface; the glassy deep. 3. Dull; wanting life or fire; lackluster; -- said of the eyes. "In his glassy eye." Byron. Glassy feldspar (Min.), a variety of orthoclase; sanidine.
-GLASSIEST	(adjective, form of glassy) resembling glass in smoothness and shininess and slickness; ; - Willa Cather
+GLASSIEST	(adjective, form of glassy) resembling glass in smoothness and shininess and slickness
 GLASSILY	So as to resemble glass.
 GLASSINESS	The quality of being glassy.
 GLASSINESSES	(form of glassiness) The quality of being glassy.
@@ -1866,7 +1866,7 @@ GLASSWORKERS	(noun, form of glassworker) someone who cuts flat glass to size
 GLASSWORKS	(noun) a workplace where glass is made
 GLASSWORT	(noun) bushy plant of Old World salt marshes and sea beaches having prickly leaves; burned to produce a crude soda ash
 GLASSWORTS	(noun, form of glasswort) bushy plant of Old World salt marshes and sea beaches having prickly leaves; burned to produce a crude soda ash
-GLASSY	(adjective) resembling glass in smoothness and shininess and slickness; ; - Willa Cather
+GLASSY	(adjective) resembling glass in smoothness and shininess and slickness
 GLAUCOMA	(noun) an eye disease that damages the optic nerve and impairs vision (sometimes progressing to blindness)
 GLAUCOMAS	(noun, form of glaucoma) an eye disease that damages the optic nerve and impairs vision (sometimes progressing to blindness)
 GLAUCONITE	(noun) a green mineral consisting of hydrated silicate of potassium or iron or magnesium or aluminum; found in greensand
@@ -2040,10 +2040,10 @@ GLOBES	(noun, form of globe) the 3rd planet from the sun; the planet we live on
 GLOBIN	(noun) a colorless protein obtained by removing heme from hemoglobin; the oxygen carrying compound in red blood cells
 GLOBING	(form of globe) 1. A round or spherical body, solid or hollow; a body whose surface is in every part equidistant from the center; a ball; a sphere. 2. Anything which is nearly spherical or globular in shape; as, the globe of the eye; the globe of a lamp. 3. The earth; the terraqueous ball; -- usually preceded by the definite article. Locke. 4. A round model of the world; a spherical representation of the earth or heavens; as, a terrestrial or celestial globe; -- called also artificial globe. 5. A body of troops, or of men or animals, drawn up in a circle; -- a military formation used by the Romans, answering to the modern infantry square. Him round A globe of fiery seraphim inclosed. Milton. Globe amaranth (Bot.), a plant of the genus Gomphrena (G. globosa), bearing round heads of variously colored flowers, which long retain color when gathered. -- Globe animalcule, a small, globular, locomotive organism (Volvox globator), once throught to be an animal, afterward supposed to be a colony of microscopic algæ. -- Globe of compression (Mil.), a kind of mine producing a wide crater; -- called also overcharged mine. -- Globe daisy (Bot.), a plant or flower of the genus Globularing, common in Europe. The flowers are minute and form globular heads. -- Globe sight, a form of front sight placed on target rifles. -- Globe slater (Zoöl.), an isopod crustacean of the genus Spheroma. -- Globe thistle (Bot.), a thistlelike plant with the flowers in large globular heads (Cynara Scolymus); also, certain species of the related genus Echinops. -- Globe valve. (a) A ball valve. (b) A valve inclosed in a globular chamber. Knight. Syn. -- Globe, Sphere, Orb, Ball. -- Globe denotes a round, and usually a solid body; sphere is the term applied in astronomy to such a body, or to the concentric spheres or orbs of the old astronomers; orb is used, especially in poetry, for globe or sphere, and also for the pathway of a heavenly body; ball is applied to the heavenly bodies concieved of as impelled through space. To gather or form into a globe.
 GLOBINS	(noun, form of globin) a colorless protein obtained by removing heme from hemoglobin; the oxygen carrying compound in red blood cells
-GLOBOSE	(adjective) having the shape of a sphere or ball; ; ; - Zane Grey
+GLOBOSE	(adjective) having the shape of a sphere or ball
 GLOBOUS	Spherical. Milton.
 GLOBS	(noun, form of glob) a compact mass
-GLOBULAR	(adjective) having the shape of a sphere or ball; ; ; - Zane Grey
+GLOBULAR	(adjective) having the shape of a sphere or ball
 GLOBULE	(noun) a small globe or ball
 GLOBULES	(noun, form of globule) a small globe or ball
 GLOBULIN	(noun) a family of proteins found in blood and milk and muscle and in plant seed
@@ -2155,7 +2155,7 @@ GLOW	(noun) an alert and refreshed state\n(verb) emit a steady even light withou
 GLOWED	(verb, form of glow) emit a steady even light without flames
 GLOWER	(noun) an angry stare\n(verb) look at with a fixed gaze
 GLOWERED	(verb, form of glower) look at with a fixed gaze
-GLOWERING	(verb, form of glower) look at with a fixed gaze\n(adjective) showing a brooding ill humor; ; ; ; ; ; - Bruce Bliven
+GLOWERING	(verb, form of glower) look at with a fixed gaze\n(adjective) showing a brooding ill humor
 GLOWERS	(noun, form of glower) an angry stare\n(verb, form of glower) look at with a fixed gaze
 GLOWING	(noun) the amount of electromagnetic radiation leaving or arriving at a point on a surface\n(verb, form of glow) emit a steady even light without flames
 GLOWINGLY	(adverb) in an enthusiastically glowing manner

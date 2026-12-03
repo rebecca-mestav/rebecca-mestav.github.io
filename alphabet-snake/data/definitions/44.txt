@@ -419,21 +419,21 @@ DASHPOTS	(form of dashpot) A pneumatic or hydraulic cushion for a falling weight
 DASHY	Calculated to arrest attention; ostentatiously fashionable; showy. [Colloq.]
 DASSIE	(noun) any of several small ungulate mammals of Africa and Asia with rodent-like incisors and feet with hooflike toes
 DASSIES	(noun, form of dassie) any of several small ungulate mammals of Africa and Asia with rodent-like incisors and feet with hooflike toes
-DASTARD	(noun) a despicable coward\n(adjective) despicably cowardly; - F.D. Roosevelt
+DASTARD	(noun) a despicable coward\n(adjective) despicably cowardly
 DASTARDLINESS	(noun) despicable cowardice
 DASTARDLINESSES	(noun, form of dastardliness) despicable cowardice
-DASTARDLY	(adjective) despicably cowardly; - F.D. Roosevelt
+DASTARDLY	(adjective) despicably cowardly
 DASTARDS	(noun, form of dastard) a despicable coward
 DASYURE	(noun) any of several more or less arboreal marsupials somewhat resembling martens
 DASYURES	(noun, form of dasyure) any of several more or less arboreal marsupials somewhat resembling martens
 DATA	(noun) a collection of facts from which conclusions may be drawn
 DATABASE	(noun) an organized body of related information
 DATABASES	(noun, form of database) an organized body of related information
-DATABLE	(adjective) that can be given a date; - C.W.Shumaker
+DATABLE	(adjective) that can be given a date
 DATARIES	(form of datary) 1. (R. C. Ch.) An officer in the pope's court, having charge of the Dataria. 2. The office or employment of a datary.
 DATARY	1. (R. C. Ch.) An officer in the pope's court, having charge of the Dataria. 2. The office or employment of a datary.
 DATE	(noun) the specified day of the month\n(verb) go on a date with
-DATEABLE	(adjective) that can be given a date; - C.W.Shumaker
+DATEABLE	(adjective) that can be given a date
 DATED	(verb, form of date) go on a date with\n(adjective) marked by features of the immediate and usually discounted past
 DATELESS	(adjective) having no known beginning and presumably no end
 DATELINE	(noun) an imaginary line on the surface of the earth following (approximately) the 180th meridian\n(verb) mark with a date and place
@@ -547,7 +547,7 @@ DAZZLE	(noun) brightness enough to blind partially and temporarily\n(verb) to ca
 DAZZLED	(verb, form of dazzle) to cause someone to lose clear vision, especially from intense light\n(adjective) having vision overcome temporarily by or as if by intense light
 DAZZLER	(form of dazzle) 1. To overpower with light; to confuse the sight of by brilliance of light. Those heavenly shapes Will dazzle now the earthly, with their blaze Insufferably bright. Milton. An unreflected light did never yet Dazzle the vision feminine. Sir H. Taylor. 2. To bewilder or surprise with brilliancy or display of any kind. "Dazzled and drove back his enemies." Shak. 1. To be overpoweringly or intensely bright; to excite admiration by brilliancy. Ah, friend! to dazzle, let the vain design. Pope. 2. To be overpowered by light; to be confused by excess of brightness. An overlight maketh the eyes dazzle. Bacon. I dare not trust these eyes; They dance in mists, and dazzle with surprise. Dryden. A light of dazzling brilliancy.
 DAZZLES	(noun, form of dazzle) brightness enough to blind partially and temporarily\n(verb, form of dazzle) to cause someone to lose clear vision, especially from intense light
-DAZZLING	(verb, form of dazzle) to cause someone to lose clear vision, especially from intense light\n(adjective) amazingly impressive; suggestive of the flashing of lightning; ; - Janet Flanner; - Idwal Jones
+DAZZLING	(verb, form of dazzle) to cause someone to lose clear vision, especially from intense light\n(adjective) amazingly impressive; suggestive of the flashing of lightning
 DAZZLINGLY	(adverb) in a manner or to a degree that dazzles the beholder
 DEACON	(noun) a Protestant layman who assists the minister
 DEACONED	(form of deacon) 1. (Eccl.) An officer in Christian churches appointed to perform certain subordinate duties varying in different communions. In the Roman Catholic and Episcopal churches, a person admitted to the lowest order in the ministry, subordinate to the bishops and priests. In Presbyterian churches, he is subordinate to the minister and elders, and has charge of certain duties connected with the communion service and the care of the poor. In Congregational churches, he is subordinate to the pastor, and has duties as in the Presbyterian church. 2. The chairman of an incorporated company. [Scot.] To read aloud each line of (a psalm or hymn) before singing it, -- usually with off. [Colloq. New. Eng.] See Line, v. t. Note: The expression is derived from a former custom in the Congregational churches of New England. It was part of the office of a deacon to read aloud the psalm given out, one line at a time, the congregation singing each line as soon as read; -- called, also, lining out the psalm.
@@ -884,7 +884,7 @@ DECEASING	(verb, form of decease) pass from physical life and lose all bodily at
 DECEDENT	(noun) someone who is no longer alive
 DECEDENTS	(noun, form of decedent) someone who is no longer alive
 DECEIT	(noun) the quality of being fraudulent
-DECEITFUL	(adjective) intended to deceive; ; ; - S.T.Coleridge
+DECEITFUL	(adjective) intended to deceive
 DECEITFULLY	(adverb) in a corrupt and deceitful manner
 DECEITFULNESS	(noun) the quality of being crafty
 DECEITFULNESSES	(noun, form of deceitfulness) the quality of being crafty
@@ -1279,7 +1279,7 @@ DECUSSATION	(noun) an intersection or crossing of two tracts in the form of the 
 DECUSSATIONS	(noun, form of decussation) an intersection or crossing of two tracts in the form of the letter X
 DEDANS	A division, at one end of a tennis court, for spectators.
 DEDICATE	(verb) give entirely to a specific person, activity, or cause
-DEDICATED	(verb, form of dedicate) give entirely to a specific person, activity, or cause\n(adjective) devoted to a cause or ideal or purpose; ; ; - A.Lincoln
+DEDICATED	(verb, form of dedicate) give entirely to a specific person, activity, or cause\n(adjective) devoted to a cause or ideal or purpose
 DEDICATEE	One to whom a thing is dedicated; -- correlative to dedicator.
 DEDICATEES	(verb, form of dedicate) give entirely to a specific person, activity, or cause
 DEDICATES	(verb, form of dedicate) give entirely to a specific person, activity, or cause
@@ -1529,7 +1529,7 @@ DEFINITENESSES	(noun, form of definiteness) the quality of being predictable wit
 DEFINITION	(noun) a concise explanation of the meaning of a word or phrase or symbol
 DEFINITIONAL	Relating to definition; of the nature of a definition; employed in defining.
 DEFINITIONS	(noun, form of definition) a concise explanation of the meaning of a word or phrase or symbol
-DEFINITIVE	(adjective) clearly defined or formulated; - R.B.Taney
+DEFINITIVE	(adjective) clearly defined or formulated
 DEFINITIVELY	In a definitive manner.
 DEFINITIVENESS	The quality of being definitive.
 DEFINITIVENESSES	(form of definitiveness) The quality of being definitive.
@@ -1643,7 +1643,7 @@ DEFUSES	(verb, form of defuse) remove the triggering device from
 DEFUSING	(noun) the act of deactivating or making ineffective (as a bomb)\n(verb, form of defuse) remove the triggering device from
 DEFY	(verb) resist or confront with resistance
 DEFYING	(verb, form of defy) resist or confront with resistance
-DEGAGE	(adjective) free and relaxed in manner; - Edmund Wilson
+DEGAGE	(adjective) free and relaxed in manner
 DEGAS	(noun) French impressionist painter (1834-1917)\n(verb) remove gas from
 DEGASES	(noun, form of degas) French impressionist painter (1834-1917)\n(verb, form of degas) remove gas from
 DEGASSED	(verb, form of degas) remove gas from
@@ -1750,7 +1750,7 @@ DEICES	(verb, form of deice) make or become free of frost or ice
 DEICIDE	1. The act of killing a being of a divine nature; particularly, the putting to death of Jesus Christ. [R.] Earth profaned, yet blessed, with deicide. Prior. 2. One concerned in putting Christ to death.
 DEICIDES	(form of deicide) 1. The act of killing a being of a divine nature; particularly, the putting to death of Jesus Christ. [R.] Earth profaned, yet blessed, with deicide. Prior. 2. One concerned in putting Christ to death.
 DEICING	(verb, form of deice) make or become free of frost or ice
-DEICTIC	(noun) a word specifying identity or spatial or temporal location from the perspective of a speaker or hearer in the context in which the communication occurs; - R.Rommetveit\n(adjective) relating to or characteristic of a word whose reference depends on the circumstances of its use
+DEICTIC	(noun) a word specifying identity or spatial or temporal location from the perspective of a speaker or hearer in the context in which the communication occurs\n(adjective) relating to or characteristic of a word whose reference depends on the circumstances of its use
 DEIFIC	(adjective) characterized by divine or godlike nature
 DEIFICAL	Making divine; producing a likeness to God; god-making. "A deifical communion." Homilies.
 DEIFICATION	(noun) the condition of being treated like a god
@@ -2121,7 +2121,7 @@ DEMOBS	(verb, form of demob) retire from military service
 DEMOCRACIES	(noun, form of democracy) the political orientation of those who favor government by the people or by their elected representatives
 DEMOCRACY	(noun) the political orientation of those who favor government by the people or by their elected representatives
 DEMOCRAT	(noun) a member of the Democratic Party
-DEMOCRATIC	(adjective) characterized by or advocating or based upon the principles of democracy or social equality; ; ; - George du Maurier
+DEMOCRATIC	(adjective) characterized by or advocating or based upon the principles of democracy or social equality
 DEMOCRATICALLY	(adverb) in a democratic manner; based on democratic principles
 DEMOCRATIZATION	(noun) the action of making something democratic
 DEMOCRATIZATIONS	(noun, form of democratization) the action of making something democratic
@@ -2777,7 +2777,7 @@ DERIVATIVE	(noun) the result of mathematical differentiation; the instantaneous 
 DERIVATIVELY	(form of derivative) Obtained by derivation; derived; not radical, original, or fundamental; originating, deduced, or formed from something else; secondary; as, a derivative conveyance; a derivative word. Derivative circulation, a modification of the circulation found in some parts of the body, in which the arteries empty directly into the veins without the interposition of capillaries. Flint. -- De*riv"a*tive*ly, adv. -- De*riv"a*tive*ness, n. 1. That which is derived; anything obtained or deduced from another. 2. (Gram.) A word formed from another word, by a prefix or suffix, an internal modification, or some other change; a word which takes its origin from a root. 3. (Mus.) A chord, not fundamental, but obtained from another by inversion; or, vice versa, a ground tone or root implied in its harmonics in an actual chord. 4. (Med.) An agent which is adapted to produce a derivation (in the medical sense). 5. (Math.) A derived function; a function obtained from a given function by a certain algebraic process. Note: Except in the mode of derivation the derivative is the same as the differential coefficient. See Differential coefficient, under Differential. 6. (Chem.) A substance so related to another substance by modification or partial substitution as to be regarded as derived from it; thus, the amido compounds are derivatives of ammonia, and the hydrocarbons are derivatives of methane, benzene, etc.
 DERIVATIVES	(noun, form of derivative) the result of mathematical differentiation; the instantaneous change of one quantity relative to another; df(x)/dx
 DERIVE	(verb) reason by deduction; establish by deduction
-DERIVED	(verb, form of derive) reason by deduction; establish by deduction\n(adjective) formed or developed from something else; not original; - John Dewey
+DERIVED	(verb, form of derive) reason by deduction; establish by deduction\n(adjective) formed or developed from something else; not original
 DERIVER	One who derives.
 DERIVERS	(form of deriver) One who derives.
 DERIVES	(verb, form of derive) reason by deduction; establish by deduction
@@ -2974,7 +2974,7 @@ DESIGNATIVE	(adjective) serving to designate
 DESIGNATOR	1. (Rom. Antiq.) An officer who assigned to each his rank and place in public shows and ceremonies. 2. One who designates.
 DESIGNATORS	(form of designator) 1. (Rom. Antiq.) An officer who assigned to each his rank and place in public shows and ceremonies. 2. One who designates.
 DESIGNATORY	Serving to designate; designative; indicating. [R.]
-DESIGNED	(verb, form of design) make or work out a plan for; devise\n(adjective) done or made or performed with purpose and intent; - Havelock Ellis
+DESIGNED	(verb, form of design) make or work out a plan for; devise\n(adjective) done or made or performed with purpose and intent
 DESIGNEDLY	(adverb) with intention; in an intentional manner
 DESIGNER	(noun) a person who specializes in designing architectural interiors and their furnishings
 DESIGNERS	(noun, form of designer) a person who specializes in designing architectural interiors and their furnishings
@@ -3179,7 +3179,7 @@ DESULTORINESSES	(form of desultoriness) The quality of being desultory or withou
 DESULTORY	(adjective) marked by lack of definite plan or regularity or purpose; jumping from one thing to another
 DETACH	(verb) cause to become detached or separated; take off
 DETACHABLE	(adjective) designed to be unfastened or disconnected without damage
-DETACHED	(verb, form of detach) cause to become detached or separated; take off\n(adjective) showing lack of emotional involvement; - J.S.Perelman
+DETACHED	(verb, form of detach) cause to become detached or separated; take off\n(adjective) showing lack of emotional involvement
 DETACHEDLY	(form of detached) Separate; unconnected, or imperfectly connected; as, detached parcels. "Extensive and detached empire." Burke. Detached escapement. See Escapement.
 DETACHER	(form of detach) 1. To part; to separate or disunite; to disengage; -- the opposite of attach; as, to detach the coats of a bulbous root from each other; to detach a man from a leader or from a party. 2. To separate for a special object or use; -- used especially in military language; as, to detach a ship from a fleet, or a company from a regiment. Syn. -- To separate; disunite; disengage; sever; disjoin; withdraw;; draw off. See Detail. To push asunder; to come off or separate from anything; to disengage. [A vapor] detaching, fold by fold, From those still heights. Tennyson.
 DETACHES	(verb, form of detach) cause to become detached or separated; take off
@@ -3187,7 +3187,7 @@ DETACHING	(verb, form of detach) cause to become detached or separated; take off
 DETACHMENT	(noun) avoiding emotional involvement
 DETACHMENTS	(noun, form of detachment) avoiding emotional involvement
 DETAIL	(noun) an isolated fact that is considered separately from the whole\n(verb) provide details for
-DETAILED	(verb, form of detail) provide details for\n(adjective) developed or executed with care and in minute detail; ; - John Buchan
+DETAILED	(verb, form of detail) provide details for\n(adjective) developed or executed with care and in minute detail
 DETAILER	One who details.
 DETAILERS	(form of detailer) One who details.
 DETAILING	(noun) an individualized description of a particular instance\n(verb, form of detail) provide details for
@@ -3400,7 +3400,7 @@ DEVAS	(form of deva) A god; a deity; a divine being; an idol; a king.
 DEVASTATE	(verb) cause extensive destruction or ruin utterly
 DEVASTATED	(verb, form of devastate) cause extensive destruction or ruin utterly
 DEVASTATES	(verb, form of devastate) cause extensive destruction or ruin utterly
-DEVASTATING	(verb, form of devastate) cause extensive destruction or ruin utterly\n(adjective) making light of; ; ; - W.S.Gilbert
+DEVASTATING	(verb, form of devastate) cause extensive destruction or ruin utterly\n(adjective) making light of
 DEVASTATION	(noun) the state of being decayed or destroyed
 DEVASTATIONS	(noun, form of devastation) the state of being decayed or destroyed
 DEVASTATOR	One who, or that which, devastates. Emerson.
@@ -3625,8 +3625,8 @@ DIACIDS	(form of diacid) Divalent; -- said of a base or radical as capable of sa
 DIACONAL	Of or pertaining to a deacon.
 DIACONATE	The office of a deacon; deaconship; also, a body or board of deacons. Governed by deacons. "Diaconate church." T. Goodwin.
 DIACONATES	(form of diaconate) The office of a deacon; deaconship; also, a body or board of deacons. Governed by deacons. "Diaconate church." T. Goodwin.
-DIACRITIC	(noun) a mark added to a letter to indicate a special pronunciation\n(adjective) capable of distinguishing; ; - S.F.Nadel
-DIACRITICAL	(adjective) capable of distinguishing; ; - S.F.Nadel
+DIACRITIC	(noun) a mark added to a letter to indicate a special pronunciation\n(adjective) capable of distinguishing
+DIACRITICAL	(adjective) capable of distinguishing
 DIACRITICS	(noun, form of diacritic) a mark added to a letter to indicate a special pronunciation
 DIADELPHOUS	Of or pertaining to the class Diadelphia; having the stamens united into two bodies by their filaments (said of a plant or flower); grouped into two bundles or sets by coalescence of the filaments (said of stamens).
 DIADEM	(noun) an ornamental jeweled headdress signifying sovereignty
@@ -3854,7 +3854,7 @@ DICENTRAS	(noun, form of dicentra) North American and Asian herbs with divided l
 DICER	(noun) a mechanical device used for dicing food
 DICERS	(noun, form of dicer) a mechanical device used for dicing food
 DICES	(noun, form of dice) a small cube with 1 to 6 spots on the six faces; used in gambling to generate random numbers\n(verb, form of dice) cut into cubes
-DICEY	(adjective) of uncertain outcome; especially fraught with risk; - New Yorker
+DICEY	(adjective) of uncertain outcome; especially fraught with risk
 DICHOGAMIES	(form of dichogamy) The condition of certain species of plants, in which the stamens and pistil do not mature simultaneously, so that these plants can never fertilize themselves.
 DICHOGAMOUS	Manifesting dichogamy.
 DICHOGAMY	The condition of certain species of plants, in which the stamens and pistil do not mature simultaneously, so that these plants can never fertilize themselves.
@@ -3884,8 +3884,8 @@ DICHROMATISMS	(noun, form of dichromatism) a deficiency of color vision in which
 DICHROMATS	(noun, form of dichromat) a person with any of the various forms of dichromacy
 DICHROSCOPE	An instrument for examining the dichroism of crystals.
 DICHROSCOPES	(form of dichroscope) An instrument for examining the dichroism of crystals.
-DICIER	(adjective, form of dicey) of uncertain outcome; especially fraught with risk; - New Yorker
-DICIEST	(adjective, form of dicey) of uncertain outcome; especially fraught with risk; - New Yorker
+DICIER	(adjective, form of dicey) of uncertain outcome; especially fraught with risk
+DICIEST	(adjective, form of dicey) of uncertain outcome; especially fraught with risk
 DICING	(verb, form of dice) cut into cubes
 DICK	(noun) someone who is a detective
 DICKCISSEL	The American black-throated bunting (Spiza Americana).
@@ -3896,14 +3896,14 @@ DICKER	(verb) negotiate the terms of an exchange
 DICKERED	(verb, form of dicker) negotiate the terms of an exchange
 DICKERING	(verb, form of dicker) negotiate the terms of an exchange
 DICKERS	(verb, form of dicker) negotiate the terms of an exchange
-DICKEY	(noun) a small third seat in the back of an old-fashioned two-seater\n(adjective) (British informal) faulty; - John le Carre
+DICKEY	(noun) a small third seat in the back of an old-fashioned two-seater\n(adjective) (British informal) faulty
 DICKEYS	(noun, form of dickey) a small third seat in the back of an old-fashioned two-seater
 DICKIE	(noun) a small third seat in the back of an old-fashioned two-seater
 DICKIER	(form of dicky) 1. A seat behind a carriage, for a servant. 2. A false shirt front or bosom. 3. A gentleman's shirt collar. [Local, U. S.]
 DICKIES	(noun, form of dickie) a small third seat in the back of an old-fashioned two-seater
 DICKIEST	(form of dicky) 1. A seat behind a carriage, for a servant. 2. A false shirt front or bosom. 3. A gentleman's shirt collar. [Local, U. S.]
 DICKS	(noun, form of dick) someone who is a detective
-DICKY	(noun) a small third seat in the back of an old-fashioned two-seater\n(adjective) (British informal) faulty; - John le Carre
+DICKY	(noun) a small third seat in the back of an old-fashioned two-seater\n(adjective) (British informal) faulty
 DICLINOUS	(adjective) having pistils and stamens in separate flowers
 DICOT	(noun) flowering plant with two cotyledons; the stem grows by deposit on its outside
 DICOTS	(noun, form of dicot) flowering plant with two cotyledons; the stem grows by deposit on its outside
@@ -4491,7 +4491,7 @@ DIPTERON	(noun) insects having usually a single pair of functional wings (anteri
 DIPTEROUS	(adjective) of or relating to or belonging to the Diptera
 DIPTYCH	(noun) a painting or carving (especially an altarpiece) on two panels (usually hinged like a book)
 DIPTYCHS	(noun, form of diptych) a painting or carving (especially an altarpiece) on two panels (usually hinged like a book)
-DIRE	(adjective) fraught with extreme danger; nearly hopeless; ; - G.C.Marshall
+DIRE	(adjective) fraught with extreme danger; nearly hopeless
 DIRECT	(verb) command with authority\n(adjective) direct in spatial dimensions; proceeding without deviation or interruption; straight and short
 DIRECTED	(verb, form of direct) command with authority\n(adjective) (often used in combination) having a specified direction
 DIRECTER	(adjective, form of direct) direct in spatial dimensions; proceeding without deviation or interruption; straight and short
@@ -4529,8 +4529,8 @@ DIREFULLY	(adverb) in a direful manner
 DIRELY	In a dire manner. Drayton.
 DIRENESS	Terribleness; horror; woefulness. Shak.
 DIRENESSES	(form of direness) Terribleness; horror; woefulness. Shak.
-DIRER	(adjective, form of dire) fraught with extreme danger; nearly hopeless; ; - G.C.Marshall
-DIREST	(adjective, form of dire) fraught with extreme danger; nearly hopeless; ; - G.C.Marshall
+DIRER	(adjective, form of dire) fraught with extreme danger; nearly hopeless
+DIREST	(adjective, form of dire) fraught with extreme danger; nearly hopeless
 DIRGE	(noun) a song or hymn of mourning composed or performed as a memorial to a dead person
 DIRGEFUL	Funereal; moaning. Soothed sadly by the dirgeful wind. Coleridge.
 DIRGES	(noun, form of dirge) a song or hymn of mourning composed or performed as a memorial to a dead person
@@ -4696,7 +4696,7 @@ DISASSOCIATION	(noun) the state of being unconnected in memory or imagination
 DISASSOCIATIONS	(noun, form of disassociation) the state of being unconnected in memory or imagination
 DISASTER	(noun) a state of extreme (usually irremediable) ruin and misfortune
 DISASTERS	(noun, form of disaster) a state of extreme (usually irremediable) ruin and misfortune
-DISASTROUS	(adjective) (of events) having extremely unfortunate or dire consequences; bringing ruin; ; ; ; - Charles Darwin; - Douglas MacArthur
+DISASTROUS	(adjective) (of events) having extremely unfortunate or dire consequences; bringing ruin
 DISASTROUSLY	(adverb) in a disastrous manner
 DISAVOW	(verb) refuse to acknowledge; disclaim knowledge of; responsibility for, or association with
 DISAVOWABLE	(adjective) capable of being disavowed
@@ -4840,7 +4840,7 @@ DISCOLORED	(verb, form of discolor) lose color or turn colorless
 DISCOLORING	(verb, form of discolor) lose color or turn colorless
 DISCOLORS	(verb, form of discolor) lose color or turn colorless
 DISCOMBOBULATE	(verb) cause to be confused emotionally
-DISCOMBOBULATED	(verb, form of discombobulate) cause to be confused emotionally\n(adjective) having self-possession upset; thrown into confusion; ; - G.B.Shaw
+DISCOMBOBULATED	(verb, form of discombobulate) cause to be confused emotionally\n(adjective) having self-possession upset; thrown into confusion
 DISCOMBOBULATES	(verb, form of discombobulate) cause to be confused emotionally
 DISCOMBOBULATING	(verb, form of discombobulate) cause to be confused emotionally
 DISCOMBOBULATION	(noun) a feeling of embarrassment that leaves you confused
@@ -4871,8 +4871,8 @@ DISCOMPOSING	(verb, form of discompose) cause to lose one's composure
 DISCOMPOSURE	(noun) anxious embarrassment
 DISCOMPOSURES	(noun, form of discomposure) anxious embarrassment
 DISCONCERT	(verb) cause to feel embarrassment
-DISCONCERTED	(verb, form of disconcert) cause to feel embarrassment\n(adjective) having self-possession upset; thrown into confusion; ; - G.B.Shaw
-DISCONCERTING	(verb, form of disconcert) cause to feel embarrassment\n(adjective) causing an emotional disturbance; - Herb Caen
+DISCONCERTED	(verb, form of disconcert) cause to feel embarrassment\n(adjective) having self-possession upset; thrown into confusion
+DISCONCERTING	(verb, form of disconcert) cause to feel embarrassment\n(adjective) causing an emotional disturbance
 DISCONCERTINGLY	(adverb) in a disturbing or embarrassing manner
 DISCONCERTMENT	(noun) anxious embarrassment
 DISCONCERTMENTS	(noun, form of disconcertment) anxious embarrassment
@@ -5160,7 +5160,7 @@ DISGORGES	(verb, form of disgorge) cause or allow (a solid substance) to flow or
 DISGORGING	(verb, form of disgorge) cause or allow (a solid substance) to flow or run out or over
 DISGRACE	(noun) a state of dishonor\n(verb) bring shame or dishonor upon
 DISGRACED	(verb, form of disgrace) bring shame or dishonor upon\n(adjective) suffering shame
-DISGRACEFUL	(adjective) giving offense to moral sensibilities and injurious to reputation; ; - Thackeray
+DISGRACEFUL	(adjective) giving offense to moral sensibilities and injurious to reputation
 DISGRACEFULLY	(adverb) in a dishonorable manner or to a dishonorable degree
 DISGRACEFULNESS	(noun) unworthiness meriting public disgrace and dishonor
 DISGRACEFULNESSES	(noun, form of disgracefulness) unworthiness meriting public disgrace and dishonor
@@ -5222,9 +5222,9 @@ DISHERITING	(form of disherit) To disinherit; to cut off, or detain, from the po
 DISHERITS	(form of disherit) To disinherit; to cut off, or detain, from the possession or enjoyment of an inheritance. [Obs.] Spenser.
 DISHES	(noun, form of dish) a piece of dishware normally used as a container for holding or serving food\n(verb, form of dish) provide (usually but not necessarily food)
 DISHEVEL	(verb) disarrange or rumple; dishevel
-DISHEVELED	(verb, form of dishevel) disarrange or rumple; dishevel\n(adjective) in disarray; extremely disorderly; ; ; ; ; - Al Spiers
+DISHEVELED	(verb, form of dishevel) disarrange or rumple; dishevel\n(adjective) in disarray; extremely disorderly
 DISHEVELING	(verb, form of dishevel) disarrange or rumple; dishevel
-DISHEVELLED	(verb, form of dishevel) disarrange or rumple; dishevel\n(adjective) in disarray; extremely disorderly; ; ; ; ; - Al Spiers
+DISHEVELLED	(verb, form of dishevel) disarrange or rumple; dishevel\n(adjective) in disarray; extremely disorderly
 DISHEVELLING	(verb, form of dishevel) disarrange or rumple; dishevel
 DISHEVELS	(verb, form of dishevel) disarrange or rumple; dishevel
 DISHFUL	(noun) the quantity that a dish will hold
@@ -5291,7 +5291,7 @@ DISINFLATION	(noun) a reduction of prices intended to improve the balance of pay
 DISINFLATIONS	(noun, form of disinflation) a reduction of prices intended to improve the balance of payments
 DISINFORMATION	(noun) misinformation that is deliberately disseminated in order to influence or confuse rivals (foreign enemies or business competitors etc.)
 DISINFORMATIONS	(noun, form of disinformation) misinformation that is deliberately disseminated in order to influence or confuse rivals (foreign enemies or business competitors etc.)
-DISINGENUOUS	(adjective) not straightforward or candid; giving a false appearance of frankness; - David Cannadine
+DISINGENUOUS	(adjective) not straightforward or candid; giving a false appearance of frankness
 DISINGENUOUSLY	(adverb) in a disingenuous manner
 DISINGENUOUSNESS	(noun) the quality of being disingenuous and lacking candor
 DISINGENUOUSNESSES	(noun, form of disingenuousness) the quality of being disingenuous and lacking candor
@@ -5603,7 +5603,7 @@ DISPOSITIONAL	Pertaining to disposition.
 DISPOSITIONS	(noun, form of disposition) your usual mood
 DISPOSITIVE	1. Disposing; tending to regulate; decretive. [Obs.] His dispositive wisdom and power. Bates. 2. Belonging to disposition or natural, tendency. [Obs.] "Dispositive holiness." Jer. Taylor.
 DISPOSSESS	(verb) deprive of the possession of real estate
-DISPOSSESSED	(verb, form of dispossess) deprive of the possession of real estate\n(adjective) physically or spiritually homeless or deprived of security; - James Stern
+DISPOSSESSED	(verb, form of dispossess) deprive of the possession of real estate\n(adjective) physically or spiritually homeless or deprived of security
 DISPOSSESSES	(verb, form of dispossess) deprive of the possession of real estate
 DISPOSSESSING	(verb, form of dispossess) deprive of the possession of real estate
 DISPOSSESSION	(noun) the expulsion of someone (such as a tenant) from the possession of land by process of law
@@ -5957,7 +5957,7 @@ DISTINCTER	(adjective, form of distinct) (often followed by `from') not alike; d
 DISTINCTEST	(adjective, form of distinct) (often followed by `from') not alike; different in nature or quality
 DISTINCTION	(noun) a discrimination between things as different and distinct
 DISTINCTIONS	(noun, form of distinction) a discrimination between things as different and distinct
-DISTINCTIVE	(adjective) of a feature that helps to distinguish a person or thing; - Curtis Wilkie
+DISTINCTIVE	(adjective) of a feature that helps to distinguish a person or thing
 DISTINCTIVELY	(adverb) in an identifiably distinctive manner
 DISTINCTIVENESS	(noun) a distinguishing trait
 DISTINCTIVENESSES	(noun, form of distinctiveness) a distinguishing trait
@@ -6031,7 +6031,7 @@ DISTRICTING	(verb, form of district) regulate housing in; of certain areas of to
 DISTRICTS	(noun, form of district) a region marked off for administrative or other purposes\n(verb, form of district) regulate housing in; of certain areas of towns
 DISTRUST	(noun) doubt about someone's honesty\n(verb) regard as untrustworthy; regard with suspicion; have no faith or confidence in
 DISTRUSTED	(verb, form of distrust) regard as untrustworthy; regard with suspicion; have no faith or confidence in
-DISTRUSTFUL	(adjective) having or showing distrust; ; - B.N.Cardozo; - Thomas Jefferson
+DISTRUSTFUL	(adjective) having or showing distrust
 DISTRUSTFULLY	(adverb) with distrust
 DISTRUSTFULNESS	(noun) the trait of not trusting others
 DISTRUSTFULNESSES	(noun, form of distrustfulness) the trait of not trusting others
@@ -6053,7 +6053,7 @@ DISUNIONIST	An advocate of disunion, specifically, of disunion of the United Sta
 DISUNIONISTS	(form of disunionist) An advocate of disunion, specifically, of disunion of the United States.
 DISUNIONS	(noun, form of disunion) the termination or destruction of union
 DISUNITE	(verb) part; cease or break association with
-DISUNITED	(verb, form of disunite) part; cease or break association with\n(adjective) having been divided; having the unity destroyed; -Samuel Lubell; - E.B.White
+DISUNITED	(verb, form of disunite) part; cease or break association with\n(adjective) having been divided; having the unity destroyed; -Samuel Lubell
 DISUNITES	(verb, form of disunite) part; cease or break association with
 DISUNITIES	(noun, form of disunity) lack of unity (usually resulting from dissension)
 DISUNITING	(verb, form of disunite) part; cease or break association with
@@ -6364,10 +6364,10 @@ DODGERIES	(form of dodgery) trickery; artifice. [Obs.] Hacket.
 DODGERS	(noun, form of dodger) a shifty deceptive person
 DODGERY	trickery; artifice. [Obs.] Hacket.
 DODGES	(noun, form of dodge) an elaborate or deceitful scheme contrived to deceive or evade\n(verb, form of dodge) make a sudden movement in a new direction so as to avoid
-DODGIER	(adjective, form of dodgy) of uncertain outcome; especially fraught with risk; - New Yorker
-DODGIEST	(adjective, form of dodgy) of uncertain outcome; especially fraught with risk; - New Yorker
+DODGIER	(adjective, form of dodgy) of uncertain outcome; especially fraught with risk
+DODGIEST	(adjective, form of dodgy) of uncertain outcome; especially fraught with risk
 DODGING	(noun) nonperformance of something distasteful (as by deceit or trickery) that you are supposed to do\n(verb, form of dodge) make a sudden movement in a new direction so as to avoid
-DODGY	(adjective) of uncertain outcome; especially fraught with risk; - New Yorker
+DODGY	(adjective) of uncertain outcome; especially fraught with risk
 DODO	(noun) someone whose style is out of fashion
 DODOES	(noun, form of dodo) someone whose style is out of fashion
 DODOS	(noun, form of dodo) someone whose style is out of fashion
@@ -6398,7 +6398,7 @@ DOGFIGHTING	(verb, form of dogfight) arrange for an illegal dogfight
 DOGFIGHTS	(noun, form of dogfight) a fiercely disputed contest\n(verb, form of dogfight) arrange for an illegal dogfight
 DOGFISH	(noun) primitive long-bodied carnivorous freshwater fish with a very long dorsal fin; found in sluggish waters of North America
 DOGFISHES	(noun, form of dogfish) primitive long-bodied carnivorous freshwater fish with a very long dorsal fin; found in sluggish waters of North America
-DOGGED	(verb, form of dog) go after with the intent to catch\n(adjective) stubbornly unyielding; ; ; ; - T.S.Eliot
+DOGGED	(verb, form of dog) go after with the intent to catch\n(adjective) stubbornly unyielding
 DOGGEDLY	(adverb) with obstinate determination
 DOGGEDNESS	(noun) persistent determination
 DOGGEDNESSES	(noun, form of doggedness) persistent determination
@@ -6844,7 +6844,7 @@ DOUBTABLE	1. Capable of being doubted; questionable. 2. Worthy of being feared; 
 DOUBTED	(verb, form of doubt) consider unlikely or have doubts about
 DOUBTER	(noun) someone who habitually doubts accepted beliefs
 DOUBTERS	(noun, form of doubter) someone who habitually doubts accepted beliefs
-DOUBTFUL	(adjective) open to doubt or suspicion; ; ; ; - Karen Horney
+DOUBTFUL	(adjective) open to doubt or suspicion
 DOUBTFULLY	(adverb) in a doubtful manner
 DOUBTFULNESS	(noun) the state of being unsure of something
 DOUBTFULNESSES	(noun, form of doubtfulness) the state of being unsure of something
@@ -6878,13 +6878,13 @@ DOUGHTINESS	The quality of being doughty; valor; bravery.
 DOUGHTINESSES	(form of doughtiness) The quality of being doughty; valor; bravery.
 DOUGHTY	Able; strong; valiant; redoubtable; as, a doughty hero. Sir Thopas wex [grew] a doughty swain. Chaucer. Doughty families, hugging old musty quarrels to their hearts, buffet each other from generation to generation. Motley. Note: Now seldom used, except in irony or burlesque.
 DOUGHY	(adjective) having the consistency of dough because of insufficient leavening or improper cooking
-DOUR	(adjective) stubbornly unyielding; ; ; ; - T.S.Eliot
+DOUR	(adjective) stubbornly unyielding
 DOURA	(noun) sorghums of dry regions of Asia and North Africa
 DOURAH	(noun) sorghums of dry regions of Asia and North Africa
 DOURAHS	(noun, form of dourah) sorghums of dry regions of Asia and North Africa
 DOURAS	(noun, form of doura) sorghums of dry regions of Asia and North Africa
-DOURER	(adjective, form of dour) stubbornly unyielding; ; ; ; - T.S.Eliot
-DOUREST	(adjective, form of dour) stubbornly unyielding; ; ; ; - T.S.Eliot
+DOURER	(adjective, form of dour) stubbornly unyielding
+DOUREST	(adjective, form of dour) stubbornly unyielding
 DOURLY	(adverb) in a sullen manner
 DOUROUCOULI	(noun) nocturnal monkey of Central America and South America with large eyes and thick fur
 DOUROUCOULIS	(noun, form of douroucouli) nocturnal monkey of Central America and South America with large eyes and thick fur
@@ -7232,7 +7232,7 @@ DRAWLING	(verb, form of drawl) lengthen and slow down or draw out
 DRAWLINGLY	(form of drawling) The act of speaking with a drawl; a drawl. -- Drawl"ing*ly, adv. Bacon.
 DRAWLS	(noun, form of drawl) a slow speech pattern with prolonged vowels\n(verb, form of drawl) lengthen and slow down or draw out
 DRAWLY	(form of draw) 1. To cause to move continuously by force applied in advance of the thing moved; to pull along; to haul; to drag; to cause to follow. He cast him down to ground, and all along Drew him through dirt and mire without remorse. Spenser. He hastened to draw the stranger into a private room. Sir W. Scott. Do not rich men oppress you, and draw you before the judgment seats James ii. 6. The arrow is now drawn to the head. Atterbury. 2. To influence to move or tend toward one's self; to exercise an attracting force upon; to call towards itself; to attract; hence, to entice; to allure; to induce. The poet Did feign that Orpheus drew trees, stones, and floods. Shak. All eyes you draw, and with the eyes the heart. Dryden. 3. To cause to come out for one's use or benefit; to extract; to educe; to bring forth; as: (a) To bring or take out, or to let out, from some receptacle, as a stick or post from a hole, water from a cask or well, etc. The drew out the staves of the ark. 2 Chron. v. 9. Draw thee waters for the siege. Nahum iii. 14. I opened the tumor by the point of a lancet without drawing one drop of blood. Wiseman. (b) To pull from a sheath, as a sword. I will draw my sword, my hand shall destroy them. Ex. xv. 9. (c) To extract; to force out; to elicit; to derive. Spirits, by distillations, may be drawn out of vegetable juices, which shall flame and fume of themselves. Cheyne. Until you had drawn oaths from him. Shak. (d) To obtain from some cause or origin; to infer from evidence or reasons; to deduce from premises; to derive. We do not draw the moral lessons we might from history. Burke. (e) To take or procure from a place of deposit; to call for and receive from a fund, or the like; as, to draw money from a bank. (f) To take from a box or wheel, as a lottery ticket; to receive from a lottery by the drawing out of the numbers for prizes or blanks; hence, to obtain by good fortune; to win; to gain; as, he drew a prize. (g) To select by the drawing of lots. Provided magistracies were filled by men freely chosen or drawn. Freeman. 4. To remove the contents of; as: (a) To drain by emptying; to suck dry. Sucking and drawing the breast dischargeth the milk as fast as it can generated. Wiseman. (b) To extract the bowels of; to eviscerate; as, to draw a fowl; to hang, draw, and quarter a criminal. In private draw your poultry, clean your tripe. King. 5. To take into the lungs; to inhale; to inspire; hence, also, to utter or produce by an inhalation; to heave. "Where I first drew air." Milton. Drew, or seemed to draw, a dying groan. Dryden. 6. To extend in length; to lengthen; to protract; to stretch; to extend, as a mass of metal into wire. How long her face is drawn! Shak. And the huge Offa's dike which he drew from the mouth of Wye to that of Dee. J. R. Green. 7. To run, extend, or produce, as a line on any surface; hence, also, to form by marking; to make by an instrument of delineation; to produce, as a sketch, figure, or picture. 8. To represent by lines drawn; to form a sketch or a picture of; to represent by a picture; to delineate; hence, to represent by words; to depict; to describe. A flattering painter who made it his care To draw men as they ought to be, not as they are. Goldsmith. Can I, untouched, the fair one's passions move, Or thou draw beauty and not feel its power Prior. 9. To write in due form; to prepare a draught of; as, to draw a memorial, a deed, or bill of exchange. Clerk, draw a deed of gift. Shak. 10. To require (so great a depth, as of water) for floating; -- said of a vessel; to sink so deep in (water); as, a ship draws ten feet of water. 11. To withdraw. [Obs.] Chaucer. Go wash thy face, and draw the action. Shak. 12. To trace by scent; to track; -- a hunting term. Note: Draw, in most of its uses, retains some shade of its original sense, to pull, to move forward by the application of force in advance, or to extend in length, and usually expresses an action as gradual or continuous, and leisurely. We pour liquid quickly, but we draw it in a continued stream. We force compliance by threats, but we draw it by gradual prevalence. We may write a letter with haste, but we draw a bill with slow caution and regard to a precise form. We draw a bar of metal by continued beating. To draw a bow, to bend the bow by drawing the string for discharging the arrow. -- To draw a cover, to clear a cover of the game it contains. -- To draw a curtain, to cause a curtain to slide or move, either closing or unclosing. "Night draws the curtain, which the sun withdraws." Herbert. -- To draw a line, to fix a limit or boundary. -- To draw back, to receive back, as duties on goods for exportation. -- To draw breath, to breathe. Shak. -- To draw cuts or lots. See under Cut, n. -- To draw in. (a) To bring or pull in; to collect. (b) To entice; to inveigle. -- To draw interest, to produce or gain interest. -- To draw off, to withdraw; to abstract. Addison. -- To draw on, to bring on; to occasion; to cause. "War which either his negligence drew on, or his practices procured." Hayward. -- To draw (one) out, to elicit cunningly the thoughts and feelings of another. -- To draw out, to stretch or extend; to protract; to spread out. -- "Wilt thou draw out thine anger to all generations" Ps. lxxxv. 5. "Linked sweetness long drawn out." Milton. -- To draw over, to cause to come over, to induce to leave one part or side for the opposite one. -- To draw the longbow, to exaggerate; to tell preposterous tales. -- To draw (one) to or on to (something), to move, to incite, to induce. "How many actions most ridiculous hast thou been drawn to by thy fantasy" Shak. -- To draw up. (a) To compose in due form; to draught; to form in writing. (b) To arrange in order, as a body of troops; to array. "Drawn up in battle to receive the charge." Dryden. Syn. -- To Draw, Drag. Draw differs from drag in this, that drag implies a natural inaptitude for drawing, or positive resistance; it is applied to things pulled or hauled along the ground, or moved with toil or difficulty. Draw is applied to all bodies moved by force in advance, whatever may be the degree of force; it commonly implies that some kind of aptitude or provision exists for drawing. Draw is the more general or generic term, and drag the more specific. We say, the horses draw a coach or wagon, but they drag it through mire; yet draw is properly used in both cases. 1. To pull; to exert strength in drawing anything; to have force to move anything by pulling; as, a horse draws well; the sails of a ship draw well. Note: A sail is said to draw when it is filled with wind. 2. To draw a liquid from some receptacle, as water from a well. The woman saith unto him, Sir, thou hast nothing to draw with, and the well is deep. John iv. 11. 3. To exert an attractive force; to act as an inducement or enticement. Keep a watch upon the particular bias of their minds, that it may not draw too much. Addison. 4. (Med.) To have efficiency as an epispastic; to act as a sinapism; -- said of a blister, poultice, etc. 5. To have draught, as a chimney, flue, or the like; to furnish transmission to smoke, gases, etc. 6. To unsheathe a weapon, especially a sword. So soon as ever thou seest him, draw; and as thou drawest, swear horrible. Shak. 7. To perform the act, or practice the art, of delineation; to sketch; to form figures or pictures. "Skill in drawing." Locke. 8. To become contracted; to shrink. "To draw into less room." Bacon. 9. To move; to come or go; literally, to draw one's self; -- with prepositions and adverbs; as, to draw away, to move off, esp. in racing, to get in front; to obtain the lead or increase it; to draw back, to retreat; to draw level, to move up even (with another); to come up to or overtake another; to draw off, to retire or retreat; to draw on, to advance; to draw up, to form in array; to draw near, nigh, or towards, to approach; to draw together, to come together, to collect. 10. To make a draft or written demand for payment of money deposited or due; -- usually with on or upon. You may draw on me for the expenses of your journey. Jay. 11. To admit the action of pulling or dragging; to undergo draught; as, a carriage draws easily. 12. To sink in water; to require a depth for floating. "Greater hulks draw deep." Shak. To draw to a head. (a) (Med.) To begin to suppurate; to ripen, as a boil. (b) Fig.: To ripen, to approach the time for action; as, the plot draws to a head. 1. The act of drawing; draught. 2. A lot or chance to be drawn. 3. A drawn game or battle, etc. [Colloq.] 4. That part of a bridge which may be raised, swung round, or drawn aside; the movable part of a drawbridge. See the Note under Drawbridge. [U.S.]
-DRAWN	(verb, form of draw) cause to move by pulling\n(adjective) showing the wearing effects of overwork or care or suffering; ; ; ; - Charles Dickens
+DRAWN	(verb, form of draw) cause to move by pulling\n(adjective) showing the wearing effects of overwork or care or suffering
 DRAWNWORK	(noun) ornamental needlework done by drawing threads to form lacelike patterns
 DRAWNWORKS	(noun, form of drawnwork) ornamental needlework done by drawing threads to form lacelike patterns
 DRAWPLATE	A hardened steel plate having a hole, or a gradation of conical holes, through which wires are drawn to be reduced and elongated.
@@ -7660,7 +7660,7 @@ DUBIOUS	(adjective) fraught with uncertainty or doubt
 DUBIOUSLY	(adverb) in a questionable and dubious manner
 DUBIOUSNESS	(noun) the state of being unsure of something
 DUBIOUSNESSES	(noun, form of dubiousness) the state of being unsure of something
-DUBITABLE	(adjective) open to doubt or suspicion; ; ; ; - Karen Horney
+DUBITABLE	(adjective) open to doubt or suspicion
 DUBITATION	Act of doubting; doubt. [R.] Sir T. Scott.
 DUBITATIONS	(form of dubitation) Act of doubting; doubt. [R.] Sir T. Scott.
 DUBONNET	(noun) (trademark) a sweet aromatic French wine (red or white) used chiefly as an aperitif
@@ -7794,12 +7794,12 @@ DULSES	(noun, form of dulse) coarse edible red seaweed
 DULY	(adverb) at the proper time
 DUMA	(noun) a legislative body in the ruling assembly of Russia and of some other republics in the former USSR
 DUMAS	(noun) French writer remembered for his swashbuckling historical tales (1802-1870)
-DUMB	(adjective) slow to learn or understand; lacking intellectual acuity; ; ; - Thackeray
+DUMB	(adjective) slow to learn or understand; lacking intellectual acuity
 DUMBBELL	(noun) an exercising weight; two spheres connected by a short bar that serves as a handle
 DUMBBELLS	(noun, form of dumbbell) an exercising weight; two spheres connected by a short bar that serves as a handle
 DUMBED	(form of dumb) 1. Destitute of the power of speech; unable; to utter articulate sounds; as, the dumb brutes. To unloose the very tongues even of dumb creatures. Hooker. 2. Not willing to speak; mute; silent; not speaking; not accompanied by words; as, dumb show. This spirit, dumb to us, will speak to him. Shak. To pierce into the dumb past. J. C. Shairp. 3. Lacking brightness or clearness, as a color. [R.] Her stern was painted of a dumb white or dun color. De Foe. Deaf and dumb. See Deaf-mute. -- Dumb ague, or Dumb chill, a form of intermittent fever which has no well-defined "chill." [U.S.] -- Dumb animal, any animal except man; -- usually restricted to a domestic quadruped; -- so called in contradistinction to man, who is a "speaking animal." -- Dumb cake, a cake made in silence by girls on St. Mark's eve, with certain mystic ceremonies, to discover their future husbands. Halliwell. -- Dumb cane (Bot.), a west Indian plant of the Arum family (Dieffenbachia seguina), which, when chewed, causes the tongue to swell, and destroys temporarily the power of speech. -- Dumb crambo. See under crambo. -- Dumb show. (a) Formerly, a part of a dramatic representation, shown in pantomime. "Inexplicable dumb shows and noise." Shak. (b) Signs and gestures without words; as, to tell a story in dumb show. -- To strike dumb, to confound; to astonish; to render silent by astonishment; or, it may be, to deprive of the power of speech. Syn. -- Silent; speechless; noiseless. See Mute. To put to silence. [Obs.] Shak.
-DUMBER	(adjective, form of dumb) slow to learn or understand; lacking intellectual acuity; ; ; - Thackeray
-DUMBEST	(adjective, form of dumb) slow to learn or understand; lacking intellectual acuity; ; ; - Thackeray
+DUMBER	(adjective, form of dumb) slow to learn or understand; lacking intellectual acuity
+DUMBEST	(adjective, form of dumb) slow to learn or understand; lacking intellectual acuity
 DUMBFOUND	(verb) be a mystery or bewildering to
 DUMBFOUNDED	(verb, form of dumbfound) be a mystery or bewildering to\n(adjective) as if struck dumb with astonishment and surprise
 DUMBFOUNDING	(verb, form of dumbfound) be a mystery or bewildering to\n(adjective) bewildering or striking dumb with wonder
@@ -7925,7 +7925,7 @@ DUPLICATIVE	1. Having the quality of duplicating or doubling. 2. (Biol.) Having 
 DUPLICATOR	(noun) apparatus that makes copies of typed, written or drawn material
 DUPLICATORS	(noun, form of duplicator) apparatus that makes copies of typed, written or drawn material
 DUPLICITIES	(noun, form of duplicity) a fraudulent or duplicitous representation
-DUPLICITOUS	(adjective) marked by deliberate deceptiveness especially by pretending one set of feelings and acting under the influence of another; - Israel Zangwill; ; - W.M.Thackeray
+DUPLICITOUS	(adjective) marked by deliberate deceptiveness especially by pretending one set of feelings and acting under the influence of another
 DUPLICITY	(noun) a fraudulent or duplicitous representation
 DUPPED	(form of dup) To open; as, to dup the door. [Obs.] Shak.
 DUPPING	(form of dup) To open; as, to dup the door. [Obs.] Shak.
@@ -8011,12 +8011,12 @@ DUTCHMAN	(noun) a native or inhabitant of Holland
 DUTCHMEN	(noun, form of dutchman) a native or inhabitant of Holland
 DUTEOUS	(adjective) willingly obedient out of a sense of duty and respect
 DUTIABLE	(adjective) subject to import tax
-DUTIES	(noun, form of duty) the social force that binds you to the courses of action demanded by that force; ; - John D.Rockefeller Jr
+DUTIES	(noun, form of duty) the social force that binds you to the courses of action demanded by that force
 DUTIFUL	(adjective) willingly obedient out of a sense of duty and respect
 DUTIFULLY	(adverb) out of a sense of duty; in a dutiful manner
 DUTIFULNESS	(noun) piety by virtue of devotion to duty
 DUTIFULNESSES	(noun, form of dutifulness) piety by virtue of devotion to duty
-DUTY	(noun) the social force that binds you to the courses of action demanded by that force; ; - John D.Rockefeller Jr
+DUTY	(noun) the social force that binds you to the courses of action demanded by that force
 DUUMVIR	One of two Roman officers or magistrates united in the same public functions.
 DUUMVIRATE	The union of two men in the same office; or the office, dignity, or government of two men thus associated, as in ancient Rome.
 DUUMVIRATES	(form of duumvirate) The union of two men in the same office; or the office, dignity, or government of two men thus associated, as in ancient Rome.

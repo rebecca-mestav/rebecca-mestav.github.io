@@ -134,7 +134,7 @@ MACULES	(noun, form of macule) a patch of skin that is discolored but not usuall
 MACULING	(form of macule) 1. A spot. [Obs.] 2. (Print.) A blur, or an appearance of a double impression, as when the paper slips a little; a mackle. To blur; especially (Print.), to blur or double an impression from type. See Mackle.
 MACUMBA	(noun) (Brazil) followers of a religious cult of African origin
 MACUMBAS	(noun, form of macumba) (Brazil) followers of a religious cult of African origin
-MAD	(adjective) roused to anger; - Mark Twain
+MAD	(adjective) roused to anger
 MADAM	(noun) a woman of refinement
 MADAME	(noun) title used for a married Frenchwoman
 MADAMES	(noun, form of madame) title used for a married Frenchwoman
@@ -148,7 +148,7 @@ MADDENING	(verb, form of madden) cause to go crazy; cause to lose one's mind\n(a
 MADDENS	(verb, form of madden) cause to go crazy; cause to lose one's mind
 MADDER	(noun) Eurasian herb having small yellow flowers and red roots formerly an important source of the dye alizarin\n(verb) color a moderate to strong red
 MADDERS	(noun, form of madder) Eurasian herb having small yellow flowers and red roots formerly an important source of the dye alizarin\n(verb, form of madder) color a moderate to strong red
-MADDEST	(adjective, form of mad) roused to anger; - Mark Twain
+MADDEST	(adjective, form of mad) roused to anger
 MADDING	Affected with madness; raging; furious. -- Mad"ding*ly, adv. [Archaic] Far from the madding crowd's ignoble strife. Gray. The madding wheels Of brazen chariots raged. Milton.
 MADDISH	Somewhat mad. Beau. & Fl.
 MADE	(verb, form of make) engage in\n(adjective) produced by a manufacturing process
@@ -224,8 +224,8 @@ MAGGOTY	(adjective) spoiled and covered with eggs and larvae of flies
 MAGI	(noun) (New Testament) the sages who visited Jesus and Mary and Joseph shortly after Jesus was born; the Gospel According to Matthew says they were guided by a star and brought gifts of gold and frankincense and myrrh; because there were three gifts it is usually assumed that there were three of them
 MAGIAN	Of or pertaining to the Magi. One of the Magi, or priests of the Zoroastrian religion in Persia; an adherent of the Zoroastrian religion. -- Ma"gi*an*ism, n.
 MAGIANS	(form of magian) Of or pertaining to the Magi. One of the Magi, or priests of the Zoroastrian religion in Persia; an adherent of the Zoroastrian religion. -- Ma"gi*an*ism, n.
-MAGIC	(noun) any art that invokes supernatural powers\n(adjective) possessing or using or characteristic of or appropriate to supernatural powers; ; ; ; - Shakespeare
-MAGICAL	(adjective) possessing or using or characteristic of or appropriate to supernatural powers; ; ; ; - Shakespeare
+MAGIC	(noun) any art that invokes supernatural powers\n(adjective) possessing or using or characteristic of or appropriate to supernatural powers
+MAGICAL	(adjective) possessing or using or characteristic of or appropriate to supernatural powers
 MAGICALLY	(adverb) in a magical manner
 MAGICIAN	(noun) someone who performs magic tricks to amuse an audience
 MAGICIANS	(noun, form of magician) someone who performs magic tricks to amuse an audience
@@ -591,7 +591,7 @@ MALGRE	In spite of; in opposition to; notwithstanding. A man must needs love mau
 MALIC	Pertaining to, or obtained from, apples; as, malic acid. Malic acid, a hydroxy acid obtained as a substance which is sirupy or crystallized with difficulty, and has a strong but pleasant sour taste. It occurs in many fruits, as in green apples, currants, etc. It is levorotatory or dextrorotatory according to the temperature and concentration. An artificial variety is a derivative of succinic acid, but has no action on polarized light, and thus malic acid is a remarkable case of physical isomerism.
 MALICE	(noun) feeling a need to see others suffer
 MALICES	(noun, form of malice) feeling a need to see others suffer
-MALICIOUS	(adjective) having the nature of or resulting from malice; ; - Rudyard Kipling
+MALICIOUS	(adjective) having the nature of or resulting from malice
 MALICIOUSLY	(adverb) with malice; in a malicious manner
 MALICIOUSNESS	(noun) feeling a need to see others suffer
 MALICIOUSNESSES	(noun, form of maliciousness) feeling a need to see others suffer
@@ -901,7 +901,7 @@ MANIACAL	(adjective) wildly disordered
 MANIACALLY	(adverb) in a maniacal manner or to a maniacal degree
 MANIACS	(noun, form of maniac) an insane person
 MANIAS	(noun, form of mania) an irrational but irresistible motive for a belief or action
-MANIC	(adjective) affected with or marked by frenzy or mania uncontrolled by reason; ; ; - H.W.Carter
+MANIC	(adjective) affected with or marked by frenzy or mania uncontrolled by reason
 MANICOTTI	(noun) large pasta tubes stuffed with chopped meat or mild cheese and baked in tomato sauce
 MANICS	(form of manic) Of or pert. to, or characterized by, mania, or excitement.
 MANICURE	(noun) professional care for the hands and fingernails\n(verb) trim carefully and neatly
@@ -948,7 +948,7 @@ MANIPLE	1. A handful. [R.] B. Jonson. 2. A division of the Roman army numbering 
 MANIPLES	(form of maniple) 1. A handful. [R.] B. Jonson. 2. A division of the Roman army numbering sixty men exclusive of officers, any small body of soldiers; a company. Milton. 3. Originally, a napkin; later, an ornamental band or scarf worn upon the left arm as a part of the vestments of a priest in the Roman Catholic Church. It is sometimes worn in the English Church service.
 MANIPULABILITIES	(noun, form of manipulability) the quality of being controllable by skilled movements of the hands
 MANIPULABILITY	(noun) the quality of being controllable by skilled movements of the hands
-MANIPULABLE	(adjective) easily managed (controlled or taught or molded); ; - Samuel Butler
+MANIPULABLE	(adjective) easily managed (controlled or taught or molded)
 MANIPULAR	1. Of or pertaining to the maniple, or company. 2. Manipulatory; as, manipular operations.
 MANIPULATE	(verb) influence or control shrewdly or deviously
 MANIPULATED	(verb, form of manipulate) influence or control shrewdly or deviously
@@ -1579,7 +1579,7 @@ MASTABAHS	(noun, form of mastabah) an ancient Egyptian mud-brick tomb with a rec
 MASTABAS	(noun, form of mastaba) an ancient Egyptian mud-brick tomb with a rectangular base and sloping sides and flat roof
 MASTECTOMIES	(noun, form of mastectomy) surgical removal of a breast to remove a malignant tumor
 MASTECTOMY	(noun) surgical removal of a breast to remove a malignant tumor
-MASTED	(adjective) having or furnished with a mast; often used in combination; - S.E.Morrison
+MASTED	(adjective) having or furnished with a mast; often used in combination
 MASTER	(noun) an artist of consummate skill\n(verb) be or become completely proficient or skilled in
 MASTERED	(verb, form of master) be or become completely proficient or skilled in\n(adjective) understood perfectly
 MASTERFUL	(adjective) having or revealing supreme mastery or skill
@@ -1710,7 +1710,7 @@ MATERIALNESSES	(form of materialness) The state of being material.
 MATERIALS	(noun, form of material) the tangible substance that goes into the makeup of a physical object
 MATERIEL	(noun) equipment and supplies of a military force
 MATERIELS	(noun, form of materiel) equipment and supplies of a military force
-MATERNAL	(adjective) characteristic of a mother; - Dorothy Sayers
+MATERNAL	(adjective) characteristic of a mother
 MATERNALISM	(noun) the quality of having or showing the tenderness and warmth and affection of or befitting a mother
 MATERNALISMS	(noun, form of maternalism) the quality of having or showing the tenderness and warmth and affection of or befitting a mother
 MATERNALLY	(adverb) in a maternal manner; as a mother
@@ -2055,7 +2055,7 @@ MEATUSES	(noun, form of meatus) a natural body passageway
 MEATY	(adjective) like or containing meat
 MECCA	(noun) joint capital (with Riyadh) of Saudi Arabia; located in western Saudi Arabia; as the birthplace of Muhammad it is the holiest city of Islam
 MECCAS	(noun, form of mecca) joint capital (with Riyadh) of Saudi Arabia; located in western Saudi Arabia; as the birthplace of Muhammad it is the holiest city of Islam
-MECHANIC	(noun) a craftsman skilled in operating machine tools\n(adjective) resembling the action of a machine; - Emily Dickenson
+MECHANIC	(noun) a craftsman skilled in operating machine tools\n(adjective) resembling the action of a machine
 MECHANICAL	(adjective) using (or as if using) mechanisms or tools or devices
 MECHANICALLY	(adverb) in a mechanical manner; by a mechanism
 MECHANICALS	(form of mechanical) 1. Pertaining to, governed by, or in accordance with, mechanics, or the laws of motion; pertaining to the quantitative relations of force and matter, as distinguished from mental, vital, chemical, etc.; as, mechanical principles; a mechanical theory; mechanical deposits. 2. Of or pertaining to a machine or to machinery or tools; made or formed by a machine or with tools; as, mechanical precision; mechanical products. We have also divers mechanical arts. Bacon. 3. Done as if by a machine; uninfluenced by will or emotion; proceeding automatically, or by habit, without special intention or reflection; as, mechanical singing; mechanical verses; mechanical service. 4. Made and operated by interaction of forces without a directing intelligence; as, a mechanical universe. 5. Obtained by trial, by measurements, etc.; approximate; empirical. See the 2d Note under Geometric. Mechanical effect, effective power; useful work exerted, as by a machine, in a definite time. -- Mechanical engineering. See the Note under Engineering. -- Mechanical maneuvers (Mil.), the application of mechanical appliances to the mounting, dismounting, and moving of artillery. Farrow. -- Mechanical philosophy, the principles of mechanics applied to the inverstigation of physical phenomena. -- Mechanical powers, certain simple instruments, such as the lever and its modifications (the wheel and axle and the pulley), the inclined plane with its modifications (the screw and the wedge), which convert a small force acting throught a great space into a great force acting through a small space, or vice versa, and are used separately or in combination. -- Mechanical solution (Math.), a solution of a problem by any art or contrivance not strictly geometrical, as by means of the ruler and compasses, or other instruments. A mechanic. [Obs.] Shak.
@@ -2740,14 +2740,14 @@ MERMEN	(noun, form of merman) United States singer who appeared in several music
 MEROBLASTIC	Consisting only in part of germinal matter; characterized by partial segmentation only; as, meroblastic ova, in which a portion of the yolk only undergoes fission; meroblastic segmentation; -- opposed to holoblastic.
 MEROZOITE	(noun) a cell that arises from the asexual division of a parent sporozoan during its life cycle
 MEROZOITES	(noun, form of merozoite) a cell that arises from the asexual division of a parent sporozoan during its life cycle
-MERRIER	(adjective, form of merry) full of or showing high-spirited merriment; ; - Wordsworth
-MERRIEST	(adjective, form of merry) full of or showing high-spirited merriment; ; - Wordsworth
+MERRIER	(adjective, form of merry) full of or showing high-spirited merriment
+MERRIEST	(adjective, form of merry) full of or showing high-spirited merriment
 MERRILY	(adverb) in a joyous manner
 MERRIMENT	(noun) a gay feeling
 MERRIMENTS	(noun, form of merriment) a gay feeling
 MERRINESS	(noun) the trait of merry joking
 MERRINESSES	(noun, form of merriness) the trait of merry joking
-MERRY	(adjective) full of or showing high-spirited merriment; ; - Wordsworth
+MERRY	(adjective) full of or showing high-spirited merriment
 MERRYMAKER	(noun) a celebrant who shares in a noisy party
 MERRYMAKERS	(noun, form of merrymaker) a celebrant who shares in a noisy party
 MERRYMAKING	(noun) a boisterous celebration; a merry festivity
@@ -2792,7 +2792,7 @@ MESHWORKS	(noun, form of meshwork) an open fabric of string or rope or wire wove
 MESHY	Formed with meshes; netted.
 MESIAL	(adjective) being in or directed toward the midline or mesial plane of the body
 MESIALLY	In, near, or toward, the mesial plane; mesiad.
-MESIC	(adjective) of or pertaining to a meson; - Lawrence Wilets
+MESIC	(adjective) of or pertaining to a meson
 MESMERIC	(adjective) attracting and holding interest as if by a spell
 MESMERICALLY	(form of mesmerical) Of, pertaining to, or induced by, mesmerism; as, mesmeric sleep.
 MESMERISE	(verb) attract strongly, as if with a magnet
@@ -2828,7 +2828,7 @@ MESOMORPHY	(noun) muscular and big-boned
 MESON	(noun) an elementary particle responsible for the forces in the atomic nucleus; a hadron with a baryon number of 0
 MESONEPHRIC	Of or pertaining to the mesonephros; as, the mesonephric, or Wolffian, duct.
 MESONEPHROS	The middle one of the three pairs of embryonic renal organs developed in most vertebrates; the Wolffian body.
-MESONIC	(adjective) of or pertaining to a meson; - Lawrence Wilets
+MESONIC	(adjective) of or pertaining to a meson
 MESONS	(noun, form of meson) an elementary particle responsible for the forces in the atomic nucleus; a hadron with a baryon number of 0
 MESOPHYTE	(noun) land plant growing in surroundings having an average supply of water; compare xerophyte and hydrophyte
 MESOPHYTES	(noun, form of mesophyte) land plant growing in surroundings having an average supply of water; compare xerophyte and hydrophyte
@@ -2917,7 +2917,7 @@ METALIZED	(verb, form of metalize) coat with metal
 METALIZES	(verb, form of metalize) coat with metal
 METALIZING	(verb, form of metalize) coat with metal
 METALLED	(verb, form of metal) cover with metal
-METALLIC	(noun) a fabric made of a yarn that is partly or entirely of metal\n(adjective) containing or made of or resembling or characteristic of a metal; ; ; - Ambrose Bierce
+METALLIC	(noun) a fabric made of a yarn that is partly or entirely of metal\n(adjective) containing or made of or resembling or characteristic of a metal
 METALLICALLY	(form of metallical) See Metallic. [Obs.]
 METALLICS	(noun, form of metallic) a fabric made of a yarn that is partly or entirely of metal
 METALLIFEROUS	Producing metals; yielding metals.
@@ -3507,13 +3507,13 @@ MIFFED	(verb, form of miff) cause to be annoyed\n(adjective) aroused to impatien
 MIFFING	(verb, form of miff) cause to be annoyed
 MIFFS	(noun, form of miff) a state of irritation or annoyance\n(verb, form of miff) cause to be annoyed
 MIGHT	(noun) physical strength
-MIGHTIER	(adjective, form of mighty) having or showing great strength or force or intensity; ; ; - Bulwer-Lytton
-MIGHTIEST	(adjective, form of mighty) having or showing great strength or force or intensity; ; ; - Bulwer-Lytton
+MIGHTIER	(adjective, form of mighty) having or showing great strength or force or intensity
+MIGHTIEST	(adjective, form of mighty) having or showing great strength or force or intensity
 MIGHTILY	(adverb) powerfully or vigorously
 MIGHTINESS	(noun) physical strength
 MIGHTINESSES	(noun, form of mightiness) physical strength
 MIGHTS	(noun, form of might) physical strength
-MIGHTY	(adjective) having or showing great strength or force or intensity; ; ; - Bulwer-Lytton\n(adverb) (Southern regional intensive) very; to a great degree
+MIGHTY	(adjective) having or showing great strength or force or intensity\n(adverb) (Southern regional intensive) very; to a great degree
 MIGNON	See 3d Minion. To flatter. [R. & Obs.] Danie
 MIGNONETTE	(noun) Mediterranean woody annual widely cultivated for its dense terminal spikelike clusters greenish or yellowish white flowers having an intense spicy fragrance
 MIGNONETTES	(noun, form of mignonette) Mediterranean woody annual widely cultivated for its dense terminal spikelike clusters greenish or yellowish white flowers having an intense spicy fragrance
@@ -4034,7 +4034,7 @@ MIRRORLIKE	(adjective) capable of reflecting light like a mirror
 MIRRORS	(noun, form of mirror) polished surface that forms images by reflecting light\n(verb, form of mirror) reflect as if in a mirror
 MIRS	(form of mir) A Russian village community. D. M. Wallace. Same as Emir.
 MIRTH	(noun) great merriment
-MIRTHFUL	(adjective) full of or showing high-spirited merriment; ; - Wordsworth
+MIRTHFUL	(adjective) full of or showing high-spirited merriment
 MIRTHFULLY	(adverb) in a joyous manner
 MIRTHFULNESS	(noun) great merriment
 MIRTHFULNESSES	(noun, form of mirthfulness) great merriment
@@ -4107,8 +4107,8 @@ MISASSAYS	(form of misassay) To assay, or attempt, improperly or unsuccessfully.
 MISBECOME	Not to become; to suit ill; not to befit or be adapted to. Macaulay. Thy father will not act what misbecomes him. Addison.
 MISBECOMES	(form of misbecome) Not to become; to suit ill; not to befit or be adapted to. Macaulay. Thy father will not act what misbecomes him. Addison.
 MISBECOMING	Unbecoming. Milton. -- Mis`be*com"ing*ly, adv. -- Mis`be*com"ing*ness, n. Boyle.
-MISBEGOT	(adjective) born out of wedlock; - E.A.Freeman
-MISBEGOTTEN	(adjective) born out of wedlock; - E.A.Freeman
+MISBEGOT	(adjective) born out of wedlock
+MISBEGOTTEN	(adjective) born out of wedlock
 MISBEHAVE	(verb) behave badly
 MISBEHAVED	(verb, form of misbehave) behave badly
 MISBEHAVER	(form of misbehave) To behave ill; to conduct one's self improperly; -- often used with a reciprocal pronoun.
@@ -4147,7 +4147,7 @@ MISCASTS	(verb, form of miscast) cast an actor, singer, or dancer in an unsuitab
 MISCEGENATION	(noun) reproduction by parents of different races (especially by white and non-white persons)
 MISCEGENATIONS	(noun, form of miscegenation) reproduction by parents of different races (especially by white and non-white persons)
 MISCELLANEA	(noun) a collection containing a variety of sorts of things
-MISCELLANEOUS	(adjective) consisting of a haphazard assortment of different kinds; ; ; ; ; ; - I.A.Richards
+MISCELLANEOUS	(adjective) consisting of a haphazard assortment of different kinds
 MISCELLANEOUSLY	(form of miscellaneous) Mixed; mingled; consisting of several things; of diverse sorts; promiscuous; heterogeneous; as, a miscellaneous collection. "A miscellaneous rabble." Milton. -- Mis`cel*la"ne*ous*ly, adv. -- Mis`cel*la"ne*ous*ness, n.
 MISCELLANIES	(noun, form of miscellany) a collection containing a variety of sorts of things
 MISCELLANIST	A writer of miscellanies; miscellanarian.
@@ -4832,7 +4832,7 @@ MITZVAHS	(noun, form of mitzvah) (Judaism) a precept or commandment of the Jewis
 MITZVOTH	(noun, form of mitzvah) (Judaism) a precept or commandment of the Jewish law
 MIX	(noun) a commercially prepared mixture of dry ingredients\n(verb) mix together different elements
 MIXABLE	(adjective) (chemistry, physics) capable of being mixed
-MIXED	(verb, form of mix) mix together different elements\n(adjective) consisting of a haphazard assortment of different kinds; ; ; ; ; ; - I.A.Richards
+MIXED	(verb, form of mix) mix together different elements\n(adjective) consisting of a haphazard assortment of different kinds
 MIXER	(noun) a party of people assembled to promote sociability and communal activity
 MIXERS	(noun, form of mixer) a party of people assembled to promote sociability and communal activity
 MIXES	(noun, form of mix) a commercially prepared mixture of dry ingredients\n(verb, form of mix) mix together different elements
@@ -4987,11 +4987,11 @@ MODESTEST	(adjective, form of modest) marked by simplicity; having a humble opin
 MODESTIES	(noun, form of modesty) freedom from vanity or conceit
 MODESTLY	(adverb) with modesty; in a modest manner
 MODESTY	(noun) freedom from vanity or conceit
-MODICUM	(noun) a small or moderate or token amount; - Ian Jack
-MODICUMS	(noun, form of modicum) a small or moderate or token amount; - Ian Jack
+MODICUM	(noun) a small or moderate or token amount
+MODICUMS	(noun, form of modicum) a small or moderate or token amount
 MODIFIABILITIES	(form of modifiability) Capability of being modified; state or quality of being modifiable.
 MODIFIABILITY	Capability of being modified; state or quality of being modifiable.
-MODIFIABLE	(adjective) capable of being modified in form or character or strength (especially by making less extreme); - Alexis Carrel
+MODIFIABLE	(adjective) capable of being modified in form or character or strength (especially by making less extreme)
 MODIFICATION	(noun) the act of making something different (as e.g. the size of a garment)
 MODIFICATIONS	(noun, form of modification) the act of making something different (as e.g. the size of a garment)
 MODIFIED	(verb, form of modify) make less severe or harsh or extreme\n(adjective) changed in form or character
@@ -5153,8 +5153,8 @@ MOLLYCODDLER	(noun) someone who pampers or spoils by excessive indulgence
 MOLLYCODDLERS	(noun, form of mollycoddler) someone who pampers or spoils by excessive indulgence
 MOLLYCODDLES	(noun, form of mollycoddle) a pampered darling; an effeminate man\n(verb, form of mollycoddle) treat with excessive indulgence
 MOLLYCODDLING	(verb, form of mollycoddle) treat with excessive indulgence
-MOLOCH	(noun) a tyrannical power to be propitiated by human subservience or sacrifice; ; - Norman Douglas
-MOLOCHS	(noun, form of moloch) a tyrannical power to be propitiated by human subservience or sacrifice; ; - Norman Douglas
+MOLOCH	(noun) a tyrannical power to be propitiated by human subservience or sacrifice
+MOLOCHS	(noun, form of moloch) a tyrannical power to be propitiated by human subservience or sacrifice
 MOLS	(noun, form of mol) the molecular weight of a substance expressed in grams; the basic unit of amount of substance adopted under the Systeme International d'Unites
 MOLT	(noun) periodic shedding of the cuticle in arthropods or the outer skin in reptiles\n(verb) cast off hair, skin, horn, or feathers
 MOLTED	(verb, form of molt) cast off hair, skin, horn, or feathers
@@ -5308,7 +5308,7 @@ MONISHING	(verb, form of monish) warn strongly; put on guard
 MONISM	(noun) the doctrine that reality consists of a single basic substance or element
 MONISMS	(noun, form of monism) the doctrine that reality consists of a single basic substance or element
 MONIST	A believer in monism.
-MONISTIC	(adjective) of or relating to the philosophical doctrine of monism; - J.S.Roucek
+MONISTIC	(adjective) of or relating to the philosophical doctrine of monism
 MONISTS	(form of monist) A believer in monism.
 MONITION	(noun) a firm rebuke
 MONITIONS	(noun, form of monition) a firm rebuke
@@ -5584,13 +5584,13 @@ MOOCHERS	(noun, form of moocher) someone who mooches or cadges (tries to get som
 MOOCHES	(noun, form of mooch) someone who mooches or cadges (tries to get something free)\n(verb, form of mooch) ask for and get free; be a parasite
 MOOCHING	(verb, form of mooch) ask for and get free; be a parasite
 MOOD	(noun) a characteristic (habitual or relatively temporary) state of feeling
-MOODIER	(adjective, form of moody) showing a brooding ill humor; ; ; ; ; ; - Bruce Bliven
-MOODIEST	(adjective, form of moody) showing a brooding ill humor; ; ; ; ; ; - Bruce Bliven
+MOODIER	(adjective, form of moody) showing a brooding ill humor
+MOODIEST	(adjective, form of moody) showing a brooding ill humor
 MOODILY	(adverb) in a moody manner
 MOODINESS	(noun) a sullen gloomy feeling
 MOODINESSES	(noun, form of moodiness) a sullen gloomy feeling
 MOODS	(noun, form of mood) a characteristic (habitual or relatively temporary) state of feeling
-MOODY	(noun) United States tennis player who dominated women's tennis in the 1920s and 1930s (1905-1998)\n(adjective) showing a brooding ill humor; ; ; ; ; ; - Bruce Bliven
+MOODY	(noun) United States tennis player who dominated women's tennis in the 1920s and 1930s (1905-1998)\n(adjective) showing a brooding ill humor
 MOOED	(verb, form of moo) make a low noise, characteristic of bovines
 MOOING	(verb, form of moo) make a low noise, characteristic of bovines
 MOOLAH	(noun) informal terms for money
@@ -5780,7 +5780,7 @@ MORONIC	(adjective) having a mental age of between eight and twelve years
 MORONITIES	(noun, form of moronity) mild mental retardation
 MORONITY	(noun) mild mental retardation
 MORONS	(noun, form of moron) a person of subnormal intelligence
-MOROSE	(adjective) showing a brooding ill humor; ; ; ; ; ; - Bruce Bliven
+MOROSE	(adjective) showing a brooding ill humor
 MOROSELY	(adverb) in a morose manner
 MOROSENESS	(noun) a gloomy ill-tempered feeling
 MOROSENESSES	(noun, form of moroseness) a gloomy ill-tempered feeling
@@ -5969,20 +5969,20 @@ MOTIVATING	(noun) the act of motivating; providing incentive\n(verb, form of mot
 MOTIVATION	(noun) the psychological feature that arouses an organism to action toward a desired goal; the reason for the action; that which gives purpose and direction to behavior
 MOTIVATIONAL	(adjective) of or relating to motivation
 MOTIVATIONS	(noun, form of motivation) the psychological feature that arouses an organism to action toward a desired goal; the reason for the action; that which gives purpose and direction to behavior
-MOTIVATIVE	(adjective) impelling to action; - Arthur Pap
+MOTIVATIVE	(adjective) impelling to action
 MOTIVATOR	(noun) a positive motivational influence
 MOTIVATORS	(noun, form of motivator) a positive motivational influence
 MOTIVE	(noun) the psychological feature that arouses an organism to action toward a desired goal; the reason for the action; that which gives purpose and direction to behavior\n(adjective) causing or able to cause motion
 MOTIVED	(form of motive) 1. That which moves; a mover. [Obs.] Shak. 2. That which incites to action; anything prompting or exciting to choise, or moving the will; cause; reason; inducement; object. By motive, I mean the whole of that which moves, excites, or invites the mind to volition, whether that be one thing singly, or many things conjunctively. J. Edwards. 3. (Mus.) The theme or subject; a leading phrase or passage which is reproduced and varied through the course of a comor a movement; a short figure, or melodic germ, out of which a whole movement is develpoed. See also Leading motive, under Leading. [Written also motivo.] 4. (Fine Arts) That which produces conception, invention, or creation in the mind of the artist in undertaking his subject; the guiding or controlling idea manifested in a work of art, or any part of one. Syn. -- Incentive; incitement; inducement; reason; spur; stimulus; cause. -- Motive, Inducement, Reason. Motive is the word originally used in speaking of that which determines the choice. We call it an inducement when it is attractive in its nature. We call it a reason when it is more immediately addressed to the intellect in the form of argument. Causing motion; having power to move, or tending to move; as, a motive argument; motive power. "Motive faculty." Bp. Wilkins. Motive power (Mach.), a natural agent, as water, steam, wind, electricity, etc., used to impart motion to machinery; a motor; a mover. To prompt or incite by a motive or motives; to move.
-MOTIVELESS	(adjective) occurring without motivation or provocation; ; - F.D.Roosevelt
+MOTIVELESS	(adjective) occurring without motivation or provocation
 MOTIVELESSLY	(form of motiveless) Destitute of a motive; not incited by a motive. -- Mo"tive*less*ness, n. G. Eliot.
 MOTIVES	(noun, form of motive) the psychological feature that arouses an organism to action toward a desired goal; the reason for the action; that which gives purpose and direction to behavior
 MOTIVING	(form of motive) 1. That which moves; a mover. [Obs.] Shak. 2. That which incites to action; anything prompting or exciting to choise, or moving the will; cause; reason; inducement; object. By motive, I mean the whole of that which moves, excites, or invites the mind to volition, whether that be one thing singly, or many things conjunctively. J. Edwards. 3. (Mus.) The theme or subject; a leading phrase or passage which is reproduced and varied through the course of a comor a movement; a short figure, or melodic germ, out of which a whole movement is develpoed. See also Leading motive, under Leading. [Written also motivo.] 4. (Fine Arts) That which produces conception, invention, or creation in the mind of the artist in undertaking his subject; the guiding or controlling idea manifested in a work of art, or any part of one. Syn. -- Incentive; incitement; inducement; reason; spur; stimulus; cause. -- Motive, Inducement, Reason. Motive is the word originally used in speaking of that which determines the choice. We call it an inducement when it is attractive in its nature. We call it a reason when it is more immediately addressed to the intellect in the form of argument. Causing motion; having power to move, or tending to move; as, a motive argument; motive power. "Motive faculty." Bp. Wilkins. Motive power (Mach.), a natural agent, as water, steam, wind, electricity, etc., used to impart motion to machinery; a motor; a mover. To prompt or incite by a motive or motives; to move.
 MOTIVITIES	(noun, form of motivity) the power or ability to move
 MOTIVITY	(noun) the power or ability to move
 MOTLEY	(noun) a collection containing a variety of sorts of things\n(verb) make something more diverse and varied
-MOTLEYER	(adjective, form of motley) consisting of a haphazard assortment of different kinds; ; ; ; ; ; - I.A.Richards
-MOTLEYEST	(adjective, form of motley) consisting of a haphazard assortment of different kinds; ; ; ; ; ; - I.A.Richards
+MOTLEYER	(adjective, form of motley) consisting of a haphazard assortment of different kinds
+MOTLEYEST	(adjective, form of motley) consisting of a haphazard assortment of different kinds
 MOTLEYS	(noun, form of motley) a collection containing a variety of sorts of things\n(verb, form of motley) make something more diverse and varied
 MOTMOT	(noun) tropical American bird resembling a blue jay and having greenish and bluish plumage
 MOTMOTS	(noun, form of motmot) tropical American bird resembling a blue jay and having greenish and bluish plumage
@@ -6277,7 +6277,7 @@ MUDDINESSES	(noun, form of muddiness) the wetness of ground that is covered or s
 MUDDING	(verb, form of mud) soil with mud, muck, or mire
 MUDDLE	(noun) a confused multitude of things\n(verb) make into a puddle
 MUDDLED	(verb, form of muddle) make into a puddle\n(adjective) confused and vague; used especially of thinking
-MUDDLEHEADED	(adjective) stupid and confused; ; - Isaac Sterne
+MUDDLEHEADED	(adjective) stupid and confused
 MUDDLER	One who, or that which, muddles.
 MUDDLERS	(form of muddler) One who, or that which, muddles.
 MUDDLES	(noun, form of muddle) a confused multitude of things\n(verb, form of muddle) make into a puddle
@@ -6425,7 +6425,7 @@ MULTIFARIOUSNESS	(noun) noticeable heterogeneity
 MULTIFARIOUSNESSES	(noun, form of multifariousness) noticeable heterogeneity
 MULTIFID	Having many segments; cleft into several parts by linear sinuses; as, a multifid leaf or corolla.
 MULTIFOLD	Many times doubled; manifold; numerous.
-MULTIFORM	(adjective) occurring in or having many forms or shapes or appearances; - John Dewey
+MULTIFORM	(adjective) occurring in or having many forms or shapes or appearances
 MULTIFORMITIES	(form of multiformity) The quality of being multiform; diversity of forms; variety of appearances in the same thing. Purchas.
 MULTIFORMITY	The quality of being multiform; diversity of forms; variety of appearances in the same thing. Purchas.
 MULTILANE	(adjective) (of roads and highways) having two or more lanes for traffic
@@ -6538,7 +6538,7 @@ MUNCHER	(noun) a chewer who makes a munching noise
 MUNCHERS	(noun, form of muncher) a chewer who makes a munching noise
 MUNCHES	(noun, form of munch) Norwegian painter (1863-1944)\n(verb, form of munch) chew noisily
 MUNCHING	(verb, form of munch) chew noisily
-MUNDANE	(adjective) found in the ordinary course of events; ; ; - Anita Diamant
+MUNDANE	(adjective) found in the ordinary course of events
 MUNDANELY	(adverb) in a worldly manner
 MUNDANENESS	(noun) the quality or character of being intellectually sophisticated and worldly through cultivation or experience or disillusionment
 MUNDANENESSES	(noun, form of mundaneness) the quality or character of being intellectually sophisticated and worldly through cultivation or experience or disillusionment
@@ -6626,7 +6626,7 @@ MURMURED	(verb, form of murmur) speak softly or indistinctly
 MURMURER	(noun) a person who speaks softly and indistinctly
 MURMURERS	(noun, form of murmurer) a person who speaks softly and indistinctly
 MURMURING	(noun) a low continuous indistinct sound; often accompanied by movement of the lips without the production of articulate speech\n(verb, form of murmur) speak softly or indistinctly
-MURMUROUS	(adjective) characterized by soft sounds; ; ; - R.P.Warren
+MURMUROUS	(adjective) characterized by soft sounds
 MURMUROUSLY	(form of murmurous) Attended with murmurs; exciting murmurs or complaint; murmuring. [Archaic or Poetic] The lime, a summer home of murmurous wings. Tennyson.
 MURMURS	(noun, form of murmur) a low continuous indistinct sound; often accompanied by movement of the lips without the production of articulate speech\n(verb, form of murmur) speak softly or indistinctly
 MURPHIES	(noun, form of murphy) an edible tuber native to South America; a staple food of Ireland
@@ -6817,9 +6817,9 @@ MUTED	(verb, form of mute) deaden (a sound or noise), especially by wrapping\n(a
 MUTELY	(adverb) without speaking
 MUTENESS	(noun) the condition of being unable or unwilling to speak
 MUTENESSES	(noun, form of muteness) the condition of being unable or unwilling to speak
-MUTER	(adjective, form of mute) expressed without speech; ; ; - Emily Dickinson; ; ; - Thomas Wolfe
+MUTER	(adjective, form of mute) expressed without speech
 MUTES	(noun, form of mute) a deaf person who is unable to speak\n(verb, form of mute) deaden (a sound or noise), especially by wrapping
-MUTEST	(adjective, form of mute) expressed without speech; ; ; - Emily Dickinson; ; ; - Thomas Wolfe
+MUTEST	(adjective, form of mute) expressed without speech
 MUTICOUS	Without a point or pointed process; blunt.
 MUTILATE	(verb) destroy or injure severely
 MUTILATED	(verb, form of mutilate) destroy or injure severely\n(adjective) having a part of the body crippled or disabled
@@ -7012,7 +7012,7 @@ MYSTAGOGUE	1. interprets mysteries, especially of a religious kind. 2. One who k
 MYSTAGOGUES	(form of mystagogue) 1. interprets mysteries, especially of a religious kind. 2. One who keeps and shows church relics.
 MYSTAGOGY	The doctrines, principles, or practice of a mystagogue; interpretation of mysteries.
 MYSTERIES	(noun, form of mystery) something that baffles understanding and cannot be explained
-MYSTERIOUS	(adjective) of an obscure nature; ; ; ; - Rachel Carson
+MYSTERIOUS	(adjective) of an obscure nature
 MYSTERIOUSLY	(adverb) in a cryptic manner; he said cryptically
 MYSTERIOUSNESS	1. The state or quality of being mysterious. 2. Something mysterious; a mystery. [R.] Jer. Taylor.
 MYSTERIOUSNESSES	(form of mysteriousness) 1. The state or quality of being mysterious. 2. Something mysterious; a mystery. [R.] Jer. Taylor.
@@ -7026,12 +7026,12 @@ MYSTICLY	(form of mystic) 1. Remote from or beyond human comprehension; baffling
 MYSTICS	(noun, form of mystic) someone who believes in the existence of realities beyond human comprehension
 MYSTIFICATION	(noun) confusion resulting from failure to understand
 MYSTIFICATIONS	(noun, form of mystification) confusion resulting from failure to understand
-MYSTIFIED	(verb, form of mystify) be a mystery or bewildering to\n(adjective) totally perplexed and mixed up; - Wall Street Journal
+MYSTIFIED	(verb, form of mystify) be a mystery or bewildering to\n(adjective) totally perplexed and mixed up
 MYSTIFIER	(noun) a particularly baffling problem that is said to have a correct solution
 MYSTIFIERS	(noun, form of mystifier) a particularly baffling problem that is said to have a correct solution
 MYSTIFIES	(verb, form of mystify) be a mystery or bewildering to
 MYSTIFY	(verb) be a mystery or bewildering to
-MYSTIFYING	(verb, form of mystify) be a mystery or bewildering to\n(adjective) of an obscure nature; ; ; ; - Rachel Carson
+MYSTIFYING	(verb, form of mystify) be a mystery or bewildering to\n(adjective) of an obscure nature
 MYSTIQUE	(noun) an aura of heightened value or interest or meaning surrounding a person or thing
 MYSTIQUES	(noun, form of mystique) an aura of heightened value or interest or meaning surrounding a person or thing
 MYTH	(noun) a traditional story accepted as history; serves to explain the world view of a people
