@@ -35,8 +35,8 @@ ABAS	(noun, form of aba) a loose sleeveless outer garment made from aba cloth; w
 ABASE	(verb) cause to feel shame; hurt the pride of
 ABASED	(verb, form of abase) cause to feel shame; hurt the pride of
 ABASEDLY	Abjectly; downcastly.
-ABASEMENT	(noun) a low or downcast state; - H.L.Menchken
-ABASEMENTS	(noun, form of abasement) a low or downcast state; - H.L.Menchken
+ABASEMENT	(noun) a low or downcast state
+ABASEMENTS	(noun, form of abasement) a low or downcast state
 ABASER	He who, or that which, abases.
 ABASERS	(form of abaser) He who, or that which, abases.
 ABASES	(verb, form of abase) cause to feel shame; hurt the pride of
@@ -189,8 +189,8 @@ ABIOGENIST	(noun) a believer in abiogenesis
 ABIOGENISTS	(noun, form of abiogenist) a believer in abiogenesis
 ABIOLOGICAL	Pertaining to the study of inanimate things.
 ABJECT	(adjective) of the most contemptible kind
-ABJECTION	(noun) a low or downcast state; - H.L.Menchken
-ABJECTIONS	(noun, form of abjection) a low or downcast state; - H.L.Menchken
+ABJECTION	(noun) a low or downcast state
+ABJECTIONS	(noun, form of abjection) a low or downcast state
 ABJECTLY	(adverb) in a hopeless resigned manner
 ABJECTNESS	The state of being abject; abasement; meanness; servility. Grew.
 ABJECTNESSES	(form of abjectness) The state of being abject; abasement; meanness; servility. Grew.
@@ -213,7 +213,7 @@ ABLATIVELY	(form of ablative) 1. Taking away or removing. [Obs.] Where the heart
 ABLATIVES	(noun, form of ablative) the case indicating the agent in passive sentences or the instrument or manner or place of the action described by the verb
 ABLAUT	(noun) a vowel whose quality or length is changed to indicate linguistic distinctions (such as sing sang sung song)
 ABLAUTS	(noun, form of ablaut) a vowel whose quality or length is changed to indicate linguistic distinctions (such as sing sang sung song)
-ABLAZE	(adjective) keenly excited (especially sexually) or indicating excitement; - Bram Stoker
+ABLAZE	(adjective) keenly excited (especially sexually) or indicating excitement
 ABLE	(adjective) (usually followed by `to') having the necessary means or skill or know-how or authority to do something
 ABLEGATE	To send abroad. [Obs.] Bailey. A representative of the pope charged with important commissions in foreign countries, one of his duties being to bring to a newly named cardinal his insignia of office.
 ABLEGATES	(form of ablegate) To send abroad. [Obs.] Bailey. A representative of the pope charged with important commissions in foreign countries, one of his duties being to bring to a newly named cardinal his insignia of office.
@@ -270,7 +270,7 @@ ABOMAS	(form of aboma) A large South American serpent (Boa aboma).
 ABOMASAL	(adjective) relating to the abomasum (the fourth compartment of the stomach of ruminants)
 ABOMASUM	(noun) the fourth compartment of the stomach of a ruminant; the one where digestion takes place
 ABOMASUS	The fourth or digestive stomach of a ruminant, which leads from the third stomach omasum. See Ruminantia.
-ABOMINABLE	(adjective) unequivocally detestable; ; ; ; - Edmund Burke
+ABOMINABLE	(adjective) unequivocally detestable
 ABOMINABLY	(adverb) in an offensive and hateful manner
 ABOMINATE	(verb) find repugnant
 ABOMINATED	(verb, form of abominate) find repugnant
@@ -440,7 +440,7 @@ ABSORBABILITY	The state or quality of being absorbable. Graham (Chemistry).
 ABSORBABLE	(adjective) capable of being absorbed or taken in through the pores of a surface
 ABSORBANCE	(noun) (physics) a measure of the extent to which a substance transmits light or other electromagnetic radiation
 ABSORBANCES	(noun, form of absorbance) (physics) a measure of the extent to which a substance transmits light or other electromagnetic radiation
-ABSORBED	(verb, form of absorb) become imbued\n(adjective) giving or marked by complete attention to; ; ; - Walter de la Mare
+ABSORBED	(verb, form of absorb) become imbued\n(adjective) giving or marked by complete attention to
 ABSORBENCIES	(noun, form of absorbency) the property of being absorbent
 ABSORBENCY	(noun) the property of being absorbent
 ABSORBENT	(noun) a material having capacity or tendency to absorb another substance\n(adjective) having power or capacity or tendency to absorb or soak up something (liquids or energy etc.)
@@ -467,7 +467,7 @@ ABSTAINER	(noun) someone who practices self denial as a spiritual discipline
 ABSTAINERS	(noun, form of abstainer) someone who practices self denial as a spiritual discipline
 ABSTAINING	(verb, form of abstain) refrain from voting
 ABSTAINS	(verb, form of abstain) refrain from voting
-ABSTEMIOUS	(adjective) sparing in consumption of especially food and drink; - John Galsworthy
+ABSTEMIOUS	(adjective) sparing in consumption of especially food and drink
 ABSTEMIOUSLY	(adverb) in a sparing manner; without overindulgence
 ABSTEMIOUSNESS	(noun) restricted to bare necessities
 ABSTEMIOUSNESSES	(noun, form of abstemiousness) restricted to bare necessities
@@ -513,9 +513,9 @@ ABSTRUSER	(adjective, form of abstruse) difficult to penetrate; incomprehensible
 ABSTRUSEST	(adjective, form of abstruse) difficult to penetrate; incomprehensible to one of ordinary understanding or knowledge
 ABSTRUSITIES	(noun, form of abstrusity) wisdom that is recondite and abstruse and profound
 ABSTRUSITY	(noun) wisdom that is recondite and abstruse and profound
-ABSURD	(noun) a situation in which life seems irrational and meaningless; --Albert Camus\n(adjective) inconsistent with reason or logic or common sense; - Walter Lippman
-ABSURDER	(adjective, form of absurd) inconsistent with reason or logic or common sense; - Walter Lippman
-ABSURDEST	(adjective, form of absurd) inconsistent with reason or logic or common sense; - Walter Lippman
+ABSURD	(noun) a situation in which life seems irrational and meaningless; --Albert Camus\n(adjective) inconsistent with reason or logic or common sense
+ABSURDER	(adjective, form of absurd) inconsistent with reason or logic or common sense
+ABSURDEST	(adjective, form of absurd) inconsistent with reason or logic or common sense
 ABSURDITIES	(noun, form of absurdity) a message whose content is at variance with reason
 ABSURDITY	(noun) a message whose content is at variance with reason
 ABSURDLY	(adverb) in an absurd manner or to an absurd degree
@@ -880,15 +880,15 @@ ACCUSANT	An accuser. Bp. Hall.
 ACCUSANTS	(form of accusant) An accuser. Bp. Hall.
 ACCUSATION	(noun) a formal charge of wrongdoing brought against a person; the act of imputing blame or guilt
 ACCUSATIONS	(noun, form of accusation) a formal charge of wrongdoing brought against a person; the act of imputing blame or guilt
-ACCUSATIVE	(noun) the case of nouns serving as the direct object of a verb\n(adjective) containing or expressing accusation; ; ; - O.Henry
+ACCUSATIVE	(noun) the case of nouns serving as the direct object of a verb\n(adjective) containing or expressing accusation
 ACCUSATIVES	(noun, form of accusative) the case of nouns serving as the direct object of a verb
-ACCUSATORY	(adjective) containing or expressing accusation; ; ; - O.Henry
+ACCUSATORY	(adjective) containing or expressing accusation
 ACCUSE	(verb) bring an accusation against; level a charge against
 ACCUSED	(noun) a defendant in a criminal proceeding\n(verb, form of accuse) bring an accusation against; level a charge against
 ACCUSER	(noun) someone who imputes guilt or blame
 ACCUSERS	(noun, form of accuser) someone who imputes guilt or blame
 ACCUSES	(verb, form of accuse) bring an accusation against; level a charge against
-ACCUSING	(verb, form of accuse) bring an accusation against; level a charge against\n(adjective) containing or expressing accusation; ; ; - O.Henry
+ACCUSING	(verb, form of accuse) bring an accusation against; level a charge against\n(adjective) containing or expressing accusation
 ACCUSINGLY	(adverb) in an accusing manner
 ACCUSTOM	(verb) make psychologically or physically used (to something)
 ACCUSTOMED	(verb, form of accustom) make psychologically or physically used (to something)\n(adjective) (often followed by `to') in the habit of or adapted to
@@ -1088,7 +1088,7 @@ ACNES	(noun, form of acne) an inflammatory disease involving the sebaceous gland
 ACNODE	An isolated point not upon a curve, but whose coördinates satisfy the equation of the curve so that it is considered as belonging to the curve.
 ACNODES	(form of acnode) An isolated point not upon a curve, but whose coördinates satisfy the equation of the curve so that it is considered as belonging to the curve.
 ACOCK	In a cocked or turned up fashion.
-ACOLD	(adjective) of persons; feeling cold; - Shakespeare
+ACOLD	(adjective) of persons; feeling cold
 ACOLYTE	(noun) someone who assists a priest or minister in a liturgical service; a cleric ordained in the highest of the minor orders in the Roman Catholic Church but not in the Anglican Church or the Eastern Orthodox Churches
 ACOLYTES	(noun, form of acolyte) someone who assists a priest or minister in a liturgical service; a cleric ordained in the highest of the minor orders in the Roman Catholic Church but not in the Anglican Church or the Eastern Orthodox Churches
 ACONITE	(noun) any of various usually poisonous plants of the genus Aconitum having tuberous roots and palmately lobed leaves and blue or white flowers
@@ -1344,7 +1344,7 @@ ADAGIO	(noun) (music) a composition played in adagio tempo (slowly and gracefull
 ADAGIOS	(noun, form of adagio) (music) a composition played in adagio tempo (slowly and gracefully)
 ADAMANCE	(noun) resoluteness by virtue of being unyielding and inflexible
 ADAMANCES	(noun, form of adamance) resoluteness by virtue of being unyielding and inflexible
-ADAMANT	(noun) very hard native crystalline carbon valued as a gem\n(adjective) impervious to pleas, persuasion, requests, reason; ; - W.Churchill
+ADAMANT	(noun) very hard native crystalline carbon valued as a gem\n(adjective) impervious to pleas, persuasion, requests, reason
 ADAMANTINE	(adjective) consisting of or having the hardness of adamant
 ADAMANTLY	(adverb) inflexibly; unshakably
 ADAMANTS	(noun, form of adamant) very hard native crystalline carbon valued as a gem
@@ -1401,7 +1401,7 @@ ADDITIVES	(noun, form of additive) something added to enhance food or gasoline o
 ADDITORY	Tending to add; making some addition. [R.] Arbuthnot.
 ADDLE	(verb) mix up or confuse
 ADDLED	(verb, form of addle) mix up or confuse\n(adjective) (of eggs) no longer edible
-ADDLEPATED	(adjective) stupid and confused; ; - Isaac Sterne
+ADDLEPATED	(adjective) stupid and confused
 ADDLES	(verb, form of addle) mix up or confuse
 ADDLING	(verb, form of addle) mix up or confuse
 ADDRESS	(noun) (computer science) the code that identifies where a piece of information is stored\n(verb) speak to
@@ -1820,7 +1820,7 @@ ADVENT	(noun) arrival that has been awaited (especially of something momentous)
 ADVENTITIA	(noun) an enveloping or covering membrane or layer of body tissue
 ADVENTITIAL	(adjective) of or pertaining to the adventitia
 ADVENTITIAS	(noun, form of adventitia) an enveloping or covering membrane or layer of body tissue
-ADVENTITIOUS	(adjective) associated by chance and not an integral part; - Frederick W. Robertson
+ADVENTITIOUS	(adjective) associated by chance and not an integral part
 ADVENTITIOUSLY	(form of adventitious) 1. Added extrinsically; not essentially inherent; accidental or causal; additional; supervenient; foreign. To things of great dimensions, if we annex an adventitious idea of terror, they become without comparison greater. Burke. 2. (Nat. Hist.) Out of the proper or usual place; as, adventitious buds or roots. 3. (Bot.) Accidentally or sparingly spontaneous in a country or district; not fully naturalized; adventive; -- applied to foreign plants. 4. (Med.) Acquired, as diseases; accidental. -- Ad`ven*ti"tious*ly, adv. -- Ad`ven*ti"tious*ness, n.
 ADVENTIVE	(adjective) not native and not fully established; locally or temporarily naturalized
 ADVENTIVES	(form of adventive) 1. Accidental. 2. (Bot.) Adventitious. Gray. A thing or person coming from without; an immigrant. [R.] Bacon.
@@ -2019,7 +2019,7 @@ AEROSTATICS	The science that treats of the equilibrium of elastic fluids, or tha
 AEROSTATS	(form of aerostat) 1. A balloon. 2. A balloonist; an aëronaut.
 AERUGO	The rust of any metal, esp. of brass or copper; verdigris.
 AERUGOS	(form of aerugo) The rust of any metal, esp. of brass or copper; verdigris.
-AERY	(noun) the lofty nest of a bird of prey (such as a hawk or eagle)\n(adjective) characterized by lightness and insubstantiality; as impalpable or intangible as air; - Thomas Carlyle
+AERY	(noun) the lofty nest of a bird of prey (such as a hawk or eagle)\n(adjective) characterized by lightness and insubstantiality; as impalpable or intangible as air
 AESTHETE	(noun) one who professes great sensitivity to the beauty of art and nature
 AESTHETES	(noun, form of aesthete) one who professes great sensitivity to the beauty of art and nature
 AESTHETIC	(noun) (philosophy) a philosophical theory as to what is beautiful\n(adjective) relating to or dealing with the subject of aesthetics
@@ -2098,7 +2098,7 @@ AFFILIATION	(noun) a social or business relationship
 AFFILIATIONS	(noun, form of affiliation) a social or business relationship
 AFFINAL	(adjective) (anthropology) related by marriage
 AFFINE	(noun) (anthropology) kin by marriage\n(adjective) (mathematics) of or pertaining to the geometry of affine transformations
-AFFINED	(adjective) closely related; - Wallace Stevens
+AFFINED	(adjective) closely related
 AFFINELY	(form of affine) To refine. [Obs.] Holland.
 AFFINES	(noun, form of affine) (anthropology) kin by marriage
 AFFINITIES	(noun, form of affinity) (immunology) the attraction between an antigen and an antibody
@@ -2182,9 +2182,9 @@ AFGHANIS	(noun, form of afghani) the basic unit of money in Afghanistan
 AFGHANS	(noun, form of afghan) a blanket knitted or crocheted in strips or squares; sometimes used as a shawl
 AFICIONADO	(noun) a fan of bull fighting
 AFICIONADOS	(noun, form of aficionado) a fan of bull fighting
-AFIELD	(adverb) far away from home or one's usual surroundings; - R.A.Hall
+AFIELD	(adverb) far away from home or one's usual surroundings
 AFIRE	(adjective) lighted up by or as by fire or flame
-AFLAME	(adjective) keenly excited (especially sexually) or indicating excitement; - Bram Stoker
+AFLAME	(adjective) keenly excited (especially sexually) or indicating excitement
 AFLATOXIN	(noun) a potent carcinogen from the fungus Aspergillus; can be produced and stored for use as a bioweapon
 AFLATOXINS	(noun, form of aflatoxin) a potent carcinogen from the fungus Aspergillus; can be produced and stored for use as a bioweapon
 AFLOAT	(adjective) aimlessly drifting
@@ -2380,7 +2380,7 @@ AGHA	(noun) title for a civil or military leader (especially in Turkey)
 AGHAS	(noun, form of agha) title for a civil or military leader (especially in Turkey)
 AGHAST	(adjective) struck with fear, dread, or consternation
 AGILE	(adjective) moving quickly and lightly
-AGILELY	(adverb) in a nimble or agile manner; with quickness and lightness and ease; - Charles Dickens
+AGILELY	(adverb) in a nimble or agile manner; with quickness and lightness and ease
 AGILITIES	(noun, form of agility) the gracefulness of a person or animal that is quick and nimble
 AGILITY	(noun) the gracefulness of a person or animal that is quick and nimble
 AGING	(noun) acquiring desirable qualities by being left undisturbed for some time\n(verb, form of age) begin to seem older; get older
@@ -2484,7 +2484,7 @@ AGRARIANS	(form of agrarian) 1. Pertaining to fields, or lands, or their tenure;
 AGREE	(verb) be in accord; be in agreement
 AGREEABILITIES	(noun, form of agreeability) a temperamental disposition to be agreeable
 AGREEABILITY	(noun) a temperamental disposition to be agreeable
-AGREEABLE	(adjective) conforming to your own liking or feelings or nature; ; ; - Disraeli
+AGREEABLE	(adjective) conforming to your own liking or feelings or nature
 AGREEABLENESS	(noun) pleasantness resulting from agreeable conditions
 AGREEABLENESSES	(noun, form of agreeableness) pleasantness resulting from agreeable conditions
 AGREEABLY	(adverb) in an enjoyable manner
@@ -3083,7 +3083,7 @@ ALLAYS	(verb, form of allay) lessen the intensity of or calm
 ALLEGATION	(noun) (law) a formal accusation against somebody (often in a court of law)
 ALLEGATIONS	(noun, form of allegation) (law) a formal accusation against somebody (often in a court of law)
 ALLEGE	(verb) report or maintain
-ALLEGED	(verb, form of allege) report or maintain\n(adjective) declared but not proved; - Wall Street Journal
+ALLEGED	(verb, form of allege) report or maintain\n(adjective) declared but not proved
 ALLEGEDLY	(adverb) according to what has been alleged
 ALLEGER	One who affirms or declares.
 ALLEGERS	(form of alleger) One who affirms or declares.
@@ -3416,7 +3416,7 @@ ALTERCATES	(verb, form of altercate) have a disagreement over something
 ALTERCATING	(verb, form of altercate) have a disagreement over something
 ALTERCATION	(noun) noisy quarrel
 ALTERCATIONS	(noun, form of altercation) noisy quarrel
-ALTERED	(verb, form of alter) cause to change; make different; cause a transformation\n(adjective) changed in form or character without becoming something else; ; ; - Charles Dickens
+ALTERED	(verb, form of alter) cause to change; make different; cause a transformation\n(adjective) changed in form or character without becoming something else
 ALTERER	(form of alter) 1. To make otherwise; to change in some respect, either partially or wholly; to vary; to modify. "To alter the king's course." "To alter the condition of a man." "No power in Venice can alter a decree." Shak. It gilds all objects, but it alters none. Pope. My covenant will I not break, nor alter the thing that is gone out of my lips. Ps. lxxxix. 34. 2. To agitate; to affect mentally. [Obs.] Milton. 3. To geld. [Colloq.] Syn. -- Change, Alter. Change is generic and the stronger term. It may express a loss of identity, or the substitution of one thing in place of another; alter commonly expresses a partial change, or a change in form or details without destroying identity. To become, in some respects, different; to vary; to change; as, the weather alters almost daily; rocks or minerals alter by exposure. "The law of the Medes and Persians, which altereth not." Dan. vi. 8.
 ALTERING	(noun) the sterilization of an animal\n(verb, form of alter) cause to change; make different; cause a transformation
 ALTERNATE	(noun) someone who takes the place of another person\n(verb) go back and forth; swing back and forth between two states or conditions
@@ -3747,7 +3747,7 @@ AMETROPIC	(adjective) of or relating to an abnormal condition of the eye in whic
 AMIA	(noun) type genus of the Amiidae
 AMIABILITIES	(noun, form of amiability) a cheerful and agreeable mood
 AMIABILITY	(noun) a cheerful and agreeable mood
-AMIABLE	(adjective) disposed to please; - Hal Hinson
+AMIABLE	(adjective) disposed to please
 AMIABLENESS	(noun) a disposition to be friendly and approachable (easy to talk to)
 AMIABLENESSES	(noun, form of amiableness) a disposition to be friendly and approachable (easy to talk to)
 AMIABLY	(adverb) in an affable manner
@@ -5352,7 +5352,7 @@ APANAGE	(noun) any customary and rightful perquisite appropriate to your station
 APANAGES	(noun, form of apanage) any customary and rightful perquisite appropriate to your station in life
 APAREJO	A kind of pack saddle used in the American military service and among the Spanish Americans. It is made of leather stuffed with hay, moss, or the like.
 APAREJOS	(form of aparejo) A kind of pack saddle used in the American military service and among the Spanish Americans. It is made of leather stuffed with hay, moss, or the like.
-APART	(adjective) remote and separate physically or socially; ; - W.H.Hudson\n(adverb) separated or at a distance in place or position or time
+APART	(adjective) remote and separate physically or socially\n(adverb) separated or at a distance in place or position or time
 APARTHEID	(noun) a social policy or racial segregation involving political and economic and legal discrimination against people who are not Whites; the former official policy in South Africa
 APARTHEIDS	(noun, form of apartheid) a social policy or racial segregation involving political and economic and legal discrimination against people who are not Whites; the former official policy in South Africa
 APARTMENT	(noun) a suite of rooms usually on one floor of an apartment house
@@ -5645,11 +5645,11 @@ APPARITIONS	(noun, form of apparition) a ghostly appearing figure
 APPARITOR	1. Formerly, an officer who attended magistrates and judges to execute their orders. Before any of his apparitors could execute the sentence, he was himself summoned away by a sterner apparitor to the other world. De Quincey. 2. (Law) A messenger or officer who serves the process of an ecclesiastical court. Bouvier.
 APPARITORS	(form of apparitor) 1. Formerly, an officer who attended magistrates and judges to execute their orders. Before any of his apparitors could execute the sentence, he was himself summoned away by a sterner apparitor to the other world. De Quincey. 2. (Law) A messenger or officer who serves the process of an ecclesiastical court. Bouvier.
 APPEAL	(noun) earnest or urgent request\n(verb) take a court case to a higher court for review
-APPEALABLE	(adjective) capable of being appealed especially to a higher tribunal; - New Republic
+APPEALABLE	(adjective) capable of being appealed especially to a higher tribunal
 APPEALED	(verb, form of appeal) take a court case to a higher court for review
 APPEALER	One who makes an appeal.
 APPEALERS	(form of appealer) One who makes an appeal.
-APPEALING	(verb, form of appeal) take a court case to a higher court for review\n(adjective) able to attract interest or draw favorable attention; - Vincent Starrett
+APPEALING	(verb, form of appeal) take a court case to a higher court for review\n(adjective) able to attract interest or draw favorable attention
 APPEALINGLY	(adverb) in an appealing manner
 APPEALS	(noun, form of appeal) earnest or urgent request\n(verb, form of appeal) take a court case to a higher court for review
 APPEAR	(verb) give a certain impression or have a certain outward aspect
@@ -5710,16 +5710,16 @@ APPERTAIN	(verb) be a part or attribute of
 APPERTAINED	(verb, form of appertain) be a part or attribute of
 APPERTAINING	(verb, form of appertain) be a part or attribute of
 APPERTAINS	(verb, form of appertain) be a part or attribute of
-APPETENCE	(noun) a feeling of craving something; ; - Granville Hicks
-APPETENCES	(noun, form of appetence) a feeling of craving something; ; - Granville Hicks
-APPETENCIES	(noun, form of appetency) a feeling of craving something; ; - Granville Hicks
-APPETENCY	(noun) a feeling of craving something; ; - Granville Hicks
+APPETENCE	(noun) a feeling of craving something
+APPETENCES	(noun, form of appetence) a feeling of craving something
+APPETENCIES	(noun, form of appetency) a feeling of craving something
+APPETENCY	(noun) a feeling of craving something
 APPETENT	(adjective) marked by eager desire
 APPETISER	(noun) food or drink to stimulate the appetite (usually served before a meal or as the first course)
 APPETISERS	(noun, form of appetiser) food or drink to stimulate the appetite (usually served before a meal or as the first course)
 APPETISING	(adjective) appealing to or stimulating the appetite especially in appearance or aroma
-APPETITE	(noun) a feeling of craving something; ; - Granville Hicks
-APPETITES	(noun, form of appetite) a feeling of craving something; ; - Granville Hicks
+APPETITE	(noun) a feeling of craving something
+APPETITES	(noun, form of appetite) a feeling of craving something
 APPETITIVE	(adjective) of or relating to appetite
 APPETIZER	(noun) food or drink to stimulate the appetite (usually served before a meal or as the first course)
 APPETIZERS	(noun, form of appetizer) food or drink to stimulate the appetite (usually served before a meal or as the first course)
@@ -5756,7 +5756,7 @@ APPLICATIVELY	(form of applicative) Having of being applied or used; applying; a
 APPLICATOR	(noun) a device for applying a substance
 APPLICATORS	(noun, form of applicator) a device for applying a substance
 APPLICATORY	(adjective) readily applicable or practical
-APPLIED	(verb, form of apply) put into service; make work or employ for a particular purpose or for its inherent or natural purpose\n(adjective) concerned with concrete problems or data rather than with fundamental principles; ; ; - Sidney Hook
+APPLIED	(verb, form of apply) put into service; make work or employ for a particular purpose or for its inherent or natural purpose\n(adjective) concerned with concrete problems or data rather than with fundamental principles
 APPLIER	(noun) a person who requests or seeks something such as assistance or employment or admission
 APPLIERS	(noun, form of applier) a person who requests or seeks something such as assistance or employment or admission
 APPLIES	(verb, form of apply) put into service; make work or employ for a particular purpose or for its inherent or natural purpose
@@ -5833,7 +5833,7 @@ APPREHENDS	(verb, form of apprehend) get the meaning of something
 APPREHENSIBLE	(adjective) capable of being apprehended or understood
 APPREHENSION	(noun) fearful expectation or anticipation
 APPREHENSIONS	(noun, form of apprehension) fearful expectation or anticipation
-APPREHENSIVE	(adjective) quick to understand; - Nathaniel Hawthorne
+APPREHENSIVE	(adjective) quick to understand
 APPREHENSIVELY	(adverb) with anxiety or apprehension
 APPREHENSIVENESS	(noun) fearful expectation or anticipation
 APPREHENSIVENESSES	(noun, form of apprehensiveness) fearful expectation or anticipation
@@ -6646,7 +6646,7 @@ ARTERIOSCLEROTIC	(adjective) affected by arteriosclerosis
 ARTERIOVENOUS	(adjective) connecting an artery to a vein
 ARTERITIS	(noun) inflammation of an artery
 ARTERY	(noun) a blood vessel that carries blood from the heart to the body
-ARTFUL	(adjective) not straightforward or candid; giving a false appearance of frankness; - David Cannadine
+ARTFUL	(adjective) not straightforward or candid; giving a false appearance of frankness
 ARTFULLY	(adverb) in an artful manner
 ARTFULNESS	(noun) the quality of being adroit in taking unfair advantage
 ARTFULNESSES	(noun, form of artfulness) the quality of being adroit in taking unfair advantage
@@ -6765,7 +6765,7 @@ ASCENDANCE	(noun) the state that exists when one person or group has power over 
 ASCENDANCES	(noun, form of ascendance) the state that exists when one person or group has power over another
 ASCENDANCIES	(noun, form of ascendancy) the state that exists when one person or group has power over another
 ASCENDANCY	(noun) the state that exists when one person or group has power over another
-ASCENDANT	(noun) position or state of being dominant or in control\n(adjective) tending or directed upward; - John Ruskin
+ASCENDANT	(noun) position or state of being dominant or in control\n(adjective) tending or directed upward
 ASCENDANTLY	(form of ascendant) 1. Ascent; height; elevation. [R.] Sciences that were then in their highest ascendant. Temple. 2. (Astrol.) The horoscope, or that degree of the ecliptic which rises above the horizon at the moment of one's birth; supposed to have a commanding influence on a person's life and fortune. Note: Hence the phrases To be in the ascendant, to have commanding power or influence, and Lord of the ascendant, one who has possession of such power or influence; as, to rule, for a while, lord of the ascendant. Burke. 3. Superiority, or commanding influence; ascendency; as, one man has the ascendant over another. Chievres had acquired over the mind of the young monarch the ascendant not only of a tutor, but of a parent. Robertson. 4. An ancestor, or one who precedes in genealogy or degrees of kindred; a relative in the ascending line; a progenitor; -- opposed to descendant. Ayliffe. 1. Rising toward the zenith; above the horizon. The constellation . . . about that time ascendant. Browne. 2. Rising; ascending. Ruskin. 3. Superior; surpassing; ruling. An ascendant spirit over him. South. The ascendant community obtained a surplus of wealth. J. S. Mill. Without some power of persuading or confuting, of defending himself against accusations, . . . no man could possibly hold an ascendent position. Grote.
 ASCENDANTS	(noun, form of ascendant) position or state of being dominant or in control
 ASCENDED	(verb, form of ascend) travel up,
@@ -6773,7 +6773,7 @@ ASCENDENCE	(noun) the state that exists when one person or group has power over 
 ASCENDENCES	(noun, form of ascendence) the state that exists when one person or group has power over another
 ASCENDENCIES	(noun, form of ascendency) the state that exists when one person or group has power over another
 ASCENDENCY	(noun) the state that exists when one person or group has power over another
-ASCENDENT	(noun) position or state of being dominant or in control\n(adjective) tending or directed upward; - John Ruskin
+ASCENDENT	(noun) position or state of being dominant or in control\n(adjective) tending or directed upward
 ASCENDENTS	(noun, form of ascendent) position or state of being dominant or in control
 ASCENDER	(noun) someone who ascends
 ASCENDERS	(noun, form of ascender) someone who ascends
@@ -6783,7 +6783,7 @@ ASCENDS	(verb, form of ascend) travel up,
 ASCENSION	(noun) (Christianity) celebration of the Ascension of Christ into heaven; observed on the 40th day after Easter
 ASCENSIONAL	(adjective) tending to rise
 ASCENSIONS	(noun, form of ascension) (Christianity) celebration of the Ascension of Christ into heaven; observed on the 40th day after Easter
-ASCENSIVE	(adjective) tending or directed upward; - John Ruskin
+ASCENSIVE	(adjective) tending or directed upward
 ASCENT	(noun) an upward slope or grade (as in a road)
 ASCENTS	(noun, form of ascent) an upward slope or grade (as in a road)
 ASCERTAIN	(verb) establish after a calculation, investigation, experiment, survey, or study
@@ -6842,7 +6842,7 @@ ASHAMEDLY	(adverb) with a feeling of shame
 ASHCAN	(noun) a bin that holds rubbish until it is collected
 ASHCANS	(noun, form of ashcan) a bin that holds rubbish until it is collected
 ASHED	(verb, form of ash) convert into ashes
-ASHEN	(adjective) anemic looking from illness or emotion; ; ; ; ; - Mary W. Shelley
+ASHEN	(adjective) anemic looking from illness or emotion
 ASHES	(noun, form of ash) the residue that remains when something is burned\n(verb, form of ash) convert into ashes
 ASHIER	(adjective, form of ashy) of a light grey
 ASHIEST	(adjective, form of ashy) of a light grey
@@ -6868,12 +6868,12 @@ ASININELY	(form of asinine) Of or belonging to, or having the qualities of, the 
 ASININITIES	(noun, form of asininity) the quality of being asinine; stupidity combined with stubbornness
 ASININITY	(noun) the quality of being asinine; stupidity combined with stubbornness
 ASK	(verb) inquire about
-ASKANCE	(adjective) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy; - Elizabeth Bowen\n(adverb) with suspicion or disapproval
-ASKANT	(adjective) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy; - Elizabeth Bowen
+ASKANCE	(adjective) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy\n(adverb) with suspicion or disapproval
+ASKANT	(adjective) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy
 ASKED	(verb, form of ask) inquire about
 ASKER	(noun) someone who asks a question
 ASKERS	(noun, form of asker) someone who asks a question
-ASKEW	(adjective) turned or twisted toward one side; - G.K.Chesterton\n(adverb) turned or twisted to one side
+ASKEW	(adjective) turned or twisted toward one side\n(adverb) turned or twisted to one side
 ASKING	(noun) the verbal act of requesting\n(verb, form of ask) inquire about
 ASKINGS	(noun, form of asking) the verbal act of requesting
 ASKS	(verb, form of ask) inquire about
@@ -6964,7 +6964,7 @@ ASPIS	(noun) horned vipers
 ASPISES	(noun, form of aspis) horned vipers
 ASPISH	Pertaining to, or like, an asp.
 ASPS	(noun, form of asp) of southern Europe; similar to but smaller than the adder
-ASQUINT	(adjective) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy; - Elizabeth Bowen
+ASQUINT	(adjective) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy
 ASS	(noun) the fleshy part of the human body that you sit on
 ASSAGAI	(noun) the slender spear of the Bantu-speaking people of Africa
 ASSAGAIED	(form of assagai) A spear used by tribes in South Africa as a missile and for stabbing, a kind of light javelin.
@@ -7142,7 +7142,7 @@ ASSONANT	(adjective) having the same sound (especially the same vowel sound) occ
 ASSONANTAL	Assonant.
 ASSONANTS	(form of assonant) 1. Having a resemblance of sounds. 2. (Pros.) Pertaining to the peculiar species of rhyme called assonance; not consonant.
 ASSORT	(verb) keep company with; hang out with
-ASSORTED	(verb, form of assort) keep company with; hang out with\n(adjective) consisting of a haphazard assortment of different kinds; ; ; ; ; ; - I.A.Richards
+ASSORTED	(verb, form of assort) keep company with; hang out with\n(adjective) consisting of a haphazard assortment of different kinds
 ASSORTER	(form of assort) 1. To separate and distribute into classes, as things of a like kind, nature, or quality, or which are suited to a like purpose; to classify; as, to assort goods. Note: [Rarely applied to persons.] They appear . . . no ways assorted to those with whom they must associate. Burke. 2. To furnish with, or make up of, various sorts or a variety of goods; as, to assort a cargo. To agree; to be in accordance; to be adapted; to suit; to fall into a class or place. Mitford.
 ASSORTING	(verb, form of assort) keep company with; hang out with
 ASSORTMENT	(noun) a collection containing a variety of sorts of things
@@ -8239,7 +8239,7 @@ AWEIGH	(adjective) (used of an anchor) hanging clear of the bottom
 AWEING	(verb, form of awe) inspire awe in
 AWELESS	(adjective) devoid of any feeling of awe or reverence
 AWES	(noun, form of awe) an overwhelming feeling of wonder or admiration\n(verb, form of awe) inspire awe in
-AWESOME	(adjective) inspiring awe or admiration or wonder; ; ; ; - Melville
+AWESOME	(adjective) inspiring awe or admiration or wonder
 AWESOMELY	(form of awesome) 1. Causing awe; appalling; awful; as, an awesome sight. Wright. 2. Expressive of awe or terror. An awesome glance up at the auld castle. Sir W. Scott.
 AWESOMENESS	The quality of being awesome.
 AWESOMENESSES	(form of awesomeness) The quality of being awesome.
@@ -8252,7 +8252,7 @@ AWFULLY	(adverb) used as intensifiers
 AWFULNESS	(noun) a quality of extreme unpleasantness
 AWFULNESSES	(noun, form of awfulness) a quality of extreme unpleasantness
 AWHILE	(adverb) for a short time
-AWING	(verb, form of awe) inspire awe in\n(adjective) inspiring awe or admiration or wonder; ; ; ; - Melville
+AWING	(verb, form of awe) inspire awe in\n(adjective) inspiring awe or admiration or wonder
 AWKWARD	(adjective) causing inconvenience
 AWKWARDER	(adjective, form of awkward) causing inconvenience
 AWKWARDEST	(adjective, form of awkward) causing inconvenience
@@ -8276,7 +8276,7 @@ AWOKE	(verb, form of awake) stop sleeping
 AWOKEN	(verb, form of awake) stop sleeping
 AWOL	(noun) one who is away or absent without leave\n(adjective) absent without permission
 AWOLS	(noun, form of awol) one who is away or absent without leave
-AWRY	(adjective) turned or twisted toward one side; - G.K.Chesterton\n(adverb) away from the correct or expected course
+AWRY	(adjective) turned or twisted toward one side\n(adverb) away from the correct or expected course
 AXAL	[See Axial.] [R.]
 AXE	(noun) an edge tool with a heavy bladed head mounted across a handle\n(verb) chop or split with an ax
 AXED	(verb, form of axe) chop or split with an ax

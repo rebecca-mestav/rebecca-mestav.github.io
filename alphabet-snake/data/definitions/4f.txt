@@ -49,7 +49,7 @@ OBEAH	(noun) (West Indies) followers of a religious system involving witchcraft 
 OBEAHS	(noun, form of obeah) (West Indies) followers of a religious system involving witchcraft and sorcery
 OBEDIENCE	(noun) the act of obeying; dutiful or submissive behavior with respect to another person
 OBEDIENCES	(noun, form of obedience) the act of obeying; dutiful or submissive behavior with respect to another person
-OBEDIENT	(adjective) dutifully complying with the commands or instructions of those in authority; ; ; ; - Edmund Burke
+OBEDIENT	(adjective) dutifully complying with the commands or instructions of those in authority
 OBEDIENTLY	(adverb) in an obedient manner
 OBEISANCE	(noun) bending the head or body or knee as a sign of reverence or submission or shame or greeting
 OBEISANCES	(noun, form of obeisance) bending the head or body or knee as a sign of reverence or submission or shame or greeting
@@ -134,8 +134,8 @@ OBLIGATELY	(form of obligate) 1. To bring or place under obligation, moral or le
 OBLIGATES	(verb, form of obligate) force somebody to do something
 OBLIGATI	(noun, form of obligato) a persistent but subordinate motif
 OBLIGATING	(verb, form of obligate) force somebody to do something
-OBLIGATION	(noun) the social force that binds you to the courses of action demanded by that force; ; - John D.Rockefeller Jr
-OBLIGATIONS	(noun, form of obligation) the social force that binds you to the courses of action demanded by that force; ; - John D.Rockefeller Jr
+OBLIGATION	(noun) the social force that binds you to the courses of action demanded by that force
+OBLIGATIONS	(noun, form of obligation) the social force that binds you to the courses of action demanded by that force
 OBLIGATO	(noun) a persistent but subordinate motif
 OBLIGATORILY	(adverb) in an obligatory manner
 OBLIGATORY	(adjective) morally or legally constraining or binding
@@ -213,14 +213,14 @@ OBSCURANTISTS	(noun, form of obscurantist) a person who is deliberately vague
 OBSCURANTS	(form of obscurant) One who obscures; one who prevents enlightenment or hinders the progress of knowledge and wisdom. Coleridge.
 OBSCURATION	The act or operation of obscuring; the state of being obscured; as, the obscuration of the moon in an eclipse. Sir J. Herschel.
 OBSCURATIONS	(form of obscuration) The act or operation of obscuring; the state of being obscured; as, the obscuration of the moon in an eclipse. Sir J. Herschel.
-OBSCURE	(verb) make less visible or unclear\n(adjective) not clearly understood or expressed; ; -Anatole Broyard; - P.A.Sorokin; - John Locke
+OBSCURE	(verb) make less visible or unclear\n(adjective) not clearly understood or expressed; ; -Anatole Broyard
 OBSCURED	(verb, form of obscure) make less visible or unclear
 OBSCURELY	(adverb) in an obscure manner
 OBSCURENESS	(noun) the state of being humble and unimportant
 OBSCURENESSES	(noun, form of obscureness) the state of being humble and unimportant
-OBSCURER	(adjective, form of obscure) not clearly understood or expressed; ; -Anatole Broyard; - P.A.Sorokin; - John Locke
+OBSCURER	(adjective, form of obscure) not clearly understood or expressed; ; -Anatole Broyard
 OBSCURES	(verb, form of obscure) make less visible or unclear
-OBSCUREST	(adjective, form of obscure) not clearly understood or expressed; ; -Anatole Broyard; - P.A.Sorokin; - John Locke
+OBSCUREST	(adjective, form of obscure) not clearly understood or expressed; ; -Anatole Broyard
 OBSCURING	(verb, form of obscure) make less visible or unclear
 OBSCURITIES	(noun, form of obscurity) the quality of being unclear or abstruse and hard to understand
 OBSCURITY	(noun) the quality of being unclear or abstruse and hard to understand
@@ -565,7 +565,7 @@ ODES	(noun, form of ode) a lyric poem with complex stanza forms
 ODEUM	A kind of theater in ancient Greece, smaller than the dramatic theater and roofed over, in which poets and musicians submitted their works to the approval of the public, and contended for prizes; -- hence, in modern usage, the name of a hall for musical or dramatic performances.
 ODEUMS	(form of odeum) A kind of theater in ancient Greece, smaller than the dramatic theater and roofed over, in which poets and musicians submitted their works to the approval of the public, and contended for prizes; -- hence, in modern usage, the name of a hall for musical or dramatic performances.
 ODIC	Of or pertaining to od. See Od. [Archaic] -- Od"ic*al*ly, adv.
-ODIOUS	(adjective) unequivocally detestable; ; ; ; - Edmund Burke
+ODIOUS	(adjective) unequivocally detestable
 ODIOUSLY	(adverb) in an offensive and hateful manner
 ODIOUSNESS	(noun) the quality of being offensive
 ODIOUSNESSES	(noun, form of odiousness) the quality of being offensive
@@ -1272,7 +1272,7 @@ OPPOSER	(noun) someone who offers opposition
 OPPOSERS	(noun, form of opposer) someone who offers opposition
 OPPOSES	(verb, form of oppose) be against; express opposition to
 OPPOSING	(verb, form of oppose) be against; express opposition to\n(adjective) characterized by active hostility
-OPPOSITE	(noun) a word that expresses a meaning opposed to the meaning of another word, in which case the two words are antonyms of each other\n(adjective) being directly across from each other; facing; - Longfellow
+OPPOSITE	(noun) a word that expresses a meaning opposed to the meaning of another word, in which case the two words are antonyms of each other\n(adjective) being directly across from each other; facing
 OPPOSITELY	(adverb) in an opposite position
 OPPOSITENESS	(noun) the relation between opposed entities
 OPPOSITENESSES	(noun, form of oppositeness) the relation between opposed entities
@@ -1408,7 +1408,7 @@ ORATING	(verb, form of orate) talk pompously
 ORATION	(noun) an instance of oratory
 ORATIONS	(noun, form of oration) an instance of oratory
 ORATOR	(noun) a person who delivers a speech or oration
-ORATORICAL	(adjective) characteristic of an orator or oratory; ; - Robert Graves
+ORATORICAL	(adjective) characteristic of an orator or oratory
 ORATORICALLY	(form of oratorical) Of or pertaining to an orator or to oratory; characterized by oratory; rhetorical; becoming to an orator; as, an oratorical triumph; an oratorical essay. -- Or`a*tor"ic*al*ly, adv.
 ORATORIES	(noun, form of oratory) addressing an audience formally (usually a long and rhetorical address and often pompous)
 ORATORIO	(noun) a musical composition for voices and orchestra based on a religious text
@@ -1669,7 +1669,7 @@ ORNATENESS	(noun) high-flown style; excessive use of verbal ornamentation
 ORNATENESSES	(noun, form of ornateness) high-flown style; excessive use of verbal ornamentation
 ORNERINESS	(noun) meanspirited disagreeable contrariness
 ORNERINESSES	(noun, form of orneriness) meanspirited disagreeable contrariness
-ORNERY	(adjective) having a difficult and contrary disposition; - Dorothy Sayers
+ORNERY	(adjective) having a difficult and contrary disposition
 ORNITHIC	Of or pertaining to birds; as, ornithic fossils. Owen.
 ORNITHINE	(noun) an amino acid that does not occur in proteins but is important in the formation of urea
 ORNITHINES	(noun, form of ornithine) an amino acid that does not occur in proteins but is important in the formation of urea
@@ -1943,7 +1943,7 @@ OTALGIAS	(noun, form of otalgia) an ache localized in the middle or inner ear
 OTALGIC	Of or pertaining to otalgia. -- n. A remedy for otalgia.
 OTALGIES	(form of otalgy) Pain in the ear; otalgia.
 OTALGY	Pain in the ear; otalgia.
-OTHER	(adjective) not the same one or ones already mentioned or implied; - the White Queen
+OTHER	(adjective) not the same one or ones already mentioned or implied
 OTHERGUESS	Of another kind or sort; in another way. "Otherguess arguments." Berkeley.
 OTHERNESS	(noun) the quality of being not alike; being distinct or different from that otherwise experienced or known
 OTHERNESSES	(noun, form of otherness) the quality of being not alike; being distinct or different from that otherwise experienced or known
@@ -2673,8 +2673,8 @@ OVERACTIVE	(adjective) more active than normal
 OVERACTIVITIES	(noun, form of overactivity) excessive activity
 OVERACTIVITY	(noun) excessive activity
 OVERACTS	(verb, form of overact) exaggerate one's acting
-OVERAGE	(noun) a surplus or excess of money or merchandise that is actually on hand and that exceeds expectations\n(adjective) too old to be useful; - Anthony Trollope
-OVERAGED	(adjective) too old to be useful; - Anthony Trollope
+OVERAGE	(noun) a surplus or excess of money or merchandise that is actually on hand and that exceeds expectations\n(adjective) too old to be useful
+OVERAGED	(adjective) too old to be useful
 OVERAGES	(noun, form of overage) a surplus or excess of money or merchandise that is actually on hand and that exceeds expectations
 OVERALL	(noun) (usually plural) work clothing consisting of denim trousers (usually with a bib and shoulder straps)\n(adjective) involving only main features
 OVERALLED	(form of overall) Everywhere. [Obs.] Chaucer.
@@ -2708,7 +2708,7 @@ OVERBITE	(noun) (dentistry) malocclusion in which the upper teeth extend abnorma
 OVERBITES	(noun, form of overbite) (dentistry) malocclusion in which the upper teeth extend abnormally far over the lower teeth
 OVERBLOW	1. To blow over, or be subdued. [R.] Spenser. 2. (Mus.) To force so much wind into a pipe that it produces an overtone, or a note higher than the natural note; thus, the upper octaves of a flute are produced by overblowing. To blow away; to dissipate by wind, or as by wind. When this cloud of sorrow's overblown. Waller.
 OVERBLOWING	(form of overblow) 1. To blow over, or be subdued. [R.] Spenser. 2. (Mus.) To force so much wind into a pipe that it produces an overtone, or a note higher than the natural note; thus, the upper octaves of a flute are produced by overblowing. To blow away; to dissipate by wind, or as by wind. When this cloud of sorrow's overblown. Waller.
-OVERBLOWN	(adjective) puffed up with vanity; ; ; ; - Newsweek
+OVERBLOWN	(adjective) puffed up with vanity
 OVERBLOWS	(form of overblow) 1. To blow over, or be subdued. [R.] Spenser. 2. (Mus.) To force so much wind into a pipe that it produces an overtone, or a note higher than the natural note; thus, the upper octaves of a flute are produced by overblowing. To blow away; to dissipate by wind, or as by wind. When this cloud of sorrow's overblown. Waller.
 OVERBOARD	(adverb) to extremes
 OVERBOIL	(verb) overflow or cause to overflow while boiling
@@ -2957,7 +2957,7 @@ OVERHANDS	(form of overhand) The upper hand; advantage; superiority; mastery. He
 OVERHANG	(noun) projection that extends beyond or hangs over something else\n(verb) project over
 OVERHANGING	(verb, form of overhang) project over
 OVERHANGS	(noun, form of overhang) projection that extends beyond or hangs over something else\n(verb, form of overhang) project over
-OVERHASTY	(adjective) done with very great haste and without due deliberation; - Shakespeare; - Arthur Geddes
+OVERHASTY	(adjective) done with very great haste and without due deliberation
 OVERHAUL	(noun) periodic maintenance on a car or machine\n(verb) travel past
 OVERHAULED	(verb, form of overhaul) travel past
 OVERHAULING	(verb, form of overhaul) travel past
@@ -3551,7 +3551,7 @@ OXBOW	(noun) the land inside an oxbow bend in a river
 OXBOWS	(noun, form of oxbow) the land inside an oxbow bend in a river
 OXCART	(noun) a cart that is drawn by an ox
 OXCARTS	(noun, form of oxcart) a cart that is drawn by an ox
-OXEN	(noun) domesticated bovine animals as a group regardless of sex or age; ; ; - Bible
+OXEN	(noun) domesticated bovine animals as a group regardless of sex or age
 OXES	(noun, form of ox) an adult castrated bull of the genus Bos; especially Bos taurus
 OXEYE	(noun) any North American shrubby perennial herb of the genus Heliopsis having large yellow daisylike flowers
 OXEYES	(noun, form of oxeye) any North American shrubby perennial herb of the genus Heliopsis having large yellow daisylike flowers

@@ -271,7 +271,7 @@ ECHOERS	(form of echoer) One who, or that which, echoes.
 ECHOES	(noun, form of echo) the repetition of a sound resulting from reflection of the sound waves\n(verb, form of echo) to say again or imitate
 ECHOGRAM	(noun) an image of a structure that is produced by ultrasonography (reflections of high-frequency sound waves); used to observe fetal growth or to study bodily organs
 ECHOGRAMS	(noun, form of echogram) an image of a structure that is produced by ultrasonography (reflections of high-frequency sound waves); used to observe fetal growth or to study bodily organs
-ECHOIC	(adjective) (of words) formed in imitation of a natural sound; ; - Harry Hoijer
+ECHOIC	(adjective) (of words) formed in imitation of a natural sound
 ECHOING	(verb, form of echo) to say again or imitate\n(adjective) (of sounds) repeating by reflection
 ECHOLALIA	(noun) an infant's repetition of sounds uttered by others
 ECHOLALIAS	(noun, form of echolalia) an infant's repetition of sounds uttered by others
@@ -345,8 +345,8 @@ ECRASEUR	An instrument intended to replace the knife in many operations, the par
 ECRASEURS	(form of ecraseur) An instrument intended to replace the knife in many operations, the parts operated on being severed by the crushing effect produced by the gradual tightening of a steel chain, so that hemorrhage rarely follows.
 ECRU	(noun) a very light brown
 ECRUS	(noun, form of ecru) a very light brown
-ECSTASIES	(noun, form of ecstasy) a state of being carried away by overwhelming emotion; - Charles Dickens
-ECSTASY	(noun) a state of being carried away by overwhelming emotion; - Charles Dickens
+ECSTASIES	(noun, form of ecstasy) a state of being carried away by overwhelming emotion
+ECSTASY	(noun) a state of being carried away by overwhelming emotion
 ECSTATIC	(adjective) feeling great rapture or delight
 ECSTATICALLY	(adverb) in an ecstatic manner
 ECSTATICS	(form of ecstatic) 1. Pertaining to, or caused by, ecstasy or excessive emotion; of the nature, or in a state, of ecstasy; as, ecstatic gaze; ecstatic trance. This ecstatic fit of love and jealousy. Hammond. 2. Delightful beyond measure; rapturous; ravishing; as, ecstatic bliss or joy. An enthusiast. [R.] Gauden.
@@ -798,7 +798,7 @@ EKED	(form of eke) To increase; to add to; to augment; -- now commonly used with
 EKES	(form of eke) To increase; to add to; to augment; -- now commonly used with out, the notion conveyed being to add to, or piece out by a laborious, inferior, or scanty addition; as, to eke out a scanty supply of one kind with some other. "To eke my pain." Spenser. He eked out by his wits an income of barely fifty pounds. Macaulay. In addition; also; likewise. [Obs. or Archaic] 'T will be prodigious hard to prove That this is eke the throne of love. Prior. A trainband captain eke was he Of famous London town. Cowper. Note: Eke serves less to unite than to render prominent a subjoined more important sentence or notion. Mätzner. An addition. [R.] Clumsy ekes that may well be spared. Geddes.
 EKING	(a) A lengthening or filling piece to make good a deficiency in length. (b) The carved work under the quarter piece at the aft part of the quarter gallery. [Written also eiking.]
 ELABORATE	(verb) add details, as to an account or idea; clarify the meaning of and discourse in a learned way, usually in writing\n(adjective) marked by complexity and richness of detail
-ELABORATED	(verb, form of elaborate) add details, as to an account or idea; clarify the meaning of and discourse in a learned way, usually in writing\n(adjective) developed or executed with care and in minute detail; ; - John Buchan
+ELABORATED	(verb, form of elaborate) add details, as to an account or idea; clarify the meaning of and discourse in a learned way, usually in writing\n(adjective) developed or executed with care and in minute detail
 ELABORATELY	(adverb) with elaboration
 ELABORATENESS	(noun) marked by elaborately complex detail
 ELABORATENESSES	(noun, form of elaborateness) marked by elaborately complex detail
@@ -868,7 +868,7 @@ ELDERS	(noun, form of elder) a person who is older than you are
 ELDERSHIP	(noun) the office of elder
 ELDERSHIPS	(noun, form of eldership) the office of elder
 ELDEST	(noun) the offspring who came first in the order of birth\n(adjective) first in order of birth
-ELDRITCH	(adjective) suggesting the operation of supernatural influences; ; ; - John Galsworthy; ; - Henry Kingsley
+ELDRITCH	(adjective) suggesting the operation of supernatural influences
 ELDS	(noun, form of eld) a late time of life
 ELECAMPANE	(noun) tall coarse Eurasian herb having daisylike yellow flowers with narrow petals whose rhizomatous roots are used medicinally
 ELECAMPANES	(noun, form of elecampane) tall coarse Eurasian herb having daisylike yellow flowers with narrow petals whose rhizomatous roots are used medicinally
@@ -1066,7 +1066,7 @@ ELEVENS	(noun, form of eleven) the cardinal number that is the sum of ten and on
 ELEVENTH	(noun) position 11 in a countable series of things\n(adjective) coming next after the tenth and just before the twelfth in position
 ELEVENTHS	(noun, form of eleventh) position 11 in a countable series of things
 ELF	(noun) (folklore) fairies that are somewhat mischievous
-ELFIN	(adjective) suggestive of an elf in strangeness and otherworldliness; ; - John Mason Brown
+ELFIN	(adjective) suggestive of an elf in strangeness and otherworldliness
 ELFINS	(form of elfin) Relating to elves. A little elf or urchin. Shenstone.
 ELFISH	(adjective) usually good-naturedly mischievous
 ELFISHLY	In an elfish manner.
@@ -1365,7 +1365,7 @@ EMBLEMED	(form of emblem) 1. Inlay; inlaid or mosaic work; something ornamental 
 EMBLEMENTS	(form of emblement) The growing crop, or profits of a crop which has been sown or planted; -- used especially in the plural. The produce of grass, trees, and the like, is not emblement. Wharton's Law Dict.
 EMBLEMING	(form of emblem) 1. Inlay; inlaid or mosaic work; something ornamental inserted in a surface. [Obs.] Milton. 2. A visible sign of an idea; an object, or the figure of an object, symbolizing and suggesting another object, or an idea, by natural aptness or by association; a figurative representation; a typical designation; a symbol; as, a balance is an emblem of justice; a scepter, the emblem of sovereignty or power; a circle, the emblem of eternity. "His cicatrice, an emblem of war, here on his sinister cheek." Shak. 3. A picture accompanied with a motto, a set of verse, or the like, intended as a moral lesson or meditation. Note: Writers and artists of the 17th century gave much attention and study to the composition of such emblems, and many collections of them were published. Syn. -- Sign; symbol; type; device; signal; token. -- Sign, Emblem, Symbol, Type. Sign is the generic word comprehending all significant representations. An emblem is a visible object representing another by a natural suggestion of characteristic qualities, or an habitual and recognized association; as, a circle, having no apparent beginning or end, is an emblem of eternity; a particular flag is the emblem of the country or ship which has adopted it for a sign and with which it is habitually associated. Between emblem and symbol the distinction is slight, and often one may be substituted for the other without impropriety. See Symbol. Thus, a circle is either an emblem or a symbol of eternity; a scepter, either an emblem or a symbol of authority; a lamb, either an emblem or a symbol of meekness. "An emblem is always of something simple; a symbol may be of something complex, as of a transaction . . . In consequence we do not speak of actions emblematic." C. J. Smith. A type is a representative example, or model, exhibiting the qualities common to all individuals of the class to which it belongs; as, the Monitor is a type of a class of war vessels. To represent by an emblem; to symbolize. [R.] Emblemed by the cozening fig tree. Feltham.
 EMBLEMS	(noun, form of emblem) special design or visual object representing a quality, type, group, etc.
-EMBODIED	(verb, form of embody) represent in bodily form\n(adjective) possessing or existing in bodily form; - Shakespeare
+EMBODIED	(verb, form of embody) represent in bodily form\n(adjective) possessing or existing in bodily form
 EMBODIER	One who embodies.
 EMBODIERS	(form of embodier) One who embodies.
 EMBODIES	(verb, form of embody) represent in bodily form
@@ -1914,7 +1914,7 @@ ENCOMIUMS	(noun, form of encomium) a formal expression of praise
 ENCOMPASS	(verb) include in scope; include as part of something broader; have as one's sphere or territory
 ENCOMPASSED	(verb, form of encompass) include in scope; include as part of something broader; have as one's sphere or territory
 ENCOMPASSES	(verb, form of encompass) include in scope; include as part of something broader; have as one's sphere or territory
-ENCOMPASSING	(verb, form of encompass) include in scope; include as part of something broader; have as one's sphere or territory\n(adjective) broad in scope or content; ; ; ; ; - T.G.Winner
+ENCOMPASSING	(verb, form of encompass) include in scope; include as part of something broader; have as one's sphere or territory\n(adjective) broad in scope or content
 ENCOMPASSMENT	(noun) including entirely
 ENCOMPASSMENTS	(noun, form of encompassment) including entirely
 ENCORE	(noun) an extra or repeated performance; usually given in response to audience demand\n(verb) request an encore, from a performer
@@ -1959,7 +1959,7 @@ ENCRYPTION	(noun) the activity of converting data or information into code
 ENCRYPTIONS	(noun, form of encryption) the activity of converting data or information into code
 ENCRYPTS	(verb, form of encrypt) convert ordinary language into code
 ENCUMBER	(verb) hold back
-ENCUMBERED	(verb, form of encumber) hold back\n(adjective) loaded to excess or impeded by a heavy load; - A.J.Liebling
+ENCUMBERED	(verb, form of encumber) hold back\n(adjective) loaded to excess or impeded by a heavy load
 ENCUMBERING	(verb, form of encumber) hold back
 ENCUMBERS	(verb, form of encumber) hold back
 ENCUMBRANCE	(noun) an onerous or difficult concern
@@ -2191,7 +2191,7 @@ ENERGIES	(noun, form of energy) (physics) a thermodynamic quantity equivalent to
 ENERGISE	(verb) raise to a higher energy level
 ENERGISED	(verb, form of energise) raise to a higher energy level
 ENERGISES	(verb, form of energise) raise to a higher energy level
-ENERGISING	(verb, form of energise) raise to a higher energy level\n(adjective) supplying motive force; - H.O.Taylor
+ENERGISING	(verb, form of energise) raise to a higher energy level\n(adjective) supplying motive force
 ENERGIZE	(verb) cause to be alert and energetic
 ENERGIZED	(verb, form of energize) cause to be alert and energetic
 ENERGIZER	(noun) someone who imparts energy and vitality and spirit to other people
@@ -2339,7 +2339,7 @@ ENGRAVES	(verb, form of engrave) carve, cut, or etch into a material or surface
 ENGRAVING	(noun) a print made from an engraving\n(verb, form of engrave) carve, cut, or etch into a material or surface
 ENGRAVINGS	(noun, form of engraving) a print made from an engraving
 ENGROSS	(verb) devote (oneself) fully to
-ENGROSSED	(verb, form of engross) devote (oneself) fully to\n(adjective) giving or marked by complete attention to; ; ; - Walter de la Mare
+ENGROSSED	(verb, form of engross) devote (oneself) fully to\n(adjective) giving or marked by complete attention to
 ENGROSSER	1. One who copies a writing in large, fair characters. 2. One who takes the whole; a person who purchases such quantities of articles in a market as to raise the price; a forestaller. Locke.
 ENGROSSERS	(form of engrosser) 1. One who copies a writing in large, fair characters. 2. One who takes the whole; a person who purchases such quantities of articles in a market as to raise the price; a forestaller. Locke.
 ENGROSSES	(verb, form of engross) devote (oneself) fully to
@@ -2466,7 +2466,7 @@ ENOLS	(noun, form of enol) an organic compound that contains a hydroxyl group bo
 ENORM	Enormous. [Obs.] Spenser.
 ENORMITIES	(noun, form of enormity) the quality of being outrageous
 ENORMITY	(noun) the quality of being outrageous
-ENORMOUS	(adjective) extraordinarily large in size or extent or amount or power or degree; ; ; ; - Walter Lippman
+ENORMOUS	(adjective) extraordinarily large in size or extent or amount or power or degree
 ENORMOUSLY	(adverb) extremely
 ENORMOUSNESS	(noun) unusual largeness in size or extent or number
 ENORMOUSNESSES	(noun, form of enormousness) unusual largeness in size or extent or number
@@ -2865,7 +2865,7 @@ ENUNCIATIONS	(noun, form of enunciation) the articulation of speech regarded fro
 ENUNCIATOR	One who enunciates or proclaims.
 ENUNCIATORS	(form of enunciator) One who enunciates or proclaims.
 ENURE	To apply in use; to train; to discipline; to use or accustom till use gives little or no pain or inconvenience; to harden; to habituate; to practice habitually. "To inure our prompt obedience." Milton. He . . . did inure them to speak little. Sir T. North. Inured and exercised in learning. Robynson (More's Utopia). The poor, inured to drudgery and distress. Cowper. To pass into use; to take or have effect; to be applied; to serve to the use or benefit of; as, a gift of lands inures to the heirs. [Written also enure.]
-ENURED	(adjective) made tough by habitual exposure; ; - Robert Lynd; - V.S.Pritchett
+ENURED	(adjective) made tough by habitual exposure
 ENURES	(form of enure) To apply in use; to train; to discipline; to use or accustom till use gives little or no pain or inconvenience; to harden; to habituate; to practice habitually. "To inure our prompt obedience." Milton. He . . . did inure them to speak little. Sir T. North. Inured and exercised in learning. Robynson (More's Utopia). The poor, inured to drudgery and distress. Cowper. To pass into use; to take or have effect; to be applied; to serve to the use or benefit of; as, a gift of lands inures to the heirs. [Written also enure.]
 ENURESIS	(noun) inability to control the flow of urine and involuntary urination
 ENURESISES	(noun, form of enuresis) inability to control the flow of urine and involuntary urination
@@ -2930,7 +2930,7 @@ ENWOMBED	(form of enwomb) 1. To conceive in the womb. [Obs.] Spenser. 2. To bury
 ENWOMBING	(form of enwomb) 1. To conceive in the womb. [Obs.] Spenser. 2. To bury, as it were in a womb; to hide, as in a gulf, pit, or cavern. Donne.
 ENWOMBS	(form of enwomb) 1. To conceive in the womb. [Obs.] Spenser. 2. To bury, as it were in a womb; to hide, as in a gulf, pit, or cavern. Donne.
 ENWRAP	(verb) enclose or enfold completely with or as if with a covering
-ENWRAPPED	(verb, form of enwrap) enclose or enfold completely with or as if with a covering\n(adjective) giving or marked by complete attention to; ; ; - Walter de la Mare
+ENWRAPPED	(verb, form of enwrap) enclose or enfold completely with or as if with a covering\n(adjective) giving or marked by complete attention to
 ENWRAPPING	(verb, form of enwrap) enclose or enfold completely with or as if with a covering
 ENWRAPS	(verb, form of enwrap) enclose or enfold completely with or as if with a covering
 ENWREATHE	See Inwreathe. Shelton.
@@ -3910,7 +3910,7 @@ ETERNALIZE	(verb) make famous forever
 ETERNALIZED	(verb, form of eternalize) make famous forever
 ETERNALIZES	(verb, form of eternalize) make famous forever
 ETERNALIZING	(verb, form of eternalize) make famous forever
-ETERNALLY	(adverb) for a limitless time; ; - P.P.Bliss
+ETERNALLY	(adverb) for a limitless time
 ETERNALS	(form of eternal) 1. Without beginning or end of existence; always existing. The eternal God is thy refuge. Deut. xxxiii. 27. To know wether there were any real being, whose duration has been eternal. Locke. 2. Without end of existence or duration; everlasting; endless; immortal. That they may also obtain the salvation which is in Christ Jesus, with eternal glory. 2 Tim. ii. 10. 3. Continued without intermission; perpetual; ceaseless; constant. And fires eternal in thy temple shine. Dryden. 4. Existing at all times without change; immutable. Hobbes believed the eternal truths which he opposed. Dryden. What are the eternal objects of poetry among all nations, and at all times M. Arnold. 5. Exceedingly great or bad; -- used as a strong intensive. "Some eternal villain." The Eternal City, an appellation of Rome. Syn. -- Everlasting; endless; infinite; ceaseless; perpetual; interminable. See Everlasting. 1. One of the appellations of God. Law whereby the Eternal himself doth work. Hooker. 2. That which is endless and immortal. Young.
 ETERNE	Eternal. [Poetic] Shak. Built up to eterne significance. Mrs. Browning. See Etern.
 ETERNISE	(verb) make famous forever
@@ -3934,7 +3934,7 @@ ETHANOLS	(noun, form of ethanol) the intoxicating agent in fermented and distill
 ETHENE	(noun) a flammable colorless gaseous alkene; obtained from petroleum and natural gas and used in manufacturing many other chemicals; sometimes used as an anesthetic
 ETHENES	(noun, form of ethene) a flammable colorless gaseous alkene; obtained from petroleum and natural gas and used in manufacturing many other chemicals; sometimes used as an anesthetic
 ETHER	(noun) the fifth and highest element after air and earth and fire and water; was believed to be the substance composing all heavenly bodies
-ETHEREAL	(adjective) characterized by lightness and insubstantiality; as impalpable or intangible as air; - Thomas Carlyle
+ETHEREAL	(adjective) characterized by lightness and insubstantiality; as impalpable or intangible as air
 ETHEREALITIES	(form of ethereality) The state of being ethereal; etherealness. Something of that ethereality of thought and manner which belonged to Wordsworth's earlier lyrics. J. C. Shairp.
 ETHEREALITY	The state of being ethereal; etherealness. Something of that ethereality of thought and manner which belonged to Wordsworth's earlier lyrics. J. C. Shairp.
 ETHEREALIZATION	An ethereal or spiritlike state. J. H. Stirling.
@@ -3972,8 +3972,8 @@ ETHMOIDAL	(a) Like a sieve; cribriform. (b) Pertaining to, or in the region of, 
 ETHMOIDS	(noun, form of ethmoid) one of the eight bones of the cranium; a small bone filled with air spaces that forms part of the eye sockets and the nasal cavity
 ETHNARCH	(noun) the ruler of a province (as in the Roman Empire and Byzantine Empire) or certain religious rulers with secular authority
 ETHNARCHS	(noun, form of ethnarch) the ruler of a province (as in the Roman Empire and Byzantine Empire) or certain religious rulers with secular authority
-ETHNIC	(noun) a person who is a member of an ethnic group\n(adjective) denoting or deriving from or distinctive of the ways of living built up by a group of people; - J.F.Kennedy
-ETHNICAL	(adjective) denoting or deriving from or distinctive of the ways of living built up by a group of people; - J.F.Kennedy
+ETHNIC	(noun) a person who is a member of an ethnic group\n(adjective) denoting or deriving from or distinctive of the ways of living built up by a group of people
+ETHNICAL	(adjective) denoting or deriving from or distinctive of the ways of living built up by a group of people
 ETHNICALLY	(adverb) with respect to ethnicity
 ETHNICITIES	(noun, form of ethnicity) an ethnic quality or affiliation resulting from racial or cultural ties
 ETHNICITY	(noun) an ethnic quality or affiliation resulting from racial or cultural ties
@@ -4325,7 +4325,7 @@ EVERGLADES	(noun) a large subtropical swamp in southern Florida that is noted fo
 EVERGREEN	(noun) a plant having foliage that persists and remains green throughout the year\n(adjective) (of plants and shrubs) bearing foliage throughout the year
 EVERGREENS	(noun, form of evergreen) a plant having foliage that persists and remains green throughout the year
 EVERLASTING	(noun) any of various plants of various genera of the family Compositae having flowers that can be dried without loss of form or color\n(adjective) continuing forever or indefinitely
-EVERLASTINGLY	(adverb) for a limitless time; ; - P.P.Bliss
+EVERLASTINGLY	(adverb) for a limitless time
 EVERLASTINGNESS	(noun) the property of lasting forever
 EVERLASTINGNESSES	(noun, form of everlastingness) the property of lasting forever
 EVERLASTINGS	(noun, form of everlasting) any of various plants of various genera of the family Compositae having flowers that can be dried without loss of form or color
@@ -4338,7 +4338,7 @@ EVERTING	(noun) the act of turning inside out\n(verb, form of evert) turn inside
 EVERTS	(noun, form of evert) United States tennis player who won women's singles titles in the United States and at Wimbledon (born in 1954)\n(verb, form of evert) turn inside out; turn the inner surface of outward
 EVERY	(adjective) (used of count nouns) each and all of the members of a group considered singly and without exception
 EVERYBODY	Every person.
-EVERYDAY	(adjective) found in the ordinary course of events; ; ; - Anita Diamant
+EVERYDAY	(adjective) found in the ordinary course of events
 EVERYDAYNESS	(noun) ordinariness as a consequence of being frequent and commonplace
 EVERYDAYNESSES	(noun, form of everydayness) ordinariness as a consequence of being frequent and commonplace
 EVERYMAN	(noun) the ordinary person
@@ -4395,7 +4395,7 @@ EVITES	(form of evite) To shun. [Obs.] Dryton.
 EVITING	(form of evite) To shun. [Obs.] Dryton.
 EVOCATION	(noun) imaginative re-creation
 EVOCATIONS	(noun, form of evocation) imaginative re-creation
-EVOCATIVE	(adjective) serving to bring to mind; - Wilder Hobson
+EVOCATIVE	(adjective) serving to bring to mind
 EVOCATIVELY	(form of evocative) Calling forth; serving to evoke; developing. Evocative power over all that is eloquent and expressive in the better soul of man. W. Pater.
 EVOCATOR	One who calls forth. [R.]
 EVOCATORS	(form of evocator) One who calls forth. [R.]
@@ -4464,9 +4464,9 @@ EXAGGERATOR	One who exaggerates; one addicted to exaggeration. L. Horner.
 EXAGGERATORS	(form of exaggerator) One who exaggerates; one addicted to exaggeration. L. Horner.
 EXAGGERATORY	Containing, or tending to, exaggeration; exaggerative. Johnson.
 EXALT	(verb) praise, glorify, or honor
-EXALTATION	(noun) a state of being carried away by overwhelming emotion; - Charles Dickens
-EXALTATIONS	(noun, form of exaltation) a state of being carried away by overwhelming emotion; - Charles Dickens
-EXALTED	(verb, form of exalt) praise, glorify, or honor\n(adjective) of high moral or intellectual value; elevated in nature or style; ; - Oliver Franks
+EXALTATION	(noun) a state of being carried away by overwhelming emotion
+EXALTATIONS	(noun, form of exaltation) a state of being carried away by overwhelming emotion
+EXALTED	(verb, form of exalt) praise, glorify, or honor\n(adjective) of high moral or intellectual value; elevated in nature or style
 EXALTEDLY	(form of exalted) Raised to lofty height; elevated; extolled; refined; dignified; sublime. Wiser far than Solomon, Of more exalted mind. Milton. Time never fails to bring every exalted reputation to a strict scrutiny. Ames. -- Ex*alt"ed*ly, adv. -- Ex*alt"ed*ness, n. "The exaltedness of some minds." T. Gray.
 EXALTER	One who exalts or raises to dignity.
 EXALTERS	(form of exalter) One who exalts or raises to dignity.
@@ -4886,7 +4886,7 @@ EXIGENCE	Exigency. Hooker.
 EXIGENCES	(form of exigence) Exigency. Hooker.
 EXIGENCIES	(noun, form of exigency) a pressing or urgent situation
 EXIGENCY	(noun) a pressing or urgent situation
-EXIGENT	(adjective) demanding attention; ; ; - H.L.Mencken
+EXIGENT	(adjective) demanding attention
 EXIGENTLY	(form of exigent) Exacting or requiring immediate aid or action; pressing; critical. "At this exigent moment." Burke. 1. Exigency; pressing necessity; decisive moment. [Obs.] Why do you cross me in this exigent Shak. 2. (o. Eng. Law) The name of a writ in proceedings before outlawry. Abbott.
 EXIGIBLE	That may be exacted; repairable. [R.] A. Smith.
 EXIGUITIES	(noun, form of exiguity) the quality of being meager; -George Eliot
@@ -4904,7 +4904,7 @@ EXISTED	(verb, form of exist) have an existence, be extant
 EXISTENCE	(noun) the state or fact of existing
 EXISTENCES	(noun, form of existence) the state or fact of existing
 EXISTENT	(adjective) having existence or being or actuality
-EXISTENTIAL	(adjective) derived from experience or the experience of existence; - Benjamin Farrington; - John Dewey
+EXISTENTIAL	(adjective) derived from experience or the experience of existence
 EXISTENTIALISM	(noun) (philosophy) a 20th-century philosophical movement chiefly in Europe; assumes that people are entirely free and thus responsible for what they make of themselves
 EXISTENTIALISMS	(noun, form of existentialism) (philosophy) a 20th-century philosophical movement chiefly in Europe; assumes that people are entirely free and thus responsible for what they make of themselves
 EXISTENTIALIST	(noun) a philosopher who emphasizes freedom of choice and personal responsibility but who regards human existence in a hostile universe as unexplainable\n(adjective) relating to or involving existentialism
@@ -5361,7 +5361,7 @@ EXSICCATION	The act of operation of drying; evaporation or expulsion of moisture
 EXSICCATIONS	(form of exsiccation) The act of operation of drying; evaporation or expulsion of moisture; state of being dried up; dryness. Sir T. Browne.
 EXSOLUTION	Relaxation. [R.] Richardson (Dict. ).
 EXSOLUTIONS	(form of exsolution) Relaxation. [R.] Richardson (Dict. ).
-EXTANT	(adjective) still in existence; not extinct or destroyed or lost; ; - Edward Clodd
+EXTANT	(adjective) still in existence; not extinct or destroyed or lost
 EXTEMPORAL	Extemporaneous; unpremeditated. [Obs.] B. Jonson. -- Ex*tem"po*ral*ly, adv. [Obs.]
 EXTEMPORALLY	(form of extemporal) Extemporaneous; unpremeditated. [Obs.] B. Jonson. -- Ex*tem"po*ral*ly, adv. [Obs.]
 EXTEMPORANEOUS	(adjective) with little or no preparation or forethought

@@ -136,13 +136,13 @@ SACROSANCT	(adjective) must be kept sacred
 SACRUM	(noun) wedge-shaped bone consisting of five fused vertebrae forming the posterior part of the pelvis; its base connects with the lowest lumbar vertebra and its tip with the coccyx
 SACRUMS	(noun, form of sacrum) wedge-shaped bone consisting of five fused vertebrae forming the posterior part of the pelvis; its base connects with the lowest lumbar vertebra and its tip with the coccyx
 SACS	(noun, form of sac) an enclosed space
-SAD	(adjective) experiencing or showing sorrow or unhappiness; ; - Christina Rossetti
+SAD	(adjective) experiencing or showing sorrow or unhappiness
 SADDEN	(verb) make unhappy
 SADDENED	(verb, form of sadden) make unhappy
 SADDENING	(verb, form of sadden) make unhappy
 SADDENS	(verb, form of sadden) make unhappy
-SADDER	(adjective, form of sad) experiencing or showing sorrow or unhappiness; ; - Christina Rossetti
-SADDEST	(adjective, form of sad) experiencing or showing sorrow or unhappiness; ; - Christina Rossetti
+SADDER	(adjective, form of sad) experiencing or showing sorrow or unhappiness
+SADDEST	(adjective, form of sad) experiencing or showing sorrow or unhappiness
 SADDHU	(noun) (Hinduism) an ascetic holy man
 SADDHUS	(noun, form of saddhu) (Hinduism) an ascetic holy man
 SADDLE	(noun) a seat for the rider of a horse or camel\n(verb) put a saddle on
@@ -485,7 +485,7 @@ SALTER	(noun) someone who uses salt to preserve meat or fish or other foods
 SALTERN	A building or place where salt is made by boiling or by evaporation; salt works.
 SALTERNS	(form of saltern) A building or place where salt is made by boiling or by evaporation; salt works.
 SALTERS	(noun, form of salter) someone who uses salt to preserve meat or fish or other foods
-SALTEST	(adjective, form of salt) (of speech) painful or bitter; - Shakespeare
+SALTEST	(adjective, form of salt) (of speech) painful or bitter
 SALTIE	The European dab.
 SALTIER	(adjective, form of salty) engagingly stimulating or provocative
 SALTIERS	(form of saltier) A St. Andrew's cross, or cross in the form of an X, -- one of the honorable ordinaries.
@@ -517,7 +517,7 @@ SALTWORKS	(noun) a plant where salt is produced commercially
 SALTWORT	(noun) bushy plant of Old World salt marshes and sea beaches having prickly leaves; burned to produce a crude soda ash
 SALTWORTS	(noun, form of saltwort) bushy plant of Old World salt marshes and sea beaches having prickly leaves; burned to produce a crude soda ash
 SALTY	(adjective) engagingly stimulating or provocative
-SALUBRIOUS	(adjective) promoting health; healthful; ; ; ; ; - C.B.Davis
+SALUBRIOUS	(adjective) promoting health; healthful
 SALUBRIOUSLY	(form of salubrious) Favorable to health; healthful; promoting health; as, salubrious air, water, or climate. Syn. -- Healthful; wholesome; healthy; salutary. -- Sa-lu"bri*ous*ly, adv. -- Sa*lu"bri*ous*ness, n.
 SALUBRIOUSNESS	(noun) the quality of being salubrious and invigorating
 SALUBRIOUSNESSES	(noun, form of salubriousness) the quality of being salubrious and invigorating
@@ -650,7 +650,7 @@ SANCTIMONIOUSNESS	(noun) the quality of being hypocritically devout
 SANCTIMONIOUSNESSES	(noun, form of sanctimoniousness) the quality of being hypocritically devout
 SANCTIMONY	(noun) the quality of being hypocritically devout
 SANCTION	(noun) formal and explicit approval\n(verb) give sanction to
-SANCTIONED	(verb, form of sanction) give sanction to\n(adjective) conforming to orthodox or recognized rules; - Sinclair Lewis
+SANCTIONED	(verb, form of sanction) give sanction to\n(adjective) conforming to orthodox or recognized rules
 SANCTIONING	(verb, form of sanction) give sanction to\n(adjective) implying sanction or serving to sanction
 SANCTIONS	(noun, form of sanction) formal and explicit approval\n(verb, form of sanction) give sanction to
 SANCTITIES	(noun, form of sanctity) the quality of being holy
@@ -944,7 +944,7 @@ SARDINE	(noun) small fatty fish usually canned
 SARDINES	(noun, form of sardine) small fatty fish usually canned
 SARDIUS	(noun) a deep orange-red variety of chalcedony
 SARDIUSES	(noun, form of sardius) a deep orange-red variety of chalcedony
-SARDONIC	(adjective) disdainfully or ironically humorous; scornful and mocking; - Frank Schoenberner; - Irwin Edman
+SARDONIC	(adjective) disdainfully or ironically humorous; scornful and mocking
 SARDONICALLY	(adverb) in a sarcastic manner
 SARDONYX	(noun) an onyx characterized by parallel layers of sard and a different colored mineral
 SARDONYXES	(noun, form of sardonyx) an onyx characterized by parallel layers of sard and a different colored mineral
@@ -1096,7 +1096,7 @@ SATURNALIANLY	(form of saturnalian) 1. Of or pertaining to the Saturnalia. 2. Of
 SATURNALIAS	(noun, form of saturnalia) an orgiastic festival in ancient Rome in honor of Saturn
 SATURNIID	(noun) large brightly colored and usually tropical moth; larvae spin silken cocoons
 SATURNIIDS	(noun, form of saturniid) large brightly colored and usually tropical moth; larvae spin silken cocoons
-SATURNINE	(adjective) bitter or scornful; - Oscar Wilde
+SATURNINE	(adjective) bitter or scornful
 SATURNISM	(noun) toxic condition produced by the absorption of excessive lead into the system
 SATURNISMS	(noun, form of saturnism) toxic condition produced by the absorption of excessive lead into the system
 SATYAGRAHA	(noun) the form of nonviolent resistance initiated in India by Mahatma Gandhi in order to oppose British rule and to hasten political reforms
@@ -1410,7 +1410,7 @@ SCANDALMONGER	(noun) a person who spreads malicious gossip
 SCANDALMONGERING	(noun) spreading malicious gossip\n(adjective) typical of tabloids
 SCANDALMONGERINGS	(noun, form of scandalmongering) spreading malicious gossip
 SCANDALMONGERS	(noun, form of scandalmonger) a person who spreads malicious gossip
-SCANDALOUS	(adjective) giving offense to moral sensibilities and injurious to reputation; ; - Thackeray
+SCANDALOUS	(adjective) giving offense to moral sensibilities and injurious to reputation
 SCANDALOUSLY	(adverb) in a scandalous manner
 SCANDALOUSNESS	(noun) disgracefulness that offends public morality
 SCANDALOUSNESSES	(noun, form of scandalousness) disgracefulness that offends public morality
@@ -1476,8 +1476,8 @@ SCARABS	(noun, form of scarab) scarabaeid beetle considered divine by ancient Eg
 SCARAMOUCH	(noun) a stock character in commedia dell'arte depicted as a boastful coward
 SCARAMOUCHE	(noun) a stock character in commedia dell'arte depicted as a boastful coward
 SCARAMOUCHES	(noun, form of scaramouche) a stock character in commedia dell'arte depicted as a boastful coward
-SCARCE	(adjective) deficient in quantity or number compared with the demand\n(adverb) only a very short time before; ; ; ; ; - W.B.Yeats
-SCARCELY	(adverb) only a very short time before; ; ; ; ; - W.B.Yeats
+SCARCE	(adjective) deficient in quantity or number compared with the demand\n(adverb) only a very short time before
+SCARCELY	(adverb) only a very short time before
 SCARCENESS	(noun) a small and inadequate amount
 SCARCENESSES	(noun, form of scarceness) a small and inadequate amount
 SCARCER	(adjective, form of scarce) deficient in quantity or number compared with the demand
@@ -1551,7 +1551,7 @@ SCATT	Tribute. [R.] "Seizing scatt and treasure." Longfellow.
 SCATTED	(verb, form of scat) flee; take to one's heels; cut and run
 SCATTER	(noun) a haphazard distribution in all directions\n(verb) to cause to separate and go in different directions
 SCATTERBRAIN	(noun) a flighty and disorganized person
-SCATTERBRAINED	(adjective) lacking sense or discretion; ; - Glenway Westcott
+SCATTERBRAINED	(adjective) lacking sense or discretion
 SCATTERBRAINS	(noun, form of scatterbrain) a flighty and disorganized person
 SCATTERED	(verb, form of scatter) to cause to separate and go in different directions\n(adjective) occurring or distributed over widely spaced and irregular intervals in time or space
 SCATTERER	(form of scatter) 1. To strew about; to sprinkle around; to throw down loosely; to deposit or place here and there, esp. in an open or sparse order. And some are scattered all the floor about. Chaucer. Why should my muse enlarge on Libyan swains, Their scattered cottages, and ample plains Dryden. Teach the glad hours to scatter, as they fly, Soft quiet, gentle love, and endless joy. Prior. 2. To cause to separate in different directions; to reduce from a close or compact to a loose or broken order; to dissipate; to disperse. Scatter and disperse the giddy Goths. Shak. 3. Hence, to frustrate, disappoint, and overthrow; as, to scatter hopes, plans, or the like. Syn. -- To disperse; dissipate; spread; strew. To be dispersed or dissipated; to disperse or separate; as, clouds scatter after a storm.
@@ -1566,7 +1566,7 @@ SCATTERS	(noun, form of scatter) a haphazard distribution in all directions\n(ve
 SCATTERSHOT	(adjective) covering a wide range in a haphazard way
 SCATTING	(verb, form of scat) flee; take to one's heels; cut and run
 SCATTS	(form of scatt) Tribute. [R.] "Seizing scatt and treasure." Longfellow.
-SCATTY	(adjective) lacking sense or discretion; ; - Glenway Westcott
+SCATTY	(adjective) lacking sense or discretion
 SCAUP	(noun) diving ducks of North America having a bluish-grey bill
 SCAUPER	(noun) a graver used to scoop out broad areas when engraving wood or metal
 SCAUPERS	(noun, form of scauper) a graver used to scoop out broad areas when engraving wood or metal
@@ -2011,7 +2011,7 @@ SCOTS	(noun) the dialect of English used in Scotland\n(adjective) of or relating
 SCOTTIE	(noun) old Scottish breed of small long-haired usually black terrier with erect tail and ears
 SCOTTIES	(noun, form of scottie) old Scottish breed of small long-haired usually black terrier with erect tail and ears
 SCOUNDREL	(noun) a wicked or evil person; someone who does evil deliberately
-SCOUNDRELLY	(adjective) lacking principles or scruples; ; - W.M. Thackaray
+SCOUNDRELLY	(adjective) lacking principles or scruples
 SCOUNDRELS	(noun, form of scoundrel) a wicked or evil person; someone who does evil deliberately
 SCOUR	(noun) a place that is scoured (especially by running water)\n(verb) examine minutely
 SCOURED	(verb, form of scour) examine minutely\n(adjective) worn away as by water or ice or wind
@@ -2272,10 +2272,10 @@ SCRUBLAND	(noun) an uncultivated region covered with scrub vegetation
 SCRUBLANDS	(noun, form of scrubland) an uncultivated region covered with scrub vegetation
 SCRUBS	(noun) protective garment worn by surgeons during operations\n(verb, form of scrub) clean with hard rubbing
 SCRUFF	(noun) the back side of the neck
-SCRUFFIER	(adjective, form of scruffy) shabby and untidy; ; - Mark Twain
-SCRUFFIEST	(adjective, form of scruffy) shabby and untidy; ; - Mark Twain
+SCRUFFIER	(adjective, form of scruffy) shabby and untidy
+SCRUFFIEST	(adjective, form of scruffy) shabby and untidy
 SCRUFFS	(noun, form of scruff) the back side of the neck
-SCRUFFY	(adjective) shabby and untidy; ; - Mark Twain
+SCRUFFY	(adjective) shabby and untidy
 SCRUM	(noun) (rugby) the method of beginning play in which the forwards of each team crouch side by side with locked arms; play starts when the ball is thrown in between them and the two sides compete for possession
 SCRUMMAGE	(noun) (rugby) the method of beginning play in which the forwards of each team crouch side by side with locked arms; play starts when the ball is thrown in between them and the two sides compete for possession
 SCRUMMAGED	(form of scrummage) 1. Formerly, a skirmish; now, a general row or confused fight or struggle. 2. (Football) The struggle in the rush lines after the ball is put in play.
@@ -2897,7 +2897,7 @@ SEESAWS	(noun, form of seesaw) a plaything consisting of a board balanced on a f
 SEETHE	(verb) be noisy with activity
 SEETHED	(verb, form of seethe) be noisy with activity
 SEETHES	(verb, form of seethe) be noisy with activity
-SEETHING	(verb, form of seethe) be noisy with activity\n(adjective) in constant agitation; ; ; - Shakespeare
+SEETHING	(verb, form of seethe) be noisy with activity\n(adjective) in constant agitation
 SEG	1. Sedge. [Obs.] 2. The gladen, and other species of Iris. Prior. A castrated bull. [Prov. Eng. & Scot.] Halliwell.
 SEGGAR	A case or holder made of fire clay, in which fine pottery is inclosed while baking in the kin. [Written also saggar, sagger, and segger.] Ure.
 SEGGARS	(form of seggar) A case or holder made of fire clay, in which fine pottery is inclosed while baking in the kin. [Written also saggar, sagger, and segger.] Ure.
@@ -3007,7 +3007,7 @@ SELECTED	(verb, form of select) pick out, select, or choose from a number of alt
 SELECTING	(verb, form of select) pick out, select, or choose from a number of alternatives
 SELECTION	(noun) the act of choosing or selecting
 SELECTIONS	(noun, form of selection) the act of choosing or selecting
-SELECTIVE	(adjective) tending to select; characterized by careful choice; - John Mason Brown
+SELECTIVE	(adjective) tending to select; characterized by careful choice
 SELECTIVELY	(adverb) by selection; in a selective manner
 SELECTIVITIES	(noun, form of selectivity) the property of being selective
 SELECTIVITY	(noun) the property of being selective
@@ -3037,7 +3037,7 @@ SELFED	(form of self) Same; particular; very; identical. [Obs., except in the co
 SELFHOOD	Existence as a separate self, or independent person; conscious personality; individuality. Bib. Sacra.
 SELFHOODS	(form of selfhood) Existence as a separate self, or independent person; conscious personality; individuality. Bib. Sacra.
 SELFING	(form of self) Same; particular; very; identical. [Obs., except in the compound selfsame.] "On these self hills." Sir. W. Raleigh. To shoot another arrow that self way Which you did shoot the first. Shak. At that self moment enters Palamon. Dryden. 1. The individual as the object of his own reflective consciousness; the man viewed by his own cognition as the subject of all his mental phenomena, the agent in his own activities, the subject of his own feelings, and the possessor of capacities and character; a person as a distinct individual; a being regarded as having personality. "Those who liked their real selves." Addison. A man's self may be the worst fellow to converse with in the world. Pope. The self, the I, is recognized in every act of intelligence as the subject to which that act belongs. It is I that perceive, I that imagine, I that remember, I that attend, I that compare, I that feel, I that will, I that am conscious. Sir W. Hamilton. 2. Hence, personal interest, or love of private interest; selfishness; as, self is his whole aim. 3. Personification; embodiment. [Poetic.] She was beauty's self. Thomson. Note: Self is united to certain personal pronouns and pronominal adjectives to express emphasis or distinction. Thus, for emphasis; I myself will write; I will examine for myself; thou thyself shalt go; thou shalt see for thyself; you yourself shall write; you shall see for yourself; he himself shall write; he shall examine for himself; she herself shall write; she shall examine for herself; the child itself shall be carried; it shall be present itself. It is also used reflexively; as, I abhor myself; thou enrichest thyself; he loves himself; she admires herself; it pleases itself; we walue ourselves; ye hurry yourselves; they see themselves. Himself, herself, themselves, are used in the nominative case, as well as in the objective. "Jesus himself baptized not, but his disciples." John iv. 2. Note: Self is used in the formation of innumerable compounds, usually of obvious signification, in most of which it denotes either the agent or the object of the action expressed by the word with which it is joined, or the person in behalf of whom it is performed, or the person or thing to, for, or towards whom or which a quality, attribute, or feeling expressed by the following word belongs, is directed, or is exerted, or from which it proceeds; or it denotes the subject of, or object affected by, such action, quality, attribute, feeling, or the like; as, self-abandoning, self-abnegation, self- abhorring, self-absorbed, self-accusing, self-adjusting, self- balanced, self-boasting, self-canceled, self-combating, self- commendation, self-condemned, self-conflict, self-conquest, self- constituted, self-consumed, self-contempt, self-controlled, self- deceiving, self-denying, self-destroyed, self-disclosure, self- display, self-dominion, self-doomed, self-elected, self-evolved, self-exalting, self-excusing, self-exile, self-fed, self-fulfillment, self-governed, self-harming, self-helpless, self-humiliation, self- idolized, self-inflicted, self-improvement, self-instruction, self- invited, self-judging, self-justification, self-loathing, self- loving, self-maintenance, self-mastered, self-nourishment, self- perfect, self-perpetuation, self-pleasing, self-praising, self- preserving, self-questioned, self-relying, self-restraining, self- revelation, self-ruined, self-satisfaction, self-support, self- sustained, self-sustaining, self-tormenting, self-troubling, self- trust, self-tuition, self-upbraiding, self-valuing, self-worshiping, and many others.
-SELFISH	(adjective) concerned chiefly or only with yourself and your advantage to the exclusion of others; - Maria Weston Chapman
+SELFISH	(adjective) concerned chiefly or only with yourself and your advantage to the exclusion of others
 SELFISHLY	(adverb) in an egotistical manner
 SELFISHNESS	(noun) stinginess resulting from a concern for your own welfare and a disregard of others
 SELFISHNESSES	(noun, form of selfishness) stinginess resulting from a concern for your own welfare and a disregard of others
@@ -3391,12 +3391,12 @@ SENTENCED	(verb, form of sentence) pronounce a sentence on (somebody) in a court
 SENTENCES	(noun, form of sentence) a string of words satisfying the grammatical rules of a language\n(verb, form of sentence) pronounce a sentence on (somebody) in a court of law
 SENTENCING	(verb, form of sentence) pronounce a sentence on (somebody) in a court of law
 SENTENTIAL	(adjective) of or relating to a sentence
-SENTENTIOUS	(adjective) abounding in or given to pompous or aphoristic moralizing; - Kathleen Barnes
+SENTENTIOUS	(adjective) abounding in or given to pompous or aphoristic moralizing
 SENTENTIOUSLY	(adverb) in a pithy sententious manner
 SENTI	(noun, form of sent) 100 senti equal 1 kroon in Estonia
 SENTIENCE	(noun) state of elementary or undifferentiated consciousness
 SENTIENCES	(noun, form of sentience) state of elementary or undifferentiated consciousness
-SENTIENT	(adjective) endowed with feeling and unstructured consciousness; - T.E.Lawrence
+SENTIENT	(adjective) endowed with feeling and unstructured consciousness
 SENTIENTLY	In a sentient or perceptive way.
 SENTIENTS	(form of sentient) Having a faculty, or faculties, of sensation and perception. Specif. (Physiol.), especially sensitive; as, the sentient extremities of nerves, which terminate in the various organs or tissues. One who has the faculty of perception; a sentient being.
 SENTIMENT	(noun) tender, romantic, or nostalgic feeling or emotion
@@ -3438,7 +3438,7 @@ SEPARABILITIES	(noun, form of separability) the capability of being separated
 SEPARABILITY	(noun) the capability of being separated
 SEPARABLE	(adjective) capable of being divided or dissociated
 SEPARATE	(noun) a separately printed article that originally appeared in a larger publication\n(verb) act as a barrier between; stand between
-SEPARATED	(verb, form of separate) act as a barrier between; stand between\n(adjective) being or feeling set or kept apart from others; ; - Sherwood Anderson
+SEPARATED	(verb, form of separate) act as a barrier between; stand between\n(adjective) being or feeling set or kept apart from others
 SEPARATELY	(adverb) apart from others
 SEPARATENESS	(noun) the state of being several and distinct
 SEPARATENESSES	(noun, form of separateness) the state of being several and distinct
@@ -3952,7 +3952,7 @@ SHADBUSHES	(noun, form of shadbush) any of various North American trees or shrub
 SHADDOCK	(noun) southeastern Asian tree producing large fruits resembling grapefruits
 SHADDOCKS	(noun, form of shaddock) southeastern Asian tree producing large fruits resembling grapefruits
 SHADE	(noun) relative darkness caused by light rays being intercepted by an opaque body\n(verb) cast a shadow over
-SHADED	(verb, form of shade) cast a shadow over\n(adjective) protected from heat and light with shade or shadow; ; - Alexander Pope
+SHADED	(verb, form of shade) cast a shadow over\n(adjective) protected from heat and light with shade or shadow
 SHADELESS	Being without shade; not shaded.
 SHADER	One who, or that which, shades.
 SHADERS	(form of shader) One who, or that which, shades.
@@ -4078,13 +4078,13 @@ SHAMBLES	(noun) a condition of great disorder\n(verb, form of shamble) walk by d
 SHAMBLING	(noun) walking with a slow dragging motion without lifting your feet\n(verb, form of shamble) walk by dragging one's feet
 SHAMBOLIC	(adjective) (British slang) disorderly or chaotic
 SHAME	(noun) a painful emotion resulting from an awareness of inadequacy or guilt\n(verb) bring shame or dishonor upon
-SHAMED	(verb, form of shame) bring shame or dishonor upon\n(adjective) showing a sense of guilt; ; - Eric Linklater
-SHAMEFACED	(adjective) extremely modest or shy; - H.O.Taylor
+SHAMED	(verb, form of shame) bring shame or dishonor upon\n(adjective) showing a sense of guilt
+SHAMEFACED	(adjective) extremely modest or shy
 SHAMEFACEDLY	(adverb) in a shamefaced manner
 SHAMEFACEDNESS	(noun) feeling embarrassed about yourself
 SHAMEFACEDNESSES	(noun, form of shamefacedness) feeling embarrassed about yourself
 SHAMEFAST	Modest; shamefaced. -- Shame"fast*ly, adv. -- Shame"fast*ness, n. [Archaic] See Shamefaced. Shamefast she was in maiden shamefastness. Chaucer. [Conscience] is a blushing shamefast spirit. Shak. Modest apparel with shamefastness. 1 Tim. ii. 9 (Rev. Ver.).
-SHAMEFUL	(adjective) (used of conduct or character) deserving or bringing disgrace or shame; - Rachel Carson
+SHAMEFUL	(adjective) (used of conduct or character) deserving or bringing disgrace or shame
 SHAMEFULLY	(adverb) in a dishonorable manner or to a dishonorable degree
 SHAMEFULNESS	(noun) unworthiness meriting public disgrace and dishonor
 SHAMEFULNESSES	(noun, form of shamefulness) unworthiness meriting public disgrace and dishonor
@@ -4691,13 +4691,13 @@ SHOCKINGLY	(adverb) extremely
 SHOCKS	(noun, form of shock) the feeling of distress and disbelief that you have when something bad happens accidentally\n(verb, form of shock) surprise greatly; knock someone's socks off
 SHOD	(verb, form of shoe) furnish with shoes\n(adjective) wearing footgear
 SHODDEN	(adjective) wearing footgear
-SHODDIER	(adjective, form of shoddy) cheap and shoddy; - Judith Crist
+SHODDIER	(adjective, form of shoddy) cheap and shoddy
 SHODDIES	(noun, form of shoddy) reclaimed wool fiber
-SHODDIEST	(adjective, form of shoddy) cheap and shoddy; - Judith Crist
+SHODDIEST	(adjective, form of shoddy) cheap and shoddy
 SHODDILY	(adverb) in a shoddy manner
 SHODDINESS	(noun) the quality of being cheaply imitative of something better
 SHODDINESSES	(noun, form of shoddiness) the quality of being cheaply imitative of something better
-SHODDY	(noun) reclaimed wool fiber\n(adjective) cheap and shoddy; - Judith Crist
+SHODDY	(noun) reclaimed wool fiber\n(adjective) cheap and shoddy
 SHOE	(noun) footwear shaped to fit the foot (below the ankle) with a flexible upper of leather or plastic and a sole and heel of heavier material\n(verb) furnish with shoes
 SHOEBILL	(noun) large stork-like bird of the valley of the White Nile with a broad bill suggesting a wooden shoe
 SHOEBILLS	(noun, form of shoebill) large stork-like bird of the valley of the White Nile with a broad bill suggesting a wooden shoe
@@ -5189,7 +5189,7 @@ SIDELINED	(verb, form of sideline) remove from the center of activity or attenti
 SIDELINES	(noun, form of sideline) a line that marks the side boundary of a playing field\n(verb, form of sideline) remove from the center of activity or attention; place into an inferior position
 SIDELING	Sidelong; on the side; laterally; also, obliquely; askew. A fellow nailed up maps . . . some sideling, and others upside down. Swift. Inclining to one sidel directed toward one side; sloping; inclined; as, sideling ground.
 SIDELINING	(verb, form of sideline) remove from the center of activity or attention; place into an inferior position
-SIDELONG	(adjective) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy; - Elizabeth Bowen\n(adverb) on the side
+SIDELONG	(adjective) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy\n(adverb) on the side
 SIDEPIECE	The jamb, or cheek, of an opening in a wall, as of door or window.
 SIDEPIECES	(form of sidepiece) The jamb, or cheek, of an opening in a wall, as of door or window.
 SIDEREAL	(adjective) of or relating to the stars or constellations
@@ -5537,7 +5537,7 @@ SIMIANS	(noun, form of simian) an ape or monkey
 SIMILAR	(adjective) marked by correspondence or resemblance
 SIMILARITIES	(noun, form of similarity) the quality of being similar
 SIMILARITY	(noun) the quality of being similar
-SIMILARLY	(adverb) in like or similar manner; ; - Samuel Johnson
+SIMILARLY	(adverb) in like or similar manner
 SIMILE	(noun) a figure of speech that expresses a resemblance between things of different kinds (usually formed with `like' or `as')
 SIMILES	(noun, form of simile) a figure of speech that expresses a resemblance between things of different kinds (usually formed with `like' or `as')
 SIMILITUDE	(noun) similarity in appearance or character or nature between persons or things
@@ -5649,7 +5649,7 @@ SINFULLY	(form of sinful) Tainted with, or full of, sin; wicked; iniquitous; cri
 SINFULNESS	(noun) estrangement from god
 SINFULNESSES	(noun, form of sinfulness) estrangement from god
 SING	(verb) deliver by singing
-SINGABLE	(adjective) suitable for singing; - Winthrop Sargeant
+SINGABLE	(adjective) suitable for singing
 SINGE	(noun) a surface burn\n(verb) burn superficially or lightly
 SINGED	(verb, form of singe) burn superficially or lightly
 SINGEING	(verb, form of singe) burn superficially or lightly
@@ -5825,8 +5825,8 @@ SITUATE	(verb) determine or indicate the place, site, or limits of, as if by an 
 SITUATED	(verb, form of situate) determine or indicate the place, site, or limits of, as if by an instrument or by a survey\n(adjective) situated in a particular spot or position
 SITUATES	(verb, form of situate) determine or indicate the place, site, or limits of, as if by an instrument or by a survey
 SITUATING	(verb, form of situate) determine or indicate the place, site, or limits of, as if by an instrument or by a survey
-SITUATION	(noun) the general state of things; the combination of circumstances at a given time; ; ; - Franklin D.Roosevelt
-SITUATIONS	(noun, form of situation) the general state of things; the combination of circumstances at a given time; ; ; - Franklin D.Roosevelt
+SITUATION	(noun) the general state of things; the combination of circumstances at a given time
+SITUATIONS	(noun, form of situation) the general state of things; the combination of circumstances at a given time
 SITUS	The method in which the parts of a plant are arranged; also, the position of the parts. Henslow.
 SITUSES	(form of situs) The method in which the parts of a plant are arranged; also, the position of the parts. Henslow.
 SIVER	To simmer. [Obs.] Holland.
@@ -6271,7 +6271,7 @@ SLAPS	(noun, form of slap) a blow from a flat object (as an open hand)\n(verb, f
 SLAPSTICK	(noun) a boisterous comedy with chases and collisions and practical jokes\n(adjective) characterized by horseplay and physical action
 SLAPSTICKS	(noun, form of slapstick) a boisterous comedy with chases and collisions and practical jokes
 SLASH	(noun) a wound made by cutting\n(verb) cut with sweeping strokes; as with an ax or machete
-SLASHED	(verb, form of slash) cut with sweeping strokes; as with an ax or machete\n(adjective) patterned by having color applied with sweeping strokes; - Willa Cather
+SLASHED	(verb, form of slash) cut with sweeping strokes; as with an ax or machete\n(adjective) patterned by having color applied with sweeping strokes
 SLASHER	(noun) someone who slashes another person
 SLASHERS	(noun, form of slasher) someone who slashes another person
 SLASHES	(noun, form of slash) a wound made by cutting\n(verb, form of slash) cut with sweeping strokes; as with an ax or machete
@@ -6392,7 +6392,7 @@ SLEEPINESS	(noun) a very sleepy state
 SLEEPINESSES	(noun, form of sleepiness) a very sleepy state
 SLEEPING	(noun) the state of being asleep\n(verb, form of sleep) be asleep
 SLEEPINGS	(noun, form of sleeping) the state of being asleep
-SLEEPLESS	(adjective) experiencing or accompanied by sleeplessness; ; ; ; - Shakespeare
+SLEEPLESS	(adjective) experiencing or accompanied by sleeplessness
 SLEEPLESSLY	(adverb) without sleep; in a sleepless manner
 SLEEPLESSNESS	(noun) a temporary state in which you are unable (or unwilling) to sleep
 SLEEPLESSNESSES	(noun, form of sleeplessness) a temporary state in which you are unable (or unwilling) to sleep
@@ -6428,9 +6428,9 @@ SLEIGHING	(verb, form of sleigh) ride (on) a sled
 SLEIGHS	(noun, form of sleigh) a vehicle mounted on runners and pulled by horses or dogs; for transportation over snow\n(verb, form of sleigh) ride (on) a sled
 SLEIGHT	(noun) adroitness in using the hands
 SLEIGHTS	(noun, form of sleight) adroitness in using the hands
-SLENDER	(adjective) being of delicate or slender build; - Frank Norris
-SLENDERER	(adjective, form of slender) being of delicate or slender build; - Frank Norris
-SLENDEREST	(adjective, form of slender) being of delicate or slender build; - Frank Norris
+SLENDER	(adjective) being of delicate or slender build
+SLENDERER	(adjective, form of slender) being of delicate or slender build
+SLENDEREST	(adjective, form of slender) being of delicate or slender build
 SLENDERIZE	(verb) make slender or appear to be slender
 SLENDERIZED	(verb, form of slenderize) make slender or appear to be slender
 SLENDERIZES	(verb, form of slenderize) make slender or appear to be slender
@@ -6488,7 +6488,7 @@ SLIGHTNESS	(noun) the quality of being unimportant and petty or frivolous
 SLIGHTNESSES	(noun, form of slightness) the quality of being unimportant and petty or frivolous
 SLIGHTS	(noun, form of slight) a deliberate discourteous act (usually as an expression of anger or disapproval)\n(verb, form of slight) pay no attention to, disrespect
 SLILY	See Slyly. South.
-SLIM	(verb) take off weight\n(adjective) being of delicate or slender build; - Frank Norris
+SLIM	(verb) take off weight\n(adjective) being of delicate or slender build
 SLIME	(noun) any thick, viscous matter\n(verb) cover or stain with slime
 SLIMED	(verb, form of slime) cover or stain with slime\n(adjective) covered with or resembling slime
 SLIMES	(noun, form of slime) any thick, viscous matter\n(verb, form of slime) cover or stain with slime
@@ -6500,8 +6500,8 @@ SLIMINESSES	(noun, form of sliminess) a property resembling or being covered wit
 SLIMING	(verb, form of slime) cover or stain with slime
 SLIMLY	(adverb) in a slim or slender manner
 SLIMMED	(form of slim) 1. Worthless; bad. [Prov. Eng. & Scot.] 2. Weak; slight; unsubstantial; poor; as, a slim argument. "That was a slim excuse." Barrow. 3. Of small diameter or thickness in proportion to the height or length; slender; as, a slim person; a slim tree. Grose.
-SLIMMER	(adjective, form of slim) being of delicate or slender build; - Frank Norris
-SLIMMEST	(adjective, form of slim) being of delicate or slender build; - Frank Norris
+SLIMMER	(adjective, form of slim) being of delicate or slender build
+SLIMMEST	(adjective, form of slim) being of delicate or slender build
 SLIMMING	(form of slim) 1. Worthless; bad. [Prov. Eng. & Scot.] 2. Weak; slight; unsubstantial; poor; as, a slim argument. "That was a slim excuse." Barrow. 3. Of small diameter or thickness in proportion to the height or length; slender; as, a slim person; a slim tree. Grose.
 SLIMNESS	(noun) a small margin
 SLIMNESSES	(noun, form of slimness) a small margin
@@ -6960,7 +6960,7 @@ SMOKING	(noun) the act of smoking tobacco or other substances\n(verb, form of sm
 SMOKY	(adjective) marked by or emitting or filled with smoke
 SMOLDER	(noun) a fire that burns with thick smoke but no flame\n(verb) burn slowly and without a flame
 SMOLDERED	(verb, form of smolder) burn slowly and without a flame
-SMOLDERING	(verb, form of smolder) burn slowly and without a flame\n(adjective) showing scarcely suppressed anger; - James Hensel
+SMOLDERING	(verb, form of smolder) burn slowly and without a flame\n(adjective) showing scarcely suppressed anger
 SMOLDERS	(noun, form of smolder) a fire that burns with thick smoke but no flame\n(verb, form of smolder) burn slowly and without a flame
 SMOLT	A young salmon two or three years old, when it has acquired its silvery color.
 SMOLTS	(form of smolt) A young salmon two or three years old, when it has acquired its silvery color.
@@ -6998,7 +6998,7 @@ SMOTHERS	(noun, form of smother) a confused multitude of things\n(verb, form of 
 SMOTHERY	Tending to smother; stifling.
 SMOULDER	(noun) a fire that burns with thick smoke but no flame\n(verb) have strong suppressed feelings
 SMOULDERED	(verb, form of smoulder) have strong suppressed feelings
-SMOULDERING	(verb, form of smoulder) have strong suppressed feelings\n(adjective) showing scarcely suppressed anger; - James Hensel
+SMOULDERING	(verb, form of smoulder) have strong suppressed feelings\n(adjective) showing scarcely suppressed anger
 SMOULDERS	(noun, form of smoulder) a fire that burns with thick smoke but no flame\n(verb, form of smoulder) have strong suppressed feelings
 SMUDGE	(noun) a smoky fire to drive away insects\n(verb) make a smudge on; soil by smudging
 SMUDGED	(verb, form of smudge) make a smudge on; soil by smudging
@@ -7006,7 +7006,7 @@ SMUDGES	(noun, form of smudge) a smoky fire to drive away insects\n(verb, form o
 SMUDGINESS	The quality or state of being smudged, soiled, or blurred. C. A. Young.
 SMUDGINESSES	(form of smudginess) The quality or state of being smudged, soiled, or blurred. C. A. Young.
 SMUDGING	(verb, form of smudge) make a smudge on; soil by smudging
-SMUDGY	(adjective) smeared with something that soils or stains; these words are often used in combination; ; - Henry Roth
+SMUDGY	(adjective) smeared with something that soils or stains; these words are often used in combination
 SMUG	(adjective) marked by excessive complacency or self-satisfaction
 SMUGGER	(adjective, form of smug) marked by excessive complacency or self-satisfaction
 SMUGGEST	(adjective, form of smug) marked by excessive complacency or self-satisfaction
@@ -7194,8 +7194,8 @@ SNIFF	(noun) sensing an odor by inhaling through the nose\n(verb) perceive by in
 SNIFFED	(verb, form of sniff) perceive by inhaling through the nose
 SNIFFER	(noun) a person who sniffs
 SNIFFERS	(noun, form of sniffer) a person who sniffs
-SNIFFIER	(adjective, form of sniffy) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
-SNIFFIEST	(adjective, form of sniffy) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
+SNIFFIER	(adjective, form of sniffy) having or showing arrogant superiority to and disdain of those one views as unworthy
+SNIFFIEST	(adjective, form of sniffy) having or showing arrogant superiority to and disdain of those one views as unworthy
 SNIFFING	(verb, form of sniff) perceive by inhaling through the nose
 SNIFFLE	(noun) the act of breathing heavily through the nose (as when the nose is congested)\n(verb) cry or whine with snuffling
 SNIFFLED	(verb, form of sniffle) cry or whine with snuffling
@@ -7204,7 +7204,7 @@ SNIFFLERS	(noun, form of sniffler) a person who breathes audibly through a conge
 SNIFFLES	(noun, form of sniffle) the act of breathing heavily through the nose (as when the nose is congested)\n(verb, form of sniffle) cry or whine with snuffling
 SNIFFLING	(verb, form of sniffle) cry or whine with snuffling
 SNIFFS	(noun, form of sniff) sensing an odor by inhaling through the nose\n(verb, form of sniff) perceive by inhaling through the nose
-SNIFFY	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
+SNIFFY	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy
 SNIFTER	(noun) a globular glass with a small top; used for serving brandy
 SNIFTERS	(noun, form of snifter) a globular glass with a small top; used for serving brandy
 SNIGGER	(noun) a disrespectful laugh\n(verb) laugh quietly
@@ -8124,10 +8124,10 @@ SORCERERS	(noun, form of sorcerer) one who practices magic or sorcery
 SORCERESS	(noun) a woman sorcerer
 SORCERESSES	(noun, form of sorceress) a woman sorcerer
 SORCERIES	(noun, form of sorcery) the belief in magical spells that harness occult forces or evil spirits to produce unnatural effects in the world
-SORCEROUS	(adjective) possessing or using or characteristic of or appropriate to supernatural powers; ; ; ; - Shakespeare
+SORCEROUS	(adjective) possessing or using or characteristic of or appropriate to supernatural powers
 SORCERY	(noun) the belief in magical spells that harness occult forces or evil spirits to produce unnatural effects in the world
 SORD	See Sward. [R.] Milton.
-SORDID	(adjective) morally degraded; ; ; ; - Seattle Weekly; - James Joyce
+SORDID	(adjective) morally degraded
 SORDIDLY	(adverb) in a sordid or squalid way
 SORDIDNESS	(noun) sordid dirtiness
 SORDIDNESSES	(noun, form of sordidness) sordid dirtiness
@@ -8182,7 +8182,7 @@ SORROW	(noun) an emotion of great sadness associated with loss or bereavement\n(
 SORROWED	(verb, form of sorrow) feel grief
 SORROWER	(noun) a person who is feeling grief (as grieving over someone who has died)
 SORROWERS	(noun, form of sorrower) a person who is feeling grief (as grieving over someone who has died)
-SORROWFUL	(adjective) experiencing or marked by or expressing sorrow especially that associated with irreparable loss; ; ; ; - Proverbs 14:13
+SORROWFUL	(adjective) experiencing or marked by or expressing sorrow especially that associated with irreparable loss
 SORROWFULLY	(adverb) in a sorrowful manner
 SORROWFULNESS	(noun) the state of being sad
 SORROWFULNESSES	(noun, form of sorrowfulness) the state of being sad
@@ -8238,7 +8238,7 @@ SOUFFLEED	(form of souffle) A murmuring or blowing sound; as, the uterine souffl
 SOUFFLES	(noun, form of souffle) light fluffy dish of egg yolks and stiffly beaten egg whites mixed with e.g. cheese or fish or fruit
 SOUGH	(verb) make a murmuring sound
 SOUGHED	(verb, form of sough) make a murmuring sound
-SOUGHING	(verb, form of sough) make a murmuring sound\n(adjective) characterized by soft sounds; ; ; - R.P.Warren
+SOUGHING	(verb, form of sough) make a murmuring sound\n(adjective) characterized by soft sounds
 SOUGHS	(verb, form of sough) make a murmuring sound
 SOUGHT	(verb, form of seek) try to get or reach\n(adjective) that is looked for
 SOUK	(noun) an open-air market in an Arabian city
@@ -8960,7 +8960,7 @@ SPHERAL	1. Of or pertaining to a sphere or the spheres. 2. Rounded like a sphere
 SPHERE	(noun) a particular environment or walk of life
 SPHERED	(form of sphere) 1. (Geom.) A body or space contained under a single surface, which in every part is equally distant from a point within called its center. 2. Hence, any globe or globular body, especially a celestial one, as the sun, a planet, or the earth. Of celestial bodies, first the sun, A mighty sphere, he framed. Milton. 3. (Astron.) (a) The apparent surface of the heavens, which is assumed to be spherical and everywhere equally distant, in which the heavenly bodies appear to have their places, and on which the various astronomical circles, as of right ascension and declination, the equator, ecliptic, etc., are conceived to be drawn; an ideal geometrical sphere, with the astronomical and geographical circles in their proper positions on it. (b) In ancient astronomy, one of the concentric and eccentric revolving spherical transparent shells in which the stars, sun, planets, and moon were supposed to be set, and by which they were carried, in such a manner as to produce their apparent motions. 4. (Logic) The extension of a general conception, or the totality of the individuals or species to which it may be applied. 5. Circuit or range of action, knowledge, or influence; compass; province; employment; place of existence. To be called into a huge sphere, and not to be seen to move in 't. Shak. Taking her out of the ordinary relations with humanity, and inclosing her in a sphere by herself. Hawthorne. Each in his hidden sphere of joy or woe Our hermit spirits dwell. Keble. 6. Rank; order of society; social positions. 7. An orbit, as of a star; a socket. [R.] Shak. Armillary sphere, Crystalline sphere, Oblique sphere,. See under Armillary, Crystalline,. -- Doctrine of the sphere, applications of the principles of spherical trigonometry to the properties and relations of the circles of the sphere, and the problems connected with them, in astronomy and geography, as to the latitudes and longitudes, distance and bearing, of places on the earth, and the right ascension and declination, altitude and azimuth, rising and setting, etc., of the heavenly bodies; spherical geometry. -- Music of the spheres. See under Music. Syn. -- Globe; orb; circle. See Globe. 1. To place in a sphere, or among the spheres; to insphere. The glorious planet Sol In noble eminence enthroned and sphered Amidst the other. Shak. 2. To form into roundness; to make spherical, or spheral; to perfect. Tennyson.
 SPHERES	(noun, form of sphere) a particular environment or walk of life
-SPHERIC	(adjective) having the shape of a sphere or ball; ; ; - Zane Grey
+SPHERIC	(adjective) having the shape of a sphere or ball
 SPHERICAL	(adjective) of or relating to spheres or resembling a sphere
 SPHERICALLY	(adverb) in a spherical manner
 SPHERICITIES	(noun, form of sphericity) the roundness of a 3-dimensional object
@@ -9839,9 +9839,9 @@ SQUADRONED	Formed into squadrons, or squares. [R.] Milton.
 SQUADRONING	(form of squadron) 1. Primarily, a square; hence, a square body of troops; a body of troops drawn up in a square. [R.] Those half-rounding quards Just met, and, closing, stood in squadron joined. Milton. 2. (Mil.) A body of cavarly comparising two companies or troops, and averging from one hundred and twenty to two hundred men. 3. (Naut.) A detachment of vessels employed on any particular service or station, under the command of the senior officer; as, the North Atlantic Squadron. Totten. Flying squadron, a squadron of observation or practice, that cruises rapidly about from place to place. Ham. Nav. Encyc.
 SQUADRONS	(noun, form of squadron) a cavalry unit consisting of two or more troops and headquarters and supporting arms
 SQUADS	(noun, form of squad) a smallest army unit
-SQUALID	(adjective) morally degraded; ; ; ; - Seattle Weekly; - James Joyce
-SQUALIDER	(adjective, form of squalid) morally degraded; ; ; ; - Seattle Weekly; - James Joyce
-SQUALIDEST	(adjective, form of squalid) morally degraded; ; ; ; - Seattle Weekly; - James Joyce
+SQUALID	(adjective) morally degraded
+SQUALIDER	(adjective, form of squalid) morally degraded
+SQUALIDEST	(adjective, form of squalid) morally degraded
 SQUALIDLY	(adverb) in a sordid or squalid way
 SQUALIDNESS	(noun) sordid dirtiness
 SQUALIDNESSES	(noun, form of squalidness) sordid dirtiness
@@ -9985,9 +9985,9 @@ SQUINCHES	(noun, form of squinch) a small arch built across the interior angle o
 SQUINCHING	(verb, form of squinch) crouch down
 SQUINT	(noun) abnormal alignment of one or both eyes\n(verb) cross one's eyes as if in strabismus
 SQUINTED	(verb, form of squint) cross one's eyes as if in strabismus
-SQUINTER	(noun) a person with strabismus\n(adjective, form of squint) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy; - Elizabeth Bowen
+SQUINTER	(noun) a person with strabismus\n(adjective, form of squint) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy
 SQUINTERS	(noun, form of squinter) a person with strabismus
-SQUINTEST	(adjective, form of squint) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy; - Elizabeth Bowen
+SQUINTEST	(adjective, form of squint) (used especially of glances) directed to one side with or as if with doubt or suspicion or envy
 SQUINTING	(verb, form of squint) cross one's eyes as if in strabismus\n(adjective) having eyes half closed in order to see better
 SQUINTINGLY	(form of squinting) a. & n. from Squint, v. -- Squint"ing*ly, adv.
 SQUINTS	(noun, form of squint) abnormal alignment of one or both eyes\n(verb, form of squint) cross one's eyes as if in strabismus
@@ -11492,7 +11492,7 @@ STRAIGHTENS	(verb, form of straighten) straighten up or out; make straight
 STRAIGHTER	(adjective, form of straight) successive (without a break)
 STRAIGHTEST	(adjective, form of straight) successive (without a break)
 STRAIGHTFORWARD	(adjective) free from ambiguity
-STRAIGHTFORWARDLY	(adverb) with firmness and conviction; without compromise; - C.G.Bowers
+STRAIGHTFORWARDLY	(adverb) with firmness and conviction; without compromise
 STRAIGHTFORWARDNESS	(noun) the quality of being direct and straightforward
 STRAIGHTFORWARDNESSES	(noun, form of straightforwardness) the quality of being direct and straightforward
 STRAIGHTFORWARDS	(form of straightforward) Proceeding in a straight course or manner; not deviating; honest; frank. -- adv. In a straightforward manner. -- Straight`for"ward*ly, adv. -- Straight`for"ward*ness, n.
@@ -12022,7 +12022,7 @@ STUDFISH	Any one of several species of small American minnows of the genus Fundu
 STUDFISHES	(form of studfish) Any one of several species of small American minnows of the genus Fundulus, as F. catenatus.
 STUDHORSE	(noun) adult male horse kept for breeding
 STUDHORSES	(noun, form of studhorse) adult male horse kept for breeding
-STUDIED	(verb, form of study) consider in detail and subject to an analysis in order to discover essential features or meaning\n(adjective) produced or marked by conscious design or premeditation; ; - V.L.Parrington
+STUDIED	(verb, form of study) consider in detail and subject to an analysis in order to discover essential features or meaning\n(adjective) produced or marked by conscious design or premeditation
 STUDIEDLY	In a studied manner.
 STUDIER	A student. [R.] W. Irving. Lipsius was a great studier of the stoical philosophy. Tillotson.
 STUDIERS	(form of studier) A student. [R.] W. Irving. Lipsius was a great studier of the stoical philosophy. Tillotson.
@@ -12143,7 +12143,7 @@ STY	(noun) an infection of the sebaceous gland of the eyelid
 STYE	(noun) an infection of the sebaceous gland of the eyelid
 STYED	(form of sty) 1. A pen or inclosure for swine. 2. A place of bestial debauchery. To roll with pleasure in a sensual sty. Milton. To shut up in, or as in, a sty. Shak. To soar; to ascend; to mount. See Stirrup. [Obs.] With bolder wing shall dare aloft to sty, To the last praises of this Faery Queene. Spenser. An inflamed swelling or boil on the edge of the eyelid. [Written also stye.]
 STYES	(noun, form of stye) an infection of the sebaceous gland of the eyelid
-STYGIAN	(adjective) hellish; - Milton
+STYGIAN	(adjective) hellish
 STYING	(form of sty) 1. A pen or inclosure for swine. 2. A place of bestial debauchery. To roll with pleasure in a sensual sty. Milton. To shut up in, or as in, a sty. Shak. To soar; to ascend; to mount. See Stirrup. [Obs.] With bolder wing shall dare aloft to sty, To the last praises of this Faery Queene. Spenser. An inflamed swelling or boil on the edge of the eyelid. [Written also stye.]
 STYLAR	Of or pertaining to the style of a dial. [Written also stylar.]
 STYLE	(noun) how something is done or how it happens\n(verb) designate by an identifying term
@@ -12430,14 +12430,14 @@ SUBLIMATES	(noun, form of sublimate) the product of vaporization of a solid\n(ve
 SUBLIMATING	(verb, form of sublimate) direct energy or urges into useful activities
 SUBLIMATION	(noun) (chemistry) a change directly from the solid to the gaseous state without becoming liquid
 SUBLIMATIONS	(noun, form of sublimation) (chemistry) a change directly from the solid to the gaseous state without becoming liquid
-SUBLIME	(verb) vaporize and then condense right back again\n(adjective) inspiring awe; - M.S.Dworkin; - Hamilton Basso
+SUBLIME	(verb) vaporize and then condense right back again\n(adjective) inspiring awe
 SUBLIMED	(verb, form of sublime) vaporize and then condense right back again\n(adjective) passing or having passed from the solid to the gaseous state (or vice versa) without becoming liquid
 SUBLIMELY	(adverb) completely; in a lofty and exalted manner
 SUBLIMENESS	The quality or state of being sublime; sublimity.
 SUBLIMENESSES	(form of sublimeness) The quality or state of being sublime; sublimity.
-SUBLIMER	(adjective, form of sublime) inspiring awe; - M.S.Dworkin; - Hamilton Basso
+SUBLIMER	(adjective, form of sublime) inspiring awe
 SUBLIMES	(verb, form of sublime) vaporize and then condense right back again
-SUBLIMEST	(adjective, form of sublime) inspiring awe; - M.S.Dworkin; - Hamilton Basso
+SUBLIMEST	(adjective, form of sublime) inspiring awe
 SUBLIMINAL	(adjective) below the threshold of conscious perception
 SUBLIMINALLY	(form of subliminal) Existing in the mind, but below the surface or threshold of consciousness; that is, existing as feeling rather than as clear ideas.
 SUBLIMING	(verb, form of sublime) vaporize and then condense right back again
@@ -13116,9 +13116,9 @@ SULKS	(noun, form of sulk) a mood or display of sullen aloofness or withdrawal\n
 SULKY	(noun) a light two-wheeled vehicle for one person; drawn by one horse\n(adjective) sullen or moody
 SULLAGE	1. Drainage of filth; filth collected from the street or highway; sewage. [Obs.] The streets were exceedingly large, well paved, having many vaults and conveyances under them for sullage. Evelyn. 2. That which sullies or defiles. [Obs.] It is the privilege of the celestial luminaries to receive no tincture, sullage, or difilement from the most noisome sinks and dunghills here below. South. 3. (Founding) The scoria on the surface of molten metal in the ladle. 4. (Hydraul. Engin.) Silt; mud deposited by water. Sullage piece (Founding), the sprue of a casting. See Sprue, n., 1 (b).
 SULLAGES	(form of sullage) 1. Drainage of filth; filth collected from the street or highway; sewage. [Obs.] The streets were exceedingly large, well paved, having many vaults and conveyances under them for sullage. Evelyn. 2. That which sullies or defiles. [Obs.] It is the privilege of the celestial luminaries to receive no tincture, sullage, or difilement from the most noisome sinks and dunghills here below. South. 3. (Founding) The scoria on the surface of molten metal in the ladle. 4. (Hydraul. Engin.) Silt; mud deposited by water. Sullage piece (Founding), the sprue of a casting. See Sprue, n., 1 (b).
-SULLEN	(adjective) showing a brooding ill humor; ; ; ; ; ; - Bruce Bliven
-SULLENER	(adjective, form of sullen) showing a brooding ill humor; ; ; ; ; ; - Bruce Bliven
-SULLENEST	(adjective, form of sullen) showing a brooding ill humor; ; ; ; ; ; - Bruce Bliven
+SULLEN	(adjective) showing a brooding ill humor
+SULLENER	(adjective, form of sullen) showing a brooding ill humor
+SULLENEST	(adjective, form of sullen) showing a brooding ill humor
 SULLENLY	(adverb) in a sullen manner
 SULLENNESS	(noun) a gloomy ill-tempered feeling
 SULLENNESSES	(noun, form of sullenness) a gloomy ill-tempered feeling
@@ -13283,7 +13283,7 @@ SUNDRESS	(noun) a light loose sleeveless summer dress with a wide neckline and t
 SUNDRESSES	(noun, form of sundress) a light loose sleeveless summer dress with a wide neckline and thin shoulder straps that expose the arms and shoulders
 SUNDRIES	(noun) miscellaneous objects too numerous or too small to be specified
 SUNDROPS	(noun) a day-flowering biennial or perennial of the genus Oenothera
-SUNDRY	(adjective) consisting of a haphazard assortment of different kinds; ; ; ; ; ; - I.A.Richards
+SUNDRY	(adjective) consisting of a haphazard assortment of different kinds
 SUNFISH	(noun) the lean flesh of any of numerous American perch-like fishes of the family Centrarchidae
 SUNFISHES	(noun, form of sunfish) the lean flesh of any of numerous American perch-like fishes of the family Centrarchidae
 SUNFLOWER	(noun) any plant of the genus Helianthus having large flower heads with dark disk florets and showy yellow rays
@@ -13301,7 +13301,7 @@ SUNLESS	(adjective) filled or abounding with clouds
 SUNLIGHT	(noun) the rays of the sun
 SUNLIGHTS	(noun, form of sunlight) the rays of the sun
 SUNLIKE	Like or resembling the sun. "A spot of sunlike brilliancy." Tyndall.
-SUNLIT	(adjective) lighted by sunlight; ; - Wallace Stegner
+SUNLIT	(adjective) lighted by sunlight
 SUNN	An East Indian leguminous plant (Crotalaria juncea) and its fiber, which is also called sunn hemp. [Written also sun.]
 SUNNA	(noun) (Islam) the way of life prescribed as normative for Muslims on the basis of the teachings and practices of Muhammad and interpretations of the Koran
 SUNNAH	(noun) (Islam) the way of life prescribed as normative for Muslims on the basis of the teachings and practices of Muhammad and interpretations of the Koran
@@ -13341,7 +13341,7 @@ SUNSTONE	(noun) a translucent quartz spangled with bits of mica or other mineral
 SUNSTONES	(noun, form of sunstone) a translucent quartz spangled with bits of mica or other minerals
 SUNSTROKE	(noun) sudden prostration due to exposure to the sun or excessive heat
 SUNSTROKES	(noun, form of sunstroke) sudden prostration due to exposure to the sun or excessive heat
-SUNSTRUCK	(adjective) lighted by sunlight; ; - Wallace Stegner
+SUNSTRUCK	(adjective) lighted by sunlight
 SUNSUIT	(noun) a child's garment consisting of a brief top and shorts
 SUNSUITS	(noun, form of sunsuit) a child's garment consisting of a brief top and shorts
 SUNTAN	(noun) a browning of the skin resulting from exposure to the rays of the sun\n(verb) get a tan from being exposed to the sun
@@ -13371,7 +13371,7 @@ SUPERADDITION	The act of adding something in excess or something extraneous; als
 SUPERADDITIONS	(form of superaddition) The act of adding something in excess or something extraneous; also, something which is added in excess or extraneously. This superaddition is nothing but fat. Arbuthnot.
 SUPERADDS	(form of superadd) To add over and above; to add to what has been added; to annex, as something extrinsic. The strength of any living creature, in those external motion, is something distinct from, and superadded unto, its natural gravity. Bp. Wilkins. The peacock laid it extremely to heart that he had not the nightingale's voice superadded to the beauty of his plumes. L'Estrange.
 SUPERANNUATE	(verb) retire and pension (someone) because of age or physical inability
-SUPERANNUATED	(verb, form of superannuate) retire and pension (someone) because of age or physical inability\n(adjective) too old to be useful; - Anthony Trollope
+SUPERANNUATED	(verb, form of superannuate) retire and pension (someone) because of age or physical inability\n(adjective) too old to be useful
 SUPERANNUATES	(verb, form of superannuate) retire and pension (someone) because of age or physical inability
 SUPERANNUATING	(verb, form of superannuate) retire and pension (someone) because of age or physical inability
 SUPERANNUATION	(noun) a monthly payment made to someone who is retired from work
@@ -13394,7 +13394,7 @@ SUPERCHARGERS	(noun, form of supercharger) compressor that forces increased oxyg
 SUPERCHARGES	(verb, form of supercharge) increase or raise
 SUPERCHARGING	(verb, form of supercharge) increase or raise
 SUPERCILIARY	1. Of or pertaining to the eyebrows; supraorbital. 2. (Zoöl.) Having a distinct streak of color above the eyes; as, the superciliary woodpecker.
-SUPERCILIOUS	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
+SUPERCILIOUS	(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy
 SUPERCILIOUSLY	(adverb) with a sneer; in an uncomplimentary sneering manner
 SUPERCILIOUSNESS	(noun) the trait of displaying arrogance by patronizing those considered inferior
 SUPERCILIOUSNESSES	(noun, form of superciliousness) the trait of displaying arrogance by patronizing those considered inferior
@@ -14004,7 +14004,7 @@ SUSTENTATIVE	Adapted to sustain, strengthen, or corroborate; as, sustentative ci
 SUSURRANT	(adjective) making a low continuous indistinct sound
 SUSURRATION	(noun) the indistinct sound of people whispering
 SUSURRATIONS	(noun, form of susurration) the indistinct sound of people whispering
-SUSURROUS	(adjective) characterized by soft sounds; ; ; - R.P.Warren
+SUSURROUS	(adjective) characterized by soft sounds
 SUSURRUS	(noun) the indistinct sound of people whispering
 SUSURRUSES	(noun, form of susurrus) the indistinct sound of people whispering
 SUTLER	(noun) a supplier of victuals or supplies to an army
@@ -14048,7 +14048,7 @@ SWAGGER	(noun) an itinerant Australian laborer who carries his personal belongin
 SWAGGERED	(verb, form of swagger) to walk with a lofty proud gait, often in an attempt to impress others
 SWAGGERER	(noun) someone who walks in an arrogant manner\n(adjective, form of swagger) (British informal) very chic
 SWAGGERERS	(noun, form of swaggerer) someone who walks in an arrogant manner
-SWAGGERING	(verb, form of swagger) to walk with a lofty proud gait, often in an attempt to impress others\n(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy; ; ; ; ; ; ; - W.L.Shirer
+SWAGGERING	(verb, form of swagger) to walk with a lofty proud gait, often in an attempt to impress others\n(adjective) having or showing arrogant superiority to and disdain of those one views as unworthy
 SWAGGERS	(noun, form of swagger) an itinerant Australian laborer who carries his personal belongings in a bundle as he travels around in search of work\n(verb, form of swagger) to walk with a lofty proud gait, often in an attempt to impress others
 SWAGGIE	(noun) an itinerant Australian laborer who carries his personal belongings in a bundle as he travels around in search of work
 SWAGGIES	(noun, form of swaggie) an itinerant Australian laborer who carries his personal belongings in a bundle as he travels around in search of work
@@ -14241,7 +14241,7 @@ SWEETING	1. A sweet apple. Ascham. 2. A darling; -- a word of endearment. Shak.
 SWEETINGS	(form of sweeting) 1. A sweet apple. Ascham. 2. A darling; -- a word of endearment. Shak.
 SWEETISH	(adjective) somewhat sweet
 SWEETISHLY	(form of sweetish) Somewhat sweet. -- Sweet"ish*ness, n.
-SWEETLY	(adverb) in an affectionate or loving manner (`sweet' is sometimes a poetic or informal variant of `sweetly'); ; - Shakespeare
+SWEETLY	(adverb) in an affectionate or loving manner (`sweet' is sometimes a poetic or informal variant of `sweetly')
 SWEETMEAT	(noun) a sweetened delicacy (as a preserve or pastry)
 SWEETMEATS	(noun, form of sweetmeat) a sweetened delicacy (as a preserve or pastry)
 SWEETNESS	(noun) the taste experience when sugar dissolves in the mouth
@@ -14355,7 +14355,7 @@ SWIRLING	(verb, form of swirl) turn in a twisting or spinning motion
 SWIRLS	(noun, form of swirl) the shape of something rotating rapidly\n(verb, form of swirl) turn in a twisting or spinning motion
 SWISH	(noun) a brushing or rustling sound\n(verb) move with or cause to move with a whistling or hissing sound
 SWISHED	(verb, form of swish) move with or cause to move with a whistling or hissing sound
-SWISHER	(adjective, form of swish) elegant and fashionable; ; ; ; - Julia Child
+SWISHER	(adjective, form of swish) elegant and fashionable
 SWISHES	(noun, form of swish) a brushing or rustling sound\n(verb, form of swish) move with or cause to move with a whistling or hissing sound
 SWISHING	(verb, form of swish) move with or cause to move with a whistling or hissing sound
 SWISHY	(adjective) resembling a sustained `sh' or soft whistle
@@ -14660,10 +14660,10 @@ SYNCHROCYCLOTRON	(noun) cyclotron that achieves relativistic velocities by modul
 SYNCHROCYCLOTRONS	(noun, form of synchrocyclotron) cyclotron that achieves relativistic velocities by modulating the frequency of the accelerating electric field
 SYNCHROMESH	(noun) an automotive system for shifting gears in which the gears revolve at the same speed and so shift smoothly
 SYNCHROMESHES	(noun, form of synchromesh) an automotive system for shifting gears in which the gears revolve at the same speed and so shift smoothly
-SYNCHRONAL	(adjective) occurring or existing at the same time or having the same period or phase; - Jour.A.M.A.
+SYNCHRONAL	(adjective) occurring or existing at the same time or having the same period or phase
 SYNCHRONEITIES	(noun, form of synchroneity) the relation that exists when things occur at the same time
 SYNCHRONEITY	(noun) the relation that exists when things occur at the same time
-SYNCHRONIC	(adjective) occurring or existing at the same time or having the same period or phase; - Jour.A.M.A.
+SYNCHRONIC	(adjective) occurring or existing at the same time or having the same period or phase
 SYNCHRONICAL	Happening at the same time; synchronous. Boyle. -- Syn*chron"ic*al*ly, adv.
 SYNCHRONICALLY	(form of synchronical) Happening at the same time; synchronous. Boyle. -- Syn*chron"ic*al*ly, adv.
 SYNCHRONICITIES	(noun, form of synchronicity) the relation that exists when things occur at the same time
@@ -14686,7 +14686,7 @@ SYNCHRONIZER	(noun) an instrument that indicates whether two periodic motions ar
 SYNCHRONIZERS	(noun, form of synchronizer) an instrument that indicates whether two periodic motions are synchronous (especially an instrument that enables a pilot to synchronize the propellers of a plane that has two or more engines)
 SYNCHRONIZES	(verb, form of synchronize) make synchronous and adjust in time or manner
 SYNCHRONIZING	(noun) the relation that exists when things occur at the same time\n(verb, form of synchronize) make synchronous and adjust in time or manner
-SYNCHRONOUS	(adjective) occurring or existing at the same time or having the same period or phase; - Jour.A.M.A.
+SYNCHRONOUS	(adjective) occurring or existing at the same time or having the same period or phase
 SYNCHRONOUSLY	(adverb) in synchrony; in a synchronous manner
 SYNCHRONY	(noun) the relation that exists when things occur at the same time
 SYNCHROS	(noun, form of synchro) a system consisting of a generator and a motor so connected that the motor will assume the same relative position as the generator; the generator and the motor are synchronized

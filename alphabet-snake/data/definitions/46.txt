@@ -438,7 +438,7 @@ FANTASM	(noun) a ghostly appearing figure
 FANTASMS	(noun, form of fantasm) a ghostly appearing figure
 FANTAST	(noun) someone who predicts the future
 FANTASTIC	(adjective) ludicrously odd
-FANTASTICAL	(adjective) existing in fancy only; - Nathaniel Hawthorne
+FANTASTICAL	(adjective) existing in fancy only
 FANTASTICALITIES	(form of fantasticality) Fantastically. [Obs.]
 FANTASTICALITY	Fantastically. [Obs.]
 FANTASTICALLY	(adverb) exceedingly; extremely
@@ -651,7 +651,7 @@ FATBACK	(noun) salt pork from the back of a hog carcass
 FATBACKS	(noun, form of fatback) salt pork from the back of a hog carcass
 FATE	(noun) an event (or a course of events) that will inevitably happen in the future\n(verb) decree or designate beforehand
 FATED	(verb, form of fate) decree or designate beforehand\n(adjective) (usually followed by `to') determined by tragic fate
-FATEFUL	(adjective) having momentous consequences; of decisive importance; - Saturday Rev
+FATEFUL	(adjective) having momentous consequences; of decisive importance
 FATEFULLY	(adverb) in a prophetically fateful manner
 FATES	(noun, form of fate) an event (or a course of events) that will inevitably happen in the future\n(verb, form of fate) decree or designate beforehand
 FATHEAD	(noun) a man who is a stupid incompetent fool
@@ -1661,7 +1661,7 @@ FIGMENTS	(noun, form of figment) a contrived or fantastic idea
 FIGS	(noun, form of fig) a diagram or picture illustrating textual material
 FIGULINE	A piece of pottery ornamented with representations of natural objects. Whose figulines and rustic wares Scarce find him bread from day to day. Longfellow.
 FIGULINES	(form of figuline) A piece of pottery ornamented with representations of natural objects. Whose figulines and rustic wares Scarce find him bread from day to day. Longfellow.
-FIGURAL	(adjective) consisting of or forming human or animal figures; ; - Herbert Read
+FIGURAL	(adjective) consisting of or forming human or animal figures
 FIGURANT	One who dances at the opera, not singly, but in groups or figures; an accessory character on the stage, who figures in its scenes, but has nothing to say; hence, one who figures in any scene, without taking a prominent part.
 FIGURANTS	(form of figurant) One who dances at the opera, not singly, but in groups or figures; an accessory character on the stage, who figures in its scenes, but has nothing to say; hence, one who figures in any scene, without taking a prominent part.
 FIGURATE	1. Of a definite form or figure. Plants are all figurate and determinate, which inanimate bodies are not. Bacon. 2. Figurative; metaphorical. [Obs.] Bale. 3. (Mus.) Florid; figurative; involving passing discords by the freer melodic movement of one or more parts or voices in the harmony; as, figurate counterpoint or descant. Figurate counterpoint or descant (Mus.), that which is not simple, or in which the parts do not move together tone for tone, but in which freer movement of one or more parts mingles passing discords with the harmony; -- called also figural, figurative, and figured counterpoint or descant (although the term figured is more commonly applied to a bass with numerals written above or below to indicate the other notes of the harmony). -- Figurate numbers (Math.), numbers, or series of numbers, formed from any arithmetical progression in which the first term is a unit, and the difference a whole number, by taking the first term, and the sums of the first two, first three, first four, etc., as the successive terms of a new series, from which another may be formed in the same manner, and so on, the numbers in the resulting series being such that points representing them are capable of symmetrical arrangement in different geometrical figures, as triangles, squares, pentagons, etc. Note: In the following example, the two lower lines are composed of figurate numbers, those in the second line being triangular, and represented thus: --. 1, 2, 3, 4, etc. . . . 1, 3, 6, 10, etc. . . . . . . . etc. 1, 4, 10, 20, etc . . . . . . . . . . . .
@@ -1670,7 +1670,7 @@ FIGURATIONS	(noun, form of figuration) representing figuratively as by emblem or
 FIGURATIVE	(adjective) (used of the meanings of words or text) not literal; using figures of speech
 FIGURATIVELY	(adverb) in a figurative sense
 FIGURE	(noun) a diagram or picture illustrating textual material\n(verb) judge to be probable
-FIGURED	(verb, form of figure) judge to be probable\n(adjective) (of e.g. fabric design) adorned with patterns; - Amy Lowell
+FIGURED	(verb, form of figure) judge to be probable\n(adjective) (of e.g. fabric design) adorned with patterns
 FIGUREHEAD	(noun) a person used as a cover for some questionable activity
 FIGUREHEADS	(noun, form of figurehead) a person used as a cover for some questionable activity
 FIGURER	(noun) an expert at calculation (or at operating calculating machines)
@@ -3828,7 +3828,7 @@ FORETOKENS	(noun, form of foretoken) an event that is experienced as indicating 
 FORETOLD	(verb, form of foretell) foreshadow or presage
 FORETOP	(noun) a platform at the head of a foremast
 FORETOPS	(noun, form of foretop) a platform at the head of a foremast
-FOREVER	(adverb) for a limitless time; ; - P.P.Bliss
+FOREVER	(adverb) for a limitless time
 FOREVERMORE	(adverb) at any future time; in the future
 FOREVERS	(form of forever) 1. Through eternity; through endless ages, eternally. 2. At all times; always. Note: In England, for and ever are usually written and printed as two separate words; but, in the United States, the general practice is to make but a single word of them. Forever and ever, an emphatic "forever." Syn. -- Constantly; continually; invariably; unchangeably; incessantly; always; perpetually; unceasingly; ceaselessly; interminably; everlastingly; endlessly; eternally.
 FOREWARN	(verb) warn in advance or beforehand; give an early warning
@@ -4290,7 +4290,7 @@ FRAGMENTARINESSES	(form of fragmentariness) The quality or property of being in 
 FRAGMENTARY	(adjective) consisting of small disconnected parts
 FRAGMENTATION	(noun) separating something into fine particles
 FRAGMENTATIONS	(noun, form of fragmentation) separating something into fine particles
-FRAGMENTED	(verb, form of fragment) break or cause to break into pieces\n(adjective) having been divided; having the unity destroyed; -Samuel Lubell; - E.B.White
+FRAGMENTED	(verb, form of fragment) break or cause to break into pieces\n(adjective) having been divided; having the unity destroyed; -Samuel Lubell
 FRAGMENTING	(verb, form of fragment) break or cause to break into pieces
 FRAGMENTIZE	(verb) break or cause to break into pieces
 FRAGMENTIZED	(verb, form of fragmentize) break or cause to break into pieces
@@ -4400,7 +4400,7 @@ FRAUD	(noun) intentional deception resulting in injury to another person
 FRAUDS	(noun, form of fraud) intentional deception resulting in injury to another person
 FRAUDULENCE	(noun) a fraudulent or duplicitous representation
 FRAUDULENCES	(noun, form of fraudulence) a fraudulent or duplicitous representation
-FRAUDULENT	(adjective) intended to deceive; ; ; - S.T.Coleridge
+FRAUDULENT	(adjective) intended to deceive
 FRAUDULENTLY	(adverb) in a dishonest and fraudulent manner
 FRAUGHT	(adjective) marked by distress
 FRAUGHTED	(form of fraught) A freight; a cargo. [Obs.] Shak. Freighted; laden; filled; stored; charged. A vessel of our country richly fraught. Shak. A discourse fraught with all the commending excellences oSouth. Enterprises fraught with world-wide benefits. I. Taylor. To freight; to load; to burden; to fill; to crowd. [Obs.] Upon the tumbling billows fraughted ride The armed ships. Fairfax.
@@ -4534,7 +4534,7 @@ FRENETICALLY	(adverb) in a very agitated manner; as if possessed by an evil spir
 FRENETICS	(form of frenetic) Distracted; mad; frantic; phrenetic. Milton.
 FRENUM	A connecting fold of membrane serving to support or restrain any part; as, the frænum of the tongue. 1. (Zoöl.) A cheek stripe of color. 2. (Anat.) Same as Frænum.
 FRENUMS	(form of frenum) A connecting fold of membrane serving to support or restrain any part; as, the frænum of the tongue. 1. (Zoöl.) A cheek stripe of color. 2. (Anat.) Same as Frænum.
-FRENZIED	(adjective) affected with or marked by frenzy or mania uncontrolled by reason; ; ; - H.W.Carter
+FRENZIED	(adjective) affected with or marked by frenzy or mania uncontrolled by reason
 FRENZIEDLY	(adverb) in a frenzied manner
 FRENZIES	(noun, form of frenzy) state of violent mental agitation
 FRENZILY	(form of frenzy) Any violent agitation of the mind approaching to distraction; violent and temporary derangement of the mental faculties; madness; rage. All else is towering frenzy and distraction. Addison. The poet's eye in a fine frenzy rolling. Shak. Syn. -- Insanity; lunacy; madness; derangment; alienation; aberration; delirium. See Insanity. Mad; frantic. [R.] They thought that some frenzy distemper had got into his head. Bunyan. To affect with frenzy; to drive to madness [R.] "Frenzying anguish." Southey.
@@ -4674,7 +4674,7 @@ FRIGHTENED	(verb, form of frighten) cause fear in\n(adjective) made afraid
 FRIGHTENING	(noun) the act of inspiring with fear\n(verb, form of frighten) cause fear in
 FRIGHTENINGLY	(adverb) in an alarming manner
 FRIGHTENS	(verb, form of frighten) cause fear in
-FRIGHTFUL	(adjective) provoking horror; ; ; ; - Winston Churchill
+FRIGHTFUL	(adjective) provoking horror
 FRIGHTFULLY	(adverb) used as intensifiers
 FRIGHTFULNESS	(noun) the quality of being frightful
 FRIGHTFULNESSES	(noun, form of frightfulness) the quality of being frightful
@@ -5059,7 +5059,7 @@ FULFILS	(verb, form of fulfil) put in effect
 FULGENT	(adjective) shining intensely
 FULGENTLY	Dazzlingly; glitteringly.
 FULGID	(adjective) having brief brilliant points or flashes of light
-FULGURANT	(adjective) amazingly impressive; suggestive of the flashing of lightning; ; - Janet Flanner; - Idwal Jones
+FULGURANT	(adjective) amazingly impressive; suggestive of the flashing of lightning
 FULGURATE	To flash as lightning. [R.]
 FULGURATED	(form of fulgurate) To flash as lightning. [R.]
 FULGURATES	(form of fulgurate) To flash as lightning. [R.]
@@ -5068,7 +5068,7 @@ FULGURATION	1. The act of lightening. [R.] Donne. 2. (Assaying) The sudden brigh
 FULGURATIONS	(form of fulguration) 1. The act of lightening. [R.] Donne. 2. (Assaying) The sudden brightening of a fused globule of gold or silver, when the last film of the oxide of lead or copper leaves its surface; -- also called blick. A phenomenon called, by the old chemists, fulguration. Ure.
 FULGURITE	A vitrified sand tube produced by the striking of lightning on sand; a lightning tube; also, the portion of rock surface fused by a lightning discharge.
 FULGURITES	(form of fulgurite) A vitrified sand tube produced by the striking of lightning on sand; a lightning tube; also, the portion of rock surface fused by a lightning discharge.
-FULGUROUS	(adjective) amazingly impressive; suggestive of the flashing of lightning; ; - Janet Flanner; - Idwal Jones
+FULGUROUS	(adjective) amazingly impressive; suggestive of the flashing of lightning
 FULHAM	A false die. [Cant] [Written also fullam.] Shak.
 FULHAMS	(form of fulham) A false die. [Cant] [Written also fullam.] Shak.
 FULIGINOUS	1. Pertaining to soot; sooty; dark; dusky. 2. Pertaining to smoke; resembling smoke.

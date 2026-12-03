@@ -828,7 +828,7 @@ TAUTNESS	(noun) the physical condition of being stretched or strained
 TAUTNESSES	(noun, form of tautness) the physical condition of being stretched or strained
 TAUTOG	(noun) large dark-colored food fish of the Atlantic coast of North America
 TAUTOGS	(noun, form of tautog) large dark-colored food fish of the Atlantic coast of North America
-TAUTOLOGICAL	(adjective) repetition of same sense in different words; ; ; - J.B.Conant
+TAUTOLOGICAL	(adjective) repetition of same sense in different words
 TAUTOLOGICALLY	(form of tautological) Involving tautology; having the same signification; as, tautological expression. -- Tau`to*log"ic*al*ly, adv. Tautological echo, an echo that repeats the same sound or syllable many times.
 TAUTOLOGIES	(noun, form of tautology) (logic) a statement that is necessarily true
 TAUTOLOGOUS	Repeating the same thing in different words; tautological. [R.] Tooke.
@@ -1075,7 +1075,7 @@ TEDDERS	(form of tedder) A machine for stirring and spreading hay, to expedite i
 TEDDIES	(noun, form of teddy) plaything consisting of a child's toy bear (usually plush and stuffed with soft materials)
 TEDDING	(form of ted) To spread, or turn from the swath, and scatter for drying, as new-mowed grass; -- chiefly used in the past participle. The smell of grain or tedded grass. Milton. The tedded hay and corn sheaved in one field. Coleridge.
 TEDDY	(noun) plaything consisting of a child's toy bear (usually plush and stuffed with soft materials)
-TEDIOUS	(adjective) so lacking in interest as to cause mental weariness; ; ; ; ; ; - Edmund Burke; ; - Mark Twain
+TEDIOUS	(adjective) so lacking in interest as to cause mental weariness
 TEDIOUSLY	(adverb) in a tedious manner
 TEDIOUSNESS	(noun) dullness owing to length or slowness
 TEDIOUSNESSES	(noun, form of tediousness) dullness owing to length or slowness
@@ -1166,7 +1166,7 @@ TELECAST	(noun) a television broadcast\n(verb) broadcast via television
 TELECASTED	(verb, form of telecast) broadcast via television
 TELECASTER	(noun) a television broadcaster
 TELECASTERS	(noun, form of telecaster) a television broadcaster
-TELECASTING	(noun) broadcasting visual images of stationary or moving objects; ; - Ernie Kovacs\n(verb, form of telecast) broadcast via television
+TELECASTING	(noun) broadcasting visual images of stationary or moving objects\n(verb, form of telecast) broadcast via television
 TELECASTS	(noun, form of telecast) a television broadcast\n(verb, form of telecast) broadcast via television
 TELECOMMUNICATION	(noun) (often plural) systems used in transmitting messages over a distance electronically
 TELECOMMUNICATIONS	(noun, form of telecommunication) (often plural) systems used in transmitting messages over a distance electronically
@@ -1272,8 +1272,8 @@ TELEVISE	(verb) broadcast via television
 TELEVISED	(verb, form of televise) broadcast via television
 TELEVISES	(verb, form of televise) broadcast via television
 TELEVISING	(verb, form of televise) broadcast via television
-TELEVISION	(noun) broadcasting visual images of stationary or moving objects; ; - Ernie Kovacs
-TELEVISIONS	(noun, form of television) broadcasting visual images of stationary or moving objects; ; - Ernie Kovacs
+TELEVISION	(noun) broadcasting visual images of stationary or moving objects
+TELEVISIONS	(noun, form of television) broadcasting visual images of stationary or moving objects
 TELEX	(noun) a character printer connected to a telegraph that operates like a typewriter\n(verb) communicate by telex
 TELEXED	(verb, form of telex) communicate by telex
 TELEXES	(noun, form of telex) a character printer connected to a telegraph that operates like a typewriter\n(verb, form of telex) communicate by telex
@@ -1361,7 +1361,7 @@ TEMPLES	(noun, form of temple) place of worship consisting of an edifice for the
 TEMPLET	(noun) a model or standard for making comparisons
 TEMPLETS	(noun, form of templet) a model or standard for making comparisons
 TEMPO	(noun) (music) the speed at which a composition is to be played
-TEMPORAL	(noun) the semantic role of the noun phrase that designates the time of the state or action denoted by the verb\n(adjective) not eternal; - F.D.Roosevelt
+TEMPORAL	(noun) the semantic role of the noun phrase that designates the time of the state or action denoted by the verb\n(adjective) not eternal
 TEMPORALITIES	(noun, form of temporality) the worldly possessions of a church
 TEMPORALITY	(noun) the worldly possessions of a church
 TEMPORALLY	(adverb) with regard to temporal order
@@ -1370,7 +1370,7 @@ TEMPORARIES	(noun, form of temporary) a worker (especially in an office) hired o
 TEMPORARILY	(adverb) for a limited time only; not permanently
 TEMPORARINESS	(noun) the property of lasting only a short time
 TEMPORARINESSES	(noun, form of temporariness) the property of lasting only a short time
-TEMPORARY	(noun) a worker (especially in an office) hired on a temporary basis\n(adjective) not permanent; not lasting; - James Thurber
+TEMPORARY	(noun) a worker (especially in an office) hired on a temporary basis\n(adjective) not permanent; not lasting
 TEMPORISE	(verb) draw out a discussion or process in order to gain time
 TEMPORISED	(verb, form of temporise) draw out a discussion or process in order to gain time
 TEMPORISES	(verb, form of temporise) draw out a discussion or process in order to gain time
@@ -1988,7 +1988,7 @@ THALASSAEMIA	(noun) an inherited form of anemia caused by faulty synthesis of he
 THALASSAEMIAS	(noun, form of thalassaemia) an inherited form of anemia caused by faulty synthesis of hemoglobin
 THALASSEMIA	(noun) an inherited form of anemia caused by faulty synthesis of hemoglobin
 THALASSEMIAS	(noun, form of thalassemia) an inherited form of anemia caused by faulty synthesis of hemoglobin
-THALASSIC	(adjective) relating to the seas, especially smaller or inland seas; - Scientific American
+THALASSIC	(adjective) relating to the seas, especially smaller or inland seas
 THALER	A German silver coin worth about three shillings sterling, or about 73 cents.
 THALERS	(form of thaler) A German silver coin worth about three shillings sterling, or about 73 cents.
 THALIDOMIDE	(noun) a sedative and hypnotic drug; withdrawn from sale after discovered to cause severe birth defects because it inhibits angiogenesis
@@ -2025,7 +2025,7 @@ THANKFULLY	(adverb) in a thankful manner; with thanks
 THANKFULNESS	(noun) warm friendly feelings of gratitude
 THANKFULNESSES	(noun, form of thankfulness) warm friendly feelings of gratitude
 THANKING	(verb, form of thank) express gratitude or show appreciation to
-THANKLESS	(adjective) not feeling or showing gratitude; ; - Shakespeare
+THANKLESS	(adjective) not feeling or showing gratitude
 THANKLESSLY	(form of thankless) 1. Not acknowledging favors; not expressing thankfulness; unthankful; ungrateful. That she may feel How sharper than a serpent's tooth it is To have a thankless child! Shak. 2. Not obtaining or deserving thanks; unacceptable; as, a thankless task. To shepherd thankless, but by thieves that love the night allowed. Chapman. -- Thank"less*ly, adv. -- Thank"less*ness, n.
 THANKS	(noun) an acknowledgment of appreciation\n(verb, form of thank) express gratitude or show appreciation to
 THANKSGIVING	(noun) fourth Thursday in November in the United States; second Monday in October in Canada; commemorates a feast held in 1621 by the Pilgrims and the Wampanoag
@@ -2201,7 +2201,7 @@ THEREAT	1. At that place; there. Wide is the gate, and broad is the way, that le
 THEREBY	(adverb) by that means or because of that
 THEREFOR	(adverb) (in formal usage, especially legal usage) for that or for it
 THEREFORE	(adverb) (used to introduce a logical conclusion) from that fact or reason or as a result
-THEREFROM	(adverb) from that circumstance or source; - W.V.Quine
+THEREFROM	(adverb) from that circumstance or source
 THEREIN	(adverb) (formal) in or into that thing or place
 THEREINAFTER	(adverb) in the following part of a given matter, as in a document or speech
 THEREINTO	Into that or this, or into that place. Bacon. Let not them . . . enter thereinto. Luke xxi. 21.
@@ -2215,8 +2215,8 @@ THERETOFORE	(adverb) up to that time
 THEREUNDER	(adverb) under that
 THEREUNTO	Unto that or this; thereto; besides. Shak.
 THEREUPON	1. Upon that or this; thereon. "They shall feed thereupon." Zeph. ii. 7. 2. On account, or in consequence, of that; therefore. [He] hopes to find you forward, . . . And thereupon he sends you this good news. Shak. 3. Immediately; at once; without delay.
-THEREWITH	(adverb) with that or this or it; - Phil.4:11
-THEREWITHAL	(adverb) together with all that; besides; - Shakespeare
+THEREWITH	(adverb) with that or this or it
+THEREWITHAL	(adverb) together with all that; besides
 THERIAC	1. (Old Med.) An ancient composition esteemed efficacious against the effects of poison; especially, a certain compound of sixty-four drugs, prepared, pulverized, and reduced by means of honey to an electuary; -- called also theriaca Andromachi, and Venice treacle. 2. Treacle; molasses. British Pharm. Of or pertaining to theriac; medicinal. "Theriacal herbs." Bacon.
 THERIACA	1. (Old Med.) An ancient composition esteemed efficacious against the effects of poison; especially, a certain compound of sixty-four drugs, prepared, pulverized, and reduced by means of honey to an electuary; -- called also theriaca Andromachi, and Venice treacle. 2. Treacle; molasses. British Pharm.
 THERIACAL	Of or pertaining to theriac; medicinal. "Theriacal herbs." Bacon.
@@ -3337,7 +3337,7 @@ TIRELESSLY	(adverb) with indefatigable energy
 TIRELESSNESS	(noun) tireless determination
 TIRELESSNESSES	(noun, form of tirelessness) tireless determination
 TIRES	(noun, form of tire) hoop that covers a wheel\n(verb, form of tire) lose interest or become bored with something or somebody
-TIRESOME	(adjective) so lacking in interest as to cause mental weariness; ; ; ; ; ; - Edmund Burke; ; - Mark Twain
+TIRESOME	(adjective) so lacking in interest as to cause mental weariness
 TIRESOMELY	(adverb) in a tedious manner
 TIRESOMENESS	(noun) dullness owing to length or slowness
 TIRESOMENESSES	(noun, form of tiresomeness) dullness owing to length or slowness
@@ -3508,7 +3508,7 @@ TOCOPHEROLS	(noun, form of tocopherol) a fat-soluble vitamin that is essential f
 TOCSIN	(noun) the sound of an alarm (usually a bell)
 TOCSINS	(noun, form of tocsin) the sound of an alarm (usually a bell)
 TOD	(noun) a unit of weight for wool equal to about 28 pounds\n(adjective) alone and on your own
-TODAY	(noun) the present time or age\n(adverb) in these times; - Nancy Mitford
+TODAY	(noun) the present time or age\n(adverb) in these times
 TODAYS	(noun, form of today) the present time or age
 TODDIES	(noun, form of toddy) a mixed drink made of liquor and water with sugar and spices and served hot
 TODDLE	(verb) walk unsteadily
@@ -4052,7 +4052,7 @@ TORTRIXES	(noun, form of tortrix) California moth whose larvae live in especiall
 TORTS	(noun, form of tort) (law) any wrongdoing for which an action for damages may be brought
 TORTUOSITIES	(noun, form of tortuosity) a tortuous and twisted shape or position
 TORTUOSITY	(noun) a tortuous and twisted shape or position
-TORTUOUS	(adjective) highly complex or intricate and occasionally devious; ; ; ; ; ; ; ; - Sir Walter Scott
+TORTUOUS	(adjective) highly complex or intricate and occasionally devious
 TORTUOUSLY	(adverb) with twists and turns
 TORTUOUSNESS	(noun) a tortuous and twisted shape or position
 TORTUOUSNESSES	(noun, form of tortuousness) a tortuous and twisted shape or position
@@ -4096,7 +4096,7 @@ TOTALISING	(verb, form of totalise) make into a total
 TOTALISM	(noun) the principle of complete and unrestricted power in government
 TOTALISMS	(noun, form of totalism) the principle of complete and unrestricted power in government
 TOTALISTIC	(adjective) of or relating to the principles of totalitarianism according to which the state regulates every realm of life
-TOTALITARIAN	(noun) an adherent of totalitarian principles or totalitarian government\n(adjective) characterized by a government in which the political authority exercises absolute and centralized control; - Arthur M.Schlesinger, Jr.
+TOTALITARIAN	(noun) an adherent of totalitarian principles or totalitarian government\n(adjective) characterized by a government in which the political authority exercises absolute and centralized control
 TOTALITARIANISM	(noun) a form of government in which the ruler is an absolute dictator (not restricted by a constitution or laws or opposition etc.)
 TOTALITARIANISMS	(noun, form of totalitarianism) a form of government in which the ruler is an absolute dictator (not restricted by a constitution or laws or opposition etc.)
 TOTALITARIANS	(noun, form of totalitarian) an adherent of totalitarian principles or totalitarian government
@@ -4218,7 +4218,7 @@ TOUSED	(form of touse) To pull; to haul; to tear; to worry. [Prov. Eng.] Shak. A
 TOUSES	(form of touse) To pull; to haul; to tear; to worry. [Prov. Eng.] Shak. As a bear, whom angry curs have touzed. Spenser. A pulling; a disturbance. [Prov. Eng.] Halliwell.
 TOUSING	(form of touse) To pull; to haul; to tear; to worry. [Prov. Eng.] Shak. As a bear, whom angry curs have touzed. Spenser. A pulling; a disturbance. [Prov. Eng.] Halliwell.
 TOUSLE	(verb) disarrange or rumple; dishevel
-TOUSLED	(verb, form of tousle) disarrange or rumple; dishevel\n(adjective) in disarray; extremely disorderly; ; ; ; ; - Al Spiers
+TOUSLED	(verb, form of tousle) disarrange or rumple; dishevel\n(adjective) in disarray; extremely disorderly
 TOUSLES	(verb, form of tousle) disarrange or rumple; dishevel
 TOUSLING	(verb, form of tousle) disarrange or rumple; dishevel
 TOUT	(noun) someone who buys tickets to an event in order to resell them at a profit\n(verb) advertize in strongly positive terms
@@ -4393,7 +4393,7 @@ TRACKWAYS	(form of trackway) Any of two or more narrow paths, of steel, smooth s
 TRACT	(noun) an extended area of land
 TRACTABILITIES	(noun, form of tractability) the trait of being easily persuaded
 TRACTABILITY	(noun) the trait of being easily persuaded
-TRACTABLE	(adjective) easily managed (controlled or taught or molded); ; - Samuel Butler
+TRACTABLE	(adjective) easily managed (controlled or taught or molded)
 TRACTABLENESS	(noun) the trait of being easily persuaded
 TRACTABLENESSES	(noun, form of tractableness) the trait of being easily persuaded
 TRACTATE	A treatise; a tract; an essay. Agreeing in substance with Augustin's, from whose fourteenth Tractate on St. John the words are translated. Hare.
@@ -4468,7 +4468,7 @@ TRAGICALLY	(adverb) in a tragic manner; with tragic consequences
 TRAGICOMEDIES	(noun, form of tragicomedy) a dramatic composition involving elements of both tragedy and comedy usually with the tragic predominating
 TRAGICOMEDY	(noun) a dramatic composition involving elements of both tragedy and comedy usually with the tragic predominating
 TRAGICOMIC	(adjective) of or relating to or characteristic of tragicomedy
-TRAGICOMICAL	(adjective) manifesting both tragic and comic aspects; - B.R.Redman
+TRAGICOMICAL	(adjective) manifesting both tragic and comic aspects
 TRAGICS	(form of tragic) 1. Of or pertaining to tragedy; of the nature or character of tragedy; as, a tragic poem; a tragic play or representation. 2. Fatal to life; mournful; terrible; calamitous; as, the tragic scenes of the French revolution. 3. Mournful; expressive of tragedy, the loss of life, or of sorrow. Why look you still so stern and tragical Shak. -- Trag"ic*al*ly, adv. -- Trag"ic*al*ness, n. 1. A writer of tragedy. [Obs.] 2. A tragedy; a tragic drama. [Obs.]
 TRAGOPAN	(noun) brilliantly colored Asian pheasant having wattles and two fleshy processes on the head
 TRAGOPANS	(noun, form of tragopan) brilliantly colored Asian pheasant having wattles and two fleshy processes on the head
@@ -5140,7 +5140,7 @@ TREMBLER	(noun) one who quakes and trembles with (or as with) fear
 TREMBLERS	(noun, form of trembler) one who quakes and trembles with (or as with) fear
 TREMBLES	(noun) disease of livestock and especially cattle poisoned by eating certain kinds of snakeroot\n(verb, form of tremble) move or jerk quickly and involuntarily up and down or sideways
 TREMBLING	(noun) a shaky motion\n(verb, form of tremble) move or jerk quickly and involuntarily up and down or sideways
-TREMENDOUS	(adjective) extraordinarily large in size or extent or amount or power or degree; ; ; ; - Walter Lippman
+TREMENDOUS	(adjective) extraordinarily large in size or extent or amount or power or degree
 TREMENDOUSLY	(adverb) extremely
 TREMOLITE	(noun) a white or pale green mineral (calcium magnesium silicate) of the amphibole group used as a form of asbestos
 TREMOLITES	(noun, form of tremolite) a white or pale green mineral (calcium magnesium silicate) of the amphibole group used as a form of asbestos
@@ -5334,8 +5334,8 @@ TRICKER	(noun) someone who plays practical jokes on others
 TRICKERIES	(noun, form of trickery) verbal misrepresentation intended to take advantage of you in some way
 TRICKERS	(noun, form of tricker) someone who plays practical jokes on others
 TRICKERY	(noun) verbal misrepresentation intended to take advantage of you in some way
-TRICKIER	(adjective, form of tricky) not to be trusted; - James Agee
-TRICKIEST	(adjective, form of tricky) not to be trusted; - James Agee
+TRICKIER	(adjective, form of tricky) not to be trusted
+TRICKIEST	(adjective, form of tricky) not to be trusted
 TRICKILY	(adverb) in an artful manner
 TRICKINESS	(noun) the quality of being a slippery rascal
 TRICKINESSES	(noun, form of trickiness) the quality of being a slippery rascal
@@ -5355,7 +5355,7 @@ TRICKSINESSES	(form of tricksiness) The quality or state of being tricksy; trick
 TRICKSTER	(noun) someone who plays practical jokes on others
 TRICKSTERS	(noun, form of trickster) someone who plays practical jokes on others
 TRICKSY	(adjective) marked by skill in deception
-TRICKY	(adjective) not to be trusted; - James Agee
+TRICKY	(adjective) not to be trusted
 TRICLINIA	(noun, form of triclinium) a dining room (especially a dining room containing a dining table with couches along three sides)
 TRICLINIC	(adjective) having three unequal crystal axes intersecting at oblique angles
 TRICLINIUM	(noun) a dining room (especially a dining room containing a dining table with couches along three sides)
@@ -5927,15 +5927,15 @@ TRUDGES	(noun, form of trudge) a long difficult walk\n(verb, form of trudge) wal
 TRUDGING	(verb, form of trudge) walk heavily and firmly, as when weary, or through mud
 TRUE	(noun) proper alignment; the property possessed by something that is in correct or proper alignment\n(verb) make level, square, balanced, or concentric
 TRUED	(verb, form of true) make level, square, balanced, or concentric
-TRUEHEARTED	(adjective) unwavering in devotion to friend or vow or cause; ; ; - Campaign song for William Henry Harrison
+TRUEHEARTED	(adjective) unwavering in devotion to friend or vow or cause
 TRUEING	(verb, form of true) make level, square, balanced, or concentric
 TRUELOVE	(noun) a person loved by another person
 TRUELOVES	(noun, form of truelove) a person loved by another person
 TRUENESS	(noun) conformity to reality or actuality
 TRUENESSES	(noun, form of trueness) conformity to reality or actuality
-TRUER	(adjective, form of true) consistent with fact or reality; not false; ; - B. Russell
+TRUER	(adjective, form of true) consistent with fact or reality; not false
 TRUES	(noun, form of true) proper alignment; the property possessed by something that is in correct or proper alignment\n(verb, form of true) make level, square, balanced, or concentric
-TRUEST	(adjective, form of true) consistent with fact or reality; not false; ; - B. Russell
+TRUEST	(adjective, form of true) consistent with fact or reality; not false
 TRUFFLE	(noun) any of various highly prized edible subterranean fungi of the genus Tuber; grow naturally in southwestern Europe
 TRUFFLED	Provided or cooked with truffles; stuffed with truffles; as, a truffled turkey.
 TRUFFLES	(noun, form of truffle) any of various highly prized edible subterranean fungi of the genus Tuber; grow naturally in southwestern Europe
@@ -6003,7 +6003,7 @@ TRUSTEESHIP	(noun) a dependent country; administered by another country under th
 TRUSTEESHIPS	(noun, form of trusteeship) a dependent country; administered by another country under the supervision of the United Nations
 TRUSTER	(noun) a supporter who accepts something as true
 TRUSTERS	(noun, form of truster) a supporter who accepts something as true
-TRUSTFUL	(adjective) inclined to believe or confide readily; full of trust; - Nordhoff & Hall
+TRUSTFUL	(adjective) inclined to believe or confide readily; full of trust
 TRUSTFULLY	(adverb) with trust; in a trusting manner
 TRUSTFULNESS	(noun) the trait of believing in the honesty and reliability of others
 TRUSTFULNESSES	(noun, form of trustfulness) the trait of believing in the honesty and reliability of others
@@ -6013,7 +6013,7 @@ TRUSTIEST	(adjective, form of trusty) worthy of trust or belief
 TRUSTILY	In a trusty manner.
 TRUSTINESS	(noun) the trait of deserving trust and confidence
 TRUSTINESSES	(noun, form of trustiness) the trait of deserving trust and confidence
-TRUSTING	(verb, form of trust) have confidence or faith in\n(adjective) inclined to believe or confide readily; full of trust; - Nordhoff & Hall
+TRUSTING	(verb, form of trust) have confidence or faith in\n(adjective) inclined to believe or confide readily; full of trust
 TRUSTINGLY	(adverb) with trust; in a trusting manner
 TRUSTINGNESS	(noun) the trait of believing in the honesty and reliability of others
 TRUSTINGNESSES	(noun, form of trustingness) the trait of believing in the honesty and reliability of others
@@ -6650,7 +6650,7 @@ TWINKLERS	(noun, form of twinkler) an object that emits or reflects light in an 
 TWINKLES	(noun, form of twinkle) a rapid change in brightness; a brief spark or flash\n(verb, form of twinkle) gleam or glow intermittently
 TWINKLING	(noun) a very short time (as the time it takes the eye to blink or the heart to beat)\n(verb, form of twinkle) gleam or glow intermittently
 TWINKLINGS	(noun, form of twinkling) a very short time (as the time it takes the eye to blink or the heart to beat)
-TWINKLY	(adjective) smiling with happiness or optimism; - Lewis Carroll
+TWINKLY	(adjective) smiling with happiness or optimism
 TWINNED	(verb, form of twin) duplicate or match\n(adjective) being two identical
 TWINNING	(verb, form of twin) duplicate or match\n(adjective) producing two offspring at a time
 TWINNINGS	(form of twinning) The assemblage of two or more crystals, or parts of crystals, in reversed position with reference to each other in accordance with some definite law; also, rarely, in artificial twinning (accomplished for example by pressure), the process by which this reversal is brought about. Polysynthetic twinning, repeated twinning of crystal lamellæ, as that of the triclinic feldspars. -- Repeated twinning, twinning of more than two crystals, or parts of crystals. -- Twinning axis, Twinning plane. See the Note under Twin, n.

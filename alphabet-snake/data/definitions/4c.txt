@@ -372,11 +372,11 @@ LAMENTABLE	(adjective) bad; unfortunate
 LAMENTABLY	(adverb) in an unfortunate or deplorable manner
 LAMENTATION	(noun) a cry of sorrow and grief
 LAMENTATIONS	(noun) an Old Testament book lamenting the desolation of Judah after the destruction of Jerusalem in 586 BC; traditionally attributed to the prophet Jeremiah
-LAMENTED	(verb, form of lament) express grief verbally\n(adjective) mourned or grieved for; - A.E.Stevenson
+LAMENTED	(verb, form of lament) express grief verbally\n(adjective) mourned or grieved for
 LAMENTEDLY	(form of lamented) Mourned for; bewailed. This humble praise,lamented shade ! receive. Pope.
 LAMENTER	(noun) a person who is feeling grief (as grieving over someone who has died)
 LAMENTERS	(noun, form of lamenter) a person who is feeling grief (as grieving over someone who has died)
-LAMENTING	(verb, form of lament) express grief verbally\n(adjective) vocally expressing grief or sorrow or resembling such expression; ; ; ; ; - Shakespeare
+LAMENTING	(verb, form of lament) express grief verbally\n(adjective) vocally expressing grief or sorrow or resembling such expression
 LAMENTS	(noun, form of lament) a cry of sorrow and grief\n(verb, form of lament) express grief verbally
 LAMER	(adjective, form of lame) pathetically lacking in force or effectiveness
 LAMES	(noun, form of lame) someone who doesn't understand what is going on\n(verb, form of lame) deprive of the use of a limb, especially a leg
@@ -621,7 +621,7 @@ LAPFUL	(noun) the quantity that can be held in the lap
 LAPFULS	(noun, form of lapful) the quantity that can be held in the lap
 LAPIDARIAN	(adjective) inscribed on stone
 LAPIDARIES	(noun, form of lapidary) an expert on precious stones and the art of cutting and engraving them
-LAPIDARY	(noun) an expert on precious stones and the art of cutting and engraving them\n(adjective) of or relating to precious stones or the art of working with them; - Lord Byron
+LAPIDARY	(noun) an expert on precious stones and the art of cutting and engraving them\n(adjective) of or relating to precious stones or the art of working with them
 LAPIDATE	(verb) kill by throwing stones at
 LAPIDATED	(verb, form of lapidate) kill by throwing stones at
 LAPIDATES	(verb, form of lapidate) kill by throwing stones at
@@ -826,7 +826,7 @@ LATENTLY	In a secret or concealed manner; invisibly.
 LATENTS	(form of latent) Not visible or apparent; hidden; springs of action. The evils latent in the most promising contrivances are provided for as they arise. Burke. Latent buds (bot.), buds which remain undeveloped or dormant for a long time, but may at length grow. Latent heat (Physics), that quantity of heat which disappears or becomes concealed in a body while producing some change in it other than rise of temperature, as fusion, evaporation, or expansion, the quantity being constant for each particular body and for each species of change. -- Latent period. (a) (Med.) The regular time in which a disease is supposed to be existing without manifesting itself. (b) (Physiol.) One of the phases in a simple muscular contraction, in which invisible preparatory changes are taking place in the nerve and muscle. (c) (Biol.) One of those periods or resting stages in the development of the ovum, in which development is arrested prior to renewed activity.
 LATER	(adjective) coming at a subsequent time or stage\n(adverb) happening at a time subsequent to a reference time
 LATERAD	Toward the side; away from the mesial plane; -- opposed to mesiad.
-LATERAL	(noun) a pass to a receiver upfield from the passer\n(adjective) situated at or extending to the side; ; - Tennyson
+LATERAL	(noun) a pass to a receiver upfield from the passer\n(adjective) situated at or extending to the side
 LATERALED	(form of lateral) 1. Of or pertaining to the sides; as, the lateral walls of a house; the lateral branches of a tree. 2. (Anat.) Lying at, or extending toward, the side; away from the mesial plane; external; -- opposed to mesial. 3. Directed to the side; as, a lateral view of a thing. Lateral cleavage (Crystallog.), cleavage parallel to the lateral planes. -- Lateral equation (Math.), an equation of the first degree. [Obs.] -- Lateral line (Anat.), in fishes, a line of sensory organs along either side of the body, often marked by a distinct line of color. -- Lateral pressure or stress (Mech.), a pressure or stress at right angles to the length, as of a beam or bridge; -- distinguished from longitudinal pressure or stress. -- Lateral strength (Mech.), strength which resists a tendency to fracture arising from lateral pressure. -- Lateral system (Bridge Building), the system of horizontal braces (as between two vertical trusses) by which lateral stiffness is secured.
 LATERALING	(form of lateral) 1. Of or pertaining to the sides; as, the lateral walls of a house; the lateral branches of a tree. 2. (Anat.) Lying at, or extending toward, the side; away from the mesial plane; external; -- opposed to mesial. 3. Directed to the side; as, a lateral view of a thing. Lateral cleavage (Crystallog.), cleavage parallel to the lateral planes. -- Lateral equation (Math.), an equation of the first degree. [Obs.] -- Lateral line (Anat.), in fishes, a line of sensory organs along either side of the body, often marked by a distinct line of color. -- Lateral pressure or stress (Mech.), a pressure or stress at right angles to the length, as of a beam or bridge; -- distinguished from longitudinal pressure or stress. -- Lateral strength (Mech.), strength which resists a tendency to fracture arising from lateral pressure. -- Lateral system (Bridge Building), the system of horizontal braces (as between two vertical trusses) by which lateral stiffness is secured.
 LATERALIZATION	(noun) localization of function on either the right or left sides of the brain
@@ -967,7 +967,7 @@ LAUNDRYMAN	(noun) operates industrial washing machine
 LAUNDRYMEN	(noun, form of laundryman) operates industrial washing machine
 LAURA	A number of hermitages or cells in the same neighborhood occupied by anchorites who were under the same superior. C. Kingsley.
 LAURAS	(form of laura) A number of hermitages or cells in the same neighborhood occupied by anchorites who were under the same superior. C. Kingsley.
-LAUREATE	(noun) someone honored for great achievements; figuratively someone crowned with a laurel wreath\n(adjective) worthy of the greatest honor or distinction; - James Traub
+LAUREATE	(noun) someone honored for great achievements; figuratively someone crowned with a laurel wreath\n(adjective) worthy of the greatest honor or distinction
 LAUREATED	(form of laureate) Crowned, or decked, with laurel. Chaucer. To strew the laureate hearse where Lycid lies. Milton. Soft on her lap her laureate son reclines. Pope. Poet laureate. (b) One who received an honorable degree in grammar, including poetry and rhetoric, at the English universities; -- so called as being presented with a wreath of laurel. [Obs.] (b) Formerly, an officer of the king's household, whose business was to compose an ode annually for the king's birthday, and other suitable occasions; now, a poet officially distinguished by such honorary title, the office being a sinecure. It is said this title was first given in the time of Edward IV. [Eng.] One crowned with laurel; a poet laureate. "A learned laureate." Cleveland. To honor with a wreath of laurel, as formerly was done in bestowing a degree at the English universities.
 LAUREATES	(noun, form of laureate) someone honored for great achievements; figuratively someone crowned with a laurel wreath
 LAUREATESHIP	State, or office, of a laureate.
@@ -1203,7 +1203,7 @@ LEAKING	(verb, form of leak) tell anonymously
 LEAKPROOF	(adjective) not subject to leaks
 LEAKS	(noun, form of leak) an accidental hole that allows something (fluid or light etc.) to enter or escape\n(verb, form of leak) tell anonymously
 LEAKY	(adjective) permitting the unwanted passage of fluids or gases
-LEAL	(adjective) faithful and true; - Harry Lauder
+LEAL	(adjective) faithful and true
 LEALLY	(form of leal) Faithful; loyal; true. All men true and leal, all women pure. Tennyson. Land of the leal, the place of the faithful; heaven.
 LEAN	(noun) the property possessed by a line or surface that departs from the vertical\n(verb) to incline or bend from a vertical position
 LEANED	(verb, form of lean) to incline or bend from a vertical position
@@ -1358,7 +1358,7 @@ LEER	(noun) a facial expression of contempt or scorn; the upper lip curls\n(verb
 LEERED	(verb, form of leer) look suggestively or obliquely; look or gaze with a sly, immodest, or malign expression
 LEERIER	(adjective, form of leery) openly distrustful and unwilling to confide
 LEERIEST	(adjective, form of leery) openly distrustful and unwilling to confide
-LEERING	(verb, form of leer) look suggestively or obliquely; look or gaze with a sly, immodest, or malign expression\n(adjective) showing sly or knowing malice in a glance; - Amy Lowell
+LEERING	(verb, form of leer) look suggestively or obliquely; look or gaze with a sly, immodest, or malign expression\n(adjective) showing sly or knowing malice in a glance
 LEERINGLY	In a leering manner.
 LEERS	(noun, form of leer) a facial expression of contempt or scorn; the upper lip curls\n(verb, form of leer) look suggestively or obliquely; look or gaze with a sly, immodest, or malign expression
 LEERY	(adjective) openly distrustful and unwilling to confide
@@ -1517,7 +1517,7 @@ LEISTERED	(form of leister) A spear armed with three or more prongs, for strikin
 LEISTERING	(form of leister) A spear armed with three or more prongs, for striking fish. [Scotland]
 LEISTERS	(noun, form of leister) a spear with three or more prongs; used for spearing fish (especially salmon)
 LEISURE	(noun) time available for ease and relaxation
-LEISURED	(adjective) free from duties or responsibilities; ; - J.J.Chapman; - Ida Craven
+LEISURED	(adjective) free from duties or responsibilities
 LEISURELINESS	(noun) slowness by virtue of being leisurely
 LEISURELINESSES	(noun, form of leisureliness) slowness by virtue of being leisurely
 LEISURELY	(adjective) not hurried or forced\n(adverb) in an unhurried way or at one's convenience
@@ -1979,10 +1979,10 @@ LIBRETTOS	(noun, form of libretto) the words of an opera or musical play
 LIBRIFORM	Having the form of liber, or resembling liber. Libriform cells, peculiar wood cells which are very slender and relatively thick- walled, and occasionally are furnished with bordered pits. Goodale.
 LIBS	(form of lib) To castrate. [Obs.]
 LICE	(noun, form of louse) wingless usually flattened bloodsucking insect parasitic on warm-blooded animals
-LICENCE	(noun) excessive freedom; lack of due restraint; - Will Durant; - Edmund Burke\n(verb) authorize officially
+LICENCE	(noun) excessive freedom; lack of due restraint\n(verb) authorize officially
 LICENCED	(verb, form of licence) authorize officially\n(adjective) given official approval to act
 LICENCEES	(verb, form of licence) authorize officially
-LICENCES	(noun, form of licence) excessive freedom; lack of due restraint; - Will Durant; - Edmund Burke\n(verb, form of licence) authorize officially
+LICENCES	(noun, form of licence) excessive freedom; lack of due restraint\n(verb, form of licence) authorize officially
 LICENCING	(verb, form of licence) authorize officially
 LICENSABLE	That can be licensed.
 LICENSE	(noun) a legal document giving official permission to do something\n(verb) authorize officially
@@ -2216,7 +2216,7 @@ LIKENS	(verb, form of liken) consider or describe as similar, equal, or analogou
 LIKER	(adjective, form of like) resembling or similar; having the same or some of the same characteristics; often used in combination
 LIKES	(noun, form of like) a similar kind; ,\n(verb, form of like) prefer or wish to do something
 LIKEST	(adjective, form of like) resembling or similar; having the same or some of the same characteristics; often used in combination
-LIKEWISE	(adverb) in like or similar manner; ; - Samuel Johnson
+LIKEWISE	(adverb) in like or similar manner
 LIKING	(noun) a feeling of pleasure and enjoyment\n(verb, form of like) prefer or wish to do something
 LIKINGS	(noun, form of liking) a feeling of pleasure and enjoyment
 LIKUTA	(noun) 100 makuta equal 1 zaire in Zaire
@@ -2546,7 +2546,7 @@ LIPOSOMES	(noun, form of liposome) an artificially made microscopic vesicle into
 LIPOSUCTION	(noun) lipectomy (especially for cosmetic purposes) in which excess fatty tissue is removed from under the skin by suction
 LIPOSUCTIONS	(noun, form of liposuction) lipectomy (especially for cosmetic purposes) in which excess fatty tissue is removed from under the skin by suction
 LIPOTROPIC	(adjective) having an affinity for lipids
-LIPPED	(adjective) having a lip or lips; ; - John Keats
+LIPPED	(adjective) having a lip or lips
 LIPPER	(form of lip) 1. One of the two fleshy folds which surround the orifice of the mouth in man and many other animals. In man the lips are organs of speech essential to certain articulations. Hence, by a figure they denote the mouth, or all the organs of speech, and sometimes speech itself. Thine own lips testify against thee. Jeb xv. 6. 2. An edge of an opening; a thin projecting part of anything; a kind of short open spout; as, the lip of a vessel. 3. The sharp cutting edge on the end of an auger. 4. (Bot.) (a) One of the two opposite divisions of a labiate corolla. (b) The odd and peculiar petal in the Orchis family. See Orchidaceous. 5. (Zoöl.) One of the edges of the aperture of a univalve shell. Lip bit, a pod auger. See Auger. -- Lip comfort, comfort that is given with words only. -- Lip comforter, one who comforts with words only. -- Lip labor, unfelt or insincere speech; hypocrisy. Bale. -- Lip reading, the catching of the words or meaning of one speaking by watching the motion of his lips without hearing his voice. Carpenter. -- Lip salve, a salve for sore lips. -- Lip service, expression by the lips of obedience and devotion without the performance of acts suitable to such sentiments. -- Lip wisdom, wise talk without practice, or unsupported by experience. -- Lip work. (a) Talk. (b) Kissing. [Humorous] B. Jonson. -- Lip make a lip, to drop the under lip in sullenness or contempt. Shak. -- To shoot out the lip (Script.), to show contempt by protruding the lip. 1. To touch with the lips; to put the lips to; hence, to kiss. The bubble on the wine which breaks Before you lip the glass. Praed. A hand that kings Have lipped and trembled kissing. Shak. 2. To utter; to speak. [R.] Keats. To clip; to trim. [Obs.] Holland.
 LIPPING	(form of lip) 1. One of the two fleshy folds which surround the orifice of the mouth in man and many other animals. In man the lips are organs of speech essential to certain articulations. Hence, by a figure they denote the mouth, or all the organs of speech, and sometimes speech itself. Thine own lips testify against thee. Jeb xv. 6. 2. An edge of an opening; a thin projecting part of anything; a kind of short open spout; as, the lip of a vessel. 3. The sharp cutting edge on the end of an auger. 4. (Bot.) (a) One of the two opposite divisions of a labiate corolla. (b) The odd and peculiar petal in the Orchis family. See Orchidaceous. 5. (Zoöl.) One of the edges of the aperture of a univalve shell. Lip bit, a pod auger. See Auger. -- Lip comfort, comfort that is given with words only. -- Lip comforter, one who comforts with words only. -- Lip labor, unfelt or insincere speech; hypocrisy. Bale. -- Lip reading, the catching of the words or meaning of one speaking by watching the motion of his lips without hearing his voice. Carpenter. -- Lip salve, a salve for sore lips. -- Lip service, expression by the lips of obedience and devotion without the performance of acts suitable to such sentiments. -- Lip wisdom, wise talk without practice, or unsupported by experience. -- Lip work. (a) Talk. (b) Kissing. [Humorous] B. Jonson. -- Lip make a lip, to drop the under lip in sullenness or contempt. Shak. -- To shoot out the lip (Script.), to show contempt by protruding the lip. 1. To touch with the lips; to put the lips to; hence, to kiss. The bubble on the wine which breaks Before you lip the glass. Praed. A hand that kings Have lipped and trembled kissing. Shak. 2. To utter; to speak. [R.] Keats. To clip; to trim. [Obs.] Holland.
 LIPREADING	(noun) perceiving what a person is saying by observing the movements of the lips\n(verb, form of lipread) interpret by lipreading; of deaf people
@@ -2655,7 +2655,7 @@ LITE	(adjective) having relatively few calories
 LITER	(noun) a metric unit of capacity, formerly defined as the volume of one kilogram of pure water under standard conditions; now equal to 1,000 cubic centimeters (or approximately 1.75 pints)
 LITERACIES	(noun, form of literacy) the ability to read and write
 LITERACY	(noun) the ability to read and write
-LITERAL	(noun) a mistake in printed matter resulting from mechanical failures of some kind\n(adjective) being or reflecting the essential or genuine character of something; ; - G.K.Chesterton
+LITERAL	(noun) a mistake in printed matter resulting from mechanical failures of some kind\n(adjective) being or reflecting the essential or genuine character of something
 LITERALISM	(noun) the doctrine of realistic (literal) portrayal in art or literature
 LITERALISMS	(noun, form of literalism) the doctrine of realistic (literal) portrayal in art or literature
 LITERALIST	One who adheres to the letter or exact word; an interpreter according to the letter.
@@ -2825,7 +2825,7 @@ LIVES	(noun, form of life) a characteristic state or mode of living\n(verb, form
 LIVEST	(adjective, form of liv) being four more than fifty
 LIVESTOCK	(noun) any animals kept for use or profit
 LIVESTOCKS	(noun, form of livestock) any animals kept for use or profit
-LIVID	(adjective) anemic looking from illness or emotion; ; ; ; ; - Mary W. Shelley
+LIVID	(adjective) anemic looking from illness or emotion
 LIVIDITIES	(noun, form of lividity) a state of fury so great the face becomes discolored
 LIVIDITY	(noun) a state of fury so great the face becomes discolored
 LIVIDLY	(adverb) in a livid manner
@@ -3089,14 +3089,14 @@ LOFT	(noun) floor consisting of a large unpartitioned space over a factory or wa
 LOFTED	(verb, form of loft) store in a loft
 LOFTER	An iron club used in lofting the ball; -- called also lofting iron.
 LOFTERS	(form of lofter) An iron club used in lofting the ball; -- called also lofting iron.
-LOFTIER	(adjective, form of lofty) of high moral or intellectual value; elevated in nature or style; ; - Oliver Franks
-LOFTIEST	(adjective, form of lofty) of high moral or intellectual value; elevated in nature or style; ; - Oliver Franks
+LOFTIER	(adjective, form of lofty) of high moral or intellectual value; elevated in nature or style
+LOFTIEST	(adjective, form of lofty) of high moral or intellectual value; elevated in nature or style
 LOFTILY	(adverb) in a lofty manner
 LOFTINESS	(noun) the quality of being high or lofty
 LOFTINESSES	(noun, form of loftiness) the quality of being high or lofty
 LOFTING	(verb, form of loft) store in a loft
 LOFTS	(noun, form of loft) floor consisting of a large unpartitioned space over a factory or warehouse or other commercial space\n(verb, form of loft) store in a loft
-LOFTY	(adjective) of high moral or intellectual value; elevated in nature or style; ; - Oliver Franks
+LOFTY	(adjective) of high moral or intellectual value; elevated in nature or style
 LOG	(noun) a segment of the trunk of a tree when stripped of branches\n(verb) enter into a log, as on ships and planes
 LOGAN	(noun) a mountain peak in the St. Elias Range in the southwestern Yukon Territory in Canada (19,850 feet high)
 LOGANBERRIES	(noun, form of loganberry) red-fruited bramble native from Oregon to Baja California
@@ -3653,7 +3653,7 @@ LUCERNE	(noun) important European leguminous forage plant with trifoliate leaves
 LUCERNES	(noun, form of lucerne) important European leguminous forage plant with trifoliate leaves and blue-violet flowers grown widely as a pasture and hay crop
 LUCERNS	(form of lucern) 1. A sort of hunting dog; -- perhaps from Lucerne, in Switzerland. My lucerns, too, or dogs inured to hunt Beasts of most rapine. Chapman. 2. An animal whose fur was formerly much in req [Written also lusern and luzern.] The polecat, mastern, and the richskinned lucern I know to chase. Beau. & Fl. A leguminous plant (Medicago sativa), having bluish purple cloverlike flowers, cultivated for fodder; -- called also alfalfa. [Written also lucerne.] A lamp. [Obs.] Lydgate.
 LUCES	(noun, form of luce) United States publisher of magazines (1898-1967)
-LUCID	(adjective) (of language) transparently clear; easily understandable; ; ; - Robert Burton
+LUCID	(adjective) (of language) transparently clear; easily understandable
 LUCIDITIES	(noun, form of lucidity) free from obscurity and easy to understand; the comprehensibility of clear expression
 LUCIDITY	(noun) free from obscurity and easy to understand; the comprehensibility of clear expression
 LUCIDLY	(adverb) in a clear and lucid manner
@@ -3684,7 +3684,7 @@ LUCRE	(noun) informal terms for money
 LUCRES	(noun, form of lucre) informal terms for money
 LUCUBRATION	(noun) a solemn literary work that is the product of laborious cogitation
 LUCUBRATIONS	(noun, form of lucubration) a solemn literary work that is the product of laborious cogitation
-LUCULENT	(adjective) (of language) transparently clear; easily understandable; ; ; - Robert Burton
+LUCULENT	(adjective) (of language) transparently clear; easily understandable
 LUCULENTLY	In a luculent manner; clearly.
 LUDICROUS	(adjective) broadly or extravagantly humorous; resembling farce
 LUDICROUSLY	(adverb) so as to arouse or deserve laughter

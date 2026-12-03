@@ -5,7 +5,7 @@ CABALAS	(noun, form of cabala) an esoteric or occult matter resembling the Kabba
 CABALISM	(noun) the doctrines of the Kabbalah
 CABALISMS	(noun, form of cabalism) the doctrines of the Kabbalah
 CABALIST	(noun) a member of a cabal
-CABALISTIC	(adjective) having a secret or hidden meaning; ; ; - John Gunther
+CABALISTIC	(adjective) having a secret or hidden meaning
 CABALISTS	(noun, form of cabalist) a member of a cabal
 CABALLED	(verb, form of cabal) engage in plotting or enter into a conspiracy, swear together
 CABALLERO	A knight or cavalier; hence, a gentleman.
@@ -135,7 +135,7 @@ CACOMISTLES	(noun, form of cacomistle) raccoon-like omnivorous mammal of Mexico 
 CACOMIXL	A North American carnivore (Bassaris astuta), about the size of a cat, related to the raccoons. It inhabits Mexico, Texas, and California.
 CACOMIXLS	(form of cacomixl) A North American carnivore (Bassaris astuta), about the size of a cat, related to the raccoons. It inhabits Mexico, Texas, and California.
 CACOPHONIES	(noun, form of cacophony) a loud harsh or strident noise
-CACOPHONOUS	(adjective) having an unpleasant sound; - John McCarten
+CACOPHONOUS	(adjective) having an unpleasant sound
 CACOPHONOUSLY	(form of cacophonous) Harsh-sounding.
 CACOPHONY	(noun) a loud harsh or strident noise
 CACTI	(noun, form of cactus) any succulent plant of the family Cactaceae native chiefly to arid regions of the New World and usually having spines
@@ -314,7 +314,7 @@ CALAMINTS	(noun, form of calamint) perennial aromatic herbs growing in hedgerows
 CALAMITE	A fossil plant of the coal formation, having the general form of plants of the modern Equiseta (the Horsetail or Scouring Rush family) but sometimes attaining the height of trees, and having the stem more or less woody within. See Acrogen, and Asterophyllite.
 CALAMITES	(form of calamite) A fossil plant of the coal formation, having the general form of plants of the modern Equiseta (the Horsetail or Scouring Rush family) but sometimes attaining the height of trees, and having the stem more or less woody within. See Acrogen, and Asterophyllite.
 CALAMITIES	(noun, form of calamity) an event resulting in great loss and misfortune
-CALAMITOUS	(adjective) (of events) having extremely unfortunate or dire consequences; bringing ruin; ; ; ; - Charles Darwin; - Douglas MacArthur
+CALAMITOUS	(adjective) (of events) having extremely unfortunate or dire consequences; bringing ruin
 CALAMITOUSLY	(form of calamitous) 1. Suffering calamity; wretched; miserable. [Obs.] Ten thousands of calamitous persons. South. 2. Producing, or attended with distress and misery; making wretched; wretched; unhappy. "This sad and calamitous condition." South. "A calamitous prison" Milton. Syn. -- Miserable; deplorable; distressful; afflictive; grievous; baleful; disastrous; adverse; unhappy; severe; sad; unfortunate. -- Ca*lam"i*tous*ly, adv. -- Ca*lam"i*tous*ness, n.
 CALAMITY	(noun) an event resulting in great loss and misfortune
 CALAMUS	(noun) any tropical Asian palm of the genus Calamus; light tough stems are a source of rattan canes
@@ -967,7 +967,7 @@ CANTALOUP	(noun) a variety of muskmelon vine having fruit with a tan rind and or
 CANTALOUPE	(noun) a variety of muskmelon vine having fruit with a tan rind and orange flesh
 CANTALOUPES	(noun, form of cantaloupe) a variety of muskmelon vine having fruit with a tan rind and orange flesh
 CANTALOUPS	(noun, form of cantaloup) a variety of muskmelon vine having fruit with a tan rind and orange flesh
-CANTANKEROUS	(adjective) stubbornly obstructive and unwilling to cooperate; - Spectator
+CANTANKEROUS	(adjective) stubbornly obstructive and unwilling to cooperate
 CANTANKEROUSLY	(adverb) in a bad mood
 CANTATA	(noun) a musical composition for voices and orchestra based on a religious text
 CANTATAS	(noun, form of cantata) a musical composition for voices and orchestra based on a religious text
@@ -1518,7 +1518,7 @@ CARET	(noun) a mark used by an author or editor to indicate where something is t
 CARETAKER	(noun) a custodian who is hired to take care of something (property or a person)
 CARETAKERS	(noun, form of caretaker) a custodian who is hired to take care of something (property or a person)
 CARETS	(noun, form of caret) a mark used by an author or editor to indicate where something is to be inserted into a text
-CAREWORN	(adjective) showing the wearing effects of overwork or care or suffering; ; ; ; - Charles Dickens
+CAREWORN	(adjective) showing the wearing effects of overwork or care or suffering
 CAREX	(noun) large genus of plants found in damp woodlands and bogs and ditches or at water margins: sedges
 CARFARE	(noun) the fare charged for riding a bus or streetcar
 CARFARES	(noun, form of carfare) the fare charged for riding a bus or streetcar
@@ -2248,7 +2248,7 @@ CATTINESS	(noun) malevolence by virtue of being malicious or spiteful or nasty
 CATTINESSES	(noun, form of cattiness) malevolence by virtue of being malicious or spiteful or nasty
 CATTING	(verb, form of cat) beat with a cat-o'-nine-tails
 CATTISH	(adjective) marked by or arising from malice
-CATTLE	(noun) domesticated bovine animals as a group regardless of sex or age; ; ; - Bible
+CATTLE	(noun) domesticated bovine animals as a group regardless of sex or age
 CATTLEMAN	(noun) a man who raises (or tends) cattle
 CATTLEMEN	(noun, form of cattleman) a man who raises (or tends) cattle
 CATTLEYA	(noun) any orchid of the genus Cattleya characterized by a three-lobed lip enclosing the column; among the most popular and most extravagantly beautiful orchids known
@@ -2331,7 +2331,7 @@ CAUTERIZES	(verb, form of cauterize) burn, sear, or freeze (tissue) using a hot 
 CAUTERIZING	(verb, form of cauterize) burn, sear, or freeze (tissue) using a hot iron or electric current or a caustic agent
 CAUTERY	(noun) an instrument or substance used to destroy tissue for medical reasons (eg removal of a wart) by burning it with a hot iron or an electric current or a caustic or by freezing it
 CAUTION	(noun) the trait of being cautious; being attentive to possible danger\n(verb) warn strongly; put on guard
-CAUTIONARY	(adjective) warding off; - Victor Schultze
+CAUTIONARY	(adjective) warding off
 CAUTIONED	(verb, form of caution) warn strongly; put on guard
 CAUTIONING	(verb, form of caution) warn strongly; put on guard
 CAUTIONS	(noun, form of caution) the trait of being cautious; being attentive to possible danger\n(verb, form of caution) warn strongly; put on guard
@@ -3072,7 +3072,7 @@ CHAMPS	(noun, form of champ) someone who has won first place in a competition\n(
 CHAMS	(form of cham) To chew. [Obs. or Prov. Eng.] Sir T. More. The sovereign prince of Tartary; -- now usually written khan. Shak.
 CHANCE	(noun) a possibility due to a favorable combination of circumstances\n(verb) be the case by chance
 CHANCED	(verb, form of chance) be the case by chance
-CHANCEFUL	(adjective) of uncertain outcome; especially fraught with risk; - New Yorker
+CHANCEFUL	(adjective) of uncertain outcome; especially fraught with risk
 CHANCEL	(noun) area around the altar of a church for the clergy and choir; often enclosed by a lattice or railing
 CHANCELLERIES	(noun, form of chancellery) a government building housing the office of a chancellor
 CHANCELLERY	(noun) a government building housing the office of a chancellor
@@ -3084,8 +3084,8 @@ CHANCELS	(noun, form of chancel) area around the altar of a church for the clerg
 CHANCERIES	(noun, form of chancery) a court with jurisdiction in equity
 CHANCERY	(noun) a court with jurisdiction in equity
 CHANCES	(noun, form of chance) a possibility due to a favorable combination of circumstances\n(verb, form of chance) be the case by chance
-CHANCIER	(adjective, form of chancy) of uncertain outcome; especially fraught with risk; - New Yorker
-CHANCIEST	(adjective, form of chancy) of uncertain outcome; especially fraught with risk; - New Yorker
+CHANCIER	(adjective, form of chancy) of uncertain outcome; especially fraught with risk
+CHANCIEST	(adjective, form of chancy) of uncertain outcome; especially fraught with risk
 CHANCING	(verb, form of chance) be the case by chance
 CHANCRE	(noun) a small hard painless nodule at the site of entry of a pathogen (as syphilis)
 CHANCRES	(noun, form of chancre) a small hard painless nodule at the site of entry of a pathogen (as syphilis)
@@ -3093,7 +3093,7 @@ CHANCROID	(noun) infectious venereal ulcer
 CHANCROIDAL	(adjective) of or relating to or having chancroids
 CHANCROIDS	(noun, form of chancroid) infectious venereal ulcer
 CHANCROUS	(adjective) of or having chancres
-CHANCY	(adjective) of uncertain outcome; especially fraught with risk; - New Yorker
+CHANCY	(adjective) of uncertain outcome; especially fraught with risk
 CHANDELIER	(noun) branched lighting fixture; often ornate; hangs from the ceiling
 CHANDELIERED	(form of chandelier) 1. A candlestick, lamp, stand, gas fixture, or the like, having several branches; esp., one hanging from the ceiling. 2. (Fort.) A movable parapet, serving to support fascines to cover pioneers. [Obs.]
 CHANDELIERS	(noun, form of chandelier) branched lighting fixture; often ornate; hangs from the ceiling
@@ -3451,7 +3451,7 @@ CHEAPENING	(verb, form of cheapen) lower the grade of something; reduce its wort
 CHEAPENS	(verb, form of cheapen) lower the grade of something; reduce its worth
 CHEAPER	(adjective, form of cheap) relatively low in price or charging low prices
 CHEAPEST	(adjective, form of cheap) relatively low in price or charging low prices
-CHEAPJACK	(noun) a peddler of inferior goods\n(adjective) cheap and shoddy; - Judith Crist
+CHEAPJACK	(noun) a peddler of inferior goods\n(adjective) cheap and shoddy
 CHEAPJACKS	(noun, form of cheapjack) a peddler of inferior goods
 CHEAPLY	(adverb) in a stingy manner
 CHEAPNESS	(noun) a price below the standard price
@@ -3879,8 +3879,8 @@ CHIMERA	(noun) (Greek mythology) fire-breathing female monster with a lion's hea
 CHIMERAS	(noun, form of chimera) (Greek mythology) fire-breathing female monster with a lion's head and a goat's body and a serpent's tail; daughter of Typhon
 CHIMERE	The upper robe worn by a bishop, to which lawn sleeves are usually attached. Hook.
 CHIMERES	(form of chimer) One who chimes.
-CHIMERIC	(adjective) being or relating to or like a chimera; - Douglas Bush
-CHIMERICAL	(adjective) being or relating to or like a chimera; - Douglas Bush
+CHIMERIC	(adjective) being or relating to or like a chimera
+CHIMERICAL	(adjective) being or relating to or like a chimera
 CHIMERICALLY	Wildy; vainly; fancifully.
 CHIMERS	(form of chimer) One who chimes.
 CHIMES	(noun, form of chime) a percussion instrument consisting of a set of tuned bells that are struck with a hammer; used as an orchestral instrument\n(verb, form of chime) emit a sound
@@ -3945,7 +3945,7 @@ CHIPBOARDS	(noun, form of chipboard) a cheap hard material made from wood chips 
 CHIPMUNK	(noun) a burrowing ground squirrel of western America and Asia; has cheek pouches and a light and dark stripe running down the body
 CHIPMUNKS	(noun, form of chipmunk) a burrowing ground squirrel of western America and Asia; has cheek pouches and a light and dark stripe running down the body
 CHIPPED	(verb, form of chip) break off (a piece from a whole)
-CHIPPER	(adjective) having a cheerful, lively, and self-confident air; - Frances G. Patton; - H.M.Reynolds
+CHIPPER	(adjective) having a cheerful, lively, and self-confident air
 CHIPPERED	(form of chipper) To chirp or chirrup. [ Prov. Eng.] Forby. Lively; cheerful; talkative. [U. S.]
 CHIPPERING	(form of chipper) To chirp or chirrup. [ Prov. Eng.] Forby. Lively; cheerful; talkative. [U. S.]
 CHIPPERS	(form of chipper) To chirp or chirrup. [ Prov. Eng.] Forby. Lively; cheerful; talkative. [U. S.]
@@ -4176,7 +4176,7 @@ CHOLELITHIASIS	(noun) the presence of gallstones in the gallbladder
 CHOLER	(noun) an irritable petulant feeling
 CHOLERA	(noun) an acute intestinal infection caused by ingestion of contaminated water or food
 CHOLERAS	(noun, form of cholera) an acute intestinal infection caused by ingestion of contaminated water or food
-CHOLERIC	(adjective) easily moved to anger; - H.G.Wells
+CHOLERIC	(adjective) easily moved to anger
 CHOLERS	(noun, form of choler) an irritable petulant feeling
 CHOLESTASIS	(noun) a condition in which little or no bile is secreted or the flow of bile into the digestive tract is obstructed
 CHOLESTERIC	Pertaining to cholesterin, or obtained from it; as, cholesteric acid. Ure.
@@ -4968,7 +4968,7 @@ CLACKER	1. One who clacks; that which clacks; especially, the clapper of a mill.
 CLACKERS	(form of clacker) 1. One who clacks; that which clacks; especially, the clapper of a mill. 2. A claqueur. See Claqueur.
 CLACKING	(verb, form of clack) make a rattling sound
 CLACKS	(noun, form of clack) a sharp abrupt noise as if two objects hit together; may be repeated\n(verb, form of clack) make a rattling sound
-CLAD	(verb, form of clothe) provide with clothes or put clothes on\n(adjective) wearing or provided with clothing; sometimes used in combination; - Bible
+CLAD	(verb, form of clothe) provide with clothes or put clothes on\n(adjective) wearing or provided with clothing; sometimes used in combination
 CLADDING	(noun) a protective covering that protects the outside of a building
 CLADDINGS	(noun, form of cladding) a protective covering that protects the outside of a building
 CLADE	(noun) a group of biological taxa or species that share features inherited from a common ancestor
@@ -5153,8 +5153,8 @@ CLASSICIZED	(verb, form of classicize) make classic or classical
 CLASSICIZES	(verb, form of classicize) make classic or classical
 CLASSICIZING	(verb, form of classicize) make classic or classical
 CLASSICS	(noun) study of the literary works of ancient Greece and Rome
-CLASSIER	(adjective, form of classy) elegant and fashionable; ; ; ; - Julia Child
-CLASSIEST	(adjective, form of classy) elegant and fashionable; ; ; ; - Julia Child
+CLASSIER	(adjective, form of classy) elegant and fashionable
+CLASSIEST	(adjective, form of classy) elegant and fashionable
 CLASSIFIABLE	(adjective) capable of being classified
 CLASSIFICATION	(noun) the act of distributing things into classes or categories of the same type
 CLASSIFICATIONS	(noun, form of classification) the act of distributing things into classes or categories of the same type
@@ -5172,7 +5172,7 @@ CLASSMATE	(noun) an acquaintance that you go to school with
 CLASSMATES	(noun, form of classmate) an acquaintance that you go to school with
 CLASSROOM	(noun) a room in a school where lessons take place
 CLASSROOMS	(noun, form of classroom) a room in a school where lessons take place
-CLASSY	(adjective) elegant and fashionable; ; ; ; - Julia Child
+CLASSY	(adjective) elegant and fashionable
 CLAST	(noun) (geology) a constituent fragment of a clastic rock
 CLASTIC	(adjective) of or belonging to or being a rock composed of fragments of older rocks (e.g., conglomerates or sandstone)
 CLASTICS	(form of clastic) 1. Pertaining to what may be taken apart; as, clastic anatomy (of models). 2. (Min.) Fragmental; made up of brokas, sandstone is a clastic rock.
@@ -5593,7 +5593,7 @@ CLOSURING	(verb, form of closure) terminate debate by calling for a vote
 CLOT	(noun) a lump of material formed from the content of a liquid\n(verb) change from a liquid to a thickened or solid state
 CLOTH	(noun) artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers
 CLOTHE	(verb) provide with clothes or put clothes on
-CLOTHED	(verb, form of clothe) provide with clothes or put clothes on\n(adjective) wearing or provided with clothing; sometimes used in combination; - Bible
+CLOTHED	(verb, form of clothe) provide with clothes or put clothes on\n(adjective) wearing or provided with clothing; sometimes used in combination
 CLOTHES	(noun) clothing in general\n(verb, form of clothe) provide with clothes or put clothes on
 CLOTHESHORSE	(noun) a framework on which to hang clothes (as for drying)
 CLOTHESHORSES	(noun, form of clotheshorse) a framework on which to hang clothes (as for drying)
@@ -5624,8 +5624,8 @@ CLOUDBERRY	(noun) creeping raspberry of north temperate regions with yellow or o
 CLOUDBURST	(noun) a heavy rain
 CLOUDBURSTS	(noun, form of cloudburst) a heavy rain
 CLOUDED	(verb, form of cloud) make overcast or cloudy\n(adjective) made troubled or apprehensive or distressed in appearance
-CLOUDIER	(adjective, form of cloudy) lacking definite form or limits; - H.T.Moore
-CLOUDIEST	(adjective, form of cloudy) lacking definite form or limits; - H.T.Moore
+CLOUDIER	(adjective, form of cloudy) lacking definite form or limits
+CLOUDIEST	(adjective, form of cloudy) lacking definite form or limits
 CLOUDILY	In a cloudy manner; darkly; obscurely. Dryden.
 CLOUDINESS	(noun) the state of the sky when it is covered by clouds
 CLOUDINESSES	(noun, form of cloudiness) the state of the sky when it is covered by clouds
@@ -5639,7 +5639,7 @@ CLOUDLESSNESSES	(noun, form of cloudlessness) the lightness of a sunny day when 
 CLOUDLET	A little cloud. R. Browning. Eve's first star through fleecy cloudlet peeping. Coleridge.
 CLOUDLETS	(form of cloudlet) A little cloud. R. Browning. Eve's first star through fleecy cloudlet peeping. Coleridge.
 CLOUDS	(noun, form of cloud) any collection of particles (e.g., smoke or dust) or gases that is visible\n(verb, form of cloud) make overcast or cloudy
-CLOUDY	(adjective) lacking definite form or limits; - H.T.Moore
+CLOUDY	(adjective) lacking definite form or limits
 CLOUGH	1. A cleft in a hill; a ravine; a narrow valley. Nares. 2. A sluice used in returning water to a channel after depositing its sediment on the flooded land. Knight. An allowance in weighing. See Cloff.
 CLOUGHS	(form of clough) 1. A cleft in a hill; a ravine; a narrow valley. Nares. 2. A sluice used in returning water to a channel after depositing its sediment on the flooded land. Knight. An allowance in weighing. See Cloff.
 CLOUT	(noun) a target used in archery\n(verb) strike hard, especially with the fist
@@ -6005,7 +6005,7 @@ COCKERELS	(noun, form of cockerel) a young domestic cock; not older than one yea
 COCKERING	(verb, form of cocker) treat with excessive indulgence
 COCKERS	(noun, form of cocker) a small breed with wavy silky hair; originally developed in England\n(verb, form of cocker) treat with excessive indulgence
 COCKEYE	A squinting eye. Forby. The socket in the ball of a millstone, which sits on the cockhead.
-COCKEYED	(adjective) turned or twisted toward one side; - G.K.Chesterton
+COCKEYED	(adjective) turned or twisted toward one side
 COCKEYES	(form of cockeye) A squinting eye. Forby. The socket in the ball of a millstone, which sits on the cockhead.
 COCKFIGHT	(noun) a match in a cockpit between two fighting cocks heeled with metal gaffs
 COCKFIGHTING	(noun) participation in the sport of matching gamecocks in a cockfight
@@ -6544,7 +6544,7 @@ COLLEENS	(noun, form of colleen) an Irish girl
 COLLEGE	(noun) the body of faculty and students of a college
 COLLEGER	(form of college) 1. A collection, body, or society of persons engaged in common pursuits, or having common duties and interests, and sometimes, by charter, peculiar rights and privileges; as, a college of heralds; a college of electors; a college of bishops. The college of the cardinals. Shak. Then they made colleges of sufferers; persons who, to secure their inheritance in the world to come, did cut off all their portion in this. Jer. Taylor. 2. A society of scholars or friends of learning, incorporated for study or instruction, esp. in the higher branches of knowledge; as, the colleges of Oxford and Cambridge Universities, and many American colleges. Note: In France and some other parts of continental Europe, college is used to include schools occupied with rudimentary studies, and receiving children as pupils. 3. A building, or number of buildings, used by a college. "The gate of Trinity College." Macaulay. 4. Fig.: A community. [R.] Thick as the college of the bees in May. Dryden. College of justice, a term applied in Scotland to the supreme civil courts and their principal officers. -- The sacred college, the college or cardinals at Rome.
 COLLEGES	(noun, form of college) the body of faculty and students of a college
-COLLEGIAL	(adjective) characterized by or having authority vested equally among colleagues; ; - Merle Fainsod
+COLLEGIAL	(adjective) characterized by or having authority vested equally among colleagues
 COLLEGIALLY	(form of collegial) Collegiate. [R.]
 COLLEGIAN	(noun) a student (or former student) at a college or university
 COLLEGIANS	(noun, form of collegian) a student (or former student) at a college or university
@@ -7023,7 +7023,7 @@ COMMISERATES	(verb, form of commiserate) to feel or express sympathy or compassi
 COMMISERATING	(verb, form of commiserate) to feel or express sympathy or compassion
 COMMISERATION	(noun) a feeling of sympathy and sorrow for the misfortunes of others
 COMMISERATIONS	(noun, form of commiseration) a feeling of sympathy and sorrow for the misfortunes of others
-COMMISERATIVE	(adjective) feeling or expressing sympathy; - Kenneth Roberts
+COMMISERATIVE	(adjective) feeling or expressing sympathy
 COMMISSAR	(noun) an official of the Communist Party who was assigned to teach party principles to a military unit
 COMMISSARIAL	Of or pertaining to a commissary.
 COMMISSARIAT	(noun) a stock or supply of foods
@@ -7031,14 +7031,14 @@ COMMISSARIATS	(noun, form of commissariat) a stock or supply of foods
 COMMISSARIES	(noun, form of commissary) a retail store that sells equipment and provisions (usually to military personnel)
 COMMISSARS	(noun, form of commissar) an official of the Communist Party who was assigned to teach party principles to a military unit
 COMMISSARY	(noun) a retail store that sells equipment and provisions (usually to military personnel)
-COMMISSION	(noun) a special group delegated to consider some matter; - Milton Berle\n(verb) put into commission; equip for service; of ships
+COMMISSION	(noun) a special group delegated to consider some matter\n(verb) put into commission; equip for service; of ships
 COMMISSIONAIRE	(noun) a uniformed doorman
 COMMISSIONAIRES	(noun, form of commissionaire) a uniformed doorman
 COMMISSIONED	(verb, form of commission) put into commission; equip for service; of ships\n(adjective) (of military officers) holding by virtue of a commission a rank of second lieutenant or ensign or above
 COMMISSIONER	(noun) a government administrator
 COMMISSIONERS	(noun, form of commissioner) a government administrator
 COMMISSIONING	(noun) the act of granting authority to undertake certain functions\n(verb, form of commission) put into commission; equip for service; of ships
-COMMISSIONS	(noun, form of commission) a special group delegated to consider some matter; - Milton Berle\n(verb, form of commission) put into commission; equip for service; of ships
+COMMISSIONS	(noun, form of commission) a special group delegated to consider some matter\n(verb, form of commission) put into commission; equip for service; of ships
 COMMISSURAL	Of or pertaining to a commissure.
 COMMISSURE	(noun) a bundle of nerve fibers passing from one side to the other of the brain or spinal cord
 COMMISSURES	(noun, form of commissure) a bundle of nerve fibers passing from one side to the other of the brain or spinal cord
@@ -7050,10 +7050,10 @@ COMMITTABLE	Capable of being committed.
 COMMITTAL	(noun) the official act of consigning a person to confinement (as in a prison or mental hospital)
 COMMITTALS	(noun, form of committal) the official act of consigning a person to confinement (as in a prison or mental hospital)
 COMMITTED	(verb, form of commit) perform an act, usually with a negative connotation\n(adjective) bound or obligated, as under a pledge to a particular cause, action, or attitude
-COMMITTEE	(noun) a special group delegated to consider some matter; - Milton Berle
+COMMITTEE	(noun) a special group delegated to consider some matter
 COMMITTEEMAN	(noun) a man who is a member of committee
 COMMITTEEMEN	(noun, form of committeeman) a man who is a member of committee
-COMMITTEES	(noun, form of committee) a special group delegated to consider some matter; - Milton Berle
+COMMITTEES	(noun, form of committee) a special group delegated to consider some matter
 COMMITTEEWOMAN	(noun) a woman who is a member of a committee
 COMMITTEEWOMEN	(noun, form of committeewoman) a woman who is a member of a committee
 COMMITTING	(verb, form of commit) perform an act, usually with a negative connotation
@@ -7104,7 +7104,7 @@ COMMOVE	(verb) cause to be agitated, excited, or roused
 COMMOVED	(verb, form of commove) cause to be agitated, excited, or roused
 COMMOVES	(verb, form of commove) cause to be agitated, excited, or roused
 COMMOVING	(verb, form of commove) cause to be agitated, excited, or roused
-COMMUNAL	(adjective) for or by a group rather than individuals; - Paul Roche
+COMMUNAL	(adjective) for or by a group rather than individuals
 COMMUNALISM	(noun) the practice of communal living and common ownership
 COMMUNALISMS	(noun, form of communalism) the practice of communal living and common ownership
 COMMUNALIST	An advocate of communalism.
@@ -7136,7 +7136,7 @@ COMMUNICATIVENESS	(noun) the trait of being communicative
 COMMUNICATIVENESSES	(noun, form of communicativeness) the trait of being communicative
 COMMUNICATOR	(noun) a person who communicates with others
 COMMUNICATORS	(noun, form of communicator) a person who communicates with others
-COMMUNICATORY	(adjective) able or tending to communicate; - W.M.Thackeray
+COMMUNICATORY	(adjective) able or tending to communicate
 COMMUNING	(verb, form of commune) communicate intimately with; be in a state of heightened, intimate receptivity
 COMMUNION	(noun) the act of participating in the celebration of the Eucharist
 COMMUNIONS	(noun, form of communion) the act of participating in the celebration of the Eucharist
@@ -7240,7 +7240,7 @@ COMPARTMENTALIZE	(verb) separate into isolated compartments or categories
 COMPARTMENTALIZED	(verb, form of compartmentalize) separate into isolated compartments or categories\n(adjective) divided up into compartments or categories
 COMPARTMENTALIZES	(verb, form of compartmentalize) separate into isolated compartments or categories
 COMPARTMENTALIZING	(verb, form of compartmentalize) separate into isolated compartments or categories
-COMPARTMENTED	(adjective) divided up or separated into compartments or isolated units; ; - John Mason Brown
+COMPARTMENTED	(adjective) divided up or separated into compartments or isolated units
 COMPARTMENTING	(form of compartment) 1. One of the parts into which an inclosed portion of space is divided, as by partitions, or lines; as, the compartments of a cabinet, a house, or a garden. In the midst was placed a large compartment composed of grotesque work. Carew. 2. (Shipbuilding) One of the sections into which the hold of a ship is divided by water-tight bulkheads.
 COMPARTMENTS	(noun, form of compartment) a space into which an area is subdivided
 COMPARTS	(verb, form of compart) lay out in parts according to a plan
@@ -8095,7 +8095,7 @@ CONFLATION	A blowing together, as of many instruments in a concert, or of many f
 CONFLATIONS	(form of conflation) A blowing together, as of many instruments in a concert, or of many fires in a foundry. [R.] Bacon.
 CONFLICT	(noun) an open clash between two opposing groups (or individuals); --Thomas Paine\n(verb) be in conflict
 CONFLICTED	(verb, form of conflict) be in conflict
-CONFLICTING	(verb, form of conflict) be in conflict\n(adjective) in disagreement; ; - John Morley
+CONFLICTING	(verb, form of conflict) be in conflict\n(adjective) in disagreement
 CONFLICTINGLY	(form of conflicting) Being in conflict or collision, or in opposition; contending; contradictory; incompatible; contrary; opposing. Torn with sundry conflicting passions. Bp. Hurd.
 CONFLICTIVE	Tending to conflict; conflicting. Sir W. Hamilton.
 CONFLICTS	(noun, form of conflict) an open clash between two opposing groups (or individuals); --Thomas Paine\n(verb, form of conflict) be in conflict
@@ -8185,7 +8185,7 @@ CONGENER	(noun) a minor chemical constituent that gives a wine or liquor its dis
 CONGENERIC	(noun) an animal or plant that bears a relationship to another (as related by common descent or by membership in the same genus)\n(adjective) belonging to the same genus
 CONGENEROUS	(adjective) belonging to the same genus
 CONGENERS	(noun, form of congener) a minor chemical constituent that gives a wine or liquor its distinctive character
-CONGENIAL	(adjective) suitable to your needs; ; - T.L.Peacock
+CONGENIAL	(adjective) suitable to your needs
 CONGENIALITIES	(noun, form of congeniality) compatibility between persons
 CONGENIALITY	(noun) compatibility between persons
 CONGENIALLY	(adverb) in a congenial manner
@@ -8303,10 +8303,10 @@ CONJECTURERS	(form of conjecturer) One who conjectures. Hobbes.
 CONJECTURES	(noun, form of conjecture) a hypothesis that has been formed by speculating or conjecturing (usually with little hard evidence)\n(verb, form of conjecture) to believe especially on uncertain or tentative grounds
 CONJECTURING	(verb, form of conjecture) to believe especially on uncertain or tentative grounds
 CONJOIN	(verb) make contact or come together
-CONJOINED	(verb, form of conjoin) make contact or come together\n(adjective) consisting of two or more associated entities; ; - J.K.Fairbank
+CONJOINED	(verb, form of conjoin) make contact or come together\n(adjective) consisting of two or more associated entities
 CONJOINING	(verb, form of conjoin) make contact or come together
 CONJOINS	(verb, form of conjoin) make contact or come together
-CONJOINT	(adjective) consisting of two or more associated entities; ; - J.K.Fairbank
+CONJOINT	(adjective) consisting of two or more associated entities
 CONJOINTLY	(adverb) in conjunction with; combined
 CONJUGAL	(adjective) of or relating to marriage or to the relationship between a wife and husband
 CONJUGALITIES	(form of conjugality) The conjugal state; sexual intercourse. [R.] Milton.
@@ -8357,7 +8357,7 @@ CONKS	(noun, form of conk) informal term for the nose\n(verb, form of conk) come
 CONN	(verb) conduct or direct the steering of a ship or plane
 CONNATE	(adjective) of similar parts or organs; closely joined or united
 CONNATELY	(form of connate) 1. Born with another; being of the same birth. 2. Congenital; existing from birth. "Connate notions." South. A difference has been made by some; those diseases or conditions which are dependent on original conformation being called congenital; while the diseases of affections that may have supervened during gestation or delivery are called connate. Dunglison. 3. (Bot.) Congenitally united; growing from one base, or united at their bases; united into one body; as, connate leaves or athers. See Illust. of Connate-perfoliate.
-CONNATURAL	(adjective) similar in nature; - John Milton
+CONNATURAL	(adjective) similar in nature
 CONNATURALITIES	(form of connaturality) Participation of the same nature; natural union or connection. [R.] A congruity and connaturality between them. Sir M. Hale.
 CONNATURALITY	Participation of the same nature; natural union or connection. [R.] A congruity and connaturality between them. Sir M. Hale.
 CONNATURALLY	By the act of nature; originally; from birth. Sir M. Hale.
@@ -8557,7 +8557,7 @@ CONSISTENCE	(noun) a harmonious uniformity or agreement among things or parts
 CONSISTENCES	(noun, form of consistence) a harmonious uniformity or agreement among things or parts
 CONSISTENCIES	(noun, form of consistency) the property of holding together and retaining its shape
 CONSISTENCY	(noun) the property of holding together and retaining its shape
-CONSISTENT	(adjective) (sometimes followed by `with') in agreement or consistent or reliable; ; - FDR
+CONSISTENT	(adjective) (sometimes followed by `with') in agreement or consistent or reliable
 CONSISTENTLY	(adverb) in a systematic or consistent manner
 CONSISTING	(verb, form of consist) originate (in)
 CONSISTORIAL	Of or pertaining to a consistory. "Consistorial laws." Hooker. "Consistorial courts." Bp. Hoadley.
@@ -8947,7 +8947,7 @@ CONTINUITIES	(noun, form of continuity) uninterrupted connection or union
 CONTINUITY	(noun) uninterrupted connection or union
 CONTINUO	(noun) a bass part written out in full and accompanied by numbers to indicate the chords to be played
 CONTINUOS	(noun, form of continuo) a bass part written out in full and accompanied by numbers to indicate the chords to be played
-CONTINUOUS	(adjective) continuing in time or space without interruption; - James Jeans
+CONTINUOUS	(adjective) continuing in time or space without interruption
 CONTINUOUSLY	(adverb) at every point
 CONTINUOUSNESS	(noun) the quality of something that continues without end or interruption
 CONTINUOUSNESSES	(noun, form of continuousness) the quality of something that continues without end or interruption
@@ -8955,7 +8955,7 @@ CONTINUUM	(noun) a continuous nonspatial whole or extent or succession in which 
 CONTINUUMS	(noun, form of continuum) a continuous nonspatial whole or extent or succession in which no part or portion is distinct or distinguishable from adjacent parts
 CONTO	(noun) 1 conto equals 1,000 escudos in Portugal
 CONTORT	(verb) twist and press out of shape
-CONTORTED	(verb, form of contort) twist and press out of shape\n(adjective) twisted (especially as in pain or struggle); ; ; - Walter scott
+CONTORTED	(verb, form of contort) twist and press out of shape\n(adjective) twisted (especially as in pain or struggle)
 CONTORTING	(verb, form of contort) twist and press out of shape
 CONTORTION	(noun) the act of twisting or deforming the shape of something (e.g., yourself)
 CONTORTIONIST	(noun) an acrobat able to twist into unusual positions
@@ -9435,7 +9435,7 @@ COOTIE	(noun) a parasitic louse that infests the body of human beings
 COOTIES	(noun, form of cootie) a parasitic louse that infests the body of human beings
 COOTS	(noun, form of coot) slate-black slow-flying birds somewhat resembling ducks
 COP	(noun) uncomplimentary terms for a policeman\n(verb) take by theft
-COPACETIC	(adjective) completely satisfactory; ; - John O'Hara
+COPACETIC	(adjective) completely satisfactory
 COPAIBA	(noun) an oleoresin used in varnishes and ointments
 COPAIBAS	(noun, form of copaiba) an oleoresin used in varnishes and ointments
 COPAL	(noun) a brittle aromatic resin used in varnishes
@@ -9452,7 +9452,7 @@ COPARTNERING	(form of copartner) One who is jointly concerned with one or more p
 COPARTNERS	(noun, form of copartner) a joint partner (as in a business enterprise)
 COPARTNERSHIP	(noun) a partnership in which employees get a share of the profits in addition to their wages
 COPARTNERSHIPS	(noun, form of copartnership) a partnership in which employees get a share of the profits in addition to their wages
-COPASETIC	(adjective) completely satisfactory; ; - John O'Hara
+COPASETIC	(adjective) completely satisfactory
 COPE	(noun) brick that is laid sideways at the top of a wall\n(verb) come to terms with
 COPECK	(noun) 100 kopecks equal 1 ruble in Russia
 COPECKS	(noun, form of copeck) 100 kopecks equal 1 ruble in Russia
@@ -9461,7 +9461,7 @@ COPEPOD	(noun) minute marine or freshwater crustaceans usually having six pairs 
 COPEPODS	(noun, form of copepod) minute marine or freshwater crustaceans usually having six pairs of limbs on the thorax; some abundant in plankton and others parasitic on fish
 COPER	(form of cop) 1. The top of a thing; the head; a crest. [Obs.] Cop they used to call The tops of many hills. Dra 2. A conical or conical-ended mass of coiled thread, yarn, or roving, wound upon a spindle, etc. 3. A tube or quill upon which silk is wound. 4. (Mil. Arch.) same as Merlon. 5. A policeman. [Slang] Cop waste, a kind of cotton waste, composed chiefly
 COPES	(noun, form of cope) brick that is laid sideways at the top of a wall\n(verb, form of cope) come to terms with
-COPESETIC	(adjective) completely satisfactory; ; - John O'Hara
+COPESETIC	(adjective) completely satisfactory
 COPESTONE	(noun) a final touch; a crowning achievement; a culmination
 COPESTONES	(noun, form of copestone) a final touch; a crowning achievement; a culmination
 COPIED	(verb, form of copy) copy down as is
@@ -9813,7 +9813,7 @@ CORPORATISMS	(noun, form of corporatism) control of a state or organization by l
 CORPORATIST	(noun) a supporter of corporatism\n(adjective) of or relating to corporatism
 CORPORATOR	A member of a corporation, esp. one of the original members.
 CORPORATORS	(form of corporator) A member of a corporation, esp. one of the original members.
-CORPOREAL	(adjective) having material or physical form or substance; - Benjamin Jowett
+CORPOREAL	(adjective) having material or physical form or substance
 CORPOREALITIES	(noun, form of corporeality) the quality of being physical; consisting of matter
 CORPOREALITY	(noun) the quality of being physical; consisting of matter
 CORPOREALLY	In the body; in a bodily form or manner.
@@ -10511,7 +10511,7 @@ COUPONING	(form of coupon) 1. (Com.) A certificate of interest due, printed at t
 COUPONS	(noun, form of coupon) a negotiable certificate that can be detached and redeemed as needed
 COUPS	(noun, form of coup) a sudden and decisive change of government illegally or by force
 COURAGE	(noun) a quality of spirit that enables you to face danger or pain without showing fear
-COURAGEOUS	(adjective) possessing or displaying courage; able to face and deal with danger or fear without flinching; - Herman Melville; - William Wordsworth
+COURAGEOUS	(adjective) possessing or displaying courage; able to face and deal with danger or fear without flinching
 COURAGEOUSLY	(adverb) in a courageous manner
 COURAGEOUSNESS	(noun) a quality of spirit that enables you to face danger or pain without showing fear
 COURAGEOUSNESSES	(noun, form of courageousness) a quality of spirit that enables you to face danger or pain without showing fear
@@ -10670,7 +10670,7 @@ COWARDICE	(noun) the trait of lacking courage
 COWARDICES	(noun, form of cowardice) the trait of lacking courage
 COWARDLINESS	(noun) the trait of lacking courage
 COWARDLINESSES	(noun, form of cowardliness) the trait of lacking courage
-COWARDLY	(adjective) lacking courage; ignobly timid and faint-hearted; - P.B.Shelley
+COWARDLY	(adjective) lacking courage; ignobly timid and faint-hearted
 COWARDS	(noun, form of coward) a person who shows fear or timidity
 COWBANE	A poisonous umbelliferous plant; in England, the Cicuta virosa; in the United States, the Cicuta maculata and the Archemora rigida. See Water hemlock.
 COWBANES	(form of cowbane) A poisonous umbelliferous plant; in England, the Cicuta virosa; in the United States, the Cicuta maculata and the Archemora rigida. See Water hemlock.
@@ -10732,7 +10732,7 @@ COWPUNCHERS	(noun, form of cowpuncher) a hired hand who tends cattle and perform
 COWRIE	(noun) any of numerous tropical marine gastropods of the genus Cypraea having highly polished usually brightly marked shells
 COWRIES	(noun, form of cowrie) any of numerous tropical marine gastropods of the genus Cypraea having highly polished usually brightly marked shells
 COWRY	(noun) any of numerous tropical marine gastropods of the genus Cypraea having highly polished usually brightly marked shells
-COWS	(noun) domesticated bovine animals as a group regardless of sex or age; ; ; - Bible\n(verb, form of cow) subdue, restrain, or overcome by affecting with a feeling of awe; frighten (as with threats)
+COWS	(noun) domesticated bovine animals as a group regardless of sex or age\n(verb, form of cow) subdue, restrain, or overcome by affecting with a feeling of awe; frighten (as with threats)
 COWSHED	(noun) a barn for cows
 COWSHEDS	(noun, form of cowshed) a barn for cows
 COWSKIN	(noun) leather made from the hide of a cow
@@ -11012,7 +11012,7 @@ CRAVAT	(noun) neckwear worn in a slipknot with long ends overlapping vertically 
 CRAVATS	(noun, form of cravat) neckwear worn in a slipknot with long ends overlapping vertically in front
 CRAVE	(verb) have a craving, appetite, or great desire for
 CRAVED	(verb, form of crave) have a craving, appetite, or great desire for\n(adjective) wanted intensely
-CRAVEN	(noun) an abject coward\n(adjective) lacking even the rudiments of courage; abjectly fearful; ; ; - Spenser
+CRAVEN	(noun) an abject coward\n(adjective) lacking even the rudiments of courage; abjectly fearful
 CRAVENED	(form of craven) Cowardly; fainthearted; spiritless. "His craven heart." Shak. The poor craven bridegroom said never a word. Sir. W. Scott. In craven fear of the sarcasm of Dorset. Macualay. A recreant; a coward; a weak-hearted, spiritless fellow. See Recreant, n. King Henry. Is it fit this soldier keep his oath Fluellen.He is a craven and a villain else. Shak. Syn. -- Coward; poltroon; dastard. To make recreant, weak, spiritless, or cowardly. [Obs.] There is a prohibition so divine, That cravens my weak hand. Shak.
 CRAVENING	(form of craven) Cowardly; fainthearted; spiritless. "His craven heart." Shak. The poor craven bridegroom said never a word. Sir. W. Scott. In craven fear of the sarcasm of Dorset. Macualay. A recreant; a coward; a weak-hearted, spiritless fellow. See Recreant, n. King Henry. Is it fit this soldier keep his oath Fluellen.He is a craven and a villain else. Shak. Syn. -- Coward; poltroon; dastard. To make recreant, weak, spiritless, or cowardly. [Obs.] There is a prohibition so divine, That cravens my weak hand. Shak.
 CRAVENLY	(form of craven) Cowardly; fainthearted; spiritless. "His craven heart." Shak. The poor craven bridegroom said never a word. Sir. W. Scott. In craven fear of the sarcasm of Dorset. Macualay. A recreant; a coward; a weak-hearted, spiritless fellow. See Recreant, n. King Henry. Is it fit this soldier keep his oath Fluellen.He is a craven and a villain else. Shak. Syn. -- Coward; poltroon; dastard. To make recreant, weak, spiritless, or cowardly. [Obs.] There is a prohibition so divine, That cravens my weak hand. Shak.
@@ -11632,7 +11632,7 @@ CROTCHET	(noun) a sharp curve or crook; a shape resembling a hook
 CROTCHETINESS	(noun) a fussy and eccentric disposition
 CROTCHETINESSES	(noun, form of crotchetiness) a fussy and eccentric disposition
 CROTCHETS	(noun, form of crotchet) a sharp curve or crook; a shape resembling a hook
-CROTCHETY	(adjective) having a difficult and contrary disposition; - Dorothy Sayers
+CROTCHETY	(adjective) having a difficult and contrary disposition
 CROTON	(noun) grown in many varieties for their brightly colored foliage; widely cultivated as a houseplant
 CROTONS	(noun, form of croton) grown in many varieties for their brightly colored foliage; widely cultivated as a houseplant
 CROUCH	(noun) the act of bending low with the limbs close to the body\n(verb) bend one's back forward from the waist on down
@@ -11873,7 +11873,7 @@ CRYPTANALYSIS	(noun) the science of analyzing and deciphering codes and ciphers 
 CRYPTANALYST	(noun) decoder skilled in the analysis of codes and cryptograms
 CRYPTANALYSTS	(noun, form of cryptanalyst) decoder skilled in the analysis of codes and cryptograms
 CRYPTANALYTIC	(adjective) of or relating to cryptanalysis
-CRYPTIC	(adjective) of an obscure nature; ; ; ; - Rachel Carson
+CRYPTIC	(adjective) of an obscure nature
 CRYPTICALLY	(adverb) in a cryptic manner; he said cryptically
 CRYPTOCOCCOSIS	(noun) a fungal infection characterized by nodular lesions--first in the lungs and spreading to the nervous system
 CRYPTOCRYSTALLINE	Indistinctly crystalline; -- applied to rocks and minerals, whose state of aggregation is so fine that no distinct particles are visible, even under the microscope.
@@ -11913,7 +11913,7 @@ CRYSTALIZES	(verb, form of crystalize) make free from confusion or ambiguity; ma
 CRYSTALIZING	(verb, form of crystalize) make free from confusion or ambiguity; make clear
 CRYSTALLINE	(adjective) consisting of or containing or of the nature of crystals
 CRYSTALLISE	(verb) make free from confusion or ambiguity; make clear
-CRYSTALLISED	(verb, form of crystallise) make free from confusion or ambiguity; make clear\n(adjective) having become fixed and definite in form; - Psychological Abstracts
+CRYSTALLISED	(verb, form of crystallise) make free from confusion or ambiguity; make clear\n(adjective) having become fixed and definite in form
 CRYSTALLISES	(verb, form of crystallise) make free from confusion or ambiguity; make clear
 CRYSTALLISING	(verb, form of crystallise) make free from confusion or ambiguity; make clear
 CRYSTALLITE	(noun) any of numerous minute rudimentary crystalline bodies of unknown composition found in glassy igneous rock
@@ -11922,7 +11922,7 @@ CRYSTALLIZABLE	Capable of being crystallized; that may be formed into crystals.
 CRYSTALLIZATION	(noun) the formation of crystals
 CRYSTALLIZATIONS	(noun, form of crystallization) the formation of crystals
 CRYSTALLIZE	(verb) cause to take on a definite and clear shape
-CRYSTALLIZED	(verb, form of crystallize) cause to take on a definite and clear shape\n(adjective) having become fixed and definite in form; - Psychological Abstracts
+CRYSTALLIZED	(verb, form of crystallize) cause to take on a definite and clear shape\n(adjective) having become fixed and definite in form
 CRYSTALLIZER	(form of crystallize) To cause to form crystals, or to assume the crystalline form. To be converted into a crystal; to take on a crystalline form, through the action of crystallogenic or cohesive attraction.
 CRYSTALLIZES	(verb, form of crystallize) cause to take on a definite and clear shape
 CRYSTALLIZING	(noun) the formation of crystals\n(verb, form of crystallize) cause to take on a definite and clear shape
@@ -12304,7 +12304,7 @@ CURDLING	(noun) the process of forming semisolid lumps in a liquid\n(verb, form 
 CURDS	(noun, form of curd) a coagulated liquid resembling milk curd
 CURDY	Like curd; full of curd; coagulated. "A curdy mass." Arbuthnot.
 CURE	(noun) a medicine or therapy that cures disease or relieve pain\n(verb) provide a cure for, make healthy again
-CURED	(verb, form of cure) provide a cure for, make healthy again\n(adjective) freed from illness or injury; ; ; ; - Normon Cameron
+CURED	(verb, form of cure) provide a cure for, make healthy again\n(adjective) freed from illness or injury
 CURELESS	Incapable of cure; incurable. With patience undergo A cureless ill, since fate will have it so. Dryden.
 CURER	1. One who cures; a healer; a physician. 2. One who prepares beef, fish, etc., for preservation by drying, salting, smoking, etc.
 CURERS	(form of curer) 1. One who cures; a healer; a physician. 2. One who prepares beef, fish, etc., for preservation by drying, salting, smoking, etc.

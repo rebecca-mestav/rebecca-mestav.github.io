@@ -90,12 +90,12 @@ VAGRANCY	(noun) the state of wandering from place to place; having no permanent 
 VAGRANT	(noun) a wanderer who has no established residence or visible means of support\n(adjective) continually changing especially as from one abode or occupation to another
 VAGRANTLY	In a vagrant manner.
 VAGRANTS	(noun, form of vagrant) a wanderer who has no established residence or visible means of support
-VAGUE	(adjective) not clearly understood or expressed; ; -Anatole Broyard; - P.A.Sorokin; - John Locke
+VAGUE	(adjective) not clearly understood or expressed; ; -Anatole Broyard
 VAGUELY	(adverb) in a vague way
 VAGUENESS	(noun) unclearness by virtue of being poorly expressed or not coherent in meaning
 VAGUENESSES	(noun, form of vagueness) unclearness by virtue of being poorly expressed or not coherent in meaning
-VAGUER	(adjective, form of vague) not clearly understood or expressed; ; -Anatole Broyard; - P.A.Sorokin; - John Locke
-VAGUEST	(adjective, form of vague) not clearly understood or expressed; ; -Anatole Broyard; - P.A.Sorokin; - John Locke
+VAGUER	(adjective, form of vague) not clearly understood or expressed; ; -Anatole Broyard
+VAGUEST	(adjective, form of vague) not clearly understood or expressed; ; -Anatole Broyard
 VAGUS	(noun) a mixed nerve that supplies the pharynx and larynx and lungs and heart and esophagus and stomach and most of the abdominal viscera
 VAIL	Same as Veil. 1. Avails; profit; return; proceeds. [Obs.] My house is as were the cave where the young outlaw hoards the stolen vails of his occupation. Chapman. 2. An unexpected gain or acquisition; a casual advantage or benefit; a windfall. [Obs.] 3. Money given to servants by visitors; a gratuity; -- usually in the plural. [Written also vale.] Dryden. 1. To let fail; to allow or cause to sink. [Obs.] Vail your regard Upon a wronged, I would fain have said, a maid! Shak. 2. To lower, or take off, in token of inferiority, reverence, submission, or the like. France must vail her lofty-plumed crest! Shak. Without vailing his bonnet or testifying any reverence for the alleged sanctity of the relic. Sir. W. Scott. To yield or recede; to give place; to show respect by yielding, uncovering, or the like. [Written also vale, and veil.] [Obs.] Thy convenience must vail to thy neighbor's necessity. South. Submission; decline; descent. [Obs.]
 VAILED	(form of vail) Same as Veil. 1. Avails; profit; return; proceeds. [Obs.] My house is as were the cave where the young outlaw hoards the stolen vails of his occupation. Chapman. 2. An unexpected gain or acquisition; a casual advantage or benefit; a windfall. [Obs.] 3. Money given to servants by visitors; a gratuity; -- usually in the plural. [Written also vale.] Dryden. 1. To let fail; to allow or cause to sink. [Obs.] Vail your regard Upon a wronged, I would fain have said, a maid! Shak. 2. To lower, or take off, in token of inferiority, reverence, submission, or the like. France must vail her lofty-plumed crest! Shak. Without vailing his bonnet or testifying any reverence for the alleged sanctity of the relic. Sir. W. Scott. To yield or recede; to give place; to show respect by yielding, uncovering, or the like. [Written also vale, and veil.] [Obs.] Thy convenience must vail to thy neighbor's necessity. South. Submission; decline; descent. [Obs.]
@@ -467,9 +467,9 @@ VASSAL	(noun) a person holding a fief; a person who owes allegiance and service 
 VASSALAGE	(noun) the state of a serf
 VASSALAGES	(noun, form of vassalage) the state of a serf
 VASSALS	(noun, form of vassal) a person holding a fief; a person who owes allegiance and service to a feudal lord
-VAST	(adjective) unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge
-VASTER	(adjective, form of vast) unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge
-VASTEST	(adjective, form of vast) unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge
+VAST	(adjective) unusually great in size or amount or degree or especially extent or scope
+VASTER	(adjective, form of vast) unusually great in size or amount or degree or especially extent or scope
+VASTEST	(adjective, form of vast) unusually great in size or amount or degree or especially extent or scope
 VASTIER	(form of vasty) Vast; immense. [R.] I can call spirits from the vasty deep. Shak.
 VASTIEST	(form of vasty) Vast; immense. [R.] I can call spirits from the vasty deep. Shak.
 VASTITIES	(form of vastity) Vastness. [Obs.] The huge vastity of the world. Holland.
@@ -702,7 +702,7 @@ VENGE	To avenge; to punish; to revenge. [Obs.] See Avenge, and Revenge. Chaucer.
 VENGEANCE	(noun) the act of taking revenge (harming someone in retaliation for something harmful that they have done) especially in the next life; --Romans 12:19; --James Garfield
 VENGEANCES	(noun, form of vengeance) the act of taking revenge (harming someone in retaliation for something harmful that they have done) especially in the next life; --Romans 12:19; --James Garfield
 VENGED	(form of venge) To avenge; to punish; to revenge. [Obs.] See Avenge, and Revenge. Chaucer. "To venge me, as I may." Shak.
-VENGEFUL	(adjective) disposed to seek revenge or intended for revenge; - Shakespeare; - M.R.Cohen
+VENGEFUL	(adjective) disposed to seek revenge or intended for revenge
 VENGEFULLY	(adverb) in a vindictive, revengeful manner
 VENGEFULNESS	(noun) a malevolent desire for revenge
 VENGEFULNESSES	(noun, form of vengefulness) a malevolent desire for revenge
@@ -871,7 +871,7 @@ VERGER	(noun) a church officer who takes care of the interior of the building an
 VERGERS	(noun, form of verger) a church officer who takes care of the interior of the building and acts as an attendant (carries the verge) during ceremonies
 VERGES	(noun, form of verge) a region marking a boundary\n(verb, form of verge) border on; come close to
 VERGING	(verb, form of verge) border on; come close to
-VERIDICAL	(adjective) coinciding with reality; - F.A.Olafson
+VERIDICAL	(adjective) coinciding with reality
 VERIDICALLY	(form of veridical) Truth-telling; truthful; veracious. [R.] Carlyle.
 VERIER	(form of very) True; real; actual; veritable. Whether thou be my very son Esau or not. Gen. xxvii. 21. He that covereth a transgression seeketh love; but he that repeateth a matter separateth very friends. Prov. xvii. 9. The very essence of truth is plainness and brightness. Milton. I looked on the consideration of public service or public ornament to be real and very justice. Burke. Note: Very is sometimes used to make the word with which it is connected emphatic, and may then be paraphrased by same, self-same, itself, and the like. "The very hand, the very words." Shak. "The very rats instinctively have quit it." Shak. "Yea, there where very desolation dwells." Milton. Very is used occasionally in the comparative degree, and more frequently in the superlative. "Was not my lord the verier wag of the two" Shak. "The veriest hermit in the nation." Pope. "He had spoken the very truth, and transformed it into the veriest falsehood." Hawthorne. Very Reverend. See the Note under Reverend. In a high degree; to no small extent; exceedingly; excessively; extremely; as, a very great mountain; a very bright sum; a very cold day; the river flows very rapidly; he was very much hurt. VERY'S NIGHT SIGNALS; VERY NIGHT SIGNALS; VERY'S LIGHT SIGNALS; VERY
 VERIEST	(form of very) True; real; actual; veritable. Whether thou be my very son Esau or not. Gen. xxvii. 21. He that covereth a transgression seeketh love; but he that repeateth a matter separateth very friends. Prov. xvii. 9. The very essence of truth is plainness and brightness. Milton. I looked on the consideration of public service or public ornament to be real and very justice. Burke. Note: Very is sometimes used to make the word with which it is connected emphatic, and may then be paraphrased by same, self-same, itself, and the like. "The very hand, the very words." Shak. "The very rats instinctively have quit it." Shak. "Yea, there where very desolation dwells." Milton. Very is used occasionally in the comparative degree, and more frequently in the superlative. "Was not my lord the verier wag of the two" Shak. "The veriest hermit in the nation." Pope. "He had spoken the very truth, and transformed it into the veriest falsehood." Hawthorne. Very Reverend. See the Note under Reverend. In a high degree; to no small extent; exceedingly; excessively; extremely; as, a very great mountain; a very bright sum; a very cold day; the river flows very rapidly; he was very much hurt. VERY'S NIGHT SIGNALS; VERY NIGHT SIGNALS; VERY'S LIGHT SIGNALS; VERY
@@ -884,7 +884,7 @@ VERIFIERS	(noun, form of verifier) someone who vouches for another or for the co
 VERIFIES	(verb, form of verify) confirm the truth of
 VERIFY	(verb) confirm the truth of
 VERIFYING	(verb, form of verify) confirm the truth of\n(adjective) serving to support or corroborate
-VERILY	(adverb) in truth; certainly; ; - Ps 37:3
+VERILY	(adverb) in truth; certainly
 VERISIMILAR	(adjective) appearing to be true or real
 VERISIMILARLY	(form of verisimilar) Having the appearance of truth; probable; likely. "How verisimilar it looks." Carlyle.
 VERISIMILITUDE	(noun) the appearance of truth; the quality of seeming to be true
@@ -1409,7 +1409,7 @@ VINDICATIVE	1. Tending to vindicate; vindicating; as, a vindicative policy. 2. R
 VINDICATOR	(noun) a person who argues to defend or justify some policy or institution
 VINDICATORS	(noun, form of vindicator) a person who argues to defend or justify some policy or institution
 VINDICATORY	(adjective) of or relating to or having the nature of retribution
-VINDICTIVE	(adjective) disposed to seek revenge or intended for revenge; - Shakespeare; - M.R.Cohen
+VINDICTIVE	(adjective) disposed to seek revenge or intended for revenge
 VINDICTIVELY	(adverb) in a vindictive, revengeful manner
 VINDICTIVENESS	(noun) a malevolent desire for revenge
 VINDICTIVENESSES	(noun, form of vindictiveness) a malevolent desire for revenge
@@ -1702,7 +1702,7 @@ VITALIZATIONS	(noun, form of vitalization) the state of being vitalized and fill
 VITALIZE	(verb) give life to
 VITALIZED	(verb, form of vitalize) give life to
 VITALIZES	(verb, form of vitalize) give life to
-VITALIZING	(verb, form of vitalize) give life to\n(adjective) giving or having the power to give life and spirit; - Louis Bromfield
+VITALIZING	(verb, form of vitalize) give life to\n(adjective) giving or having the power to give life and spirit
 VITALLY	(adverb) to a vital degree
 VITALS	(noun) a bodily organ that is essential for life
 VITAMIN	(noun) any of a group of organic substances essential in small quantities to normal metabolism
@@ -1837,7 +1837,7 @@ VOCABLES	(noun, form of vocable) a word that is spoken aloud
 VOCABULARIES	(noun, form of vocabulary) a listing of the words used in some enterprise
 VOCABULARY	(noun) a listing of the words used in some enterprise
 VOCAL	(noun) music intended to be performed by one or more singers, usually with instrumental accompaniment\n(adjective) relating to or designed for or using the singing voice
-VOCALIC	(adjective) being or containing or characterized by vowels; ; - Walter Scott
+VOCALIC	(adjective) being or containing or characterized by vowels
 VOCALICS	(form of vocalic) Of or pertaining to vowel sounds; consisting of the vowel sounds. Earle. The Gaelic language being uncommonly vocalic. Sir W. Scott.
 VOCALISE	(verb) sing (each note a scale or in a melody) with the same vowel
 VOCALISED	(verb, form of vocalise) sing (each note a scale or in a melody) with the same vowel
@@ -1955,9 +1955,9 @@ VOLERIES	(form of volery) 1. A flight of birds. [R.] Locke. 2. A large bird cage
 VOLERY	1. A flight of birds. [R.] Locke. 2. A large bird cage; an aviary.
 VOLES	(noun, form of vole) any of various small mouselike rodents of the family Cricetidae (especially of genus Microtus) having a stout short-tailed body and inconspicuous ears and inhabiting fields or meadows
 VOLING	(form of vole) A deal at cards that draws all the tricks. Swift. To win all the tricks by a vole. Pope. Any one of numerous species of micelike rodents belonging to Arvicola and allied genera of the subfamily Arvicolinæ. They have a thick head, short ears, and a short hairy tail. Note: The water vole, or water rat, of Europe (Arvicola amphibius) is a common large aquatic species. The short-tailed field vole (A. agrestis) of Northern and Central Europe, and Asia, the Southern field vole (A. arvalis), and the Siberian root vole (A. oeconomus), are important European species. The common species of the Eastern United States (A. riparius) (called also meadow mouse) and the prairie mouse (A. austerus) are abundant, and often injurious to vegetation. Other species are found in Canada.
-VOLITION	(noun) the capability of conscious choice and decision and intention; - George Meredith
+VOLITION	(noun) the capability of conscious choice and decision and intention
 VOLITIONAL	(adjective) with deliberate intention
-VOLITIONS	(noun, form of volition) the capability of conscious choice and decision and intention; - George Meredith
+VOLITIONS	(noun, form of volition) the capability of conscious choice and decision and intention
 VOLITIVE	1. Of or pertaining to the will; originating in the will; having the power to will. "They not only perfect the intellectual faculty, but the volitive." Sir M. Hale. 2. (Gram.) Used in expressing a wish or permission as, volitive proposition.
 VOLKSLIED	A popular song, or national air.
 VOLKSLIEDER	(form of volkslied) A popular song, or national air.
