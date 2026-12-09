@@ -4,5 +4,3 @@ Served by GitHub Pages at https://rebeccamestav.com. The home page (index.html) 
 
 - alphabet-snake/ — Alphabet Snake (the browser game and its privacy policy)
 - yodeler/ — Yodeler
-- ocean-planet/ — Ocean Planet
-- crochet-sim/ — Crochet Sim (Amigurumi Round Builder)
