@@ -3,40 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Link Alphabet Snake to Google</title>
+<title>Link Alphabet Snake</title>
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 <script src="https://accounts.google.com/gsi/client" async></script>
+<script src="https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js" async></script>
 <style>
   main { text-align: center; }
-  #google { display: flex; justify-content: center; margin: 24px 0; min-height: 44px; }
+  .buttons { display: flex; flex-direction: column; align-items: center; gap: 16px; margin: 24px 0; }
+  #google { min-height: 44px; }
+  #apple { display: flex; justify-content: center; align-items: center; gap: 8px; height: 40px; min-width: 240px;
+    padding: 0 20px; background: #000; color: #fff; border: none; border-radius: 20px; cursor: pointer;
+    font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 </style>
 </head>
 <body>
 <main>
 <img class="logo" src="icon.png" alt="" style="margin: 0 auto 16px">
-<h1>Link to Google</h1>
-<p id="say">Sign in with Google to play Alphabet Snake as the same player on your phone and in your browser.</p>
-<div id="google"></div>
+<h1 id="title">Link another device</h1>
+<p id="say">Sign in to play Alphabet Snake as the same player on your phone, tablet and computer.</p>
+<div class="buttons">
+  <div id="google"></div>
+  <button id="apple" type="button" hidden>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.2-2.98.8-.94 2.15-1.64 3.25-1.68.03.13.06.28.06.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8C3.96 18.38 2.92 15.57 2.92 12.92c0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.62 0 2.89.06 4.38 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg>
+    <span>Sign in with Apple</span>
+  </button>
+</div>
 </main>
 <script>
 // The phone left a note at links/<code> in the Realtime Database: its Firebase
-// ID and sign-in token. Signing in with Google here either joins the Google
-// account to the phone's player (a Google account not used yet), or, for a
-// Google account already used (in the browser version), hands the phone that
-// player's sign-in. The phone picks up the answer and goes on from there.
+// ID and sign-in token. Signing in with Google or Apple here either joins that
+// account to the phone's player (an account not used yet), or, for an
+// account already used (in the browser, or on an iPhone), hands the phone that
+// account's sign-in: the phone then asks the player whether to combine the
+// two players, or becomes that player. The phone picks up the answer and goes
+// on from there. ?only=google or ?only=apple shows just that one (the phone
+// has the other already).
 const KEY = 'AIzaSyCgZJ2m2S0ck4ibmG4Rbt9i8xVJO1vWNcw';
 const CLIENT_ID = '12709041917-gujn9ca4d3bd8h6n6pup0fcdlkseisob.apps.googleusercontent.com';
+// Sign in with Apple on the web: the website's Services ID (Apple Developer),
+// and this page's address, a return URL set on it.
+const APPLE_SERVICES_ID = 'com.beckuro.alphabetsnake.web';
+const APPLE_REDIRECT = 'https://rebeccamestav.com/alphabet-snake/link.html';
 const DATABASE = 'https://alphabet-snake-default-rtdb.firebaseio.com';
-const code = new URLSearchParams(location.search).get('c') || '';
+const params = new URLSearchParams(location.search);
+const code = params.get('c') || '';
+const only = params.get('only') || '';
 const say = (text) => { document.getElementById('say').textContent = text; };
 
-async function signIn(googleToken, phoneToken) {
-  const body = {postBody: 'id_token=' + googleToken + '&providerId=google.com',
-    requestUri: location.origin, returnSecureToken: true};
-  if (phoneToken) body.idToken = phoneToken;
+async function signIn(body) {
   const reply = await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp?key=' + KEY,
-    {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+    {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({requestUri: location.origin, returnSecureToken: true, ...body})});
   const data = await reply.json();
   // Firebase answers some refusals (like FEDERATED_USER_ID_ALREADY_LINKED)
   // with a 200 and an errorMessage instead of an ID token.
@@ -45,28 +63,33 @@ async function signIn(googleToken, phoneToken) {
   return {ok, message, data};
 }
 
-async function done(answer) {
-  document.getElementById('google').style.display = 'none';
+// provider: "google" or "apple"; token: its ID token.
+async function done(provider, token) {
+  document.querySelector('.buttons').style.display = 'none';
   say('Linking...');
   try {
     const phoneToken = await (await fetch(DATABASE + '/links/' + code + '/token.json')).json();
     if (!phoneToken) {
-      say('This link has run out. Tap Link Google account in the game again.');
+      say('This link has run out. Tap the button in the game again.');
       return;
     }
-    let result = await signIn(answer.credential, phoneToken);
-    let reply = {kind: 'linked', email: ''};
-    if (!result.ok && (result.message.startsWith('FEDERATED_USER_ID_ALREADY_LINKED') || result.data.needConfirmation)) {
-      // This Google account already has a player: the phone becomes it.
-      result = await signIn(answer.credential, null);
-      reply = {kind: 'switch', refresh: result.data.refreshToken, email: ''};
+    const postBody = 'id_token=' + token + '&providerId=' + (provider === 'apple' ? 'apple.com' : 'google.com');
+    let result = await signIn({postBody, idToken: phoneToken});
+    let reply = {kind: 'linked', email: '', provider};
+    if (!result.ok) {
+      // This account already has a player: the phone asks whether to combine
+      // the two, or becomes it. An Apple token can't be sent twice, so the
+      // pending token Firebase gave back stands in for it.
+      const pending = result.data.pendingToken;
+      result = await signIn(pending ? {pendingToken: pending} : {postBody});
+      reply = {kind: 'switch', refresh: result.data.refreshToken, email: '', provider};
     }
     if (!result.ok) throw new Error(JSON.stringify(result.data));
     reply.email = result.data.email || '';
     const wrote = await fetch(DATABASE + '/links/' + code + '/answer.json?auth=' + encodeURIComponent(result.data.idToken),
       {method: 'PUT', body: JSON.stringify(reply)});
     if (!wrote.ok) throw new Error('answer ' + wrote.status);
-    say('Done! Go back to Alphabet Snake on your phone.');
+    say('Done! Go back to Alphabet Snake.');
   } catch (e) {
     console.error(e);
     say("Couldn't link. Go back to the game and try again.");
@@ -76,10 +99,34 @@ async function done(answer) {
 window.onload = () => {
   if (!code) {
     say('Open this page from the Account button in the Alphabet Snake app.');
+    document.querySelector('.buttons').style.display = 'none';
     return;
   }
-  google.accounts.id.initialize({client_id: CLIENT_ID, callback: done});
-  google.accounts.id.renderButton(document.getElementById('google'), {theme: 'outline', size: 'large', shape: 'pill'});
+  if (only === 'google') {
+    document.getElementById('title').textContent = 'Add Google sign-in';
+    say('Sign in with Google to play Alphabet Snake as the same player on every device.');
+  } else if (only === 'apple') {
+    document.getElementById('title').textContent = 'Add Apple sign-in';
+    say('Sign in with Apple to play Alphabet Snake as the same player on every device.');
+  }
+  if (only !== 'apple') {
+    google.accounts.id.initialize({client_id: CLIENT_ID, callback: (answer) => done('google', answer.credential)});
+    google.accounts.id.renderButton(document.getElementById('google'),
+      {theme: 'outline', size: 'large', shape: 'pill', width: 240});
+  }
+  if (only !== 'google' && window.AppleID) {
+    AppleID.auth.init({clientId: APPLE_SERVICES_ID, scope: 'email', redirectURI: APPLE_REDIRECT, usePopup: true});
+    const apple = document.getElementById('apple');
+    apple.hidden = false;
+    apple.onclick = async () => {
+      try {
+        const answer = await AppleID.auth.signIn();
+        done('apple', answer.authorization.id_token);
+      } catch (e) {
+        console.warn('Sign in with Apple:', e);
+      }
+    };
+  }
 };
 </script>
 </body>
