@@ -1,0 +1,1168 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" width="215.90mm" height="279.40mm" viewBox="0.0000 -0.0000 129.3253 167.3621" xmlns:c2pa="http://c2pa.org/manifest">
+<style type="text/css">
+<![CDATA[
+tspan { white-space: pre; }
+]]>
+</style>
+<g transform="translate(47.2316, 10.8413)">
+<text font-family="serif" font-weight="bold" font-size="3.4922" text-anchor="start" fill="currentColor">
+<tspan>Away in a Manger</tspan>
+</text>
+</g>
+<g transform="translate(8.9851, 14.3413)">
+<text font-family="serif" font-size="2.2001" text-anchor="start" fill="currentColor">
+<tspan>Martin Luther</tspan>
+</text>
+</g>
+<g transform="translate(8.9851, 17.8413)">
+<text font-family="serif" font-style="italic" font-size="2.2001" text-anchor="start" fill="currentColor">
+<tspan>Gently</tspan>
+</text>
+</g>
+<g transform="translate(8.9851, 20.2591)">
+<text font-family="serif" font-style="italic" font-size="1.9599" text-anchor="start" fill="currentColor">
+<tspan>Parts: Bass</tspan>
+</text>
+</g>
+<g transform="translate(8.9851, 28.8301)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 27.8301)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 26.8301)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 25.8301)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 24.8301)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(24.4505, 26.8301)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(100.3487, 26.8301)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(83.9185, 26.8301)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(44.3640, 26.8301)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(64.4992, 26.8301)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(120.1436, 26.8301)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(94.8706, 26.8301)">
+<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
+c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+</g>
+<g transform="translate(93.0993, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>The</tspan>
+</text>
+</g>
+<g transform="translate(93.2610, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>But</tspan>
+</text>
+</g>
+<g transform="translate(92.0390, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Close</tspan>
+</text>
+</g>
+<g transform="translate(102.1953, 27.3301)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(101.6620, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>lit</tspan>
+</text>
+</g>
+<g transform="translate(101.6620, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>lit</tspan>
+</text>
+</g>
+<g transform="translate(101.4643, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>by</tspan>
+</text>
+</g>
+<g transform="translate(100.4470, 23.7537)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>5</tspan>
+</text>
+</g>
+<g transform="translate(104.0226, 27.3301)">
+<path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/>
+</g>
+<g transform="translate(103.5054, 26.8301)">
+<rect x="-0.0672" y="-3.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(70.7550, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>for</tspan>
+</text>
+</g>
+<g transform="translate(71.0426, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>by</tspan>
+</text>
+</g>
+<g transform="translate(69.5151, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Thee</tspan>
+</text>
+</g>
+<g transform="translate(77.4895, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>a</tspan>
+</text>
+</g>
+<g transform="translate(77.4895, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>a</tspan>
+</text>
+</g>
+<g transform="translate(77.0043, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>to</tspan>
+</text>
+</g>
+<g transform="translate(85.7651, 29.3301)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(83.8660, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>bed,</tspan>
+</text>
+</g>
+<g transform="translate(82.3386, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>wakes,</tspan>
+</text>
+</g>
+<g transform="translate(84.0098, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>stay</tspan>
+</text>
+</g>
+<g transform="translate(84.0168, 23.7784)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>4</tspan>
+</text>
+</g>
+<g transform="translate(87.0752, 26.8301)">
+<rect x="-0.0672" y="-1.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(50.1776, 31.9324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(49.9440, 34.7324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(49.4319, 37.5324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(69.4902, 34.7324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(80.2849, 34.7324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(105.8479, 31.9324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(105.8479, 34.7324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(108.2499, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>tle</tspan>
+</text>
+</g>
+<g transform="translate(108.2499, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>tle</tspan>
+</text>
+</g>
+<g transform="translate(107.9803, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>me</tspan>
+</text>
+</g>
+<g transform="translate(111.7907, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Lord</tspan>
+</text>
+</g>
+<g transform="translate(111.7907, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Lord</tspan>
+</text>
+</g>
+<g transform="translate(112.9049, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>for</tspan>
+</text>
+</g>
+<g transform="translate(22.1229, 31.9324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(30.2552, 34.7324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(26.2971, 29.3301)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(24.6137, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>way</tspan>
+</text>
+</g>
+<g transform="translate(25.1528, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>cat</tspan>
+</text>
+</g>
+<g transform="translate(24.2723, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>near</tspan>
+</text>
+</g>
+<g transform="translate(27.6072, 26.8301)">
+<rect x="-0.0672" y="-1.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(32.7650, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>in</tspan>
+</text>
+</g>
+<g transform="translate(32.3517, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>tle</tspan>
+</text>
+</g>
+<g transform="translate(31.7048, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>me,</tspan>
+</text>
+</g>
+<g transform="translate(38.8858, 26.8301)">
+<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
+c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+</g>
+<g transform="translate(38.6600, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>a</tspan>
+</text>
+</g>
+<g transform="translate(18.9724, 26.8301)">
+<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
+c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+</g>
+<g transform="translate(7.0678, 27.6320)">
+<text font-family="serif" font-size="2.2001" text-anchor="start" fill="currentColor">
+<tspan>B</tspan>
+</text>
+</g>
+<g transform="translate(102.1953, 26.8301)">
+<path stroke-width="0.0828" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.8887 1.6027C2.3509 2.5929 16.2861 2.5929 17.7483 1.6027L17.7483 1.6027C16.2861 2.4687 2.3509 2.4687 0.8887 1.6027z"/>
+</g>
+<g transform="translate(117.9014, 37.5324)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(9.7851, 25.8301)">
+<path transform="scale(0.0040, -0.0040)" d="M557 -125c0 28 23 51 51 51s51 -23 51 -51s-23 -51 -51 -51s-51 23 -51 51zM557 125c0 28 23 51 51 51s51 -23 51 -51s-23 -51 -51 -51s-51 23 -51 51zM232 263c172 0 293 -88 293 -251c0 -263 -263 -414 -516 -521c-3 -3 -6 -4 -9 -4c-7 0 -13 6 -13 13c0 3 1 6 4 9
+c202 118 412 265 412 493c0 120 -63 235 -171 235c-74 0 -129 -54 -154 -126c11 5 22 8 34 8c55 0 100 -45 100 -100c0 -58 -44 -106 -100 -106c-60 0 -112 47 -112 106c0 133 102 244 232 244z" fill="currentColor"/>
+</g>
+<g transform="translate(13.4051, 27.8301)">
+<path transform="scale(0.0040, -0.0040)" d="M27 41l-1 -66v-11c0 -22 1 -44 4 -66c45 38 93 80 93 139c0 33 -14 67 -43 67c-31 0 -52 -30 -53 -63zM-15 -138l-12 595c8 5 18 8 27 8s19 -3 27 -8l-7 -345c25 21 58 34 91 34c52 0 89 -48 89 -102c0 -80 -86 -117 -147 -169c-15 -13 -24 -38 -45 -38
+c-13 0 -23 11 -23 25z" fill="currentColor"/>
+</g>
+<g transform="translate(15.4989, 26.8301)">
+<path transform="scale(0.0040, -0.0040)" d="M263 265c0 -33 70 -23 70 -125c0 -92 -79 -140 -179 -140c-79 0 -154 42 -154 113c0 36 30 66 66 66s65 -30 65 -66c0 -25 -40 -28 -40 -53c0 -27 32 -37 63 -37c49 0 63 61 63 117v16c0 54 -2 94 -50 94h-80c-10 0 -14 8 -14 15s4 14 14 14h80c49 0 50 43 50 99v8
+c0 54 -18 91 -67 91c-28 0 -57 -9 -57 -33c0 -22 35 -25 35 -47c0 -32 -25 -58 -57 -58s-58 26 -58 58c0 64 67 103 137 103c91 0 169 -33 169 -114c0 -122 -56 -80 -56 -121z" fill="currentColor"/>
+</g>
+<g transform="translate(15.3551, 28.8461)">
+<path transform="scale(0.0040, -0.0040)" d="M196 117h117c0 -48 27 -94 72 -94c8 0 12 -5 12 -11s-4 -12 -12 -12c-44 0 -87 13 -131 13s-87 -13 -131 -13c-8 0 -12 6 -12 12s4 11 12 11c45 0 73 46 73 94zM-2 148c0 12 140 143 140 336c0 10 7 19 16 16c23 -7 47 -13 71 -13s48 6 71 13c14 4 23 -9 17 -16
+l-284 -330h167v131c0 34 34 27 68 72c22 30 23 56 36 56c6 0 13 -5 13 -14v-245h72c10 0 15 -7 15 -14s-5 -15 -15 -15h-72v-8h-117v8h-167c-23 0 -31 14 -31 23z" fill="currentColor"/>
+</g>
+<g transform="translate(18.6028, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>A</tspan>
+</text>
+</g>
+<g transform="translate(13.9010, 31.9324)">
+<text font-family="serif" font-weight="bold" font-size="2.2001" text-anchor="start" fill="currentColor">
+<tspan>1.</tspan>
+</text>
+</g>
+<g transform="translate(17.2011, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>The</tspan>
+</text>
+</g>
+<g transform="translate(13.9010, 34.7324)">
+<text font-family="serif" font-weight="bold" font-size="2.2001" text-anchor="start" fill="currentColor">
+<tspan>2.</tspan>
+</text>
+</g>
+<g transform="translate(17.8840, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Be</tspan>
+</text>
+</g>
+<g transform="translate(13.9010, 37.5324)">
+<text font-family="serif" font-weight="bold" font-size="2.2001" text-anchor="start" fill="currentColor">
+<tspan>3.</tspan>
+</text>
+</g>
+<g transform="translate(66.3458, 27.8301)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(37.4021, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>are</tspan>
+</text>
+</g>
+<g transform="translate(51.5463, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>ger,</tspan>
+</text>
+</g>
+<g transform="translate(51.5463, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>ing,</tspan>
+</text>
+</g>
+<g transform="translate(51.4565, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>sus,</tspan>
+</text>
+</g>
+<g transform="translate(57.0280, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>No</tspan>
+</text>
+</g>
+<g transform="translate(56.5248, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>The</tspan>
+</text>
+</g>
+<g transform="translate(58.3039, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>I</tspan>
+</text>
+</g>
+<g transform="translate(64.6804, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>crib</tspan>
+</text>
+</g>
+<g transform="translate(65.4711, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Ba</tspan>
+</text>
+</g>
+<g transform="translate(65.0038, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>ask</tspan>
+</text>
+</g>
+<g transform="translate(64.5975, 23.7537)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>3</tspan>
+</text>
+</g>
+<g transform="translate(68.1731, 27.3301)">
+<path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/>
+</g>
+<g transform="translate(67.6559, 26.8301)">
+<rect x="-0.0672" y="-2.5000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(36.5395, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Lord</tspan>
+</text>
+</g>
+<g transform="translate(46.2105, 29.3301)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(44.3295, 31.9324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>man</tspan>
+</text>
+</g>
+<g transform="translate(44.7967, 34.7324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>low</tspan>
+</text>
+</g>
+<g transform="translate(45.7312, 37.5324)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Je</tspan>
+</text>
+</g>
+<g transform="translate(47.5206, 26.8301)">
+<rect x="-0.0672" y="-1.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(48.0379, 29.3301)">
+<path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/>
+</g>
+<g transform="translate(44.4622, 23.7784)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>2</tspan>
+</text>
+</g>
+<g transform="translate(8.9851, 45.1783)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 44.1783)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 43.1783)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 42.1783)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 41.1783)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(75.1526, 43.1783)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(56.6949, 43.1783)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(98.0255, 43.1783)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(35.6863, 43.1783)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(120.1436, 43.1783)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(100.0528, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>sky</tspan>
+</text>
+</g>
+<g transform="translate(90.4173, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>the</tspan>
+</text>
+</g>
+<g transform="translate(89.5187, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Lord</tspan>
+</text>
+</g>
+<g transform="translate(89.6266, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>dear</tspan>
+</text>
+</g>
+<g transform="translate(100.0528, 45.6783)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(91.8651, 43.1783)">
+<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
+c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+</g>
+<g transform="translate(99.5735, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Je</tspan>
+</text>
+</g>
+<g transform="translate(98.5671, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>chil</tspan>
+</text>
+</g>
+<g transform="translate(98.1237, 40.1018)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>10</tspan>
+</text>
+</g>
+<g transform="translate(101.3629, 43.1783)">
+<rect x="-0.0672" y="-1.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(77.1799, 45.6783)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(74.9215, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>stars</tspan>
+</text>
+</g>
+<g transform="translate(75.4067, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>love</tspan>
+</text>
+</g>
+<g transform="translate(76.4130, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>all</tspan>
+</text>
+</g>
+<g transform="translate(75.2508, 40.1018)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>9</tspan>
+</text>
+</g>
+<g transform="translate(78.4900, 43.1783)">
+<rect x="-0.0672" y="-1.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(84.6121, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>in</tspan>
+</text>
+</g>
+<g transform="translate(82.4198, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Thee,</tspan>
+</text>
+</g>
+<g transform="translate(83.8215, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>the</tspan>
+</text>
+</g>
+<g transform="translate(40.9332, 51.6149)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(104.1250, 48.8149)">
+<rect x="0.0000" y="-0.0828" width="5.7964" height="0.0828" ry="0.0331" fill="currentColor"/>
+</g>
+<g transform="translate(106.1732, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>sus!</tspan>
+</text>
+</g>
+<g transform="translate(105.8498, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>dren</tspan>
+</text>
+</g>
+<g transform="translate(113.9832, 43.1783)">
+<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
+c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+</g>
+<g transform="translate(110.0555, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Looked</tspan>
+</text>
+</g>
+<g transform="translate(111.5111, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Look</tspan>
+</text>
+</g>
+<g transform="translate(113.2362, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>In</tspan>
+</text>
+</g>
+<g transform="translate(104.0528, 54.4149)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(103.7114, 51.6149)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(19.5203, 48.8149)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(19.3316, 51.6149)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(19.8528, 54.4149)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(27.3772, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Laid</tspan>
+</text>
+</g>
+<g transform="translate(16.2257, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Je</tspan>
+</text>
+</g>
+<g transform="translate(16.2257, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Je</tspan>
+</text>
+</g>
+<g transform="translate(16.0280, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>ev</tspan>
+</text>
+</g>
+<g transform="translate(18.0152, 43.1783)">
+<rect x="-0.0672" y="-3.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(21.1388, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>sus</tspan>
+</text>
+</g>
+<g transform="translate(20.7614, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>sus,</tspan>
+</text>
+</g>
+<g transform="translate(21.6060, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>er,</tspan>
+</text>
+</g>
+<g transform="translate(29.5259, 43.1783)">
+<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
+c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+</g>
+<g transform="translate(16.7051, 43.6783)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(28.2578, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>No</tspan>
+</text>
+</g>
+<g transform="translate(27.6468, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>And</tspan>
+</text>
+</g>
+<g transform="translate(37.7137, 45.6783)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(36.5155, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>cry</tspan>
+</text>
+</g>
+<g transform="translate(35.9404, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>love</tspan>
+</text>
+</g>
+<g transform="translate(35.7846, 40.1265)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>7</tspan>
+</text>
+</g>
+<g transform="translate(7.0678, 43.9802)">
+<text font-family="serif" font-size="2.2001" text-anchor="start" fill="currentColor">
+<tspan>B</tspan>
+</text>
+</g>
+<g transform="translate(8.9851, 43.1783)">
+<path stroke-width="0.0828" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M5.4200 1.2250C6.0405 1.9045 7.5882 1.9045 8.2087 1.2250L8.2087 1.2250C7.5882 1.7803 6.0405 1.7803 5.4200 1.2250z"/>
+</g>
+<g transform="translate(35.1677, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>down</tspan>
+</text>
+</g>
+<g transform="translate(9.7851, 42.1783)">
+<path transform="scale(0.0040, -0.0040)" d="M557 -125c0 28 23 51 51 51s51 -23 51 -51s-23 -51 -51 -51s-51 23 -51 51zM557 125c0 28 23 51 51 51s51 -23 51 -51s-23 -51 -51 -51s-51 23 -51 51zM232 263c172 0 293 -88 293 -251c0 -263 -263 -414 -516 -521c-3 -3 -6 -4 -9 -4c-7 0 -13 6 -13 13c0 3 1 6 4 9
+c202 118 412 265 412 493c0 120 -63 235 -171 235c-74 0 -129 -54 -154 -126c11 5 22 8 34 8c55 0 100 -45 100 -100c0 -58 -44 -106 -100 -106c-60 0 -112 47 -112 106c0 133 102 244 232 244z" fill="currentColor"/>
+</g>
+<g transform="translate(13.4051, 44.1783)">
+<path transform="scale(0.0040, -0.0040)" d="M27 41l-1 -66v-11c0 -22 1 -44 4 -66c45 38 93 80 93 139c0 33 -14 67 -43 67c-31 0 -52 -30 -53 -63zM-15 -138l-12 595c8 5 18 8 27 8s19 -3 27 -8l-7 -345c25 21 58 34 91 34c52 0 89 -48 89 -102c0 -80 -86 -117 -147 -169c-15 -13 -24 -38 -45 -38
+c-13 0 -23 11 -23 25z" fill="currentColor"/>
+</g>
+<g transform="translate(7.8709, 40.1036)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>6</tspan>
+</text>
+</g>
+<g transform="translate(50.5422, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>I</tspan>
+</text>
+</g>
+<g transform="translate(39.0238, 43.1783)">
+<rect x="-0.0672" y="-1.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(58.7222, 45.6783)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(56.1044, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>head;</tspan>
+</text>
+</g>
+<g transform="translate(55.1700, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>makes;</tspan>
+</text>
+</g>
+<g transform="translate(56.3380, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>pray;</tspan>
+</text>
+</g>
+<g transform="translate(56.7932, 40.1018)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>8</tspan>
+</text>
+</g>
+<g transform="translate(60.0323, 43.1783)">
+<rect x="-0.0672" y="-1.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(68.9922, 43.1783)">
+<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
+c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+</g>
+<g transform="translate(67.2209, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>The</tspan>
+</text>
+</g>
+<g transform="translate(68.9999, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>I</tspan>
+</text>
+</g>
+<g transform="translate(66.3044, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Bless</tspan>
+</text>
+</g>
+<g transform="translate(47.5233, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>sweet</tspan>
+</text>
+</g>
+<g transform="translate(42.1114, 48.8149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>His</tspan>
+</text>
+</g>
+<g transform="translate(42.2372, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>ing</tspan>
+</text>
+</g>
+<g transform="translate(49.2843, 51.6149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>He</tspan>
+</text>
+</g>
+<g transform="translate(50.5345, 43.1783)">
+<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
+c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+</g>
+<g transform="translate(41.9317, 54.4149)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>me,</tspan>
+</text>
+</g>
+<g transform="translate(8.9851, 61.8206)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 60.8206)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 59.8206)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 58.8206)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(8.9851, 57.8206)">
+<line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1035" stroke="currentColor" x1="0.0517" y1="0" x2="111.3034" y2="0"/>
+</g>
+<g transform="translate(87.7503, 59.8206)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(51.0717, 59.8206)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(35.9732, 59.8206)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(119.7194, 59.8206)">
+<rect x="0.0000" y="-2.0000" width="0.6208" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(119.2125, 59.8206)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(69.8629, 59.8206)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(106.2431, 59.8206)">
+<rect x="0.0000" y="-2.0000" width="0.1966" height="4.0000" ry="0.0000" fill="currentColor"/>
+</g>
+<g transform="translate(93.8694, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>on</tspan>
+</text>
+</g>
+<g transform="translate(93.4560, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>ing</tspan>
+</text>
+</g>
+<g transform="translate(92.7372, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>with</tspan>
+</text>
+</g>
+<g transform="translate(100.6936, 60.3206)">
+<path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
+</g>
+<g transform="translate(110.7982, 62.3206)">
+<path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/>
+</g>
+<g transform="translate(99.4229, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>the</tspan>
+</text>
+</g>
+<g transform="translate(100.3573, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>is</tspan>
+</text>
+</g>
+<g transform="translate(98.3986, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Thee</tspan>
+</text>
+</g>
+<g transform="translate(101.9305, 59.8206)">
+<rect x="-0.0672" y="-3.0000" width="0.1345" height="3.3139" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(108.9709, 62.3206)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(107.3234, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>hay.</tspan>
+</text>
+</g>
+<g transform="translate(106.6406, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>nigh.</tspan>
+</text>
+</g>
+<g transform="translate(106.1015, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>there.</tspan>
+</text>
+</g>
+<g transform="translate(106.3414, 56.7442)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>16</tspan>
+</text>
+</g>
+<g transform="translate(80.5475, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Till</tspan>
+</text>
+</g>
+<g transform="translate(74.8362, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>sus,</tspan>
+</text>
+</g>
+<g transform="translate(74.9799, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>dle,</tspan>
+</text>
+</g>
+<g transform="translate(75.3573, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>en,</tspan>
+</text>
+</g>
+<g transform="translate(81.6257, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>A</tspan>
+</text>
+</g>
+<g transform="translate(81.0506, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>To</tspan>
+</text>
+</g>
+<g transform="translate(89.4781, 60.8206)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(87.0220, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>sleep</tspan>
+</text>
+</g>
+<g transform="translate(87.0220, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>morn</tspan>
+</text>
+</g>
+<g transform="translate(88.0463, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>live</tspan>
+</text>
+</g>
+<g transform="translate(87.8486, 56.7442)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>15</tspan>
+</text>
+</g>
+<g transform="translate(90.7882, 59.8206)">
+<rect x="-0.0672" y="-2.5000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(74.4288, 68.1206)">
+<rect x="0.0000" y="-0.5545" width="0.4811" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(49.3400, 70.9206)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(56.1354, 65.3206)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(73.8901, 65.3206)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(84.8384, 65.3206)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(110.2810, 59.8206)">
+<rect x="-0.0672" y="-1.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(27.3708, 70.9206)">
+<rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
+</g>
+<g transform="translate(21.0784, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>where</tspan>
+</text>
+</g>
+<g transform="translate(21.9769, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>from</tspan>
+</text>
+</g>
+<g transform="translate(22.8754, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>ten</tspan>
+</text>
+</g>
+<g transform="translate(28.9680, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>He</tspan>
+</text>
+</g>
+<g transform="translate(28.7704, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>the</tspan>
+</text>
+</g>
+<g transform="translate(28.6805, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>der</tspan>
+</text>
+</g>
+<g transform="translate(37.7010, 62.3206)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(18.0152, 59.8206)">
+<rect x="-0.0672" y="-2.5000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(36.4309, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>lay,</tspan>
+</text>
+</g>
+<g transform="translate(36.1793, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>sky,</tspan>
+</text>
+</g>
+<g transform="translate(35.3887, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>care,</tspan>
+</text>
+</g>
+<g transform="translate(36.0715, 56.7689)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>12</tspan>
+</text>
+</g>
+<g transform="translate(39.0111, 59.8206)">
+<rect x="-0.0672" y="-1.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(13.4051, 60.8206)">
+<path transform="scale(0.0040, -0.0040)" d="M27 41l-1 -66v-11c0 -22 1 -44 4 -66c45 38 93 80 93 139c0 33 -14 67 -43 67c-31 0 -52 -30 -53 -63zM-15 -138l-12 595c8 5 18 8 27 8s19 -3 27 -8l-7 -345c25 21 58 34 91 34c52 0 89 -48 89 -102c0 -80 -86 -117 -147 -169c-15 -13 -24 -38 -45 -38
+c-13 0 -23 11 -23 25z" fill="currentColor"/>
+</g>
+<g transform="translate(7.0678, 60.6225)">
+<text font-family="serif" font-size="2.2001" text-anchor="start" fill="currentColor">
+<tspan>B</tspan>
+</text>
+</g>
+<g transform="translate(9.7851, 58.8206)">
+<path transform="scale(0.0040, -0.0040)" d="M557 -125c0 28 23 51 51 51s51 -23 51 -51s-23 -51 -51 -51s-51 23 -51 51zM557 125c0 28 23 51 51 51s51 -23 51 -51s-23 -51 -51 -51s-51 23 -51 51zM232 263c172 0 293 -88 293 -251c0 -263 -263 -414 -516 -521c-3 -3 -6 -4 -9 -4c-7 0 -13 6 -13 13c0 3 1 6 4 9
+c202 118 412 265 412 493c0 120 -63 235 -171 235c-74 0 -129 -54 -154 -126c11 5 22 8 34 8c55 0 100 -45 100 -100c0 -58 -44 -106 -100 -106c-60 0 -112 47 -112 106c0 133 102 244 232 244z" fill="currentColor"/>
+</g>
+<g transform="translate(6.7568, 56.7706)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>11</tspan>
+</text>
+</g>
+<g transform="translate(16.7051, 60.8206)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(14.1591, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>down</tspan>
+</text>
+</g>
+<g transform="translate(14.1591, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>down</tspan>
+</text>
+</g>
+<g transform="translate(15.1834, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Thy</tspan>
+</text>
+</g>
+<g transform="translate(18.5324, 60.3206)">
+<path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/>
+</g>
+<g transform="translate(46.0417, 59.8206)">
+<path transform="scale(0.0040, -0.0040)" d="M-6 78c0 59 124 83 124 182c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -59 -124 -83 -124 -182c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16s-45 44 -109 44c-16 0 -53 0 -53 -67
+c0 -35 11 -74 28 -94c7 -8 -5 -19 -12 -11c-45 54 -92 148 -92 202c0 41 27 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25z" fill="currentColor"/>
+</g>
+<g transform="translate(58.2207, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>tle</tspan>
+</text>
+</g>
+<g transform="translate(58.3465, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>by</tspan>
+</text>
+</g>
+<g transform="translate(58.4004, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>us</tspan>
+</text>
+</g>
+<g transform="translate(61.7616, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Lord</tspan>
+</text>
+</g>
+<g transform="translate(62.8038, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>my</tspan>
+</text>
+</g>
+<g transform="translate(62.8757, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>for</tspan>
+</text>
+</g>
+<g transform="translate(71.7473, 58.8206)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(71.2679, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Je</tspan>
+</text>
+</g>
+<g transform="translate(70.5132, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>cra</tspan>
+</text>
+</g>
+<g transform="translate(69.6147, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>heav</tspan>
+</text>
+</g>
+<g transform="translate(69.9612, 56.7689)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>14</tspan>
+</text>
+</g>
+<g transform="translate(73.5747, 58.3206)">
+<path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/>
+</g>
+<g transform="translate(71.8146, 59.8206)">
+<rect x="-0.0672" y="-0.7410" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<g transform="translate(52.2662, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>lit</tspan>
+</text>
+</g>
+<g transform="translate(52.7995, 60.3206)">
+<path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
+c25 17 88 50 188 50z" fill="currentColor"/>
+</g>
+<g transform="translate(51.0442, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>stay</tspan>
+</text>
+</g>
+<g transform="translate(44.4681, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>Pre</tspan>
+</text>
+</g>
+<g transform="translate(44.1626, 68.1206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>And</tspan>
+</text>
+</g>
+<g transform="translate(50.7747, 70.9206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>pare</tspan>
+</text>
+</g>
+<g transform="translate(51.1700, 56.7442)">
+<text font-family="serif" font-size="1.7461" text-anchor="start" fill="currentColor">
+<tspan>13</tspan>
+</text>
+</g>
+<g transform="translate(44.2704, 65.3206)">
+<text font-family="serif" font-size="2.3583" text-anchor="start" fill="currentColor">
+<tspan>The</tspan>
+</text>
+</g>
+<g transform="translate(54.6268, 60.3206)">
+<path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/>
+</g>
+<g transform="translate(54.1096, 59.8206)">
+<rect x="-0.0672" y="-3.0000" width="0.1345" height="3.2410" ry="0.0421" fill="currentColor"/>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozNTJlOGMzNi1jNWE4LTQ5MmEtOGM3OC0wYzVmMDVjNmRlNjIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGQqx2tpiG9y4aGzzEPDsMEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiMDdkYTQ4OS1kODA5LTQ1ZGItYWI5Yy02MzY1ZjRkZTA3YmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo5PUfRehfue+eXBQhohXA5wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggfCFZz5MrN/T+fBlMf5HLynOI2T0dsCoFpoeS/6U5rv6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFLeJ6uU6b31rovYYY8lgg0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICg+JulniL1DFUjEjqvaISDdOpnrkNIKLpc/DICnG7QKZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GdBrZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM1MmU4YzM2LWM1YTgtNDkyYS04Yzc4LTBjNWYwNWM2ZGU2Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU3ZDgwMGNiLTNmZmUtNDcyZC05NjFkLTE2NDBmYzJhYzhjZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB8IVnPkys39P58GUx/kcvKc4jZPR2wKgWmh5L/pTmu/qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggFfmhHycIQuXszfPyfqFZ5Ye0njB/xzFZ91/jZSR8DSqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggSw9dnABLiXhgBtzlZWM1+xAcyyO2yZE+21rTtHxtLf90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIFlggQ7WOX10TrIRAH7C3TA0yruplL6HmBvg/XsBs+JJBe4WpQFdubV4sBczxBbXTr/oryx6hydE1BMy9CcZUM=</c2pa:manifest></metadata></svg>
