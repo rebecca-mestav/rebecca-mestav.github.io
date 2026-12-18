@@ -204,10 +204,12 @@ function tick(){
  if(b>=total+.5){stopAll(true)}
 }
 function setPos(b){b=Math.max(0,b);$('seek').value=Math.round(b/total*1000);$('pos').textContent=fmt(b/beatsPerSec());$('verse').textContent=nVerses>1?`Verse ${Math.min(nVerses,Math.floor(b/verseLen)+1)} of ${nVerses}`:'';if(!playing)startBeat=b}
-function play(){
- ensureAudio();ac.resume();
+async function play(){
+ ensureAudio();if(play.busy)return;
+ if(ac.state!=='running'){play.busy=true;try{await ac.resume()}catch(e){}play.busy=false}
  if(startBeat>=total)startBeat=0;
  let t0=ac.currentTime+.05;
+ if(startBeat<=0&&$('countin').checked)t0+=.35;
  if(startBeat<=0){startBeat=0;if($('countin').checked)t0=leadIn(t0)}
  playing=true;startCtx=t0;resetPtr(startBeat);
  timer=setInterval(tick,40);tick();
