@@ -157,12 +157,12 @@ const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%6
 let wave;
 function ensureAudio(){
  if(ac)return;
- ac=new (window.AudioContext||window.webkitAudioContext)();
+ const AC=window.AudioContext||window.webkitAudioContext;try{ac=new AC({latencyHint:'playback'})}catch(e){ac=new AC()}
  const comp=ac.createDynamicsCompressor();comp.threshold.value=-18;comp.ratio.value=3;comp.connect(ac.destination);
  const out=ac.createGain();out.gain.value=.55;out.connect(comp);
  master=ac.createGain();master.gain.value=1;
  const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1800;lp.Q.value=.4;master.connect(lp);lp.connect(out);
- const conv=ac.createConvolver(),len=Math.floor(ac.sampleRate*2.4),ir=ac.createBuffer(2,len,ac.sampleRate);
+ const conv=ac.createConvolver(),len=Math.floor(ac.sampleRate*1.6),ir=ac.createBuffer(2,len,ac.sampleRate);
  for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3)}
  conv.buffer=ir;const wet=ac.createGain();wet.gain.value=.22;lp.connect(conv);conv.connect(wet);wet.connect(out);
  wave=ac.createPeriodicWave(new Float32Array([0,0,0,0,0,0]),new Float32Array([0,1,.28,.1,.04,.015]));
@@ -198,7 +198,7 @@ function tone(midi,t,dur,bus,vel=1){
 const nowBeat=()=>playing?startBeat+(ac.currentTime-startCtx)*beatsPerSec():startBeat;
 function resetPtr(b){ptr=seq.map(notes=>{let i=0;while(i<notes.length&&notes[i][0]<b-1e-6)i++;return i})}
 function tick(){
- const b=nowBeat(),ahead=b+(document.hidden?75:.3)*beatsPerSec();
+ const b=nowBeat(),ahead=b+(document.hidden?3:.3)*beatsPerSec();
  seq.forEach((notes,pi)=>{const k=P[pi][0];
   while(ptr[pi]<notes.length&&notes[ptr[pi]][0]<ahead){const [s,d,m]=notes[ptr[pi]++];
    const t=startCtx+(s-startBeat)/beatsPerSec();tone(m,Math.max(t,ac.currentTime),d/beatsPerSec(),buses[k])}});
