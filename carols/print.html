@@ -15,7 +15,7 @@ body{margin:0;background:#e8e4da;color:#14201b;font:16px/1.5 "Source Sans 3",sys
 .bar .back{font:600 16px "Source Sans 3",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #ffffff55;color:#f6f3ea;text-decoration:none;display:inline-flex;align-items:center}
 .bar .back:hover{background:#ffffff18}
 .page{width:8.5in;max-width:100%;margin:16px auto;background:#fff;box-shadow:0 2px 12px #0003}
-.page img{display:block;width:100%;height:auto}
+.page img,.page svg{display:block;width:100%;height:auto;color:#000}
 .lyr{padding:.7in .8in;min-height:11in}
 .lyr h1{font:400 30px/1.1 "Yeseva One",Georgia,serif;margin:0 0 4px;text-align:center}
 .lyr .by{text-align:center;color:#555;margin:0 0 22px;font-size:14px}
@@ -29,7 +29,7 @@ body{margin:0;background:#e8e4da;color:#14201b;font:16px/1.5 "Source Sans 3",sys
  body{background:#fff}.bar{display:none}
  .page{margin:0;box-shadow:none;width:8.5in;break-after:page}
  .page:last-child{break-after:auto}
- .page img{width:8.5in;height:11in}
+ .page img,.page svg{width:8.5in;height:11in}
 }
 </style>
 </head>
@@ -43,18 +43,26 @@ const C=JSON.parse(document.getElementById('data').textContent);
 const PN={S:'Soprano',A:'Alto',T:'Tenor',B:'Bass'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const h=decodeURIComponent((location.hash||'#all-lyrics').slice(1));
-const i=h.lastIndexOf('-');let id=h.slice(0,i),kind=h.slice(i+1);
+let seg=h.split('-'),codes='';
+if(seg.length>2&&/^[a-m]+$/.test(seg[seg.length-1])&&/^([SATB]{1,4}0?|L|lyrics)$/.test(seg[seg.length-2]))codes=seg.pop();
+const hh=seg.join('-'),i=hh.lastIndexOf('-');let id=hh.slice(0,i),kind=hh.slice(i+1);
 if(kind==='lyrics')kind='L';if(!/^([SATB]{1,4}0?|L)$/.test(kind))kind='SATB';const parts=kind.replace(/[L0]/g,''),noWords=kind.endsWith('0'),withL=kind==='L';
 const list=id==='all'?C:C.filter(c=>c.id===id);
+const trs={};list.forEach((c,n)=>{const ch=codes[id==='all'?C.indexOf(c):0];trs[c.id]=ch?'abcdefghijklm'.indexOf(ch)-6:0});
 if(id!=='all'&&list[0])document.getElementById('back').href='index.html#'+list[0].id;
 const lyr=c=>`<section class="page lyr"><h1>${esc(c.title)}</h1><p class="by">Words: ${esc(c.poet)}${c.composer?` &middot; Music: ${esc(c.composer)}`:''}</p>${c.verses.map((v,n)=>`<div class="v"><b>${n+1}.</b><div>${v.map(l=>`<p>${esc(l)}</p>`).join('')}</div></div>${c.refrain?`<p class="ref">Refrain: ${esc(c.refrain.join(' '))}</p>`:''}`).join('')}</section>`;
-document.getElementById('out').innerHTML=list.map(c=>(parts?`<section class="page"><img src="svg/${c.id}-${parts}${noWords?'-nl':''}.svg" alt="${esc(c.title)}"></section>`:'')+(withL?lyr(c):'')).join('');
+document.getElementById('out').innerHTML=list.map(c=>(parts?`<section class="page"><img src="svg/${c.id}-${parts}${noWords?'-nl':''}${trs[c.id]?'-t'+trs[c.id]:''}.svg" alt="${esc(c.title)}"></section>`:'')+(withL?lyr(c):'')).join('');
 const n=document.querySelectorAll('.page').length;document.getElementById('what').textContent=(list.length>1?'Whole songbook':list[0]?.title||'')+' — '+(withL?'lyrics only':[...parts].map(k=>PN[k]).join(', ')+(noWords?', no lyrics':''))+` (${n} page${n>1?'s':''})`;
 document.title='Print: '+document.getElementById('what').textContent;
 const doPrint=()=>{try{window.print()}catch(e){}};
 document.getElementById('go').addEventListener('click',doPrint);
-const imgs=[...document.images];
-Promise.all(imgs.map(im=>im.complete?1:new Promise(r=>{im.onload=im.onerror=r}))).then(()=>setTimeout(doPrint,300));
+// draw each score inline (some Safari versions would not show these SVGs as <img>); keep the <img> if that fails
+const getSvg=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const svg=new DOMParser().parseFromString(t,'image/svg+xml').documentElement;if(svg.nodeName!=='svg')throw 0;return svg});
+const inline=im=>{const u=im.getAttribute('src'),base=u.replace(/-t-?\d+\.svg$/,'.svg');
+ return getSvg(u).catch(()=>{if(base===u)throw 0;im.src=base;return getSvg(base)}).then(svg=>{
+  svg.removeAttribute('width');svg.removeAttribute('height');svg.setAttribute('role','img');svg.setAttribute('aria-label',im.alt);im.replaceWith(document.importNode(svg,true));
+ }).catch(()=>im.complete?1:new Promise(r=>{im.onload=im.onerror=r}))};
+Promise.all([...document.images].map(inline)).then(()=>setTimeout(doPrint,300));
 }
 </script>
 </body>

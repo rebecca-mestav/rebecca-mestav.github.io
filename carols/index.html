@@ -27,7 +27,7 @@ main{padding:20px 16px 48px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
 .paper{background:#fff;border-radius:6px;box-shadow:0 2px 14px #0002;padding:0;overflow:hidden}
-.paper img{display:block;width:100%;height:auto}
+.paper img,.paper svg{display:block;width:100%;height:auto}.paper{color:#000}
 aside{display:grid;gap:16px;position:sticky;top:12px}
 @media(max-width:900px){aside{position:static;order:-1}}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
@@ -67,7 +67,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:0 16px 32px}
 <main><div class="wrap grid">
  <section>
   <div class="meta" id="meta"></div>
-  <div class="paper"><img id="score" alt="Sheet music"></div>
+  <div class="paper"><div id="svgbox" hidden></div><img id="score" alt="Sheet music" hidden></div>
   <div class="lyrics" id="lyrics"></div>
  </section>
  <aside>
@@ -115,6 +115,17 @@ $('ticks').innerHTML=[...P,['L','Lyrics']].map(([k,n])=>`<label><input type="che
 $('mix').innerHTML=P.map(([k,n])=>`<div class="part"><span class="dot" style="background:var(--${k})"></span><span>${n}</span><input type="range" min="0" max="100" id="vol${k}" data-k="${k}" aria-label="${n} volume"><button id="solo${k}" data-k="${k}" aria-pressed="false">Solo</button></div>`).join('');
 
 function parts(){return P.map(p=>p[0]).filter(k=>show[k]).join('')}
+// draw the score inline (some Safari versions would not show these SVGs as <img>); fall back to <img>
+function showScore(url,alt){
+ const box=$('svgbox'),img=$('score');showScore.want=url;
+ fetch(url).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{
+  if(showScore.want!==url)return;
+  const doc=new DOMParser().parseFromString(t,'image/svg+xml'),svg=doc.documentElement;
+  if(svg.nodeName!=='svg')throw 0;
+  svg.removeAttribute('width');svg.removeAttribute('height');svg.setAttribute('role','img');svg.setAttribute('aria-label',alt);
+  box.replaceChildren(document.importNode(svg,true));box.hidden=false;img.hidden=true;img.removeAttribute('src');
+ }).catch(()=>{if(showScore.want!==url)return;const base=url.replace(/-t-?\d+\.svg$/,'.svg');if(base!==url)return showScore(base,alt);box.hidden=true;img.hidden=false;img.src=url});
+}
 function refreshShow(){
  ['S','A','T','B','L'].forEach(k=>$('show'+k).checked=!!show[k]);
  if(!cur)return;
@@ -124,10 +135,11 @@ function refreshShow(){
  $('score').parentElement.hidden=!m&&L;
  $('lyrics').hidden=!L;
  const file=m?`${m}${L?'':'-nl'}`:'SATB';
- $('score').src=`svg/${cur.id}-${file}.svg`;
- $('score').alt=`${cur.title} sheet music, parts ${m||'SATB'}`;
- $('printScore').href=`print.html#${cur.id}-${pk}`;
- $('printAll').href=`print.html#all-${pk}`;
+ const url=`svg/${cur.id}-${file}${tr?'-t'+tr:''}.svg`,alt=`${cur.title} sheet music, parts ${m||'SATB'}`;
+ $('score').alt=alt;showScore(url,alt);
+ const code=t=>'abcdefghijklm'[Math.max(-6,Math.min(6,t|0))+6],trOf=c=>c.id===cur.id?tr:((store.tr||{})[c.id]||0);
+ $('printScore').href=`print.html#${cur.id}-${pk}-${code(tr)}`;
+ $('printAll').href=`print.html#all-${pk}-${C.map(c=>code(trOf(c))).join('')}`;
 }
 document.querySelectorAll('#ticks input').forEach(i=>i.addEventListener('change',()=>{show[i.dataset.k]=i.checked?1:0;store.show2=show;save();refreshShow()}));
 
@@ -137,7 +149,7 @@ function select(id){
  stopAll(true);cur=c;
  document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.id===c.id));
  const keyName=c.key.replace(/^(\w)(is|es)?/,(m,l,a)=>l.toUpperCase()+(a==='is'?'♯':a==='es'?'♭':''));
- $('meta').innerHTML=`<span><b>${esc(c.title)}</b>${c.subtitle?' ('+esc(c.subtitle)+')':''}</span><span>Words: ${esc(c.poet)}</span>${c.composer?`<span>Music: ${esc(c.composer)}</span>`:''}<span>Key of ${esc(keyName)}, ${esc(c.time)} time</span>`;
+ $('meta').innerHTML=`<span><b>${esc(c.title)}</b>${c.subtitle?' ('+esc(c.subtitle)+')':''}</span><span>Words: ${esc(c.poet)}</span>${c.composer?`<span>Music: ${esc(c.composer)}</span>`:''}<span id="metakey">Key of ${esc(keyName)}, ${esc(c.time)} time</span>`;
  $('lyrics').innerHTML=c.verses.map((v,i)=>`<div><b>${i+1}.</b> ${v.map(l=>`<p>${esc(l)}</p>`).join('')}${c.refrain?`<p><i>Refrain: ${esc(c.refrain.join(' '))}</i></p>`:''}</div>`).join('');
  const [tn,td]=c.time.split('/').map(Number),bar=tn*4/td,one=Math.max(...c.parts.flat().map(n=>n[0]+n[1]));
  nVerses=Math.max(1,c.verses.length);verseLen=Math.ceil(one/bar-1e-6)*bar;
@@ -266,8 +278,9 @@ $('play').addEventListener('click',()=>{if(playing)pause();else{unlock();play()}
 $('stop').addEventListener('click',()=>{const was=playing;stopAll(true);if(was)play()});
 $('seek').addEventListener('input',e=>{const b=e.target.value/1000*total;if(playing&&track&&track.key===trackKey()){audio.currentTime=track.lead+b/track.bps;setPos(b)}else{const was=playing;pause();startBeat=b;setPos(b);if(was)play()}});
 function showKey(){if(!cur)return;const NOTE=['C','D♭','D','E♭','E','F','F♯','G','A♭','A','B♭','B'];const [n,q]=cur.key.split(' '),base={c:0,d:2,e:4,f:5,g:7,a:9,b:11}[n[0]]+(n.endsWith('is')?1:n.endsWith('es')&&n.length>2?-1:0);
- $('keyv').textContent=NOTE[((base+tr)%12+12)%12]+' '+q+(tr?` (${tr>0?'+':'−'}${Math.abs(tr)})`:'')}
-$('transpose').addEventListener('input',e=>{tr=+e.target.value;store.tr=Object.assign(store.tr||{},{[cur.id]:tr});save();showKey();changed()});
+ const nm=NOTE[((base+tr)%12+12)%12]+' '+q;$('keyv').textContent=nm+(tr?` (${tr>0?'+':'−'}${Math.abs(tr)})`:'');
+ if($('metakey'))$('metakey').textContent=`Key of ${nm}, ${cur.time} time`}
+$('transpose').addEventListener('input',e=>{tr=+e.target.value;store.tr=Object.assign(store.tr||{},{[cur.id]:tr});save();showKey();refreshShow();changed()});
 $('speed').addEventListener('input',e=>{const b=nowBeat();speed=e.target.value/100;$('spdv').textContent=e.target.value+'%';if(!playing){startBeat=b;setPos(b)}$('dur').textContent=fmt(total/beatsPerSec());changed()});
 $('countin').checked=store.countin!==false;$('countin').addEventListener('change',e=>{store.countin=e.target.checked;save()});
 addEventListener('keydown',e=>{if(e.code==='Space'&&!/INPUT|BUTTON|A/.test(e.target.tagName)){e.preventDefault();if(playing)pause();else{unlock();play()}}});
