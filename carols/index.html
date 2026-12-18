@@ -198,7 +198,7 @@ function tone(midi,t,dur,bus,vel=1){
 const nowBeat=()=>playing?startBeat+(ac.currentTime-startCtx)*beatsPerSec():startBeat;
 function resetPtr(b){ptr=seq.map(notes=>{let i=0;while(i<notes.length&&notes[i][0]<b-1e-6)i++;return i})}
 function tick(){
- const b=nowBeat(),ahead=b+.3*beatsPerSec();
+ const b=nowBeat(),ahead=b+(document.hidden?75:.3)*beatsPerSec();
  seq.forEach((notes,pi)=>{const k=P[pi][0];
   while(ptr[pi]<notes.length&&notes[ptr[pi]][0]<ahead){const [s,d,m]=notes[ptr[pi]++];
    const t=startCtx+(s-startBeat)/beatsPerSec();tone(m,Math.max(t,ac.currentTime),d/beatsPerSec(),buses[k])}});
@@ -221,6 +221,7 @@ async function play(){
 function silence(){if(!ac)return;const t=ac.currentTime;live.forEach(n=>{try{n.g.gain.cancelScheduledValues(t);n.g.gain.setTargetAtTime(0,t,.02);n.o1.stop(t+.1);n.o2.stop(t+.1)}catch(e){}});live=[]}
 function pause(){if(!playing)return;startBeat=Math.max(0,nowBeat());playing=false;clearInterval(timer);silence();$('play').innerHTML='&#9654;';$('play').setAttribute('aria-label','Play')}
 function stopAll(reset){pause();if(reset&&cur){startBeat=0;setPos(0)}}
+document.addEventListener('visibilitychange',()=>{if(!playing)return;if(ac.state!=='running')ac.resume();tick()});
 $('play').addEventListener('click',()=>playing?pause():play());
 $('stop').addEventListener('click',()=>{const was=playing;stopAll(true);if(was)play()});
 $('seek').addEventListener('input',e=>{const b=e.target.value/1000*total;const was=playing;pause();startBeat=b;setPos(b);if(was)play()});
