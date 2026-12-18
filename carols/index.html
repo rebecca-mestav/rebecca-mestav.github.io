@@ -223,8 +223,8 @@ $('stop').addEventListener('click',()=>{const was=playing;stopAll(true);if(was)p
 $('seek').addEventListener('input',e=>{const b=e.target.value/1000*total;const was=playing;pause();startBeat=b;setPos(b);if(was)play()});
 $('speed').addEventListener('input',e=>{const b=nowBeat();const was=playing;pause();speed=e.target.value/100;$('spdv').textContent=e.target.value+'%';startBeat=b;setPos(b);$('dur').textContent=fmt(total/beatsPerSec());if(was)play()});
 function startingNotes(t){
- cur.parts.forEach((notes,i)=>{const k=P[i][0];const on=solo?solo===k:mix[k].v>0;if(on)tone(notes[0][2],t+i*.55,.5,buses[k])});
- cur.parts.forEach((notes,i)=>{const k=P[i][0];tone(notes[0][2],t+2.3,1.4,buses[k],.8)});
+ cur.parts.forEach((notes,i)=>tone(notes[0][2],t+i*.55,.5,master,.7));
+ cur.parts.forEach((notes,i)=>tone(notes[0][2],t+2.3,1.4,master,.55));
  return t+3.9;
 }
 function click(t,accent){
