@@ -27,7 +27,7 @@ main{padding:20px 16px 48px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
 .paper{background:#fff;border-radius:6px;box-shadow:0 2px 14px #0002;padding:0;overflow:hidden}
-.paper img{display:block;width:100%;height:auto}
+.paper img,.paper svg{display:block;width:100%;height:auto}.paper{color:#000}
 aside{display:grid;gap:16px;position:sticky;top:12px}
 @media(max-width:900px){aside{position:static;order:-1}}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
@@ -67,7 +67,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:0 16px 32px}
 <main><div class="wrap grid">
  <section>
   <div class="meta" id="meta"></div>
-  <div class="paper"><img id="score" alt="Sheet music"></div>
+  <div class="paper"><div id="svgbox" hidden></div><img id="score" alt="Sheet music" hidden></div>
   <div class="lyrics" id="lyrics"></div>
  </section>
  <aside>
@@ -115,6 +115,17 @@ $('ticks').innerHTML=[...P,['L','Lyrics']].map(([k,n])=>`<label><input type="che
 $('mix').innerHTML=P.map(([k,n])=>`<div class="part"><span class="dot" style="background:var(--${k})"></span><span>${n}</span><input type="range" min="0" max="100" id="vol${k}" data-k="${k}" aria-label="${n} volume"><button id="solo${k}" data-k="${k}" aria-pressed="false">Solo</button></div>`).join('');
 
 function parts(){return P.map(p=>p[0]).filter(k=>show[k]).join('')}
+// draw the score inline (some Safari versions would not show these SVGs as <img>); fall back to <img>
+function showScore(url,alt){
+ const box=$('svgbox'),img=$('score');showScore.want=url;
+ fetch(url).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{
+  if(showScore.want!==url)return;
+  const doc=new DOMParser().parseFromString(t,'image/svg+xml'),svg=doc.documentElement;
+  if(svg.nodeName!=='svg')throw 0;
+  svg.removeAttribute('width');svg.removeAttribute('height');svg.setAttribute('role','img');svg.setAttribute('aria-label',alt);
+  box.replaceChildren(document.importNode(svg,true));box.hidden=false;img.hidden=true;img.removeAttribute('src');
+ }).catch(()=>{if(showScore.want!==url)return;box.hidden=true;img.hidden=false;img.src=url});
+}
 function refreshShow(){
  ['S','A','T','B','L'].forEach(k=>$('show'+k).checked=!!show[k]);
  if(!cur)return;
@@ -124,8 +135,8 @@ function refreshShow(){
  $('score').parentElement.hidden=!m&&L;
  $('lyrics').hidden=!L;
  const file=m?`${m}${L?'':'-nl'}`:'SATB';
- $('score').src=`svg/${cur.id}-${file}.svg`;
- $('score').alt=`${cur.title} sheet music, parts ${m||'SATB'}`;
+ const url=`svg/${cur.id}-${file}.svg`,alt=`${cur.title} sheet music, parts ${m||'SATB'}`;
+ $('score').alt=alt;showScore(url,alt);
  $('printScore').href=`print.html#${cur.id}-${pk}`;
  $('printAll').href=`print.html#all-${pk}`;
 }

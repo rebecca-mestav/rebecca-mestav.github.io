@@ -15,7 +15,7 @@ body{margin:0;background:#e8e4da;color:#14201b;font:16px/1.5 "Source Sans 3",sys
 .bar .back{font:600 16px "Source Sans 3",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #ffffff55;color:#f6f3ea;text-decoration:none;display:inline-flex;align-items:center}
 .bar .back:hover{background:#ffffff18}
 .page{width:8.5in;max-width:100%;margin:16px auto;background:#fff;box-shadow:0 2px 12px #0003}
-.page img{display:block;width:100%;height:auto}
+.page img,.page svg{display:block;width:100%;height:auto;color:#000}
 .lyr{padding:.7in .8in;min-height:11in}
 .lyr h1{font:400 30px/1.1 "Yeseva One",Georgia,serif;margin:0 0 4px;text-align:center}
 .lyr .by{text-align:center;color:#555;margin:0 0 22px;font-size:14px}
@@ -29,7 +29,7 @@ body{margin:0;background:#e8e4da;color:#14201b;font:16px/1.5 "Source Sans 3",sys
  body{background:#fff}.bar{display:none}
  .page{margin:0;box-shadow:none;width:8.5in;break-after:page}
  .page:last-child{break-after:auto}
- .page img{width:8.5in;height:11in}
+ .page img,.page svg{width:8.5in;height:11in}
 }
 </style>
 </head>
@@ -53,8 +53,12 @@ const n=document.querySelectorAll('.page').length;document.getElementById('what'
 document.title='Print: '+document.getElementById('what').textContent;
 const doPrint=()=>{try{window.print()}catch(e){}};
 document.getElementById('go').addEventListener('click',doPrint);
-const imgs=[...document.images];
-Promise.all(imgs.map(im=>im.complete?1:new Promise(r=>{im.onload=im.onerror=r}))).then(()=>setTimeout(doPrint,300));
+// draw each score inline (some Safari versions would not show these SVGs as <img>); keep the <img> if that fails
+const inline=im=>fetch(im.getAttribute('src')).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{
+ const svg=new DOMParser().parseFromString(t,'image/svg+xml').documentElement;if(svg.nodeName!=='svg')throw 0;
+ svg.removeAttribute('width');svg.removeAttribute('height');svg.setAttribute('role','img');svg.setAttribute('aria-label',im.alt);im.replaceWith(document.importNode(svg,true));
+}).catch(()=>im.complete?1:new Promise(r=>{im.onload=im.onerror=r}));
+Promise.all([...document.images].map(inline)).then(()=>setTimeout(doPrint,300));
 }
 </script>
 </body>
