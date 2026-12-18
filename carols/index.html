@@ -82,6 +82,8 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:0 16px 32px}
    <div class="row" style="justify-content:space-between"><span class="time" id="pos">0:00</span><span class="time" id="verse"></span><span class="time" id="dur">0:00</span></div>
    <h3>Speed <span id="spdv">100%</span></h3>
    <input type="range" id="speed" min="50" max="130" step="5" value="100" aria-label="Speed">
+   <h3>Key <span id="keyv"></span></h3>
+   <input type="range" id="transpose" min="-6" max="6" step="1" value="0" aria-label="Transpose by half steps">
    <h3>Mix</h3>
    <div class="parts" id="mix"></div>
      </div>
@@ -142,13 +144,14 @@ function select(id){
  seq=c.parts.map(notes=>{const out=[];for(let v=0;v<nVerses;v++)notes.forEach(([s,d,m])=>out.push([s+v*verseLen,d,m]));return out});
  total=verseLen*(nVerses-1)+one;
  $('dur').textContent=fmt(total/beatsPerSec());
+ tr=(store.tr||{})[c.id]||0;$('transpose').value=tr;showKey();
  setPos(0);refreshShow();
 }
 const pick=()=>select((location.hash||'').slice(1));
 addEventListener('hashchange',pick);
 
 /* ---- audio ---- */
-let ac=null,master=null,buses={},playing=false,startCtx=0,startBeat=0,ptr=[],live=[],timer=null,total=1,speed=1,seq=[],verseLen=1,nVerses=1;
+let ac=null,master=null,buses={},playing=false,startCtx=0,startBeat=0,ptr=[],live=[],timer=null,total=1,speed=1,tr=0,seq=[],verseLen=1,nVerses=1;
 const beatsPerSec=()=>cur?cur.bpm/60*speed:1;
 const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 let wave;
@@ -181,7 +184,7 @@ P.forEach(([k])=>{
  $('solo'+k).addEventListener('click',()=>{solo=solo===k?null:k;applyMix()});
 });
 function tone(midi,t,dur,bus,vel=1){
- const f=440*2**((midi-69)/12);
+ const f=440*2**((midi+tr-69)/12);
  const g=ac.createGain();g.connect(bus);
  const o1=ac.createOscillator();o1.setPeriodicWave(wave);o1.frequency.value=f;o1.connect(g);
  const o2=ac.createOscillator();o2.type='sine';o2.frequency.value=4.8+Math.random()*.6;
@@ -221,6 +224,9 @@ function stopAll(reset){pause();if(reset&&cur){startBeat=0;setPos(0)}}
 $('play').addEventListener('click',()=>playing?pause():play());
 $('stop').addEventListener('click',()=>{const was=playing;stopAll(true);if(was)play()});
 $('seek').addEventListener('input',e=>{const b=e.target.value/1000*total;const was=playing;pause();startBeat=b;setPos(b);if(was)play()});
+function showKey(){if(!cur)return;const NOTE=['C','D♭','D','E♭','E','F','F♯','G','A♭','A','B♭','B'];const [n,q]=cur.key.split(' '),base={c:0,d:2,e:4,f:5,g:7,a:9,b:11}[n[0]]+(n.endsWith('is')?1:n.endsWith('es')&&n.length>2?-1:0);
+ $('keyv').textContent=NOTE[((base+tr)%12+12)%12]+' '+q+(tr?` (${tr>0?'+':'−'}${Math.abs(tr)})`:'')}
+$('transpose').addEventListener('input',e=>{const b=nowBeat();const was=playing;pause();tr=+e.target.value;store.tr=Object.assign(store.tr||{},{[cur.id]:tr});save();showKey();startBeat=b;setPos(b);if(was)play()});
 $('speed').addEventListener('input',e=>{const b=nowBeat();const was=playing;pause();speed=e.target.value/100;$('spdv').textContent=e.target.value+'%';startBeat=b;setPos(b);$('dur').textContent=fmt(total/beatsPerSec());if(was)play()});
 function startingNotes(t){
  cur.parts.forEach((notes,i)=>tone(notes[0][2],t+i*.55,.5,master,.7));
