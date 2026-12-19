@@ -353,6 +353,7 @@ const saveR=()=>{store.room=R;save()};
 // Bluetooth earbuds play late; this phone plays that much earlier to make up for it
 if(/[?&]debug=1/.test(location.search)){$('rDbg').hidden=false;setInterval(()=>{if(!room)return;const c=room.clock&&room.clock()||{};
  $('rDbg').textContent=`clock ${c.offset} ms, rtt ${c.rtt} ms (${c.n}), fb ${c.firebase} | off ${playing&&follow.d!=null?Math.round(follow.d*1000):'-'} ms, rate ${audio.playbackRate.toFixed(3)}`},500)}
+let seekLead=Math.max(0,Math.min(.5,+store.seekLead||0));
 let lat=Math.max(0,Math.min(400,+store.lat||0));
 const showLat=()=>{$('rLat').value=lat;$('rLatV').textContent=lat+' ms'};showLat();
 $('rLat').addEventListener('input',e=>{lat=+e.target.value;store.lat=lat;save();showLat()});
@@ -455,16 +456,21 @@ async function follow(st){
  if(w<0){if(playing){audio.pause();playing=false;clearInterval(timer)}audio.currentTime=0;startBeat=Math.max(0,+st.beat||0);setPos(startBeat);
   await new Promise(r=>setTimeout(r,-w*1000));if(tok!==followTok)return;w=want()}
  if(w>=audio.duration){roomWait=false;pause();btn('play');return}
- audio.currentTime=Math.max(0,w);audio.playbackRate=1;
+ audio.currentTime=Math.max(0,w+seekLead);audio.playbackRate=1;
  try{await audio.play()}catch(e){if(tok===followTok){roomWait=false;btn('play')}return}
  if(tok!==followTok)return;
  roomWait=false;playing=true;clearInterval(timer);timer=setInterval(tick,100);btn('pause');
- syncT=setInterval(()=>{
+ const hist=[];let jumped=false;syncT=setInterval(()=>{
   if(tok!==followTok||!playing||audio.paused){clearInterval(syncT);return}
-  const d=want()-audio.currentTime;follow.d=d;
-  if(Math.abs(d)>.08){audio.currentTime=want()+.02;audio.playbackRate=1}
-  else audio.playbackRate=Math.abs(d)<.012?1:1+Math.max(-.05,Math.min(.05,d*1.5));
- },400);
+  // Each jump is an audible click, so only jump when the last few readings all agree that the
+  // audio is clearly off (phones report their position unevenly); never change the speed.
+  const d=want()-audio.currentTime;follow.d=d;hist.push(d);if(hist.length>5)hist.shift();
+  const m=[...hist].sort((a,b)=>a-b)[2];
+  if(hist.length===5&&Math.abs(m)>.06&&hist.every(x=>Math.sign(x)===Math.sign(m))){
+   // a jump lands a little late on this device; learn how late so the next one lands on time
+   if(jumped)seekLead=Math.max(0,Math.min(.5,seekLead+m));store.seekLead=seekLead;save();jumped=true;audio.currentTime=want()+seekLead;hist.length=0}
+  else if(hist.length===5)jumped=false;
+ },300);
 }
 applyMix();pick();
 }
