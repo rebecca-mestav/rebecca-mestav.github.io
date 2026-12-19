@@ -336,7 +336,10 @@ P.forEach(([k])=>{
  $('vol'+k).addEventListener('input',e=>{mix[k].v=+e.target.value;store.mix=mix;save();applyMix();changed()});
  $('solo'+k).addEventListener('click',()=>{solo=solo===k?null:k;applyMix();changed()});
 });
-function unlock(){if(unlock.done)return;unlock.done=1;if(audio.src)return;try{audio.src=URL.createObjectURL(wav({getChannelData:()=>new Float32Array(1)}));audio.play().catch(()=>{})}catch(e){}}
+// how long the speakers lag behind the audio position the browser reports (measured once, on the first tap)
+let outLat=.1;
+function measureLat(){try{const c=new (window.AudioContext||window.webkitAudioContext)();c.resume().then(()=>setTimeout(()=>{const l=(c.outputLatency||0)+(c.baseLatency||0);if(l>0&&l<1)outLat=l;c.close()},500)).catch(()=>{})}catch(e){}}
+function unlock(){if(unlock.done)return;unlock.done=1;measureLat();if(audio.src)return;try{audio.src=URL.createObjectURL(wav({getChannelData:()=>new Float32Array(1)}));audio.play().catch(()=>{})}catch(e){}}
 $('play').addEventListener('click',()=>{unlock();if(room)return;if(playing)pause();else play()});
 $('stop').addEventListener('click',()=>{if(room)return;const was=playing;stopAll(true);if(was)play()});
 $('seek').addEventListener('change',e=>{if(room&&isHost())roomCmd('seek',e.target.value/1000*total)});
@@ -489,7 +492,16 @@ async function follow(st){
 const FL=matchMedia('(orientation: landscape) and (max-height: 520px) and (pointer: coarse)'),FLQ=/[?&]follow=1/.test(location.search);
 const fl={key:'',pts:null,k:1,x:0,lit:[],raf:0,w:0,off:0},fBall=$('fBall');
 const flPart=()=>(room?R.part:solo)||'S';
-const flBeat=()=>playing&&track?nowBeat():startBeat;
+// some browsers update the audio position only a few times a second: fill in between with the clock,
+// and show what is coming out of the speakers now (the position minus the speaker and earbud delay)
+const flPos={ct:-1,t:0};
+function flBeat(){
+ if(!(playing&&track))return startBeat;
+ const now=performance.now(),ct=audio.currentTime;
+ if(ct!==flPos.ct){flPos.ct=ct;flPos.t=now}
+ const est=audio.paused?ct:ct+Math.min(.3,(now-flPos.t)/1000)*audio.playbackRate;
+ return (est-outLat-(room?lat/1000:0)-track.lead)*track.bps;
+}
 const flVerse=b=>nVerses>1?Math.max(1,Math.min(nVerses,Math.floor(Math.max(0,b)/verseLen)+1)):1;
 function flCount(){ // the count-in clicks as a bar of x notes: note value and beat numbers
  const ci=countIn(),td=+cur.time.split('/')[1],labels=[];
