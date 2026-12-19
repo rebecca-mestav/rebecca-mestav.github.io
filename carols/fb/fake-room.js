@@ -11,7 +11,7 @@ export async function connect(config,code,me){
     if(m.t==='me'){if(m.v)singers[m.id]=m.v;else delete singers[m.id];fireS();if(m.hello)bc.postMessage({t:'me',id,v:singers[id]})}};
   bc.postMessage({t:'me',id,v:me,hello:1});
   addEventListener('pagehide',()=>bc.postMessage({t:'me',id,v:null}));
-  return {id,serverNow:()=>Date.now()-skew,
+  return {id,resync:()=>{},serverNow:()=>Date.now()-skew,
     setState:v=>{state=v;localStorage.setItem('fake-state-'+code,JSON.stringify(v));bc.postMessage({t:'state',v});setTimeout(fire,30)},
     onState:f=>{ss.push(f);setTimeout(()=>f(state),10)},
     setMe:p=>{Object.assign(singers[id],p);bc.postMessage({t:'me',id,v:singers[id]});fireS()},
