@@ -334,8 +334,8 @@ addEventListener('keydown',e=>{if(e.code==='Space'&&!/INPUT|BUTTON|A|SELECT/.tes
 /* ---- singing room: everyone in a room follows one shared state (song, key, speed, start time);
    each phone plays its own part, timed by the shared server clock ---- */
 const FB={apiKey:"AIzaSyBHiu9NTYzMcV7_1Le256n2UwYrZWwDZ8o",authDomain:"carols-29041.firebaseapp.com",databaseURL:"https://carols-29041-default-rtdb.firebaseio.com",projectId:"carols-29041",storageBucket:"carols-29041.firebasestorage.app",messagingSenderId:"195531060864",appId:"1:195531060864:web:d25bd39370b6c2f1cb9865"};
-// the Claude artifact cannot reach Firebase, so the room shows only on the website
-const FBOK=!/claudeusercontent|claude\.ai/.test(location.hostname);
+// only the website can reach Firebase, so the room shows only there
+const FBOK=/(^|\.)rebeccamestav\.com$|^localhost$|^127\./.test(location.hostname);
 const FAKE=/[?&]fake=1/.test(location.search);
 let room=null,rstate=null,applying=false,roomWait=false,syncT=null,followTok=0;
 const R=Object.assign({name:'',part:'S'},store.room||{});
