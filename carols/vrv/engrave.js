@@ -62,7 +62,7 @@ window.Engrave=(()=>{
   function line(carol,o){
     const job=queue.then(async()=>{
       const [tk,text]=await Promise.all([load(),getMei(carol.id)]);
-      tk.setOptions({scale:40,breaks:'none',footer:'none',header:'none',mnumInterval:1,lyricSize:4.6,
+      tk.setOptions({scale:40,breaks:'none',spacingLinear:.45,lyricWordSpace:2.4,footer:'none',header:'none',mnumInterval:1,lyricSize:4.6,
         pageWidth:60000,pageHeight:3000,adjustPageHeight:true,adjustPageWidth:true,
         pageMarginLeft:40,pageMarginRight:400,pageMarginTop:20,pageMarginBottom:20,transpose:transposeTo(carol,o.tr|0)});
       tk.loadData(oneVerse(meiParts(text,o.part||'S',true,DOMParser,XMLSerializer),o.verse||1));
