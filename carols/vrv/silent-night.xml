@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0"><meiHead><fileDesc><titleStmt><title>Silent Night</title></titleStmt><pubStmt/></fileDesc></meiHead><music><body><mdiv><score>
+<scoreDef key.sig="0" meter.count="6" meter.unit="8">
+<pgHead>
+<rend halign="center" valign="top"><rend fontsize="x-large" fontweight="bold">Silent Night</rend>
+</rend>
+<rend halign="left" valign="bottom">Joseph Mohr
+<lb/><rend fontstyle="italic">Espressivo</rend>
+</rend>
+<rend halign="right" valign="bottom">Franz Gruber</rend>
+</pgHead>
+<staffGrp symbol="bracket" bar.thru="false">
+<staffDef n="1" lines="5" clef.shape="G" clef.line="2"><label>S A</label></staffDef>
+<staffDef n="2" lines="5" clef.shape="F" clef.line="4"><label>T B</label></staffDef>
+</staffGrp></scoreDef><section>
+<measure n="1">
+<staff n="1">
+<layer n="1">
+<beam>
+<note xml:id="e1" pname="g" oct="4" dur="8" dots="1"><verse n="1"><label>1.</label><syl wordpos="i" con="d">Si</syl></verse><verse n="2"><label>2.</label><syl wordpos="i" con="d">Si</syl></verse><verse n="3"><label>3.</label><syl wordpos="i" con="d">Si</syl></verse></note>
+<note xml:id="e2" pname="a" oct="4" dur="16"></note>
+</beam>
+<note xml:id="e3" pname="g" oct="4" dur="8"><verse n="1"><syl wordpos="t">lent</syl></verse><verse n="2"><syl wordpos="t">lent</syl></verse><verse n="3"><syl wordpos="t">lent</syl></verse></note>
+<note xml:id="e4" pname="e" oct="4" dur="4" dots="1"><verse n="1"><syl wordpos="s">night!</syl></verse><verse n="2"><syl wordpos="s">night!</syl></verse><verse n="3"><syl wordpos="s">night!</syl></verse></note>
+</layer>
+<layer n="2">
+<beam>
+<note xml:id="e5" pname="e" oct="4" dur="8" dots="1"></note>
+<note xml:id="e6" pname="f" oct="4" dur="16"></note>
+</beam>
+<note xml:id="e7" pname="e" oct="4" dur="8"></note>
+<note xml:id="e8" pname="c" oct="4" dur="4" dots="1"></note>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e9" pname="c" oct="4" dur="4"></note>
+<note xml:id="e10" pname="c" oct="4" dur="8"></note>
+<note xml:id="e11" pname="g" oct="3" dur="4" dots="1"></note>
+</layer>
+<layer n="2">
+<note xml:id="e12" pname="c" oct="3" dur="4"></note>
+<note xml:id="e13" pname="c" oct="3" dur="8"></note>
+<note xml:id="e14" pname="c" oct="3" dur="4" dots="1"></note>
+</layer>
+</staff>
+<slur staff="1" layer="1" startid="#e1" endid="#e2"/>
+<slur staff="1" layer="2" startid="#e5" endid="#e6"/>
+</measure>
+<measure n="2">
+<staff n="1">
+<layer n="1">
+<beam>
+<note xml:id="e15" pname="g" oct="4" dur="8" dots="1"><verse n="1"><syl wordpos="i" con="d">Ho</syl></verse><verse n="2"><syl wordpos="i" con="d">Ho</syl></verse><verse n="3"><syl wordpos="i" con="d">Ho</syl></verse></note>
+<note xml:id="e16" pname="a" oct="4" dur="16"></note>
+</beam>
+<note xml:id="e17" pname="g" oct="4" dur="8"><verse n="1"><syl wordpos="t">ly</syl></verse><verse n="2"><syl wordpos="t">ly</syl></verse><verse n="3"><syl wordpos="t">ly</syl></verse></note>
+<note xml:id="e18" pname="e" oct="4" dur="4" dots="1"><verse n="1"><syl wordpos="s">night!</syl></verse><verse n="2"><syl wordpos="s">night!</syl></verse><verse n="3"><syl wordpos="s">night!</syl></verse></note>
+</layer>
+<layer n="2">
+<beam>
+<note xml:id="e19" pname="e" oct="4" dur="8" dots="1"></note>
+<note xml:id="e20" pname="f" oct="4" dur="16"></note>
+</beam>
+<note xml:id="e21" pname="e" oct="4" dur="8"></note>
+<note xml:id="e22" pname="c" oct="4" dur="4" dots="1"></note>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e23" pname="c" oct="4" dur="4"></note>
+<note xml:id="e24" pname="c" oct="4" dur="8"></note>
+<note xml:id="e25" pname="g" oct="3" dur="4" dots="1"></note>
+</layer>
+<layer n="2">
+<note xml:id="e26" pname="c" oct="3" dur="4"></note>
+<note xml:id="e27" pname="c" oct="3" dur="8"></note>
+<note xml:id="e28" pname="c" oct="3" dur="4" dots="1"></note>
+</layer>
+</staff>
+<slur staff="1" layer="1" startid="#e15" endid="#e16"/>
+<slur staff="1" layer="2" startid="#e19" endid="#e20"/>
+</measure>
+<measure n="3">
+<staff n="1">
+<layer n="1">
+<note xml:id="e29" pname="d" oct="5" dur="4"><verse n="1"><syl wordpos="s">All</syl></verse><verse n="2"><syl wordpos="i" con="d">Shep</syl></verse><verse n="3"><syl wordpos="s">Son</syl></verse></note>
+<note xml:id="e30" pname="d" oct="5" dur="8"><verse n="1"><syl wordpos="s">is</syl></verse><verse n="2"><syl wordpos="t">herds</syl></verse><verse n="3"><syl wordpos="s">of</syl></verse></note>
+<note xml:id="e31" pname="b" oct="4" dur="4" dots="1"><verse n="1"><syl wordpos="s">calm,</syl></verse><verse n="2"><syl wordpos="s">quake</syl></verse><verse n="3"><syl wordpos="s">God,</syl></verse></note>
+</layer>
+<layer n="2">
+<note xml:id="e32" pname="f" oct="4" dur="4"></note>
+<note xml:id="e33" pname="f" oct="4" dur="8"></note>
+<beam>
+<note xml:id="e34" pname="d" oct="4" dur="8"></note>
+<note xml:id="e35" pname="e" oct="4" dur="8"></note>
+<note xml:id="e36" pname="f" oct="4" dur="8"></note>
+</beam>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e37" pname="b" oct="3" dur="4"></note>
+<note xml:id="e38" pname="b" oct="3" dur="8"></note>
+<note xml:id="e39" pname="g" oct="3" dur="4" dots="1"></note>
+</layer>
+<layer n="2">
+<note xml:id="e40" pname="g" oct="3" dur="4"></note>
+<note xml:id="e41" pname="g" oct="3" dur="8"></note>
+<note xml:id="e42" pname="g" oct="3" dur="4" dots="1"></note>
+</layer>
+</staff>
+<slur staff="1" layer="2" startid="#e34" endid="#e36"/>
+</measure>
+<measure n="4">
+<staff n="1">
+<layer n="1">
+<note xml:id="e43" pname="c" oct="5" dur="4"><verse n="1"><syl wordpos="s">all</syl></verse><verse n="2"><syl wordpos="s">at</syl></verse><verse n="3"><syl wordpos="s">love&#x27;s</syl></verse></note>
+<note xml:id="e44" pname="c" oct="5" dur="8"><verse n="1"><syl wordpos="s">is</syl></verse><verse n="2"><syl wordpos="s">the</syl></verse><verse n="3"><syl wordpos="s">pure</syl></verse></note>
+<note xml:id="e45" pname="g" oct="4" dur="4" dots="1"><verse n="1"><syl wordpos="s">bright</syl></verse><verse n="2"><syl wordpos="s">sight!</syl></verse><verse n="3"><syl wordpos="s">light</syl></verse></note>
+</layer>
+<layer n="2">
+<note xml:id="e46" pname="e" oct="4" dur="4"></note>
+<note xml:id="e47" pname="e" oct="4" dur="8"></note>
+<note xml:id="e48" pname="e" oct="4" dur="4" dots="1"></note>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e49" pname="g" oct="3" dur="4"></note>
+<note xml:id="e50" pname="g" oct="3" dur="8"></note>
+<beam>
+<note xml:id="e51" pname="c" oct="4" dur="8"></note>
+<note xml:id="e52" pname="b" oct="3" dur="8"></note>
+<note xml:id="e53" pname="b" oct="3" dur="8" accid="f"></note>
+</beam>
+</layer>
+<layer n="2">
+<note xml:id="e54" pname="c" oct="3" dur="4"></note>
+<note xml:id="e55" pname="c" oct="3" dur="8"></note>
+<note xml:id="e56" pname="c" oct="3" dur="4" dots="1"></note>
+</layer>
+</staff>
+<slur staff="2" layer="1" startid="#e51" endid="#e53"/>
+</measure>
+<measure n="5">
+<staff n="1">
+<layer n="1">
+<note xml:id="e57" pname="a" oct="4" dur="4"><verse n="1"><syl wordpos="s">Round</syl></verse><verse n="2"><syl wordpos="i" con="d">Glo</syl></verse><verse n="3"><syl wordpos="i" con="d">Ra</syl></verse></note>
+<note xml:id="e58" pname="a" oct="4" dur="8"><verse n="1"><syl wordpos="s">yon</syl></verse><verse n="2"><syl wordpos="t">ries</syl></verse><verse n="3"><syl wordpos="t">diant</syl></verse></note>
+<beam>
+<note xml:id="e59" pname="c" oct="5" dur="8" dots="1"><verse n="1"><syl wordpos="i" con="d">Vir</syl></verse><verse n="2"><syl wordpos="s" con="u">stream</syl></verse><verse n="3"><syl wordpos="s" con="u">beams</syl></verse></note>
+<note xml:id="e60" pname="b" oct="4" dur="16"></note>
+</beam>
+<note xml:id="e61" pname="a" oct="4" dur="8"><verse n="1"><syl wordpos="t">gin,</syl></verse><verse n="2"><syl wordpos="s">from</syl></verse><verse n="3"><syl wordpos="s">from</syl></verse></note>
+</layer>
+<layer n="2">
+<note xml:id="e62" pname="f" oct="4" dur="4"></note>
+<note xml:id="e63" pname="f" oct="4" dur="8"></note>
+<beam>
+<note xml:id="e64" pname="a" oct="4" dur="8" dots="1"></note>
+<note xml:id="e65" pname="g" oct="4" dur="16"></note>
+</beam>
+<note xml:id="e66" pname="f" oct="4" dur="8"></note>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e67" pname="a" oct="3" dur="4"></note>
+<note xml:id="e68" pname="c" oct="4" dur="8"></note>
+<note xml:id="e69" pname="c" oct="4" dur="4"></note>
+<note xml:id="e70" pname="c" oct="4" dur="8"></note>
+</layer>
+<layer n="2">
+<note xml:id="e71" pname="f" oct="3" dur="4"></note>
+<note xml:id="e72" pname="f" oct="3" dur="8"></note>
+<note xml:id="e73" pname="f" oct="3" dur="4"></note>
+<note xml:id="e74" pname="f" oct="3" dur="8"></note>
+</layer>
+</staff>
+<slur staff="1" layer="1" startid="#e59" endid="#e60"/>
+<slur staff="1" layer="2" startid="#e64" endid="#e65"/>
+</measure>
+<measure n="6">
+<staff n="1">
+<layer n="1">
+<note xml:id="e75" pname="g" oct="4" dur="8" dots="1"><verse n="1"><syl wordpos="i" con="d">Moth</syl></verse><verse n="2"><syl wordpos="i" con="d">heav</syl></verse><verse n="3"><syl wordpos="s">Thy</syl></verse></note>
+<note xml:id="e76" pname="a" oct="4" dur="16"><verse n="1"><syl wordpos="t">er</syl></verse><verse n="2"><syl wordpos="t">en</syl></verse><verse n="3"><syl wordpos="i" con="d">ho</syl></verse></note>
+<note xml:id="e77" pname="g" oct="4" dur="8"><verse n="1"><syl wordpos="s">and</syl></verse><verse n="2"><syl wordpos="i" con="d">a</syl></verse><verse n="3"><syl wordpos="t">ly</syl></verse></note>
+<note xml:id="e78" pname="e" oct="4" dur="4"><verse n="1"><syl wordpos="s">Child,</syl></verse><verse n="2"><syl wordpos="t">far,</syl></verse><verse n="3"><syl wordpos="s">face</syl></verse></note>
+<rest xml:id="e79" dur="8"/>
+</layer>
+<layer n="2">
+<note xml:id="e80" pname="e" oct="4" dur="8" dots="1"></note>
+<note xml:id="e81" pname="f" oct="4" dur="16"></note>
+<note xml:id="e82" pname="e" oct="4" dur="8"></note>
+<note xml:id="e83" pname="c" oct="4" dur="4"></note>
+<rest xml:id="e84" dur="8"/>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e85" pname="c" oct="4" dur="8" dots="1"></note>
+<note xml:id="e86" pname="c" oct="4" dur="16"></note>
+<note xml:id="e87" pname="c" oct="4" dur="8"></note>
+<note xml:id="e88" pname="g" oct="3" dur="4"></note>
+<rest xml:id="e89" dur="8"/>
+</layer>
+<layer n="2">
+<note xml:id="e90" pname="c" oct="3" dur="8" dots="1"></note>
+<note xml:id="e91" pname="c" oct="3" dur="16"></note>
+<note xml:id="e92" pname="c" oct="3" dur="8"></note>
+<note xml:id="e93" pname="c" oct="3" dur="4"></note>
+<rest xml:id="e94" dur="8"/>
+</layer>
+</staff>
+
+</measure>
+<measure n="7">
+<staff n="1">
+<layer n="1">
+<note xml:id="e95" pname="a" oct="4" dur="4"><verse n="1"><syl wordpos="i" con="d">Ho</syl></verse><verse n="2"><syl wordpos="i" con="d">Heav</syl></verse><verse n="3"><syl wordpos="s">With</syl></verse></note>
+<note xml:id="e96" pname="a" oct="4" dur="8"><verse n="1"><syl wordpos="t">ly</syl></verse><verse n="2"><syl wordpos="m" con="d">en</syl></verse><verse n="3"><syl wordpos="s">the</syl></verse></note>
+<note xml:id="e97" pname="c" oct="5" dur="8" dots="1"><verse n="1"><syl wordpos="i" con="d">In</syl></verse><verse n="2"><syl wordpos="t">ly</syl></verse><verse n="3"><syl wordpos="s">dawn</syl></verse></note>
+<note xml:id="e98" pname="b" oct="4" dur="16"><verse n="1"><syl wordpos="t">fant</syl></verse><verse n="2"><syl wordpos="s">hosts</syl></verse><verse n="3"><syl wordpos="s">of</syl></verse></note>
+<note xml:id="e99" pname="a" oct="4" dur="8"><verse n="1"><syl wordpos="s">so</syl></verse><verse n="2"><syl wordpos="s">sing</syl></verse><verse n="3"><syl wordpos="i" con="d">re</syl></verse></note>
+</layer>
+<layer n="2">
+<note xml:id="e100" pname="f" oct="4" dur="4"></note>
+<note xml:id="e101" pname="f" oct="4" dur="8"></note>
+<note xml:id="e102" pname="a" oct="4" dur="8" dots="1"></note>
+<note xml:id="e103" pname="g" oct="4" dur="16"></note>
+<note xml:id="e104" pname="f" oct="4" dur="8"></note>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e105" pname="c" oct="4" dur="4"></note>
+<note xml:id="e106" pname="c" oct="4" dur="8"></note>
+<note xml:id="e107" pname="c" oct="4" dur="8" dots="1"></note>
+<note xml:id="e108" pname="c" oct="4" dur="16"></note>
+<note xml:id="e109" pname="c" oct="4" dur="8"></note>
+</layer>
+<layer n="2">
+<note xml:id="e110" pname="f" oct="3" dur="4"></note>
+<note xml:id="e111" pname="f" oct="3" dur="8"></note>
+<note xml:id="e112" pname="f" oct="3" dur="8" dots="1"></note>
+<note xml:id="e113" pname="f" oct="3" dur="16"></note>
+<note xml:id="e114" pname="f" oct="3" dur="8"></note>
+</layer>
+</staff>
+
+</measure>
+<measure n="8">
+<staff n="1">
+<layer n="1">
+<note xml:id="e115" pname="g" oct="4" dur="8" dots="1"><verse n="1"><syl wordpos="i" con="d">ten</syl></verse><verse n="2"><syl wordpos="i" con="d">Al</syl></verse><verse n="3"><syl wordpos="m" con="d">deem</syl></verse></note>
+<note xml:id="e116" pname="a" oct="4" dur="16"><verse n="1"><syl wordpos="t">der</syl></verse><verse n="2"><syl wordpos="m" con="d">le</syl></verse></note>
+<note xml:id="e117" pname="g" oct="4" dur="8"><verse n="1"><syl wordpos="s">and</syl></verse><verse n="2"><syl wordpos="m" con="d">lu</syl></verse><verse n="3"><syl wordpos="t">ing</syl></verse></note>
+<note xml:id="e118" pname="e" oct="4" dur="4"><verse n="1"><syl wordpos="s">mild,</syl></verse><verse n="2"><syl wordpos="t">ia;</syl></verse><verse n="3"><syl wordpos="s">grace,</syl></verse></note>
+<rest xml:id="e119" dur="8"/>
+</layer>
+<layer n="2">
+<beam>
+<note xml:id="e120" pname="e" oct="4" dur="8" dots="1"></note>
+<note xml:id="e121" pname="f" oct="4" dur="16"></note>
+</beam>
+<note xml:id="e122" pname="e" oct="4" dur="8"></note>
+<note xml:id="e123" pname="c" oct="4" dur="4"></note>
+<rest xml:id="e124" dur="8"/>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e125" pname="c" oct="4" dur="8" dots="1" tie="i"></note>
+<note xml:id="e126" pname="c" oct="4" dur="16" tie="t"></note>
+<note xml:id="e127" pname="c" oct="4" dur="8"></note>
+<note xml:id="e128" pname="g" oct="3" dur="4"></note>
+<rest xml:id="e129" dur="8"/>
+</layer>
+<layer n="2">
+<note xml:id="e130" pname="c" oct="3" dur="8" dots="1" tie="i"></note>
+<note xml:id="e131" pname="c" oct="3" dur="16" tie="t"></note>
+<note xml:id="e132" pname="c" oct="3" dur="8"></note>
+<note xml:id="e133" pname="c" oct="3" dur="4"></note>
+<rest xml:id="e134" dur="8"/>
+</layer>
+</staff>
+<slur staff="1" layer="2" startid="#e120" endid="#e121"/>
+</measure>
+<measure n="9">
+<staff n="1">
+<layer n="1">
+<note xml:id="e135" pname="d" oct="5" dur="4"><verse n="1"><syl wordpos="s">Sleep</syl></verse><verse n="2"><syl wordpos="s">Christ</syl></verse><verse n="3"><syl wordpos="i" con="d">Je</syl></verse></note>
+<note xml:id="e136" pname="d" oct="5" dur="8"><verse n="1"><syl wordpos="s">in</syl></verse><verse n="2"><syl wordpos="s">the</syl></verse><verse n="3"><syl wordpos="t">sus,</syl></verse></note>
+<note xml:id="e137" pname="f" oct="5" dur="8" dots="1"><verse n="1"><syl wordpos="i" con="d">heav</syl></verse><verse n="2"><syl wordpos="i" con="d">Sav</syl></verse><verse n="3"><syl wordpos="s">Lord,</syl></verse></note>
+<note xml:id="e138" pname="d" oct="5" dur="16"><verse n="1"><syl wordpos="m" con="d">en</syl></verse><verse n="2"><syl wordpos="t">iour</syl></verse><verse n="3"><syl wordpos="s">at</syl></verse></note>
+<note xml:id="e139" pname="b" oct="4" dur="8"><verse n="1"><syl wordpos="t">ly</syl></verse><verse n="2"><syl wordpos="s">is</syl></verse><verse n="3"><syl wordpos="s">Thy</syl></verse></note>
+</layer>
+<layer n="2">
+<note xml:id="e140" pname="f" oct="4" dur="4"></note>
+<note xml:id="e141" pname="f" oct="4" dur="8"></note>
+<note xml:id="e142" pname="f" oct="4" dur="8" dots="1"></note>
+<note xml:id="e143" pname="d" oct="4" dur="16"></note>
+<note xml:id="e144" pname="d" oct="4" dur="8"></note>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e145" pname="b" oct="3" dur="4"></note>
+<note xml:id="e146" pname="b" oct="3" dur="8"></note>
+<note xml:id="e147" pname="b" oct="3" dur="8" dots="1"></note>
+<note xml:id="e148" pname="b" oct="3" dur="16"></note>
+<note xml:id="e149" pname="g" oct="3" dur="8"></note>
+</layer>
+<layer n="2">
+<note xml:id="e150" pname="g" oct="3" dur="4"></note>
+<note xml:id="e151" pname="g" oct="3" dur="8"></note>
+<note xml:id="e152" pname="g" oct="3" dur="8" dots="1"></note>
+<note xml:id="e153" pname="g" oct="3" dur="16"></note>
+<note xml:id="e154" pname="g" oct="3" dur="8"></note>
+</layer>
+</staff>
+
+</measure>
+<measure n="10">
+<staff n="1">
+<layer n="1">
+<note xml:id="e155" pname="c" oct="5" dur="4" dots="1"><verse n="1"><syl wordpos="s" con="u">peace,</syl></verse><verse n="2"><syl wordpos="s" con="u">born,</syl></verse><verse n="3"><syl wordpos="s" con="u">birth,</syl></verse></note>
+<note xml:id="e156" pname="e" oct="5" dur="4"></note>
+<rest xml:id="e157" dur="8"/>
+</layer>
+<layer n="2">
+<note xml:id="e158" pname="e" oct="4" dur="4" dots="1"></note>
+<note xml:id="e159" pname="g" oct="4" dur="4"></note>
+<rest xml:id="e160" dur="8"/>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e161" pname="g" oct="3" dur="4" dots="1"></note>
+<note xml:id="e162" pname="c" oct="4" dur="4"></note>
+<rest xml:id="e163" dur="8"/>
+</layer>
+<layer n="2">
+<note xml:id="e164" pname="c" oct="3" dur="4" dots="1" tie="i"></note>
+<note xml:id="e165" pname="c" oct="3" dur="4" tie="t"></note>
+<rest xml:id="e166" dur="8"/>
+</layer>
+</staff>
+<slur staff="1" layer="1" startid="#e155" endid="#e156"/>
+<slur staff="1" layer="2" startid="#e158" endid="#e159"/>
+<slur staff="2" layer="1" startid="#e161" endid="#e162"/>
+</measure>
+<measure n="11">
+<staff n="1">
+<layer n="1">
+<beam>
+<note xml:id="e167" pname="c" oct="5" dur="8" dots="1"><verse n="1"><syl wordpos="s" con="u">Sleep</syl></verse><verse n="2"><syl wordpos="s" con="u">Christ</syl></verse><verse n="3"><syl wordpos="i" con="d">Je</syl></verse></note>
+<note xml:id="e168" pname="g" oct="4" dur="16"></note>
+</beam>
+<note xml:id="e169" pname="e" oct="4" dur="8"><verse n="1"><syl wordpos="s">in</syl></verse><verse n="2"><syl wordpos="s">the</syl></verse><verse n="3"><syl wordpos="t">sus,</syl></verse></note>
+<note xml:id="e170" pname="g" oct="4" dur="8" dots="1"><verse n="1"><syl wordpos="i" con="d">heav</syl></verse><verse n="2"><syl wordpos="i" con="d">Sav</syl></verse><verse n="3"><syl wordpos="s">Lord,</syl></verse></note>
+<note xml:id="e171" pname="f" oct="4" dur="16"><verse n="1"><syl wordpos="m" con="d">en</syl></verse><verse n="2"><syl wordpos="t">iour</syl></verse><verse n="3"><syl wordpos="s">at</syl></verse></note>
+<note xml:id="e172" pname="d" oct="4" dur="8"><verse n="1"><syl wordpos="t">ly</syl></verse><verse n="2"><syl wordpos="s">is</syl></verse><verse n="3"><syl wordpos="s">Thy</syl></verse></note>
+</layer>
+<layer n="2">
+<note xml:id="e173" pname="e" oct="4" dur="4"></note>
+<note xml:id="e174" pname="c" oct="4" dur="8"></note>
+<note xml:id="e175" pname="e" oct="4" dur="8" dots="1"></note>
+<note xml:id="e176" pname="d" oct="4" dur="16"></note>
+<note xml:id="e177" pname="b" oct="3" dur="8"></note>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e178" pname="g" oct="3" dur="4"></note>
+<note xml:id="e179" pname="g" oct="3" dur="8"></note>
+<note xml:id="e180" pname="g" oct="3" dur="8" dots="1"></note>
+<note xml:id="e181" pname="g" oct="3" dur="16"></note>
+<note xml:id="e182" pname="f" oct="3" dur="8"></note>
+</layer>
+<layer n="2">
+<note xml:id="e183" pname="c" oct="3" dur="4"></note>
+<note xml:id="e184" pname="c" oct="3" dur="8"></note>
+<note xml:id="e185" pname="g" oct="2" dur="8" dots="1"></note>
+<note xml:id="e186" pname="g" oct="2" dur="16"></note>
+<note xml:id="e187" pname="g" oct="2" dur="8"></note>
+</layer>
+</staff>
+<slur staff="1" layer="1" startid="#e167" endid="#e168"/>
+</measure>
+<measure n="12" right="end">
+<staff n="1">
+<layer n="1">
+<note xml:id="e188" pname="c" oct="4" dur="4" dots="1" tie="i"><verse n="1"><syl wordpos="s" con="u">peace.</syl></verse><verse n="2"><syl wordpos="s" con="u">born.</syl></verse><verse n="3"><syl wordpos="s" con="u">birth.</syl></verse></note>
+<note xml:id="e189" pname="c" oct="4" dur="4" tie="t"></note>
+<rest xml:id="e190" dur="8"/>
+</layer>
+<layer n="2">
+<note xml:id="e191" pname="c" oct="4" dur="4" dots="1" tie="i"></note>
+<note xml:id="e192" pname="c" oct="4" dur="4" tie="t"></note>
+<rest xml:id="e193" dur="8"/>
+</layer>
+</staff>
+<staff n="2">
+<layer n="1">
+<note xml:id="e194" pname="e" oct="3" dur="4" dots="1" tie="i"></note>
+<note xml:id="e195" pname="e" oct="3" dur="4" tie="t"></note>
+<rest xml:id="e196" dur="8"/>
+</layer>
+<layer n="2">
+<note xml:id="e197" pname="c" oct="3" dur="4" dots="1" tie="i"></note>
+<note xml:id="e198" pname="c" oct="3" dur="4" tie="t"></note>
+<rest xml:id="e199" dur="8"/>
+</layer>
+</staff>
+
+</measure>
+</section></score></mdiv></body></music></mei>
