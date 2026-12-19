@@ -45,5 +45,33 @@ window.Engrave=(()=>{
     queue=job.catch(()=>{});
     return job;
   }
-  return {load,svgs};
+  // Keep one verse's words: a note with that verse keeps only it; a note with a single verse
+  // (a refrain everyone sings) keeps it; others lose their words.
+  function oneVerse(text,v){
+    const doc=new DOMParser().parseFromString(text,'text/xml'),NS='http://www.music-encoding.org/ns/mei';
+    for(const n of Array.from(doc.getElementsByTagNameNS(NS,'note'))){
+      const vs=Array.from(n.childNodes).filter(c=>c.localName==='verse');if(!vs.length)continue;
+      const keep=vs.find(x=>x.getAttribute('n')===String(v))||(vs.length===1?vs[0]:null);
+      vs.forEach(x=>{if(x!==keep)n.removeChild(x)});
+      if(keep){keep.setAttribute('n','1');for(const l of Array.from(keep.getElementsByTagNameNS(NS,'label')))l.parentNode.removeChild(l)}
+    }
+    return new XMLSerializer().serializeToString(doc);
+  }
+  // One part on a single endless line, one verse of words, plus when each note starts.
+  // -> {svg, times:[{q (quarter beats from the first note), on:[ids]}]}
+  function line(carol,o){
+    const job=queue.then(async()=>{
+      const [tk,text]=await Promise.all([load(),getMei(carol.id)]);
+      tk.setOptions({scale:40,breaks:'none',footer:'none',header:'none',mnumInterval:1,lyricSize:4.6,
+        pageWidth:60000,pageHeight:3000,adjustPageHeight:true,adjustPageWidth:true,
+        pageMarginLeft:40,pageMarginRight:400,pageMarginTop:20,pageMarginBottom:20,transpose:transposeTo(carol,o.tr|0)});
+      tk.loadData(oneVerse(meiParts(text,o.part||'S',true,DOMParser,XMLSerializer),o.verse||1));
+      const svg=tk.renderToSVG(1).replace(/<g [^>]*class="mNum[^"]*"[^>]*>\s*<text[^>]*>\s*(<tspan[^>]*>\s*)*0\s*(<\/tspan>\s*)*<\/text>\s*<\/g>/,'');
+      let tm=tk.renderToTimemap();if(typeof tm==='string')tm=JSON.parse(tm);
+      return {svg,times:tm.filter(e=>e.on&&e.on.length).map(e=>({q:e.qstamp,on:e.on}))};
+    });
+    queue=job.catch(()=>{});
+    return job;
+  }
+  return {load,svgs,line};
 })();

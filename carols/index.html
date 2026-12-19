@@ -50,7 +50,7 @@ input[type=range]{width:100%;accent-color:var(--red);min-height:32px}
 .ticks{display:flex;gap:6px;flex-wrap:wrap}
 .ticks label{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:0 12px;min-height:44px;cursor:pointer;font-weight:600}
 .ticks input{width:18px;height:18px;accent-color:var(--red)}
-.note{font-size:14px;color:var(--muted);margin:8px 0 0}
+:not(g).note{font-size:14px;color:var(--muted);margin:8px 0 0}
 .meta{display:flex;flex-wrap:wrap;gap:4px 18px;color:var(--muted);font-size:14px;margin:0 0 12px}
 .lyrics{columns:2 260px;gap:28px;margin-top:20px}
 .lyrics div{break-inside:avoid;margin-bottom:14px}
@@ -70,9 +70,19 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
 .rcode{margin:12px 0 0;font-size:14px;color:var(--muted);font-weight:600}
 .rcode b{font-size:28px;letter-spacing:.15em;color:var(--ink);margin-left:6px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+#follow{position:fixed;inset:0;z-index:60;background:#fff;color:#000;display:flex;flex-direction:column}
+#fTop{display:flex;align-items:center}#fClose{margin-left:auto;background:none;border:0;font-size:28px;line-height:1;color:#555;padding:4px 14px;cursor:pointer}
+#fHead{font:600 14px/1.2 system-ui,sans-serif;padding:8px 14px 0;color:#555;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#fLine{flex:1;position:relative;overflow:hidden}
+#fLine>svg{position:absolute;left:0;top:0;transform-origin:0 0}
+#follow g.syl{transform-box:fill-box;transform-origin:50% 60%;transition:transform .12s}
+#follow g.now g.syl{transform:scale(1.3);font-weight:700;fill:var(--fc)}
+#follow g.note.now:not(.lyrcarrier)>g.notehead,#follow g.note.now:not(.lyrcarrier)>g.notehead use{fill:var(--fc)}
 </style>
 </head>
 <body>
+<div id="follow" hidden><div id="fTop"><div id="fHead"></div><button id="fClose" aria-label="Close">&times;</button></div><div id="fLine"></div></div>
+
 <header><div class="wrap">
  <h1>Taylor Family Caroling</h1>
  <nav id="nav" aria-label="Carols"></nav>
@@ -89,7 +99,7 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
    <div class="row">
     <button class="play primary" id="play" aria-label="Play">&#9654;</button>
     <button id="stop">Back to start</button>
-    <span class="ticks"><label><input type="checkbox" id="countin">Count in</label></span>
+    <span class="ticks"><label><input type="checkbox" id="countin">Count in</label><label><input type="checkbox" id="followOn">Follow along</label></span>
    </div>
    <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position">
    <div class="row" style="justify-content:space-between"><span class="time" id="pos">0:00</span><span class="time" id="verse"></span><span class="time" id="dur">0:00</span></div>
@@ -472,6 +482,57 @@ async function follow(st){
   else if(hist.length===5)jumped=false;
  },300);
 }
+
+/* ---- phone turned sideways: your part only, big, scrolling with the music; the syllable you sing grows ---- */
+const FL=matchMedia('(orientation: landscape) and (max-height: 520px) and (pointer: coarse)'),FLQ=/[?&]follow=1/.test(location.search);
+const fl={key:'',pts:null,k:1,x:0,lit:[],raf:0,w:0};
+const flPart=()=>(room?R.part:solo)||'S';
+const flBeat=()=>playing&&track?nowBeat():startBeat;
+const flVerse=b=>nVerses>1?Math.max(1,Math.min(nVerses,Math.floor(Math.max(0,b)/verseLen)+1)):1;
+async function flDraw(key,part,v){
+ fl.key=key;fl.pts=null;
+ let o;try{o=await Engrave.line(cur,{part,verse:v,tr})}catch(e){fl.key='';return}
+ if(fl.key!==key)return;
+ const box=$('fLine');box.innerHTML=o.svg;const svg=box.querySelector('svg');if(!svg)return;
+ svg.style.transform='none';const r0=svg.getBoundingClientRect(),H=r0.height||1;
+ fl.k=Math.min(box.clientHeight*.92/H,3);fl.top=Math.max(0,(box.clientHeight-H*fl.k)/2);
+ const pts=[];
+ for(const t of o.times){const els=t.on.map(id=>document.getElementById(id)).filter(e=>e&&e.matches('g.note,g.chord,g.rest,g.space'));
+  if(!els.length)continue;
+  const xs=els.filter(e=>!e.matches('g.space')).map(e=>e.getBoundingClientRect().left-r0.left);
+  pts.push({q:t.q,x:xs.length?Math.min(...xs):null,lit:els.filter(e=>e.matches('g.note'))})}
+ for(let i=0;i<pts.length;i++)if(pts[i].x==null)pts[i].x=i?pts[i-1].x:0;
+ fl.pts=pts;fl.w=r0.width;fl.x=-1;
+}
+function flFrame(){
+ fl.raf=requestAnimationFrame(flFrame);
+ if(!cur)return;
+ const b=flBeat(),v=flVerse(b),part=flPart(),key=[cur.id,part,v,tr].join('|');
+ $('fHead').textContent=`${cur.title} · ${PN[part]}${nVerses>1?` · Verse ${v} of ${nVerses}`:''}`;
+ $('follow').style.setProperty('--fc',`var(--${part})`);
+ if(key!==fl.key){flDraw(key,part,v);return}
+ const pts=fl.pts,svg=$('fLine').firstElementChild;if(!pts||!pts.length||!svg)return;
+ const q=b-(v-1)*verseLen;let i=0;while(i+1<pts.length&&pts[i+1].q<=q+1e-6)i++;
+ const a=pts[i],n=pts[i+1],f=n&&q>a.q?Math.min(1,(q-a.q)/(n.q-a.q)):0,x=q<0?pts[0].x:a.x+(n?(n.x-a.x)*f:0);
+ // keep the note being sung about a third of the way across
+ const X=Math.max(0,Math.min(fl.w*fl.k-$('fLine').clientWidth*.5,x*fl.k-$('fLine').clientWidth*.3));
+ if(Math.abs(X-fl.x)>.3){fl.x=X;svg.style.transform=`translate(${-X}px,${fl.top}px) scale(${fl.k})`}
+ const lit=q<0||!playing&&q<=0?[]:a.lit;
+ if(lit!==fl.lit){fl.lit.forEach(e=>e.classList.remove('now'));lit.forEach(e=>e.classList.add('now'));fl.lit=lit}
+}
+function flCheck(){
+ const on=FL.matches&&!fl.off||FLQ||$('followOn').checked;$('follow').hidden=!on;document.documentElement.style.overflow=on?'hidden':'';
+ if(on&&!fl.raf){fl.key='';fl.raf=requestAnimationFrame(flFrame)}
+ if(!on&&fl.raf){cancelAnimationFrame(fl.raf);fl.raf=0}
+}
+$('followOn').checked=!!store.follow;
+$('followOn').addEventListener('change',e=>{store.follow=e.target.checked;save();fl.off=false;flCheck()});
+FL.addEventListener('change',()=>{fl.off=false;flCheck()});addEventListener('resize',()=>{fl.key=''});
+const flClose=()=>{fl.off=true;if($('followOn').checked){$('followOn').checked=false;store.follow=false;save()}flCheck()};
+$('fClose').addEventListener('click',e=>{e.stopPropagation();flClose()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('follow').hidden)flClose();if(e.key===' '&&!$('follow').hidden){e.preventDefault();$('follow').click()}});
+$('follow').addEventListener('click',()=>{if(room)$('rPlay').click();else $('play').click()});
+flCheck();
 applyMix();pick();
 }
 </script>
