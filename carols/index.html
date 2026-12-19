@@ -64,6 +64,9 @@ label.form{margin-top:8px}
 .singers{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:4px}
 .singers li{display:flex;gap:8px;align-items:center}
 .singers .you{font-weight:700}
+input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-transform:uppercase;width:7.5em;min-height:44px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.rcode{margin:12px 0 0;font-size:14px;color:var(--muted);font-weight:600}
+.rcode b{font-size:28px;letter-spacing:.15em;color:var(--ink);margin-left:6px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -99,11 +102,18 @@ label.form{margin-top:8px}
    <h2>Sing together</h2>
    <div class="form" id="roomForm">
     <label>Your name<input id="rName" maxlength="24" autocomplete="nickname"></label>
-    <label>Room<input id="rCode" maxlength="24" autocapitalize="none"></label>
    </div>
    <label class="form">Your part<select id="rPart"><option value="S">Soprano</option><option value="A">Alto</option><option value="T">Tenor</option><option value="B">Bass</option><option value="">All parts</option></select></label>
-   <div class="row" style="margin-top:12px"><button class="primary" id="rJoin">Join</button><button id="rLeave" hidden>Leave</button><span class="time" id="rMsg"></span></div>
-   <ul class="singers" id="singers" hidden></ul>
+   <div id="roomOut">
+    <div class="row" style="margin-top:12px"><button class="primary" id="rNew">Start a room</button></div>
+    <div class="row" style="margin-top:8px"><input id="rCode" class="code" maxlength="4" placeholder="Code" aria-label="Room code" autocomplete="off" autocapitalize="characters" spellcheck="false"><button id="rJoin">Join</button></div>
+   </div>
+   <div id="roomIn" hidden>
+    <p class="rcode">Room code <b id="rShow"></b></p>
+    <ul class="singers" id="singers"></ul>
+    <div class="row" style="margin-top:12px"><button id="rLeave">Leave</button></div>
+   </div>
+   <p class="time" id="rMsg" style="margin:8px 0 0"></p>
   </div>
   <div class="panel" aria-label="Print">
    <h2>Print</h2>
@@ -312,28 +322,46 @@ const FB={apiKey:"AIzaSyBHiu9NTYzMcV7_1Le256n2UwYrZWwDZ8o",authDomain:"carols-29
 const FBOK=!/claudeusercontent|claude\.ai/.test(location.hostname);
 const FAKE=/[?&]fake=1/.test(location.search);
 let room=null,rstate=null,applying=false,roomWait=false,syncT=null,followTok=0;
-const R=Object.assign({name:'',code:'taylor',part:'S'},store.room||{});
-$('rName').value=R.name;$('rCode').value=R.code;$('rPart').value=R.part;
+const R=Object.assign({name:'',part:'S'},store.room||{});
+$('rName').value=R.name;$('rPart').value=R.part;
 if((FB&&FBOK)||FAKE)$('roomPanel').hidden=false;
 if(FAKE||/[?&]debug=1/.test(location.search))window.__room=()=>({ct:audio.currentTime,now:Date.now(),playing,rate:audio.playbackRate,solo,song:cur&&cur.id,tr,want:rstate&&rstate.at!=null?((+rstate.beat||0)<=0?0:(track?track.lead+rstate.beat/track.bps:0))+(Date.now()-rstate.at)/1000:null});
 const saveR=()=>{store.room=R;save()};
 const PN={S:'Soprano',A:'Alto',T:'Tenor',B:'Bass','':'All parts'};
 $('rPart').addEventListener('change',e=>{R.part=e.target.value;saveR();if(room){room.setMe({part:R.part});solo=R.part||null;applyMix();changed()}});
-$('rJoin').addEventListener('click',async()=>{
+const CODECH='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',cleanCode=v=>String(v||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);
+{const q=cleanCode(new URLSearchParams(location.search).get('room'));if(q.length===4)$('rCode').value=q}
+$('rCode').addEventListener('input',e=>{const v=cleanCode(e.target.value);if(v!==e.target.value)e.target.value=v});
+$('rCode').addEventListener('keydown',e=>{if(e.key==='Enter')$('rJoin').click()});
+$('rNew').addEventListener('click',()=>{let c='';const r=crypto.getRandomValues(new Uint32Array(4));for(const x of r)c+=CODECH[x%CODECH.length];enter(c,true)});
+$('rJoin').addEventListener('click',()=>{const c=cleanCode($('rCode').value);if(c.length!==4){$('rMsg').textContent='Enter the 4-letter room code';$('rCode').focus();return}enter(c,false)});
+function setURL(code){const u=new URL(location.href);if(code)u.searchParams.set('room',code);else u.searchParams.delete('room');history.replaceState(null,'',u)}
+async function enter(code,fresh){
  unlock();
- R.name=$('rName').value.trim().slice(0,24)||'Singer';R.code=$('rCode').value.trim().toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,24)||'taylor';
- $('rName').value=R.name;$('rCode').value=R.code;saveR();
- $('rMsg').textContent='Joining…';$('rJoin').disabled=true;
- try{const mod=await import(FAKE?'./fb/fake-room.js':'./fb/room.js');room=await mod.connect(FB,R.code,{name:R.name,part:R.part})}
- catch(e){$('rMsg').textContent='Could not join';$('rJoin').disabled=false;return}
- stopAll(false);solo=R.part||null;applyMix();
- $('rMsg').textContent='';$('rJoin').disabled=false;$('rJoin').hidden=true;$('rLeave').hidden=false;$('roomForm').hidden=true;$('singers').hidden=false;
+ R.name=$('rName').value.trim().slice(0,24)||'Singer';$('rName').value=R.name;saveR();
+ $('rMsg').textContent=fresh?'Starting…':'Joining…';$('rJoin').disabled=$('rNew').disabled=true;
+ let r;
+ try{const mod=await import(FAKE?'./fb/fake-room.js':'./fb/room.js');r=await mod.connect(FB,code,{name:R.name,part:R.part})}
+ catch(e){$('rMsg').textContent='Could not connect';$('rJoin').disabled=$('rNew').disabled=false;return}
+ let first=true;
+ r.onState(st=>{
+  if(first){first=false;
+   if(!fresh&&!st){r.leave();$('rMsg').textContent='No room with that code';$('rJoin').disabled=$('rNew').disabled=false;return}
+   inRoom(r,code)}
+  if(room!==r)return;
+  if(!st||!C.some(c=>c.id===st.song))return roomCmd('song');
+  rstate=st;applyState(st);
+ });
+}
+function inRoom(r,code){
+ room=r;stopAll(false);solo=R.part||null;applyMix();setURL(code);
+ $('rShow').textContent=code;$('rMsg').textContent='';$('rJoin').disabled=$('rNew').disabled=false;
+ $('roomOut').hidden=true;$('roomForm').hidden=true;$('roomIn').hidden=false;
  room.onSingers(showSingers);
- room.onState(st=>{if(!room)return;if(!st||!C.some(c=>c.id===st.song))return roomCmd('song');rstate=st;applyState(st)});
-});
+}
 $('rLeave').addEventListener('click',()=>{
- if(!room)return;room.leave();room=null;rstate=null;followTok++;roomWait=false;clearInterval(syncT);audio.playbackRate=1;stopAll(false);btn('play');
- $('rJoin').hidden=false;$('rLeave').hidden=true;$('roomForm').hidden=false;$('singers').hidden=true;$('rMsg').textContent='';
+ if(!room)return;room.leave();room=null;rstate=null;followTok++;roomWait=false;clearInterval(syncT);audio.playbackRate=1;stopAll(false);btn('play');setURL('');
+ $('roomOut').hidden=false;$('roomForm').hidden=false;$('roomIn').hidden=true;$('rMsg').textContent='';
 });
 function showSingers(list){
  if(!room)return;
