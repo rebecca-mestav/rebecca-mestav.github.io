@@ -115,6 +115,7 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
     <div class="row" id="hostCtl" style="margin-top:12px" hidden><button class="play primary" id="rPlay" aria-label="Play for everyone">&#9654;</button><button id="rBack">Back to start</button></div>
     <div class="row" style="margin-top:10px"><span class="time" id="rStatus"></span><button id="rSync" hidden>Resync</button></div>
     <ul class="singers" id="singers"></ul>
+    <label class="form">Earbud delay <span id="rLatV"></span><input type="range" id="rLat" min="0" max="400" step="10" aria-label="Earbud delay"></label>
     <div class="row" style="margin-top:12px"><button id="rLeave">Leave</button></div>
    </div>
    <p class="time" id="rMsg" style="margin:8px 0 0"></p>
@@ -345,9 +346,13 @@ let room=null,rstate=null,applying=false,roomWait=false,syncT=null,followTok=0;
 const R=Object.assign({name:'',part:'S'},store.room||{});
 $('rName').value=R.name;$('rPart').value=R.part;
 if((FB&&FBOK)||FAKE)$('roomPanel').hidden=false;
-if(FAKE||/[?&]debug=1/.test(location.search))window.__bt=()=>({rstate,now:room&&room.serverNow(),b:rstate&&rstate.at!=null&&beatAt(rstate,room.serverNow()),lead:rstate&&leadFor(rstate),total,bpm:cur.bpm});
+if(FAKE||/[?&]debug=1/.test(location.search))window.__bt=()=>({clock:room&&room.clock&&room.clock(),rstate,now:room&&room.serverNow(),b:rstate&&rstate.at!=null&&beatAt(rstate,room.serverNow()),lead:rstate&&leadFor(rstate),total,bpm:cur.bpm});
 if(FAKE||/[?&]debug=1/.test(location.search))window.__room=()=>({ct:audio.currentTime,now:Date.now(),playing,rate:audio.playbackRate,solo,song:cur&&cur.id,tr,want:rstate&&rstate.at!=null?((+rstate.beat||0)<=0?0:(track?track.lead+rstate.beat/track.bps:0))+(Date.now()-rstate.at)/1000:null});
 const saveR=()=>{store.room=R;save()};
+// Bluetooth earbuds play late; this phone plays that much earlier to make up for it
+let lat=Math.max(0,Math.min(400,+store.lat||0));
+const showLat=()=>{$('rLat').value=lat;$('rLatV').textContent=lat+' ms'};showLat();
+$('rLat').addEventListener('input',e=>{lat=+e.target.value;store.lat=lat;save();showLat()});
 const PN={S:'Soprano',A:'Alto',T:'Tenor',B:'Bass','':'All parts'};
 $('rPart').addEventListener('change',e=>{R.part=e.target.value;saveR();if(room){room.setMe({part:R.part});solo=R.part||null;applyMix();changed()}});
 const CODECH='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',cleanCode=v=>String(v||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);
@@ -442,7 +447,7 @@ async function follow(st){
  if(t.key!==trackKey())return follow(st);
  if(audio.src!==t.url){audio.src=t.url;await new Promise(r=>{if(audio.readyState>=1)r();else audio.addEventListener('loadedmetadata',r,{once:true})})}
  if(tok!==followTok)return;
- const base=(+st.beat||0)<=0?0:t.lead+st.beat/t.bps,want=()=>base+(room.serverNow()-st.at)/1000;
+ const base=(+st.beat||0)<=0?0:t.lead+st.beat/t.bps,want=()=>base+(room.serverNow()-st.at)/1000+lat/1000;
  let w=want();
  if(w<0){if(playing){audio.pause();playing=false;clearInterval(timer)}audio.currentTime=0;startBeat=Math.max(0,+st.beat||0);setPos(startBeat);
   await new Promise(r=>setTimeout(r,-w*1000));if(tok!==followTok)return;w=want()}
