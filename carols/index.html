@@ -520,7 +520,7 @@ async function flDraw(key,part,v,withCount){
  fl.ms=mels.map(m=>{const r=m.querySelector('g.staff')?.getBoundingClientRect()||m.getBoundingClientRect();return {l:r.left-r0.left,r:r.right-r0.left}});
  // zoom so about two bars fit across, but no bigger than the height allows
  const ws=fl.ms.map(m=>m.r-m.l).filter(w=>w>0).sort((a,b)=>a-b),mw=ws[ws.length>>1]||200;
- fl.k=Math.max(1,Math.min(box.clientHeight*.78/H,3,box.clientWidth/(2.15*mw)));fl.top=Math.max(0,(box.clientHeight-H*fl.k)*.75); // room above for the ball
+ fl.k=Math.max(1,Math.min(box.clientHeight*.66/H,3,box.clientWidth/(2.15*mw)));fl.top=Math.max(0,(box.clientHeight-H*fl.k)*.85); // room above for the ball
  const pts=[],tied=new Set(o.tied||[]);
  for(const t of o.times){const els=t.on.map(id=>document.getElementById(id)).filter(e=>e&&e.matches('g.note,g.chord,g.rest,g.space'));
   if(!els.length)continue;
@@ -545,8 +545,10 @@ function flBall(q){
   // every bounce reaches the same height, like a sing-along ball. Within one bounce the pull downward is
   // constant (a true parabola: fastest at the notes, slowing to a stop at the top); it is stronger for short
   // notes and gentler for long ones, so the ball always lands exactly as the next note starts.
-  const dur=n.q-a.q,f=Math.min(1,(q-a.q)/dur),peak=Math.min(y0-2,d*4.5);
-  x=a.bx+(n.bx-a.bx)*f;h=4*f*(1-f)*peak}
+  const dur=n.q-a.q,f=Math.min(1,(q-a.q)/dur),peak=y0-4;
+  // the sideways motion also eases off over the top, so the ball visibly hangs there and snaps onto the note
+  const g=f+.55*Math.sin(2*Math.PI*f)/(2*Math.PI);
+  x=a.bx+(n.bx-a.bx)*g;h=4*f*(1-f)*peak}
  ball.style.width=ball.style.height=d+'px';
  ball.style.transform=`translate(${x*k-fl.x-d/2}px,${y0-Math.max(0,h)}px)`;ball.hidden=false;
 }
