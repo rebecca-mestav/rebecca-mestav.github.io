@@ -114,6 +114,7 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
     <p class="rcode">Room code <b id="rShow"></b></p>
     <div class="row" id="hostCtl" style="margin-top:12px" hidden><button class="play primary" id="rPlay" aria-label="Play for everyone">&#9654;</button><button id="rBack">Back to start</button></div>
     <div class="row" style="margin-top:10px"><span class="time" id="rStatus"></span><button id="rSync" hidden>Resync</button></div>
+    <div class="time" id="rDbg" hidden style="font-family:monospace;font-size:12px"></div>
     <ul class="singers" id="singers"></ul>
     <label class="form">Earbud delay <span id="rLatV"></span><input type="range" id="rLat" min="0" max="400" step="10" aria-label="Earbud delay"></label>
     <div class="row" style="margin-top:12px"><button id="rLeave">Leave</button></div>
@@ -350,6 +351,8 @@ if(FAKE||/[?&]debug=1/.test(location.search))window.__bt=()=>({clock:room&&room.
 if(FAKE||/[?&]debug=1/.test(location.search))window.__room=()=>({ct:audio.currentTime,now:Date.now(),playing,rate:audio.playbackRate,solo,song:cur&&cur.id,tr,want:rstate&&rstate.at!=null?((+rstate.beat||0)<=0?0:(track?track.lead+rstate.beat/track.bps:0))+(Date.now()-rstate.at)/1000:null});
 const saveR=()=>{store.room=R;save()};
 // Bluetooth earbuds play late; this phone plays that much earlier to make up for it
+if(/[?&]debug=1/.test(location.search)){$('rDbg').hidden=false;setInterval(()=>{if(!room)return;const c=room.clock&&room.clock()||{};
+ $('rDbg').textContent=`clock ${c.offset} ms, rtt ${c.rtt} ms (${c.n}), fb ${c.firebase} | off ${playing&&follow.d!=null?Math.round(follow.d*1000):'-'} ms, rate ${audio.playbackRate.toFixed(3)}`},500)}
 let lat=Math.max(0,Math.min(400,+store.lat||0));
 const showLat=()=>{$('rLat').value=lat;$('rLatV').textContent=lat+' ms'};showLat();
 $('rLat').addEventListener('input',e=>{lat=+e.target.value;store.lat=lat;save();showLat()});
@@ -441,7 +444,7 @@ function applyState(st){
  else follow(st);
 }
 async function follow(st){
- const tok=++followTok;roomWait=true;clearInterval(syncT);if(!playing)btn('wait');
+ const tok=++followTok;if(room.resync)room.resync();roomWait=true;clearInterval(syncT);if(!playing)btn('wait');
  let t;try{t=await render()}catch(e){return}
  if(tok!==followTok)return;
  if(t.key!==trackKey())return follow(st);
@@ -458,7 +461,7 @@ async function follow(st){
  roomWait=false;playing=true;clearInterval(timer);timer=setInterval(tick,100);btn('pause');
  syncT=setInterval(()=>{
   if(tok!==followTok||!playing||audio.paused){clearInterval(syncT);return}
-  const d=want()-audio.currentTime;
+  const d=want()-audio.currentTime;follow.d=d;
   if(Math.abs(d)>.08){audio.currentTime=want()+.02;audio.playbackRate=1}
   else audio.playbackRate=Math.abs(d)<.012?1:1+Math.max(-.05,Math.min(.05,d*1.5));
  },400);
