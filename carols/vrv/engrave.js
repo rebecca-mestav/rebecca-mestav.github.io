@@ -45,5 +45,60 @@ window.Engrave=(()=>{
     queue=job.catch(()=>{});
     return job;
   }
-  return {load,svgs};
+  // Keep one verse's words: a note with that verse keeps only it; a note with a single verse
+  // (a refrain everyone sings) keeps it; others lose their words.
+  function oneVerse(text,v){
+    const doc=new DOMParser().parseFromString(text,'text/xml'),NS='http://www.music-encoding.org/ns/mei';
+    for(const n of Array.from(doc.getElementsByTagNameNS(NS,'note'))){
+      const vs=Array.from(n.childNodes).filter(c=>c.localName==='verse');if(!vs.length)continue;
+      const keep=vs.find(x=>x.getAttribute('n')===String(v))||(vs.length===1?vs[0]:null);
+      vs.forEach(x=>{if(x!==keep)n.removeChild(x)});
+      if(keep){keep.setAttribute('n','1');for(const l of Array.from(keep.getElementsByTagNameNS(NS,'label')))l.parentNode.removeChild(l)}
+    }
+    return new XMLSerializer().serializeToString(doc);
+  }
+
+  // A count-in bar in front: one x note per click, labelled with the beat numbers.
+  function addCount(text,c){
+    const doc=new DOMParser().parseFromString(text,'text/xml'),NS='http://www.music-encoding.org/ns/mei';
+    const first=doc.getElementsByTagNameNS(NS,'measure')[0];if(!first)return text;
+    const m=first.cloneNode(true);m.setAttribute('n','0');m.setAttribute('metcon','false');m.removeAttribute('xml:id');
+    for(const e of Array.from(m.childNodes))if(e.nodeType===1&&e.localName!=='staff')m.removeChild(e);
+    let done=false;
+    for(const st of Array.from(m.getElementsByTagNameNS(NS,'staff'))){
+      st.removeAttribute('xml:id');
+      const layers=Array.from(st.childNodes).filter(e=>e.localName==='layer');
+      for(const l of layers){
+        const real=!done&&Array.from(l.getElementsByTagNameNS(NS,'note')).some(n=>n.getAttribute('type')!=='lyrcarrier');
+        if(!real){st.removeChild(l);continue}
+        done=true;l.removeAttribute('xml:id');while(l.firstChild)l.removeChild(l.firstChild);
+        const treble=st.getAttribute('n')==='1';
+        c.labels.forEach((lab,i)=>{const n=doc.createElementNS(NS,'note');n.setAttribute('xml:id','cnt'+i);n.setAttribute('dur',c.dur);
+          n.setAttribute('pname',treble?'b':'d');n.setAttribute('oct',treble?'4':'3');n.setAttribute('head.shape','x');n.setAttribute('stem.len','0');
+          const v=doc.createElementNS(NS,'verse');v.setAttribute('n','1');const y=doc.createElementNS(NS,'syl');y.textContent=lab;v.appendChild(y);n.appendChild(v);l.appendChild(n)});
+      }
+      if(!st.getElementsByTagNameNS(NS,'layer').length)m.removeChild(st);
+    }
+    first.parentNode.insertBefore(m,first);
+    return new XMLSerializer().serializeToString(doc);
+  }
+  // One part on a single endless line, one verse of words, plus when each note starts.
+  // -> {svg, times:[{q (quarter beats from the first note), on:[ids]}]}
+  function line(carol,o){
+    const job=queue.then(async()=>{
+      const [tk,text]=await Promise.all([load(),getMei(carol.id)]);
+      tk.setOptions({scale:40,breaks:'none',spacingLinear:.45,lyricWordSpace:2.4,footer:'none',header:'none',mnumInterval:1,lyricSize:4.6,
+        pageWidth:60000,pageHeight:3000,adjustPageHeight:true,adjustPageWidth:true,
+        pageMarginLeft:40,pageMarginRight:400,pageMarginTop:20,pageMarginBottom:20,transpose:transposeTo(carol,o.tr|0)});
+      let mei=oneVerse(meiParts(text,o.part||'S',true,DOMParser,XMLSerializer),o.verse||1);if(o.count)mei=addCount(mei,o.count);tk.loadData(mei);
+      // notes that only continue a tie: the singer keeps holding, so they are not new notes
+      const tied=[...mei.matchAll(/<note\b[^>]*>/g)].map(m=>m[0]).filter(t=>/\stie="[mt]"/.test(t)).map(t=>(t.match(/xml:id="([^"]+)"/)||[])[1]).filter(Boolean);
+      const svg=tk.renderToSVG(1).replace(/<g [^>]*class="mNum[^"]*"[^>]*>\s*<text[^>]*>\s*(<tspan[^>]*>\s*)*0\s*(<\/tspan>\s*)*<\/text>\s*<\/g>/g,'');
+      let tm=tk.renderToTimemap();if(typeof tm==='string')tm=JSON.parse(tm);
+      return {svg,tied,times:tm.filter(e=>e.on&&e.on.length).map(e=>({q:e.qstamp,on:e.on}))};
+    });
+    queue=job.catch(()=>{});
+    return job;
+  }
+  return {load,svgs,line};
 })();
