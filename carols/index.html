@@ -542,10 +542,10 @@ function flBall(q){
  const a=S[j],n=S[j+1],k=fl.k,d=Math.max(10,Math.round(4.2*k)),y0=fl.top+fl.base*k-d-4;
  let x=a.bx,h=0;
  if(n&&q>=a.q){
-  // a real bounce: the ball leaves the note going up and a constant downward pull, worked out for this
-  // note's length, brings it down onto the next note exactly when that note starts (a parabola in time:
-  // fastest at the note, slowing to a stop at the top). Longer notes bounce higher.
-  const dur=n.q-a.q,f=Math.min(1,(q-a.q)/dur),peak=(y0-2)*Math.min(1,.25+.75*dur/fl.maxHop);
+  // every bounce reaches the same height, like a sing-along ball. Within one bounce the pull downward is
+  // constant (a true parabola: fastest at the notes, slowing to a stop at the top); it is stronger for short
+  // notes and gentler for long ones, so the ball always lands exactly as the next note starts.
+  const dur=n.q-a.q,f=Math.min(1,(q-a.q)/dur),peak=Math.min(y0-2,d*4.5);
   x=a.bx+(n.bx-a.bx)*f;h=4*f*(1-f)*peak}
  ball.style.width=ball.style.height=d+'px';
  ball.style.transform=`translate(${x*k-fl.x-d/2}px,${y0-Math.max(0,h)}px)`;ball.hidden=false;
