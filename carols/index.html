@@ -315,7 +315,7 @@ let room=null,rstate=null,applying=false,roomWait=false,syncT=null,followTok=0;
 const R=Object.assign({name:'',code:'taylor',part:'S'},store.room||{});
 $('rName').value=R.name;$('rCode').value=R.code;$('rPart').value=R.part;
 if((FB&&FBOK)||FAKE)$('roomPanel').hidden=false;
-if(FAKE)window.__room=()=>({ct:audio.currentTime,now:Date.now(),playing,rate:audio.playbackRate,solo,song:cur&&cur.id,tr,want:rstate&&rstate.at!=null?((+rstate.beat||0)<=0?0:(track?track.lead+rstate.beat/track.bps:0))+(Date.now()-rstate.at)/1000:null});
+if(FAKE||/[?&]debug=1/.test(location.search))window.__room=()=>({ct:audio.currentTime,now:Date.now(),playing,rate:audio.playbackRate,solo,song:cur&&cur.id,tr,want:rstate&&rstate.at!=null?((+rstate.beat||0)<=0?0:(track?track.lead+rstate.beat/track.bps:0))+(Date.now()-rstate.at)/1000:null});
 const saveR=()=>{store.room=R;save()};
 const PN={S:'Soprano',A:'Alto',T:'Tenor',B:'Bass','':'All parts'};
 $('rPart').addEventListener('change',e=>{R.part=e.target.value;saveR();if(room){room.setMe({part:R.part});solo=R.part||null;applyMix();changed()}});
