@@ -509,14 +509,14 @@ async function flDraw(key,part,v,withCount){
  // zoom so about two bars fit across, but no bigger than the height allows
  const ws=fl.ms.map(m=>m.r-m.l).filter(w=>w>0).sort((a,b)=>a-b),mw=ws[ws.length>>1]||200;
  fl.k=Math.max(1,Math.min(box.clientHeight*.78/H,3,box.clientWidth/(2.15*mw)));fl.top=Math.max(0,(box.clientHeight-H*fl.k)*.75); // room above for the ball
- const pts=[];
+ const pts=[],tied=new Set(o.tied||[]);
  for(const t of o.times){const els=t.on.map(id=>document.getElementById(id)).filter(e=>e&&e.matches('g.note,g.chord,g.rest,g.space'));
   if(!els.length)continue;
   const xs=els.filter(e=>!e.matches('g.space')).map(e=>e.getBoundingClientRect().left-r0.left);
   const mi=mels.indexOf(els[0].closest('g.measure')),lit=els.filter(e=>e.matches('g.note'));
   // where the ball lands: the middle of your own note (or rest) at this moment
   const own=els.find(e=>e.matches('g.rest')||e.matches('g.note:not(.lyrcarrier)'));let bx=null;
-  if(own){const r=(own.querySelector('g.notehead')||own).getBoundingClientRect();bx=(r.left+r.right)/2-r0.left}
+  if(own&&!tied.has(own.id)){const r=(own.querySelector('g.notehead')||own).getBoundingClientRect();bx=(r.left+r.right)/2-r0.left}
   pts.push({q:t.q,x:xs.length?Math.min(...xs):null,m:mi,lit,bx})}
  fl.base=Math.min(...[...svg.querySelectorAll('g.staff')].map(e=>e.getBoundingClientRect().top-r0.top));
  for(let i=0;i<pts.length;i++)if(pts[i].x==null)pts[i].x=i?pts[i-1].x:0;

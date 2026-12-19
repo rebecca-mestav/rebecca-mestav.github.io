@@ -91,9 +91,11 @@ window.Engrave=(()=>{
         pageWidth:60000,pageHeight:3000,adjustPageHeight:true,adjustPageWidth:true,
         pageMarginLeft:40,pageMarginRight:400,pageMarginTop:20,pageMarginBottom:20,transpose:transposeTo(carol,o.tr|0)});
       let mei=oneVerse(meiParts(text,o.part||'S',true,DOMParser,XMLSerializer),o.verse||1);if(o.count)mei=addCount(mei,o.count);tk.loadData(mei);
+      // notes that only continue a tie: the singer keeps holding, so they are not new notes
+      const tied=[...mei.matchAll(/<note\b[^>]*>/g)].map(m=>m[0]).filter(t=>/\stie="[mt]"/.test(t)).map(t=>(t.match(/xml:id="([^"]+)"/)||[])[1]).filter(Boolean);
       const svg=tk.renderToSVG(1).replace(/<g [^>]*class="mNum[^"]*"[^>]*>\s*<text[^>]*>\s*(<tspan[^>]*>\s*)*0\s*(<\/tspan>\s*)*<\/text>\s*<\/g>/g,'');
       let tm=tk.renderToTimemap();if(typeof tm==='string')tm=JSON.parse(tm);
-      return {svg,times:tm.filter(e=>e.on&&e.on.length).map(e=>({q:e.qstamp,on:e.on}))};
+      return {svg,tied,times:tm.filter(e=>e.on&&e.on.length).map(e=>({q:e.qstamp,on:e.on}))};
     });
     queue=job.catch(()=>{});
     return job;
