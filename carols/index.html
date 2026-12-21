@@ -79,7 +79,7 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
 #follow g.now g.syl{transform:scale(1.12);fill:var(--fc)}
 #follow g.mNum{display:none}
 #fBall{position:absolute;left:0;top:0;border-radius:50%;background:var(--fc);box-shadow:0 2px 4px #0003;pointer-events:none}
-#follow g.note.now:not(.lyrcarrier)>g.notehead,#follow g.note.now:not(.lyrcarrier)>g.notehead use{fill:var(--fc)}
+#follow g.note.now.mine>g.notehead,#follow g.note.now.mine>g.notehead use{fill:var(--fc)}
 </style>
 </head>
 <body>
@@ -492,6 +492,8 @@ async function follow(st){
 const FL=matchMedia('(orientation: landscape) and (max-height: 520px) and (pointer: coarse)'),FLQ=/[?&]follow=1/.test(location.search);
 const fl={key:'',pts:null,k:1,x:0,lit:[],raf:0,w:0,off:0},fBall=$('fBall');
 const flPart=()=>(room?R.part:solo)||'S';
+// the parts ticked for the sheet music, plus the part the ball follows
+const flMask=p=>'SATB'.split('').filter(k=>k===p||(parts()||'').includes(k)).join('');
 // some browsers update the audio position only a few times a second: fill in between with the clock,
 // and show what is coming out of the speakers now (the position minus the speaker and earbud delay)
 const flPos={ct:-1,t:0};
@@ -508,10 +510,10 @@ function flCount(){ // the count-in clicks as a bar of x notes: note value and b
  for(let j=0;j<ci.n;j++)labels.push(String(((ci.sp-ci.n+j)%ci.tn+ci.tn)%ci.tn+1));
  return {dur:String(td),labels,len:ci.n*4/td};
 }
-async function flDraw(key,part,withCount){
+async function flDraw(key,part,mask,withCount){
  fl.key=key;fl.pts=null;
  const count=withCount?flCount():null;
- let o;try{o=await Engrave.line(cur,{part,verses:nVerses,tr,count})}catch(e){fl.key='';return}
+ let o;try{o=await Engrave.line(cur,{part:mask,ball:part,verses:nVerses,tr,count})}catch(e){fl.key='';return}
  if(fl.key!==key)return;
  fl.off=count?count.len:0;fl.starts=o.starts||[fl.off];
  const box=$('fLine');box.innerHTML=o.svg;box.appendChild(fBall);const svg=box.querySelector('svg');if(!svg)return;
@@ -528,13 +530,14 @@ async function flDraw(key,part,withCount){
  // zoom so about four bars fit across, but no bigger than the height allows
  const ws=fl.ms.map(m=>m.r-m.l).filter(w=>w>0).sort((a,b)=>a-b),mw=ws[ws.length>>1]||200;
  fl.k=Math.max(1,Math.min(box.clientHeight*.78/H,3,box.clientWidth/(4.3*mw)));fl.top=Math.max(0,(box.clientHeight-H*fl.k)*.55); // room above for the ball
- const pts=[],tied=new Set(o.tied||[]);
+ const pts=[],tied=new Set(o.tied||[]),mine=new Set(o.mine||[]);
+ mine.forEach(id=>{const e=document.getElementById(id);if(e)e.classList.add('mine')});
  for(const t of o.times){const els=t.on.map(id=>document.getElementById(id)).filter(e=>e&&e.matches('g.note,g.chord,g.rest,g.space'));
   if(!els.length)continue;
   const xs=els.filter(e=>!e.matches('g.space')).map(e=>e.getBoundingClientRect().left-r0.left);
   const mi=mels.indexOf(els[0].closest('g.measure')),lit=els.filter(e=>e.matches('g.note'));
   // where the ball lands: the middle of your own note (or rest) at this moment
-  const own=els.find(e=>e.matches('g.rest')||e.matches('g.note:not(.lyrcarrier)'));let bx=null;
+  const own=els.find(e=>mine.has(e.id));let bx=null;
   if(own&&!tied.has(own.id)){const r=(own.querySelector('g.notehead')||own).getBoundingClientRect();bx=(r.left+r.right)/2-r0.left}
   pts.push({q:t.q,x:xs.length?Math.min(...xs):null,m:mi,lit,bx})}
  fl.base=Math.min(...[...svg.querySelectorAll('g.staff')].map(e=>e.getBoundingClientRect().top-r0.top));
@@ -556,10 +559,10 @@ function flBall(q){
 function flFrame(){
  fl.raf=requestAnimationFrame(flFrame);
  if(!cur)return;
- const b=flBeat(),v=flVerse(b),part=flPart(),withCount=countOn(),key=[cur.id,part,tr,withCount].join('|');
+ const b=flBeat(),v=flVerse(b),part=flPart(),withCount=countOn(),mask=flMask(part),key=[cur.id,part,mask,tr,withCount].join('|');
  $('fHead').textContent=`${cur.title} · ${PN[part]}${nVerses>1?` · Verse ${v} of ${nVerses}`:''}`;
  $('follow').style.setProperty('--fc',`var(--${part})`);
- if(key!==fl.key){fBall.hidden=true;flDraw(key,part,withCount);return}
+ if(key!==fl.key){fBall.hidden=true;flDraw(key,part,mask,withCount);return}
  const pts=fl.pts,svg=$('fLine').querySelector('svg');if(!pts||!pts.length||!svg)return;
  // position in the drawn line: the count-in bar (if any) comes first
  // where we are on the line: each verse follows the last; between verses (the pause the audio leaves) wait at the end

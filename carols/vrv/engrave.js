@@ -118,7 +118,14 @@ window.Engrave=(()=>{
       const times=tm.filter(e=>e.on&&e.on.length).map(e=>({q:e.qstamp,on:e.on}));
       // where each verse starts on the line
       const starts=[];for(let v=1;v<=n;v++){const t=times.find(t=>t.on.some(id=>v>1?id.endsWith('_v'+v):!/^cnt/.test(id)&&!/_v\d+$/.test(id)));starts.push(t?t.q:0)}
-      return {svg,tied,times,starts};
+      // the notes and rests of the part the ball follows (o.ball: S, A, T or B)
+      const mine=[];if(o.ball){const NS='http://www.music-encoding.org/ns/mei',d=new DOMParser().parseFromString(text,'text/xml');
+        const [sn,ln]={S:['1','1'],A:['1','2'],T:['2','1'],B:['2','2']}[o.ball];
+        for(const st of Array.from(d.getElementsByTagNameNS(NS,'staff')))if(st.getAttribute('n')===sn)
+          for(const l of Array.from(st.childNodes))if(l.localName==='layer'&&l.getAttribute('n')===ln)
+            for(const e of Array.from(l.getElementsByTagName('*')))if(/^(note|rest|chord)$/.test(e.localName)&&e.getAttribute('xml:id')){
+              const id=e.getAttribute('xml:id');mine.push(id);for(let v=2;v<=n;v++)mine.push(id+'_v'+v)}}
+      return {svg,tied,times,starts,mine};
     });
     queue=job.catch(()=>{});
     return job;
