@@ -82,6 +82,26 @@ window.Engrave=(()=>{
     first.parentNode.insertBefore(m,first);
     return new XMLSerializer().serializeToString(doc);
   }
+
+  // All verses one after another on one line, each with only its own words. Copies get ids ending _v2, _v3...
+  function allVerses(text,n){
+    const NS='http://www.music-encoding.org/ns/mei',P=new DOMParser();
+    const doc=P.parseFromString(oneVerse(text,1),'text/xml'),ms=()=>Array.from(doc.getElementsByTagNameNS(NS,'measure'));
+    const parent=ms()[0].parentNode;
+    const dbl=()=>{const all=ms(),last=all[all.length-1];last.setAttribute('right','dbl')};
+    for(let v=2;v<=n;v++){
+      dbl();
+      const d2=P.parseFromString(oneVerse(text,v),'text/xml');
+      for(const m of Array.from(d2.getElementsByTagNameNS(NS,'measure'))){
+        for(const e of [m,...m.getElementsByTagName('*')]){
+          const id=e.getAttribute('xml:id');if(id)e.setAttribute('xml:id',id+'_v'+v);
+          for(const a of ['startid','endid'])if(e.getAttribute(a))e.setAttribute(a,e.getAttribute(a)+'_v'+v);
+        }
+        parent.appendChild(doc.importNode(m,true));
+      }
+    }
+    return new XMLSerializer().serializeToString(doc);
+  }
   // One part on a single endless line, one verse of words, plus when each note starts.
   // -> {svg, times:[{q (quarter beats from the first note), on:[ids]}]}
   function line(carol,o){
@@ -90,12 +110,15 @@ window.Engrave=(()=>{
       tk.setOptions({scale:40,breaks:'none',spacingLinear:.6,lyricWordSpace:3.2,footer:'none',header:'none',mnumInterval:1,lyricSize:4.6,
         pageWidth:60000,pageHeight:3000,adjustPageHeight:true,adjustPageWidth:true,
         pageMarginLeft:40,pageMarginRight:400,pageMarginTop:20,pageMarginBottom:20,transpose:transposeTo(carol,o.tr|0)});
-      let mei=oneVerse(meiParts(text,o.part||'S',true,DOMParser,XMLSerializer),o.verse||1);if(o.count)mei=addCount(mei,o.count);tk.loadData(mei);
+      const n=o.verses||1,base=meiParts(text,o.part||'S',true,DOMParser,XMLSerializer);let mei=n>1?allVerses(base,n):oneVerse(base,o.verse||1);if(o.count)mei=addCount(mei,o.count);tk.loadData(mei);
       // notes that only continue a tie: the singer keeps holding, so they are not new notes
       const tied=[...mei.matchAll(/<note\b[^>]*>/g)].map(m=>m[0]).filter(t=>/\stie="[mt]"/.test(t)).map(t=>(t.match(/xml:id="([^"]+)"/)||[])[1]).filter(Boolean);
       const svg=tk.renderToSVG(1).replace(/<g [^>]*class="mNum[^"]*"[^>]*>\s*<text[^>]*>\s*(<tspan[^>]*>\s*)*0\s*(<\/tspan>\s*)*<\/text>\s*<\/g>/g,'');
       let tm=tk.renderToTimemap();if(typeof tm==='string')tm=JSON.parse(tm);
-      return {svg,tied,times:tm.filter(e=>e.on&&e.on.length).map(e=>({q:e.qstamp,on:e.on}))};
+      const times=tm.filter(e=>e.on&&e.on.length).map(e=>({q:e.qstamp,on:e.on}));
+      // where each verse starts on the line
+      const starts=[];for(let v=1;v<=n;v++){const t=times.find(t=>t.on.some(id=>v>1?id.endsWith('_v'+v):!/^cnt/.test(id)&&!/_v\d+$/.test(id)));starts.push(t?t.q:0)}
+      return {svg,tied,times,starts};
     });
     queue=job.catch(()=>{});
     return job;
