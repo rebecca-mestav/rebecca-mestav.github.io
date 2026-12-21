@@ -76,7 +76,7 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
 #fLine{flex:1;position:relative;overflow:hidden}
 #fLine>svg{position:absolute;left:0;top:0;transform-origin:0 0}
 #follow g.syl{transform-box:fill-box;transform-origin:50% 60%;transition:transform .12s}
-#follow g.now g.syl{transform:scale(1.15);font-weight:700;fill:var(--fc)}
+#follow g.now g.syl{transform:scale(1.12);fill:var(--fc)}
 #follow g.mNum{display:none}
 #fBall{position:absolute;left:0;top:0;border-radius:50%;background:var(--fc);box-shadow:0 2px 4px #0003;pointer-events:none}
 #follow g.note.now:not(.lyrcarrier)>g.notehead,#follow g.note.now:not(.lyrcarrier)>g.notehead use{fill:var(--fc)}
@@ -515,6 +515,10 @@ async function flDraw(key,part,v,withCount){
  if(fl.key!==key)return;
  fl.off=count?count.len:0;
  const box=$('fLine');box.innerHTML=o.svg;box.appendChild(fBall);const svg=box.querySelector('svg');if(!svg)return;
+ // held notes: draw the line at hyphen height, as a long dash, instead of an underscore
+ {const rs=[...svg.querySelectorAll('g.syl>rect')],cnt={};rs.filter(r=>+r.getAttribute('width')<150).forEach(r=>{const y=r.getAttribute('y');cnt[y]=(cnt[y]||0)+1});
+  const hy=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0];
+  if(hy!=null)rs.forEach(r=>{if(+r.getAttribute('y')>+hy+5){r.setAttribute('y',hy);r.setAttribute('height','22')}})}
  svg.style.transform='none';const r0=svg.getBoundingClientRect(),H=r0.height||1;
  const mels=[...svg.querySelectorAll('g.measure')];
  fl.ms=mels.map(m=>{const r=m.querySelector('g.staff')?.getBoundingClientRect()||m.getBoundingClientRect();return {l:r.left-r0.left,r:r.right-r0.left}});
