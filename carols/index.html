@@ -518,7 +518,10 @@ async function flDraw(key,part,v,withCount){
  // held notes: draw the line at hyphen height, as a long dash, instead of an underscore
  {const rs=[...svg.querySelectorAll('g.syl>rect')],cnt={};rs.filter(r=>+r.getAttribute('width')<150).forEach(r=>{const y=r.getAttribute('y');cnt[y]=(cnt[y]||0)+1});
   const hy=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0];
-  if(hy!=null)rs.forEach(r=>{if(+r.getAttribute('y')>+hy+5){r.setAttribute('y',hy);r.setAttribute('height','22')}})}
+  if(hy!=null)rs.forEach(r=>{if(+r.getAttribute('y')>+hy+5){r.setAttribute('y',hy);r.setAttribute('height','22');
+   // start the dash clear of the word and any punctuation after it
+   const t=r.parentNode.querySelector('text');if(t){try{const bb=t.getBBox(),x0=+r.getAttribute('x'),x1=x0+ +r.getAttribute('width'),nx=Math.max(x0,bb.x+bb.width+70);
+    if(x1-nx<60)r.remove();else{r.setAttribute('x',nx);r.setAttribute('width',x1-nx)}}catch(e){}}}})}
  svg.style.transform='none';const r0=svg.getBoundingClientRect(),H=r0.height||1;
  const mels=[...svg.querySelectorAll('g.measure')];
  fl.ms=mels.map(m=>{const r=m.querySelector('g.staff')?.getBoundingClientRect()||m.getBoundingClientRect();return {l:r.left-r0.left,r:r.right-r0.left}});
@@ -536,7 +539,8 @@ async function flDraw(key,part,v,withCount){
   pts.push({q:t.q,x:xs.length?Math.min(...xs):null,m:mi,lit,bx})}
  fl.base=Math.min(...[...svg.querySelectorAll('g.staff')].map(e=>e.getBoundingClientRect().top-r0.top));
  for(let i=0;i<pts.length;i++)if(pts[i].x==null)pts[i].x=i?pts[i-1].x:0;
- fl.pts=pts;fl.hop=pts.filter(p=>p.bx!=null);fl.w=r0.width;fl.x=-1;
+ fl.pts=pts;fl.hop=pts.filter(p=>p.bx!=null);
+ {const mq=[];pts.forEach(p=>{if(p.m>=0&&!mq[p.m])mq[p.m]={q:p.q,x:fl.ms[p.m].l,end:fl.ms[p.m].r}});fl.mq=mq.filter(Boolean)}fl.w=r0.width;fl.x=-1;
 }
 function flBall(q){
  // the ball bounces above the staff from each of your notes to the next, taking the whole note to do it:
@@ -561,10 +565,15 @@ function flFrame(){
  const q=b-(v-1)*verseLen+fl.off,started=playing&&(b>-fl.off-1e-6||!fl.off);
  let i=0;while(i+1<pts.length&&pts[i+1].q<=q+1e-6)i++;
  const a=pts[i],W=$('fLine').clientWidth,ms=fl.ms,cm=ms[a.m];
- // slide smoothly with the music, keeping the note being sung about a third of the way across
- {const nn=pts[i+1],f=nn&&q>a.q?Math.min(1,(q-a.q)/(nn.q-a.q)):0,xx=q<0?pts[0].x:a.x+(nn?(nn.x-a.x)*f:0);
-  const X=Math.max(0,Math.min(fl.w*fl.k-W*.5,xx*fl.k-W*.3));
-  if(Math.abs(X-fl.x)>.3){fl.x=X;svg.style.transform=`translate(${-X}px,${fl.top}px) scale(${fl.k})`}}
+ // slide at a steady speed: within each bar the music moves evenly with time (bar line to bar line),
+ // and the speed eases gently from one bar to the next
+ {const M=fl.mq;let xx=0;
+  if(M&&M.length){let m=0;while(m+1<M.length&&M[m+1].q<=q)m++;const A=M[m],B=M[m+1]||{q:A.q+Math.max(1,A.len),x:A.end};
+   xx=q<A.q?A.x:A.x+(B.x-A.x)*Math.min(1,(q-A.q)/(B.q-A.q))}
+  const T=Math.max(0,Math.min(fl.w*fl.k-W*.5,xx*fl.k-W*.25)),now=performance.now();
+  if(fl.x<0||!playing)fl.sx=T;else fl.sx+=(T-fl.sx)*(1-Math.exp(-Math.min(.1,(now-(fl.lt||now))/1000)/.8));
+  fl.lt=now;const X=Math.round(fl.sx);
+  if(X!==fl.x){fl.x=X;svg.style.transform=`translate(${-X}px,${fl.top}px) scale(${fl.k})`}}
  const lit=q<0||!started&&!playing&&q<=fl.off?[]:a.lit;
  if(lit!==fl.lit){fl.lit.forEach(e=>e.classList.remove('now'));lit.forEach(e=>e.classList.add('now'));fl.lit=lit}
  flBall(q<0?-1:q);
