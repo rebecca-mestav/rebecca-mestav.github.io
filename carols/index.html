@@ -79,7 +79,7 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
 #follow g.now g.syl{transform:scale(1.12);fill:var(--fc)}
 #follow g.mNum{display:none}
 #fBall{position:absolute;left:0;top:0;border-radius:50%;background:var(--fc);box-shadow:0 2px 4px #0003;pointer-events:none}
-#follow g.note.now:not(.lyrcarrier)>g.notehead,#follow g.note.now:not(.lyrcarrier)>g.notehead use{fill:var(--fc)}
+#follow g.note.now.mine>g.notehead,#follow g.note.now.mine>g.notehead use{fill:var(--fc)}
 </style>
 </head>
 <body>
@@ -492,6 +492,8 @@ async function follow(st){
 const FL=matchMedia('(orientation: landscape) and (max-height: 520px) and (pointer: coarse)'),FLQ=/[?&]follow=1/.test(location.search);
 const fl={key:'',pts:null,k:1,x:0,lit:[],raf:0,w:0,off:0},fBall=$('fBall');
 const flPart=()=>(room?R.part:solo)||'S';
+// the parts ticked for the sheet music (your part if none are ticked)
+const flMask=p=>parts()||p;
 // some browsers update the audio position only a few times a second: fill in between with the clock,
 // and show what is coming out of the speakers now (the position minus the speaker and earbud delay)
 const flPos={ct:-1,t:0};
@@ -508,35 +510,40 @@ function flCount(){ // the count-in clicks as a bar of x notes: note value and b
  for(let j=0;j<ci.n;j++)labels.push(String(((ci.sp-ci.n+j)%ci.tn+ci.tn)%ci.tn+1));
  return {dur:String(td),labels,len:ci.n*4/td};
 }
-async function flDraw(key,part,v,withCount){
+async function flDraw(key,part,mask,withCount){
  fl.key=key;fl.pts=null;
  const count=withCount?flCount():null;
- let o;try{o=await Engrave.line(cur,{part,verse:v,tr,count})}catch(e){fl.key='';return}
+ let o;try{o=await Engrave.line(cur,{part:mask,ball:part,verses:nVerses,tr,count})}catch(e){fl.key='';return}
  if(fl.key!==key)return;
- fl.off=count?count.len:0;
+ fl.off=count?count.len:0;fl.starts=o.starts||[fl.off];
  const box=$('fLine');box.innerHTML=o.svg;box.appendChild(fBall);const svg=box.querySelector('svg');if(!svg)return;
  // held notes: draw the line at hyphen height, as a long dash, instead of an underscore
  {const rs=[...svg.querySelectorAll('g.syl>rect')],cnt={};rs.filter(r=>+r.getAttribute('width')<150).forEach(r=>{const y=r.getAttribute('y');cnt[y]=(cnt[y]||0)+1});
   const hy=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0];
-  if(hy!=null)rs.forEach(r=>{if(+r.getAttribute('y')>+hy+5){r.setAttribute('y',hy);r.setAttribute('height','22')}})}
+  if(hy!=null)rs.forEach(r=>{if(+r.getAttribute('y')>+hy+5){r.setAttribute('y',hy);r.setAttribute('height','22');
+   // start the dash clear of the word and any punctuation after it
+   const t=r.parentNode.querySelector('text');if(t){try{const bb=t.getBBox(),x0=+r.getAttribute('x'),x1=x0+ +r.getAttribute('width'),nx=Math.max(x0,bb.x+bb.width+70);
+    if(x1-nx<60)r.remove();else{r.setAttribute('x',nx);r.setAttribute('width',x1-nx)}}catch(e){}}}})}
  svg.style.transform='none';const r0=svg.getBoundingClientRect(),H=r0.height||1;
  const mels=[...svg.querySelectorAll('g.measure')];
  fl.ms=mels.map(m=>{const r=m.querySelector('g.staff')?.getBoundingClientRect()||m.getBoundingClientRect();return {l:r.left-r0.left,r:r.right-r0.left}});
  // zoom so about four bars fit across, but no bigger than the height allows
  const ws=fl.ms.map(m=>m.r-m.l).filter(w=>w>0).sort((a,b)=>a-b),mw=ws[ws.length>>1]||200;
  fl.k=Math.max(1,Math.min(box.clientHeight*.78/H,3,box.clientWidth/(4.3*mw)));fl.top=Math.max(0,(box.clientHeight-H*fl.k)*.55); // room above for the ball
- const pts=[],tied=new Set(o.tied||[]);
+ const pts=[],tied=new Set(o.tied||[]),mine=new Set(o.mine||[]);
+ mine.forEach(id=>{const e=document.getElementById(id);if(e)e.classList.add('mine')});
  for(const t of o.times){const els=t.on.map(id=>document.getElementById(id)).filter(e=>e&&e.matches('g.note,g.chord,g.rest,g.space'));
   if(!els.length)continue;
   const xs=els.filter(e=>!e.matches('g.space')).map(e=>e.getBoundingClientRect().left-r0.left);
   const mi=mels.indexOf(els[0].closest('g.measure')),lit=els.filter(e=>e.matches('g.note'));
   // where the ball lands: the middle of your own note (or rest) at this moment
-  const own=els.find(e=>e.matches('g.rest')||e.matches('g.note:not(.lyrcarrier)'));let bx=null;
+  const own=els.find(e=>mine.has(e.id));let bx=null;
   if(own&&!tied.has(own.id)){const r=(own.querySelector('g.notehead')||own).getBoundingClientRect();bx=(r.left+r.right)/2-r0.left}
   pts.push({q:t.q,x:xs.length?Math.min(...xs):null,m:mi,lit,bx})}
  fl.base=Math.min(...[...svg.querySelectorAll('g.staff')].map(e=>e.getBoundingClientRect().top-r0.top));
  for(let i=0;i<pts.length;i++)if(pts[i].x==null)pts[i].x=i?pts[i-1].x:0;
- fl.pts=pts;fl.hop=pts.filter(p=>p.bx!=null);fl.w=r0.width;fl.x=-1;
+ fl.pts=pts;fl.hop=pts.filter(p=>p.bx!=null);
+ {const mq=[];pts.forEach(p=>{if(p.m>=0&&!mq[p.m])mq[p.m]={q:p.q,x:fl.ms[p.m].l,end:fl.ms[p.m].r}});fl.mq=mq.filter(Boolean)}fl.w=r0.width;fl.x=-1;
 }
 function flBall(q){
  // the ball bounces above the staff from each of your notes to the next, taking the whole note to do it:
@@ -552,19 +559,25 @@ function flBall(q){
 function flFrame(){
  fl.raf=requestAnimationFrame(flFrame);
  if(!cur)return;
- const b=flBeat(),v=flVerse(b),part=flPart(),withCount=countOn()&&v===1,key=[cur.id,part,v,tr,withCount].join('|');
+ const b=flBeat(),v=flVerse(b),mp=flPart(),mk=flMask(mp),part=mk.includes(mp)?mp:mk[0],withCount=countOn(),mask=mk,key=[cur.id,part,mask,tr,withCount].join('|');
  $('fHead').textContent=`${cur.title} · ${PN[part]}${nVerses>1?` · Verse ${v} of ${nVerses}`:''}`;
  $('follow').style.setProperty('--fc',`var(--${part})`);
- if(key!==fl.key){fBall.hidden=true;flDraw(key,part,v,withCount);return}
+ if(key!==fl.key){fBall.hidden=true;flDraw(key,part,mask,withCount);return}
  const pts=fl.pts,svg=$('fLine').querySelector('svg');if(!pts||!pts.length||!svg)return;
  // position in the drawn line: the count-in bar (if any) comes first
- const q=b-(v-1)*verseLen+fl.off,started=playing&&(b>-fl.off-1e-6||!fl.off);
+ // where we are on the line: each verse follows the last; between verses (the pause the audio leaves) wait at the end
+ const S0=fl.starts,r=b-(v-1)*verseLen,vs=S0[v-1]??fl.off,q=vs+(S0[v]!=null?Math.min(r,S0[v]-vs-1e-3):r),started=playing&&(b>-fl.off-1e-6||!fl.off);
  let i=0;while(i+1<pts.length&&pts[i+1].q<=q+1e-6)i++;
  const a=pts[i],W=$('fLine').clientWidth,ms=fl.ms,cm=ms[a.m];
- // slide smoothly with the music, keeping the note being sung about a third of the way across
- {const nn=pts[i+1],f=nn&&q>a.q?Math.min(1,(q-a.q)/(nn.q-a.q)):0,xx=q<0?pts[0].x:a.x+(nn?(nn.x-a.x)*f:0);
-  const X=Math.max(0,Math.min(fl.w*fl.k-W*.5,xx*fl.k-W*.3));
-  if(Math.abs(X-fl.x)>.3){fl.x=X;svg.style.transform=`translate(${-X}px,${fl.top}px) scale(${fl.k})`}}
+ // slide at a steady speed: within each bar the music moves evenly with time (bar line to bar line),
+ // and the speed eases gently from one bar to the next
+ {const M=fl.mq;let xx=0;
+  if(M&&M.length){let m=0;while(m+1<M.length&&M[m+1].q<=q)m++;const A=M[m],B=M[m+1]||{q:A.q+Math.max(1,A.len),x:A.end};
+   xx=q<A.q?A.x:A.x+(B.x-A.x)*Math.min(1,(q-A.q)/(B.q-A.q))}
+  const T=Math.max(0,Math.min(fl.w*fl.k-W*.5,xx*fl.k-W*.25)),now=performance.now();
+  if(fl.x<0||!playing)fl.sx=T;else fl.sx+=(T-fl.sx)*(1-Math.exp(-Math.min(.1,(now-(fl.lt||now))/1000)/.8));
+  fl.lt=now;const X=Math.round(fl.sx);
+  if(X!==fl.x){fl.x=X;svg.style.transform=`translate(${-X}px,${fl.top}px) scale(${fl.k})`}}
  const lit=q<0||!started&&!playing&&q<=fl.off?[]:a.lit;
  if(lit!==fl.lit){fl.lit.forEach(e=>e.classList.remove('now'));lit.forEach(e=>e.classList.add('now'));fl.lit=lit}
  flBall(q<0?-1:q);
