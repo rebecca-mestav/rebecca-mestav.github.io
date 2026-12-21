@@ -76,7 +76,7 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
 #fLine{flex:1;position:relative;overflow:hidden}
 #fLine>svg{position:absolute;left:0;top:0;transform-origin:0 0}
 #follow g.syl{transform-box:fill-box;transform-origin:50% 60%;transition:transform .12s}
-#follow g.now g.syl{transform:scale(1.12);fill:var(--fc)}
+#follow g.now:not(.other) g.syl{transform:scale(1.12);fill:var(--fc)}
 #follow g.mNum{display:none}
 #fBall{position:absolute;left:0;top:0;border-radius:50%;background:var(--fc);box-shadow:0 2px 4px #0003;pointer-events:none}
 #follow g.note.now.mine>g.notehead,#follow g.note.now.mine>g.notehead use,#follow g.note.now.twin>g.notehead,#follow g.note.now.twin>g.notehead use{fill:var(--fc)}
@@ -534,6 +534,13 @@ async function flDraw(key,part,mask,withCount){
  // the count-in x notes belong to everyone: the ball bounces on them too
  svg.querySelectorAll('g.note[id^="cnt"]').forEach(e=>mine.add(e.id));
  mine.forEach(id=>{const e=document.getElementById(id);if(e)e.classList.add('mine')});
+ // words on another part's staff (the men's echo) are theirs: don't light them up
+ {const sts=m=>Array.from(m.querySelectorAll('g.staff')).filter(st=>st.closest('g.measure')===m);
+  const me=Array.from(svg.querySelectorAll('g.note.mine')).find(e=>!/^cnt/.test(e.id)),mm=me&&me.closest('g.measure');
+  const k=mm?sts(mm).indexOf(me.closest('g.staff')):-1;
+  if(k>=0)svg.querySelectorAll('g.measure').forEach(m=>{if(m.querySelector('g.note[id^="cnt"]'))return;
+   const ss=sts(m);if(!ss[k]||!ss[k].querySelector('g.syl'))return; // no words on your staff here: the others' words are yours
+   ss.forEach((st,i)=>{if(i!==k)st.querySelectorAll('g.note').forEach(n=>n.classList.add('other'))})})}
  // a note two parts share is drawn once: colour whichever head is on top of yours as well
  {const hc=e=>{const r=(e.querySelector('g.notehead')||e).getBoundingClientRect();return [(r.left+r.right)/2,(r.top+r.bottom)/2]};
   svg.querySelectorAll('g.note.mine').forEach(m=>{const st=m.closest('g.staff');if(!st)return;const [x,y]=hc(m);
