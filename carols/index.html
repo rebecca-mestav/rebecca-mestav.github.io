@@ -109,6 +109,8 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
    <input type="range" id="speed" min="50" max="130" step="5" value="100" aria-label="Speed">
    <h3>Key <span id="keyv"></span></h3>
    <input type="range" id="transpose" min="-6" max="6" step="1" value="0" aria-label="Transpose by half steps">
+   <h3>Your part</h3>
+   <div class="form"><select id="rPart" aria-label="Your part"><option value="">All parts</option><option value="S">Soprano</option><option value="A">Alto</option><option value="T">Tenor</option><option value="B">Bass</option></select></div>
    <h3>Mix</h3>
    <div class="parts" id="mix"></div>
      </div>
@@ -117,7 +119,6 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
    <div class="form" id="roomForm">
     <label>Your name<input id="rName" maxlength="24" autocomplete="nickname"></label>
    </div>
-   <label class="form">Your part<select id="rPart"><option value="S">Soprano</option><option value="A">Alto</option><option value="T">Tenor</option><option value="B">Bass</option><option value="">All parts</option></select></label>
    <div id="roomOut">
     <div class="row" style="margin-top:12px"><button class="primary" id="rNew">Start a room</button></div>
     <div class="row" style="margin-top:8px"><input id="rCode" class="code" maxlength="4" placeholder="Code" aria-label="Room code" autocomplete="off" autocapitalize="characters" spellcheck="false"><button id="rJoin">Join</button></div>
@@ -359,7 +360,7 @@ const FB={apiKey:"AIzaSyBHiu9NTYzMcV7_1Le256n2UwYrZWwDZ8o",authDomain:"carols-29
 const FBOK=/(^|\.)rebeccamestav\.com$|^localhost$|^127\./.test(location.hostname);
 const FAKE=/[?&]fake=1/.test(location.search);
 let room=null,rstate=null,applying=false,roomWait=false,syncT=null,followTok=0;
-const R=Object.assign({name:'',part:'S'},store.room||{});
+const R=Object.assign({name:'',part:''},store.room||{});
 $('rName').value=R.name;$('rPart').value=R.part;
 if((FB&&FBOK)||FAKE)$('roomPanel').hidden=false;
 if(FAKE||/[?&]debug=1/.test(location.search))window.__bt=()=>({clock:room&&room.clock&&room.clock(),rstate,now:room&&room.serverNow(),b:rstate&&rstate.at!=null&&beatAt(rstate,room.serverNow()),lead:rstate&&leadFor(rstate),total,bpm:cur.bpm});
@@ -373,7 +374,7 @@ let lat=Math.max(0,Math.min(400,+store.lat||0));
 const showLat=()=>{$('rLat').value=lat;$('rLatV').textContent=lat+' ms'};showLat();
 $('rLat').addEventListener('input',e=>{lat=+e.target.value;store.lat=lat;save();showLat()});
 const PN={S:'Soprano',A:'Alto',T:'Tenor',B:'Bass','':'All parts'};
-$('rPart').addEventListener('change',e=>{R.part=e.target.value;saveR();if(room){room.setMe({part:R.part});solo=R.part||null;applyMix();changed()}});
+$('rPart').addEventListener('change',e=>{R.part=e.target.value;saveR();if(room)room.setMe({part:R.part})});
 const CODECH='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',cleanCode=v=>String(v||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);
 {const q=cleanCode(new URLSearchParams(location.search).get('room'));if(q.length===4)$('rCode').value=q}
 $('rCode').addEventListener('input',e=>{const v=cleanCode(e.target.value);if(v!==e.target.value)e.target.value=v});
@@ -414,7 +415,7 @@ async function enter(code,fresh){
  });
 }
 function inRoom(r,code){
- room=r;roomCode=code;stopAll(false);solo=R.part||null;applyMix();setURL(code);
+ room=r;roomCode=code;stopAll(false);setURL(code);
  $('rShow').textContent=code;$('rMsg').textContent='';$('rJoin').disabled=$('rNew').disabled=false;
  $('roomOut').hidden=true;$('roomForm').hidden=true;$('roomIn').hidden=false;
  room.onSingers(showSingers);
@@ -491,7 +492,7 @@ async function follow(st){
 /* ---- phone turned sideways: your part only, big, a bar at a time; a ball bounces from syllable to syllable ---- */
 const FL=matchMedia('(orientation: landscape) and (max-height: 520px) and (pointer: coarse)'),FLQ=/[?&]follow=1/.test(location.search);
 const fl={key:'',pts:null,k:1,x:0,lit:[],raf:0,w:0,off:0},fBall=$('fBall');
-const flPart=()=>(room?R.part:solo)||'S';
+const flPart=()=>R.part||solo||'S';
 // the parts ticked for the sheet music (your part if none are ticked)
 const flMask=p=>parts()||p;
 // some browsers update the audio position only a few times a second: fill in between with the clock,
