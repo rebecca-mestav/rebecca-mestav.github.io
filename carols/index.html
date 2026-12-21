@@ -552,7 +552,12 @@ async function flDraw(key,part,mask,withCount){
   // where the ball lands: the middle of your own note (or rest) at this moment
   const own=els.find(e=>mine.has(e.id));let bx=null;
   if(own&&!tied.has(own.id)){const r=(own.querySelector('g.notehead')||own).getBoundingClientRect();bx=(r.left+r.right)/2-r0.left}
-  pts.push({q:t.q,x:xs.length?Math.min(...xs):null,m:mi,lit,bx})}
+  pts.push({q:t.q,x:xs.length?Math.min(...xs):null,m:mi,lit,own:own?(tied.has(own.id)?'tie':'new'):null,bx})}
+ // your note stays lit for as long as you hold it, even while other parts move
+ {let held=[];for(const p of pts){const yours=p.lit.filter(e=>e.classList.contains('mine')||e.classList.contains('twin'));
+   if(!p.own)p.lit=[...new Set([...p.lit,...held])];
+   else if(p.own==='tie'){p.lit=[...new Set([...p.lit,...held])];held=[...held,...yours]}
+   else held=yours}}
  fl.base=Math.min(...[...svg.querySelectorAll('g.staff')].map(e=>e.getBoundingClientRect().top-r0.top));
  for(let i=0;i<pts.length;i++)if(pts[i].x==null)pts[i].x=i?pts[i-1].x:0;
  fl.pts=pts;fl.hop=pts.filter(p=>p.bx!=null);
