@@ -518,9 +518,9 @@ async function flDraw(key,part,v,withCount){
  svg.style.transform='none';const r0=svg.getBoundingClientRect(),H=r0.height||1;
  const mels=[...svg.querySelectorAll('g.measure')];
  fl.ms=mels.map(m=>{const r=m.querySelector('g.staff')?.getBoundingClientRect()||m.getBoundingClientRect();return {l:r.left-r0.left,r:r.right-r0.left}});
- // zoom so about two bars fit across, but no bigger than the height allows
+ // zoom so about four bars fit across, but no bigger than the height allows
  const ws=fl.ms.map(m=>m.r-m.l).filter(w=>w>0).sort((a,b)=>a-b),mw=ws[ws.length>>1]||200;
- fl.k=Math.max(1,Math.min(box.clientHeight*.78/H,3,box.clientWidth/(2.15*mw)));fl.top=Math.max(0,(box.clientHeight-H*fl.k)*.75); // room above for the ball
+ fl.k=Math.max(1,Math.min(box.clientHeight*.78/H,3,box.clientWidth/(4.3*mw)));fl.top=Math.max(0,(box.clientHeight-H*fl.k)*.55); // room above for the ball
  const pts=[],tied=new Set(o.tied||[]);
  for(const t of o.times){const els=t.on.map(id=>document.getElementById(id)).filter(e=>e&&e.matches('g.note,g.chord,g.rest,g.space'));
   if(!els.length)continue;
@@ -557,10 +557,10 @@ function flFrame(){
  const q=b-(v-1)*verseLen+fl.off,started=playing&&(b>-fl.off-1e-6||!fl.off);
  let i=0;while(i+1<pts.length&&pts[i+1].q<=q+1e-6)i++;
  const a=pts[i],W=$('fLine').clientWidth,ms=fl.ms,cm=ms[a.m];
- // turn the page a bar at a time (no sliding): keep the current bar and the next one in view
- if(cm){const nx=ms[a.m+1]||cm,X0=fl.x<0?0:fl.x;let X=X0;
-  if(cm.l*fl.k<X0||nx.r*fl.k>X0+W-6)X=a.m===0?0:Math.max(0,cm.l*fl.k-14);
-  if(X!==fl.x){fl.x=X;svg.style.transform=`translate(${-X}px,${fl.top}px) scale(${fl.k})`}}
+ // slide smoothly with the music, keeping the note being sung about a third of the way across
+ {const nn=pts[i+1],f=nn&&q>a.q?Math.min(1,(q-a.q)/(nn.q-a.q)):0,xx=q<0?pts[0].x:a.x+(nn?(nn.x-a.x)*f:0);
+  const X=Math.max(0,Math.min(fl.w*fl.k-W*.5,xx*fl.k-W*.3));
+  if(Math.abs(X-fl.x)>.3){fl.x=X;svg.style.transform=`translate(${-X}px,${fl.top}px) scale(${fl.k})`}}
  const lit=q<0||!started&&!playing&&q<=fl.off?[]:a.lit;
  if(lit!==fl.lit){fl.lit.forEach(e=>e.classList.remove('now'));lit.forEach(e=>e.classList.add('now'));fl.lit=lit}
  flBall(q<0?-1:q);
