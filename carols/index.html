@@ -374,8 +374,7 @@ let lat=Math.max(0,Math.min(400,+store.lat||0));
 const showLat=()=>{$('rLat').value=lat;$('rLatV').textContent=lat+' ms'};showLat();
 $('rLat').addEventListener('input',e=>{lat=+e.target.value;store.lat=lat;save();showLat()});
 const PN={S:'Soprano',A:'Alto',T:'Tenor',B:'Bass','':'All parts'};
-$('rPart').addEventListener('change',e=>{R.part=e.target.value;saveR();if(room)room.setMe({part:R.part});solo=R.part||null;applyMix();changed()});
-solo=R.part||null;applyMix();
+$('rPart').addEventListener('change',e=>{R.part=e.target.value;saveR();if(room)room.setMe({part:R.part})});
 const CODECH='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',cleanCode=v=>String(v||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);
 {const q=cleanCode(new URLSearchParams(location.search).get('room'));if(q.length===4)$('rCode').value=q}
 $('rCode').addEventListener('input',e=>{const v=cleanCode(e.target.value);if(v!==e.target.value)e.target.value=v});
@@ -416,7 +415,7 @@ async function enter(code,fresh){
  });
 }
 function inRoom(r,code){
- room=r;roomCode=code;stopAll(false);solo=R.part||null;applyMix();setURL(code);
+ room=r;roomCode=code;stopAll(false);setURL(code);
  $('rShow').textContent=code;$('rMsg').textContent='';$('rJoin').disabled=$('rNew').disabled=false;
  $('roomOut').hidden=true;$('roomForm').hidden=true;$('roomIn').hidden=false;
  room.onSingers(showSingers);
