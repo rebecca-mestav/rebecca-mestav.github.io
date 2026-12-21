@@ -37,7 +37,7 @@ window.Engrave=(()=>{
         pageMarginLeft:screen?50:150,pageMarginRight:screen?50:150,pageMarginTop:screen?50:130,pageMarginBottom:screen?50:130,
         spacingSystem:screen?12:14,transpose:transposeTo(carol,o.tr|0)
       });
-      tk.loadData(meiParts(text,o.mask||'SATB',o.lyrics!==false,DOMParser,XMLSerializer));
+      tk.loadData(meiParts(text.replace(/<verse [^>]*type="echo"[^>]*>.*?<\/verse>/g,''),o.mask||'SATB',o.lyrics!==false,DOMParser,XMLSerializer));
       const out=[];for(let p=1,n=tk.getPageCount();p<=n;p++)out.push(tk.renderToSVG(p));
       // the pickup bar is bar 0 in the book, which prints no number for it
       return out.map(s=>s.replace(/<g [^>]*class="mNum[^"]*"[^>]*>\s*<text[^>]*>\s*(<tspan[^>]*>\s*)*0\s*(<\/tspan>\s*)*<\/text>\s*<\/g>/,''));

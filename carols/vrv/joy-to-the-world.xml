@@ -348,7 +348,7 @@
 <layer n="2">
 <rest xml:id="e122" dur="4"/>
 <rest xml:id="e123" dur="8"/>
-<note xml:id="e124" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="s">And</syl></verse></note>
+<note xml:id="e124" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="s">And</syl></verse><verse n="2" type="echo"><syl wordpos="i" con="d">Re</syl></verse><verse n="3" type="echo"><syl wordpos="s">Far</syl></verse><verse n="4" type="echo"><syl wordpos="s">And</syl></verse></note>
 </layer>
 </staff>
 <slur staff="1" layer="1" startid="#e112" endid="#e113"/>
@@ -379,10 +379,10 @@
 <note xml:id="e134" pname="a" oct="3" dur="8"></note>
 </layer>
 <layer n="2">
-<note xml:id="e135" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="s">heav&#x27;n</syl></verse></note>
-<note xml:id="e136" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="s">and</syl></verse></note>
-<note xml:id="e137" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="i" con="d">na</syl></verse></note>
-<note xml:id="e138" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="t">ture</syl></verse></note>
+<note xml:id="e135" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="s">heav&#x27;n</syl></verse><verse n="2" type="echo"><syl wordpos="t">peat</syl></verse><verse n="3" type="echo"><syl wordpos="s">as</syl></verse><verse n="4" type="echo"><syl wordpos="i" con="d">won</syl></verse></note>
+<note xml:id="e136" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="s">and</syl></verse><verse n="2" type="echo"><syl wordpos="s">the</syl></verse><verse n="3" type="echo"><syl wordpos="s">the</syl></verse><verse n="4" type="echo"><syl wordpos="t">ders</syl></verse></note>
+<note xml:id="e137" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="i" con="d">na</syl></verse><verse n="2" type="echo"><syl wordpos="i" con="d">sound</syl></verse><verse n="3" type="echo"><syl wordpos="s">curse</syl></verse><verse n="4" type="echo"><syl wordpos="s">of</syl></verse></note>
+<note xml:id="e138" pname="d" oct="3" dur="8"><verse n="1"><syl wordpos="t">ture</syl></verse><verse n="2" type="echo"><syl wordpos="t">ing</syl></verse><verse n="3" type="echo"><syl wordpos="s">is</syl></verse><verse n="4" type="echo"><syl wordpos="s">His</syl></verse></note>
 </layer>
 </staff>
 <slur staff="1" layer="1" startid="#e126" endid="#e127"/>
@@ -414,8 +414,8 @@
 <note xml:id="e149" pname="a" oct="3" dur="2" tie="i"></note>
 </layer>
 <layer n="2">
-<note xml:id="e150" pname="a" oct="3" dur="4" dots="1"><verse n="1"><syl wordpos="s">sing,</syl></verse></note>
-<note xml:id="e151" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="s">And</syl></verse></note>
+<note xml:id="e150" pname="a" oct="3" dur="4" dots="1"><verse n="1"><syl wordpos="s">sing,</syl></verse><verse n="2" type="echo"><syl wordpos="s">joy,</syl></verse><verse n="3" type="echo"><syl wordpos="s">found,</syl></verse><verse n="4" type="echo"><syl wordpos="s">love,</syl></verse></note>
+<note xml:id="e151" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="s">And</syl></verse><verse n="2" type="echo"><syl wordpos="i" con="d">Re</syl></verse><verse n="3" type="echo"><syl wordpos="s">Far</syl></verse><verse n="4" type="echo"><syl wordpos="s">And</syl></verse></note>
 </layer>
 </staff>
 <slur staff="1" layer="1" startid="#e142" endid="#e143"/>
@@ -447,10 +447,10 @@
 </beam>
 </layer>
 <layer n="2">
-<note xml:id="e161" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="s">heav&#x27;n</syl></verse></note>
-<note xml:id="e162" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="s">and</syl></verse></note>
-<note xml:id="e163" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="i" con="d">na</syl></verse></note>
-<note xml:id="e164" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="t">ture</syl></verse></note>
+<note xml:id="e161" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="s">heav&#x27;n</syl></verse><verse n="2" type="echo"><syl wordpos="t">peat</syl></verse><verse n="3" type="echo"><syl wordpos="s">as</syl></verse><verse n="4" type="echo"><syl wordpos="i" con="d">won</syl></verse></note>
+<note xml:id="e162" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="s">and</syl></verse><verse n="2" type="echo"><syl wordpos="s">the</syl></verse><verse n="3" type="echo"><syl wordpos="s">the</syl></verse><verse n="4" type="echo"><syl wordpos="t">ders</syl></verse></note>
+<note xml:id="e163" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="i" con="d">na</syl></verse><verse n="2" type="echo"><syl wordpos="i" con="d">sound</syl></verse><verse n="3" type="echo"><syl wordpos="s">curse</syl></verse><verse n="4" type="echo"><syl wordpos="s">of</syl></verse></note>
+<note xml:id="e164" pname="a" oct="2" dur="8"><verse n="1"><syl wordpos="t">ture</syl></verse><verse n="2" type="echo"><syl wordpos="t">ing</syl></verse><verse n="3" type="echo"><syl wordpos="s">is</syl></verse><verse n="4" type="echo"><syl wordpos="s">His</syl></verse></note>
 </layer>
 </staff>
 <slur staff="1" layer="1" startid="#e153" endid="#e154"/>
@@ -477,7 +477,7 @@
 <note xml:id="e173" pname="d" oct="4" dur="8"></note>
 </layer>
 <layer n="2">
-<note xml:id="e174" pname="d" oct="3" dur="4" dots="1"><verse n="1"><syl wordpos="s">sing,</syl></verse></note>
+<note xml:id="e174" pname="d" oct="3" dur="4" dots="1"><verse n="1"><syl wordpos="s">sing,</syl></verse><verse n="2" type="echo"><syl wordpos="s">joy,</syl></verse><verse n="3" type="echo"><syl wordpos="s">found,</syl></verse><verse n="4" type="echo"><syl wordpos="s">love,</syl></verse></note>
 <note xml:id="e175" pname="d" oct="3" dur="8"></note>
 </layer>
 </staff>
