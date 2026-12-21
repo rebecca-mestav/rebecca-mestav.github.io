@@ -492,8 +492,8 @@ async function follow(st){
 const FL=matchMedia('(orientation: landscape) and (max-height: 520px) and (pointer: coarse)'),FLQ=/[?&]follow=1/.test(location.search);
 const fl={key:'',pts:null,k:1,x:0,lit:[],raf:0,w:0,off:0},fBall=$('fBall');
 const flPart=()=>(room?R.part:solo)||'S';
-// the parts ticked for the sheet music, plus the part the ball follows
-const flMask=p=>'SATB'.split('').filter(k=>k===p||(parts()||'').includes(k)).join('');
+// the parts ticked for the sheet music (your part if none are ticked)
+const flMask=p=>parts()||p;
 // some browsers update the audio position only a few times a second: fill in between with the clock,
 // and show what is coming out of the speakers now (the position minus the speaker and earbud delay)
 const flPos={ct:-1,t:0};
@@ -559,7 +559,7 @@ function flBall(q){
 function flFrame(){
  fl.raf=requestAnimationFrame(flFrame);
  if(!cur)return;
- const b=flBeat(),v=flVerse(b),part=flPart(),withCount=countOn(),mask=flMask(part),key=[cur.id,part,mask,tr,withCount].join('|');
+ const b=flBeat(),v=flVerse(b),mp=flPart(),mk=flMask(mp),part=mk.includes(mp)?mp:mk[0],withCount=countOn(),mask=mk,key=[cur.id,part,mask,tr,withCount].join('|');
  $('fHead').textContent=`${cur.title} · ${PN[part]}${nVerses>1?` · Verse ${v} of ${nVerses}`:''}`;
  $('follow').style.setProperty('--fc',`var(--${part})`);
  if(key!==fl.key){fBall.hidden=true;flDraw(key,part,mask,withCount);return}
