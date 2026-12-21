@@ -79,7 +79,7 @@ input.code{font:600 20px "Source Sans 3",sans-serif;letter-spacing:.15em;text-tr
 #follow g.now g.syl{transform:scale(1.12);fill:var(--fc)}
 #follow g.mNum{display:none}
 #fBall{position:absolute;left:0;top:0;border-radius:50%;background:var(--fc);box-shadow:0 2px 4px #0003;pointer-events:none}
-#follow g.note.now.mine>g.notehead,#follow g.note.now.mine>g.notehead use{fill:var(--fc)}
+#follow g.note.now.mine>g.notehead,#follow g.note.now.mine>g.notehead use,#follow g.note.now.twin>g.notehead,#follow g.note.now.twin>g.notehead use{fill:var(--fc)}
 </style>
 </head>
 <body>
@@ -531,7 +531,13 @@ async function flDraw(key,part,mask,withCount){
  const ws=fl.ms.map(m=>m.r-m.l).filter(w=>w>0).sort((a,b)=>a-b),mw=ws[ws.length>>1]||200;
  fl.k=Math.max(1,Math.min(box.clientHeight*.78/H,3,box.clientWidth/(4.3*mw)));fl.top=Math.max(0,(box.clientHeight-H*fl.k)*.55); // room above for the ball
  const pts=[],tied=new Set(o.tied||[]),mine=new Set(o.mine||[]);
+ // the count-in x notes belong to everyone: the ball bounces on them too
+ svg.querySelectorAll('g.note[id^="cnt"]').forEach(e=>mine.add(e.id));
  mine.forEach(id=>{const e=document.getElementById(id);if(e)e.classList.add('mine')});
+ // a note two parts share is drawn once: colour whichever head is on top of yours as well
+ {const hc=e=>{const r=(e.querySelector('g.notehead')||e).getBoundingClientRect();return [(r.left+r.right)/2,(r.top+r.bottom)/2]};
+  svg.querySelectorAll('g.note.mine').forEach(m=>{const st=m.closest('g.staff');if(!st)return;const [x,y]=hc(m);
+   st.querySelectorAll('g.note:not(.mine):not(.lyrcarrier)').forEach(o=>{const [ox,oy]=hc(o);if(Math.abs(ox-x)<6&&Math.abs(oy-y)<4){o.classList.add('twin');m.classList.add('twin')}})})}
  for(const t of o.times){const els=t.on.map(id=>document.getElementById(id)).filter(e=>e&&e.matches('g.note,g.chord,g.rest,g.space'));
   if(!els.length)continue;
   const xs=els.filter(e=>!e.matches('g.space')).map(e=>e.getBoundingClientRect().left-r0.left);
