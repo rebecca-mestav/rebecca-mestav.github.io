@@ -30,14 +30,21 @@ window.Engrave=(()=>{
     // one toolkit draws one thing at a time
     const job=queue.then(async()=>{
       const [tk,text]=await Promise.all([load(),getMei(carol.id)]);
-      const screen=!!o.width,scale=screen?(o.width<600?31:40):100;
-      tk.setOptions({
-        scale,breaks:'auto',footer:'none',header:'auto',mnumInterval:1,lyricSize:4.2,
-        pageWidth:screen?Math.round(o.width*100/scale):2159,pageHeight:screen?60000:2794,adjustPageHeight:screen,
-        pageMarginLeft:screen?50:150,pageMarginRight:screen?50:150,pageMarginTop:screen?50:130,pageMarginBottom:screen?50:130,
-        spacingSystem:screen?12:14,transpose:transposeTo(carol,o.tr|0)
-      });
-      tk.loadData(meiParts(text.replace(/<verse [^>]*type="echo"[^>]*>.*?<\/verse>/g,''),o.mask||'SATB',o.lyrics!==false,DOMParser,XMLSerializer));
+      const screen=!!o.width,data=meiParts(text.replace(/<verse [^>]*type="echo"[^>]*>.*?<\/verse>/g,''),o.mask||'SATB',o.lyrics!==false,DOMParser,XMLSerializer);
+      // on paper: if a song spills onto a second page by a little, draw it smaller so it fits on one
+      const tries=screen?[o.width<600?31:40]:[100,92,85,78,72];
+      for(const scale of tries){
+        const k=screen?1:100/scale; // paper sizes stay a letter page whatever the scale
+        tk.setOptions({
+          scale,breaks:'auto',footer:'none',header:'auto',mnumInterval:1,lyricSize:4.2,
+          pageWidth:screen?Math.round(o.width*100/scale):Math.round(2159*k),pageHeight:screen?60000:Math.round(2794*k),adjustPageHeight:screen,
+          pageMarginLeft:screen?50:Math.round(150*k),pageMarginRight:screen?50:Math.round(150*k),pageMarginTop:screen?50:Math.round(130*k),pageMarginBottom:screen?50:Math.round(130*k),
+          spacingSystem:screen?12:14,transpose:transposeTo(carol,o.tr|0)
+        });
+        tk.loadData(data);
+        if(screen||tk.getPageCount()===1)break;
+      }
+      if(!screen&&tk.getPageCount()>1){tk.setOptions({scale:100,pageWidth:2159,pageHeight:2794,pageMarginLeft:150,pageMarginRight:150,pageMarginTop:130,pageMarginBottom:130});tk.loadData(data)}
       const out=[];for(let p=1,n=tk.getPageCount();p<=n;p++)out.push(tk.renderToSVG(p));
       // the pickup bar is bar 0 in the book, which prints no number for it
       return out.map(s=>s.replace(/<g [^>]*class="mNum[^"]*"[^>]*>\s*<text[^>]*>\s*(<tspan[^>]*>\s*)*0\s*(<\/tspan>\s*)*<\/text>\s*<\/g>/,''));
