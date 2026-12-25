@@ -267,8 +267,8 @@
 <layer n="2">
 <note xml:id="e104" pname="e" oct="4" dur="2"></note>
 <beam>
-<note xml:id="e105" pname="e" oct="4" dur="8"></note>
-<note xml:id="e106" pname="f" oct="4" dur="8" accid.ges="s"></note>
+<note xml:id="e105" pname="f" oct="4" dur="8" accid.ges="s"></note>
+<note xml:id="e106" pname="g" oct="4" dur="8" accid.ges="s"></note>
 </beam>
 <note xml:id="e107" pname="a" oct="4" dur="4"></note>
 </layer>
