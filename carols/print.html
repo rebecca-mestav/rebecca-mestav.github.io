@@ -7,6 +7,9 @@
 <meta name="claude:search" content="Print-ready pages from a family carol book: four-part Christmas carol sheet music with only the chosen voice parts, or lyric sheets on their own.">
 <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
+/* words in the music: Verovio measures them as Times; phones without Times get Tinos, which has the same widths */
+@font-face{font-family:Times;src:url(fonts/tinos-latin-400-normal.woff2) format("woff2")}@font-face{font-family:Times;font-style:italic;src:url(fonts/tinos-latin-400-italic.woff2) format("woff2")}@font-face{font-family:Times;font-weight:700;src:url(fonts/tinos-latin-700-normal.woff2) format("woff2")}@font-face{font-family:Times;font-weight:700;font-style:italic;src:url(fonts/tinos-latin-700-italic.woff2) format("woff2")}
+
 *{box-sizing:border-box}
 body{margin:0;background:#e8e4da;color:#14201b;font:16px/1.5 "Source Sans 3",system-ui,sans-serif}
 .bar{position:sticky;top:0;background:#123d2c;color:#f6f3ea;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;z-index:2}
@@ -60,7 +63,7 @@ const lyr=c=>`<section class="page lyr"><h1>${esc(c.title)}</h1><p class="by">Wo
 document.getElementById('out').innerHTML=list.map(c=>(parts?`<section class="page" data-id="${c.id}" data-book="svg/${c.id}-${parts}${noWords?'-nl':''}.svg"><p class="drawing">Drawing ${esc(c.title)}…</p></section>`:'')+(withL?lyr(c):'')).join('');
 const label=(list.length>1?'Whole songbook':list[0]?.title||'')+' — '+(withL?'lyrics only':[...parts].map(k=>PN[k]).join(', ')+(noWords?', no lyrics':''));
 document.getElementById('what').textContent=label;document.title='Print: '+label;
-const doPrint=()=>{try{window.print()}catch(e){}};
+const doPrint=()=>document.fonts.ready.then(()=>{try{window.print()}catch(e){}});
 document.getElementById('go').addEventListener('click',doPrint);
 // draw each carol's music live in its chosen key, on as many letter pages as it needs;
 // if the engraver cannot load, fall back to the book-key drawings
