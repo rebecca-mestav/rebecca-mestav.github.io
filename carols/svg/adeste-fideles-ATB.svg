@@ -1447,7 +1447,7 @@ v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-1
 <rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
 </g>
 <g transform="translate(58.1016, 63.7890)">
-<path stroke-width="0.0828" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.5214 1.5450C1.0883 2.5612 2.6472 3.0525 3.6943 2.5450L3.6943 2.5450C2.6845 2.9341 1.1256 2.4428 0.5214 1.5450z"/>
+<path stroke-width="0.0828" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.5710 1.5450C1.2789 2.5202 2.9778 2.8428 3.9939 2.1950L3.9939 2.1950C3.0010 2.7208 1.3020 2.3982 0.5710 1.5450z"/>
 </g>
 <g transform="translate(62.0269, 70.6721)">
 <rect x="0.0000" y="-0.5545" width="0.6600" height="0.1345" ry="0.0414" fill="currentColor"/>
@@ -1915,11 +1915,11 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 <path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151
 c25 17 88 50 188 50z" fill="currentColor"/>
 </g>
-<g transform="translate(61.2744, 65.2890)">
+<g transform="translate(61.5244, 64.7890)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
-<g transform="translate(62.5114, 63.7890)">
-<rect x="-0.0672" y="-2.0000" width="0.1345" height="3.3139" ry="0.0421" fill="currentColor"/>
+<g transform="translate(62.7614, 63.7890)">
+<rect x="-0.0672" y="-2.5000" width="0.1345" height="3.3139" ry="0.0421" fill="currentColor"/>
 </g>
 <g transform="translate(64.9473, 64.2890)">
 <path transform="scale(0.0040, -0.0040)" d="M314 65c0 23 -19 41 -42 41c-39 0 -204 -110 -231 -143c-7 -8 -10 -18 -10 -28c0 -23 19 -41 42 -41c39 0 203 110 230 143c7 8 11 18 11 28zM262 136c41 0 82 -14 82 -71c0 -26 -16 -112 -74 -151c-25 -17 -87 -50 -187 -50c-41 0 -83 14 -83 71c0 26 16 112 74 151

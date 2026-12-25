@@ -268,7 +268,7 @@ v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-1
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
 <g transform="translate(112.0175, 30.3301)">
-<path stroke-width="0.0828" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.0672 4.0450C0.5804 4.5451 1.3789 4.5451 1.8920 4.0450L1.8920 4.0450C1.3789 4.4210 0.5804 4.4210 0.0672 4.0450z"/>
+<path stroke-width="0.0828" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.4345 1.5746C0.7365 2.2889 1.4838 2.5734 2.1420 2.2246L2.1420 2.2246C1.5280 2.4574 0.7806 2.1729 0.4345 1.5746z"/>
 </g>
 <g transform="translate(71.2289, 30.3301)">
 <rect x="-0.0672" y="-2.0000" width="0.1345" height="3.3139" ry="0.0421" fill="currentColor"/>
@@ -353,11 +353,11 @@ c25 17 88 50 188 50z" fill="currentColor"/>
 <tspan>10</tspan>
 </text>
 </g>
-<g transform="translate(114.2095, 31.8301)">
+<g transform="translate(114.4595, 31.3301)">
 <path transform="scale(0.0040, -0.0040)" d="M218 136c66 0 108 -36 108 -89c0 -89 -113 -183 -218 -183c-66 0 -108 36 -108 89c0 89 113 183 218 183z" fill="currentColor"/>
 </g>
-<g transform="translate(114.2768, 30.3301)">
-<rect x="-0.0672" y="1.6861" width="0.1345" height="2.6472" ry="0.0421" fill="currentColor"/>
+<g transform="translate(114.5268, 30.3301)">
+<rect x="-0.0672" y="1.1861" width="0.1345" height="2.8139" ry="0.0421" fill="currentColor"/>
 </g>
 <g transform="translate(109.7718, 30.3301)">
 <rect x="-0.0672" y="-3.6667" width="0.1345" height="2.9806" ry="0.0421" fill="currentColor"/>

@@ -295,7 +295,7 @@
 </layer>
 <layer n="2">
 <note xml:id="e116" pname="a" oct="4" dur="4"></note>
-<note xml:id="e117" pname="f" oct="4" dur="4" accid.ges="s"></note>
+<note xml:id="e117" pname="g" oct="4" dur="4" accid.ges="s"></note>
 <note xml:id="e118" pname="a" oct="4" dur="2"></note>
 </layer>
 </staff>
