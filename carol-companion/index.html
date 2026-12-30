@@ -31,6 +31,11 @@ main{min-height:100%;height:100%;display:grid;grid-template-rows:minmax(170px,1f
 .singer:focus-visible .ring{stroke:#fff;stroke-width:9}
 #menu{position:absolute;top:var(--padY);right:var(--padX);width:var(--r);aspect-ratio:1;border-radius:50%;border:4px solid var(--ink);background:#fff;display:grid;place-items:center;padding:0}
 #menu svg{width:56%}
+#tip{position:absolute;top:var(--padY);left:50%;transform:translateX(-50%);max-width:calc(100% - 2*(var(--padX) + var(--r) + 10px));margin:0;background:#fff;border:3px solid var(--ink);border-radius:14px;padding:8px 14px 5px;font-size:16px;text-align:center;width:max-content}
+#tip[hidden]{display:none}
+.singer .bang{fill:#fff;display:none}.singer.away .bang{display:block}
+input[type=range]:disabled{opacity:.45;cursor:default}
+#toysSay:empty{display:none}#toysGo{margin-top:6px}
 #panel{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(170px,27%);gap:clamp(14px,3vw,44px);align-items:center;padding:clamp(4px,1dvh,12px) clamp(16px,4vw,56px) clamp(12px,3dvh,30px)}
 #play{width:clamp(84px,13vw,150px);aspect-ratio:1;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;padding:0;box-shadow:0 6px 0 #a92b2c;transition:transform .08s,box-shadow .08s}
 #play:active{transform:translateY(5px);box-shadow:0 1px 0 #a92b2c}
@@ -170,6 +175,7 @@ dialog .plain{background:none;color:var(--ink);border:3px solid var(--ink);paddi
 <main>
  <div id="stage">
   <svg id="scene" viewBox="215 0 1580 830" preserveAspectRatio="xMidYMax meet" role="group" aria-label="Singers"></svg>
+  <p id="tip" role="status" hidden></p>
   <button id="menu" aria-label="Menu"><svg viewBox="0 0 40 34" stroke="#1f2a6b" stroke-width="5" stroke-linecap="round"><path d="M4 7 36 3M4 18 36 14M4 30 36 26"/></svg></button>
  </div>
  <div id="panel">
@@ -213,10 +219,12 @@ dialog .plain{background:none;color:var(--ink);border:3px solid var(--ink);paddi
   <div class="row2"><button id="nameOk">Save</button><button class="plain" id="nameNo"></button></div></div>
  <div id="nameSame" hidden><p id="sameText"></p><div class="row2"><button id="sameNo">Choose another name</button><button class="plain" id="sameYes">Replace it</button></div></div></dialog>
 <dialog id="dlg" aria-labelledby="dlgT"><h2 id="dlgT">Menu</h2>
- <ul><li>Connect to the toys</li><li>Add a song</li><li>Choose each toy's part</li><li>Update the toys</li></ul>
- <p>These don't work in this preview yet. They would move here from the current control page.</p>
+ <button id="toysGo">Connect to the toys</button><p id="toysState" hidden></p><p id="toysSay" role="alert"></p>
+ <label class="fix" id="toysFit" hidden><b>Phone later or earlier</b><span id="fitIs"></span><input type="range" id="fit" class="mid" min="-400" max="400" step="20" style="--f:#62b0f2"></label>
+ <ul><li>Add a song</li><li>Choose each toy's part</li><li>Update the toys</li></ul>
+ <p>These three don't work here yet.</p>
  <button id="shut">Close</button></dialog>
-<script src="data.js"></script><script src="voice.js"></script>
+<script src="data.js"></script><script src="link.js"></script><script src="voice.js"></script>
 <script>
 {
 const BASE={'silent-night':.75}; // same slower default as the toys
@@ -230,14 +238,14 @@ const $=i=>document.getElementById(i);
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 
 // ---- remembered settings ----
-const st={on:[true,true,true,true],song:'silent-night',vol:60,tempo:100,pitch:0,voice:{},guide:true,mic:'own',cp:50,ct:50};
+const st={on:[true,true,true,true],song:'silent-night',vol:60,tempo:100,pitch:0,voice:{},guide:true,mic:'own',cp:50,ct:50,toyFit:0};
 try{const o=JSON.parse(localStorage.singers||'{}');
  if(Array.isArray(o.on)&&o.on.length===4)st.on=o.on.map(Boolean);
  if(SONGS.some(s=>s.id===o.song))st.song=o.song;
  if(o.voice&&typeof o.voice==='object')st.voice=o.voice;
  if(o.guide===false)st.guide=false;
  if(o.mic==='earbuds')st.mic='earbuds';
- for(const[k,a,b]of[['vol',0,100],['tempo',50,150],['pitch',-6,6],['cp',0,100],['ct',0,100]])if(Number.isFinite(o[k]))st[k]=clamp(o[k],a,b);
+ for(const[k,a,b]of[['vol',0,100],['tempo',50,150],['pitch',-6,6],['cp',0,100],['ct',0,100],['toyFit',-400,400]])if(Number.isFinite(o[k]))st[k]=clamp(o[k],a,b);
 }catch(e){}
 const save=()=>{try{localStorage.singers=JSON.stringify(st)}catch(e){}};
 const song=()=>SONGS.find(s=>s.id===st.song);
@@ -245,6 +253,9 @@ const song=()=>SONGS.find(s=>s.id===st.song);
 // ---- singers ----
 function figure(i){const a=ART.singers[i],L=LOOK[a.p],[l,t,r,rt,b]=L.m,mx=(l+r)/2;return `<g class="g"><path class="ring" d="${a.d}"/><path class="body" d="${a.d}"/><g class="face">${L.eyes.map(e=>`<circle class="eye" cx="${e[0]}" cy="${e[1]}" r="8"/>`).join('')}
  <path class="smile" d="M${l} ${t}C${l} ${b+8} ${r} ${b+8} ${r} ${rt}"/><ellipse class="open" cx="${mx}" cy="${(t+b)/2+4}" rx="19" ry="24"/></g></g>`}
+// a white exclamation point on the belly: this singer's toy is not connected
+const bang=i=>{const[x1,y1,x2,y2]=ART.singers[i].box,x=(x1+x2)/2+ART.singers[i].lean,y=y1+(y2-y1)*.7;return `<g class="bang" transform="translate(${x} ${y})"><path d="M-13-62H13L8 18H-8z" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><circle cy="46" r="14"/></g>`};
+ART.singers.forEach((a,i)=>a.lean=[2,14,2,2][i]);
 const stars=[[250,120,5],[610,130,6],[585,300,4],[930,110,5],[905,250,4],[1290,150,6],[1275,330,4],[1760,420,5],[240,420,4],[840,190,3],[-60,200,5],[-250,340,4],[-420,140,6],[2050,220,5],[2240,120,4],[2400,350,6],[600,-60,5],[1000,-160,6],[1450,-90,4],[300,-200,5],[1300,-330,5],[700,-380,4],[1650,-260,5]];
 $('scene').innerHTML=`<g fill="#fff">${stars.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>
 <path fill="#aebbec" d="M-2000 760C-900 640-200 700 300 640S1200 720 1700 630 2900 680 4000 640V1400H-2000z"/>
@@ -253,7 +264,7 @@ ART.singers.map((a,i)=>{const L=LOOK[a.p],[x1,y1,x2,y2]=a.box;
  return `<g class="singer" id="s${i}" role="switch" tabindex="0" aria-label="${L.name}" style="--c:${L.c}">
  <ellipse cx="${(x1+x2)/2+18}" cy="${y2-6}" rx="${(x2-x1)*.5}" ry="20" fill="#b9c4ee"/>
  <rect x="${x1-24}" y="${y1-24}" width="${x2-x1+48}" height="${y2-y1+48}" fill="transparent"/>
- ${figure(i)}</g>`}).join('');
+ ${figure(i)}${bang(i)}</g>`}).join('');
 const singers=[0,1,2,3].map(i=>$('s'+i));
 function showSingers(){singers.forEach((g,i)=>g.setAttribute('aria-checked',st.on[i]));$('play').disabled=!st.on.some(Boolean)&&!playing}
 singers.forEach((g,i)=>{
@@ -275,14 +286,17 @@ const SL=[{k:'vol',l:'Volume',a:'quiet',b:'loud',min:0,max:100,step:2,f:'#f8c04a
  {k:'tempo',l:'Speed',a:'slow',b:'fast',min:50,max:150,step:5,f:'#53bd84',t:v=>v+'%',mid:1},
  {k:'pitch',l:'Pitch',a:'low',b:'high',min:-6,max:6,step:1,f:'#62b0f2',t:signed,mid:1}];
 $('sliders').innerHTML=SL.map(s=>`<div class="row">${icon(s.a)}<input type="range" id="${s.k}" class="${s.mid?'mid':''}" aria-label="${s.l}" min="${s.min}" max="${s.max}" step="${s.step}" style="--f:${s.f}">${icon(s.b)}<output id="${s.k}Out" for="${s.k}"></output></div>`).join('');
+const repaints=[],repaint=()=>repaints.forEach(f=>f());
 // the same three sliders again, inside the settings of the voice page
 $('trio').innerHTML=SL.map(s=>`<label class="fix"><b>${s.l}</b><span id="${s.k}Is"></span><input type="range" id="${s.k}2" class="${s.mid?'mid':''}" min="${s.min}" max="${s.max}" step="${s.step}" style="--f:${s.f}"></label>`).join('');
 for(const s of SL){const both=[$(s.k),$(s.k+'2')],o=$(s.k+'Out');let hide;
  const paint=()=>{const v=st[s.k],p=(v-s.min)/(s.max-s.min);for(const e of both){e.value=v;e.style.setProperty('--p',`calc(18px + (100% - 36px)*${p})`);e.setAttribute('aria-valuetext',s.t(v))}o.textContent=$(s.k+'Is').textContent=s.t(v)};
  paint();
+ repaints.push(paint);
  for(const e of both)e.oninput=()=>{const was=playing?position():0;st[s.k]=+e.value;paint();
   if(e===both[0]){o.classList.add('show');clearTimeout(hide);hide=setTimeout(()=>o.classList.remove('show'),900)}
   if(playing&&s.k==='tempo'){anchor=was;anchorAt=ctx.currentTime;retime()}
+  if(s.k==='vol')Toys.volume();
   applySound();save()}}
 
 let playing=false,recording=null,who=-1; // recording: the take being made; who: the singer whose voice page is open
@@ -341,25 +355,86 @@ const chosen=i=>draft&&draft.part===i&&draft.song===st.song?draft:takes.find(t=>
 
 // ---- sound: a soft "ooh", like the toys, or a recording ----
 let ctx,master,soft,wave,vib,synthGate=[],takeGate=[],solo=-1,anchor=0,anchorAt=0,next=[],live=[],singersNow=[],timer=0,frame=0,turnNo=0;
+const WAVE_PEAK=(()=>{let p=0;for(let i=0;i<512;i++){const x=i/512*2*Math.PI;p=Math.max(p,Math.abs(Math.sin(x)+.35*Math.sin(2*x)+.15*Math.sin(3*x)+.06*Math.sin(4*x)))}return 1/p})(); // browsers scale a wave to a peak of 1
+
+// ---- the toys, over Bluetooth ----
+// The phone talks to one toy, which passes everything on to the others by radio and knows which parts are nearby.
+const Toys=(()=>{
+ const TOY_DELAY=65; // ms of sound waiting inside a toy before it is heard
+ let live=false,info=null,parts=new Set(),busy=false,seen=0,startedAt=0,volLater;
+ const T=[];for(let i=0;i<256;i++){let c=i;for(let k=0;k<8;k++)c=c&1?c>>>1^0xEDB88320:c>>>1;T[i]=c>>>0}
+ const idOf=b=>{let c=~0>>>0;b.forEach((v,i)=>{if(i<44||i>=48)c=(T[(c^v)&255]^(c>>>8))>>>0});return((~c)>>>0).toString(16).padStart(8,'0')};
+ const ALSO={'away-in-a-manger':'522ef1b5'}; // the same song sent from the older control page
+ // the toys' own song format, described in songs.h of their code
+ function file(s){const n=s.parts.reduce((a,p)=>a+p.length,0),b=new Uint8Array(56+8*n),d=new DataView(b.buffer);b.set([83,78,71,49]);b.set(new TextEncoder().encode(s.name).slice(0,39),4);d.setFloat32(44,BASE[s.id]||1,true);
+  s.parts.forEach((p,i)=>d.setUint16(48+2*i,p.length,true));let o=56;for(const p of s.parts)for(const[at,len,m]of p){d.setUint32(o,Math.round(at*1000),true);d.setUint16(o+4,Math.round(len*1000),true);b[o+6]=m;o+=8}return b}
+ const has=i=>live&&parts.has(PARTS[i]);
+ function paint(){singers.forEach((g,i)=>{g.classList.toggle('away',!has(i));g.setAttribute('aria-label',LOOK[PARTS[i]].name+(has(i)?', toy connected':', toy not connected'))});
+  $('toysState').textContent=live?'Connected: '+[...PARTS].filter(p=>parts.has(p)).map(p=>LOOK[p].name.toLowerCase()).join(', '):'';$('toysState').hidden=!live;
+  $('toysGo').textContent=live?'Disconnect':'Connect to the toys';$('toysFit').hidden=!live;gates()}
+ function took(s){info=s;seen=performance.now();parts=new Set([s.part,...s.toys.map(t=>t.part)]);paint();
+  // someone pressed the button on a toy
+  if(api.playing&&s.state==='idle'&&performance.now()-startedAt>2500&&position()<song().len-2){api.playing=false;stop()}}
+ async function look(){if(!live||busy)return;busy=true;try{took(await link.status())}catch(e){}busy=false;if(live&&performance.now()-seen>15000)lost()}
+ setInterval(look,2000);
+ function lost(){live=false;parts.clear();const was=api.playing;api.playing=false;lock();paint();applySound();if(was)tell('The toys disconnected. The phone sings on.')}
+ let hide;function tell(t){$('tip').textContent=t;$('tip').hidden=!t;clearTimeout(hide);if(t)hide=setTimeout(()=>$('tip').hidden=true,5000)}
+ function lock(){for(const k of['tempo','pitch'])for(const e of[$(k),$(k+'2')])e.disabled=api.playing}
+ const free=async()=>{for(let k=0;busy&&k<60;k++)await new Promise(r=>setTimeout(r,50))};
+ const api={playing:false,has,lock,on:()=>live,
+  async connect(){$('toysSay').textContent='';
+   try{await link.connect(()=>{if(live)lost()});live=true;seen=performance.now();const s=await link.status();st.vol=clamp(Math.round(s.volume/.6*50)*2,0,100);repaint();save();took(s);if(playing)stop()}
+   catch(e){if(live)lost();
+    $('toysSay').textContent=e&&e.name==='NotFoundError'?'':self!==top?'Bluetooth only works at rebeccamestav.com/carol-companion, in Chrome.':e&&e.name==='SecurityError'?'This page isn’t allowed to use Bluetooth.':(e&&e.message)||'That did not work.'}},
+  drop(){if(playing)stop();live=false;parts.clear();link.close();paint()},
+  volume(){if(!live)return;clearTimeout(volLater);volLater=setTimeout(async()=>{await free();if(live)link.cmd('volume',{volume:(st.vol/100*.6).toFixed(2)}).catch(()=>{})},250)},
+  // Starts the song on the toys. Gives the moment (performance.now) their sound begins, or 0 if the phone sings alone.
+  async start(still){const s=song();await free();busy=true;
+   try{
+    if(!info)info=await link.status();
+    const b=file(s),mine=idOf(b);let id=[mine,ALSO[s.id]].find(x=>info.songs.some(q=>q.id===x));
+    if(!id){tell(`Sending “${s.name}” to the toys…`);await link.uploadSong(b);id=mine;info=await link.status();
+     // the first toy hands the song on to the others; give them a moment
+     for(let k=0;k<12&&info.toys.some(t=>!t.sameSongs)&&still();k++){await new Promise(r=>setTimeout(r,1000));info=await link.status()}tell('')}
+    if(!still())return 0;
+    const now=info.songs.find(q=>q.id===id),want=rate();if(!now||Math.abs(now.tempo-want)>.006)await link.cmd('tempo',{id,tempo:want.toFixed(4)});
+    const a=performance.now();if(!still())return 0;
+    await link.cmd('play',{id});const z=performance.now();
+    // they start 1 s after hearing the order, and answer 0.11 to 0.15 s before that; the answer takes a little time to get here
+    api.playing=true;startedAt=z;lock();return Math.max(a+1000,z+110)+TOY_DELAY+st.toyFit}
+   catch(e){tell('The toys did not answer, so the phone sings.');return 0}
+   finally{busy=false}},
+  stop(){if(!api.playing)return;api.playing=false;lock();free().then(()=>link.cmd('stop')).catch(()=>{});applySound()}};
+ $('toysGo').onclick=()=>live?api.drop():api.connect();
+ $('fit').value=st.toyFit;const fit=()=>{const v=+$('fit').value;$('fitIs').textContent=v?(v>0?'+':'−')+Math.abs(v)/1000+' s':'0';$('fit').style.setProperty('--p',`calc(18px + (100% - 36px)*${(v+400)/800})`)};fit();
+ $('fit').oninput=()=>{st.toyFit=+$('fit').value;fit();save()};
+ paint();return api})();
 const rate=()=>st.tempo/100*(BASE[st.song]||1);
 const position=()=>anchor+(ctx.currentTime-anchorAt)*rate();
+// On the main page a connected toy sings its own part, so the phone leaves that part out.
 const active=i=>solo>=0?i===solo:st.on[i];
+const here=i=>active(i)&&!(solo<0&&Toys.playing&&Toys.has(i));
 function setup(){
- ctx=new(window.AudioContext||window.webkitAudioContext)();
+ ctx=new(window.AudioContext||window.webkitAudioContext)({latencyHint:'playback'}); // a roomier sound buffer: small ones crackle on phones
  master=ctx.createGain();soft=ctx.createBiquadFilter();soft.type='lowpass';soft.frequency.value=2600;
- const comp=ctx.createDynamicsCompressor();soft.connect(master);master.connect(comp).connect(ctx.destination);
+ soft.connect(master);
+ // The limiter only touches the loudest moments, so crescendos stay; the soft edge after it catches what slips through.
+ const lim=ctx.createDynamicsCompressor(),top=ctx.createWaveShaper(),K=4096,c=new Float32Array(K+1);lim.threshold.value=-8;lim.knee.value=4;lim.ratio.value=12;lim.attack.value=.002;lim.release.value=.25;
+ for(let i=0;i<=K;i++){const x=(i/K*2-1)*4,y=Math.abs(x);c[i]=Math.sign(x)*(y<.7?y:.7+.28*Math.tanh((y-.7)/.28))}
+ const down=ctx.createGain();down.gain.value=.25;top.curve=c;master.connect(lim).connect(down).connect(top).connect(ctx.destination);
  wave=ctx.createPeriodicWave(new Float32Array(5),new Float32Array([0,1,.35,.15,.06]));
  vib=ctx.createOscillator();vib.frequency.value=5.3;const depth=ctx.createGain();depth.gain.value=9;vib.connect(depth);vib.start();vib.out=depth;
  synthGate=GAIN.map(()=>{const n=ctx.createGain();n.gain.value=0;n.connect(soft);return n});
  takeGate=GAIN.map(()=>{const n=ctx.createGain();n.gain.value=0;n.connect(master);return n});
  gates(true);applySound(true)}
-function gates(now){if(!ctx)return;GAIN.forEach((g,i)=>{for(const[n,v]of[[synthGate[i],g],[takeGate[i],1]]){const w=active(i)?v:0;if(now)n.gain.value=w;else n.gain.setTargetAtTime(w,ctx.currentTime,.03)}})}
-function applySound(now){if(!ctx)return;const v=(st.vol/100)**1.6*.42;
+function gates(now){if(!ctx)return;GAIN.forEach((g,i)=>{for(const[n,v]of[[synthGate[i],g],[takeGate[i],1]]){const w=here(i)?v:0;if(now)n.gain.value=w;else n.gain.setTargetAtTime(w,ctx.currentTime,.03)}})}
+const key=()=>Toys.playing?0:st.pitch; // the toys can't change key, so the phone stays with them
+function applySound(now){if(!ctx)return;const v=(st.vol/100)**1.6*.36;
  if(now)master.gain.value=v;else master.gain.setTargetAtTime(v,ctx.currentTime,.03);
- for(const n of live)n.osc.detune.setTargetAtTime(st.pitch*100,ctx.currentTime,.02)}
+ for(const n of live)n.osc.detune.setTargetAtTime(key()*100,ctx.currentTime,.02)}
 function sound(i,[s,d,m]){const at=Math.max(ctx.currentTime,anchorAt+(s-anchor)/rate()),end=anchorAt+(s+d-anchor)/rate();
  if(end-at<.03)return;
- const osc=ctx.createOscillator(),g=ctx.createGain();osc.setPeriodicWave(wave);osc.frequency.value=440*2**((m-69)/12);osc.detune.value=st.pitch*100;vib.out.connect(osc.detune);
+ const osc=ctx.createOscillator(),g=ctx.createGain();osc.setPeriodicWave(wave);osc.frequency.value=440*2**((m-69)/12);osc.detune.value=key()*100;vib.out.connect(osc.detune);
  g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(1,at+Math.min(.04,(end-at)/3));
  osc.connect(g).connect(synthGate[i]);osc.start(at);
  const n={i,s,d,osc,g,at};fade(n,end);live.push(n);
@@ -375,8 +450,8 @@ function pump(){const ahead=position()+.2*rate();
  // recordings are made in tenth-of-a-second pieces, just ahead of time
  for(const v of singersNow)if(v&&v.chunk){const sr=v.t.sr,n=Math.round(sr*.1);
   v.k=Math.max(v.k,Math.ceil((ctx.currentTime+.01-v.t0)*10));
-  while(v.t0+v.k/10<ctx.currentTime+.3){const b=ctx.createBuffer(1,n,sr),r=rate(),a=v.k*n;
-   b.copyToChannel(v.chunk(a,n,s=>anchor+(v.t0+s/sr-anchorAt)*r,st.pitch-v.t.tr,v.t.cp/100,v.t.ct/100),0);
+  while(v.t0+v.k/10<ctx.currentTime+.45){const b=ctx.createBuffer(1,n,sr),r=rate(),a=v.k*n;
+   b.copyToChannel(v.chunk(a,n,s=>anchor+(v.t0+s/sr-anchorAt)*r,key()-v.t.tr,v.t.cp/100,v.t.ct/100),0);
    const q=ctx.createBufferSource();q.buffer=b;q.connect(v.out);q.start(v.t0+a/sr);v.k++}}
  if(!recording&&position()>song().len+.4)stop()}
 function mouths(){if(!playing)return;const t=position()+.03;
@@ -385,21 +460,30 @@ function mouths(){if(!playing)return;const t=position()+.03;
  if(who>=0){$('doll').firstElementChild?.classList.toggle('sing',sings(who));slide()}
  frame=requestAnimationFrame(mouths)}
 SONGS.forEach(s=>s.len=Math.max(...s.parts.map(p=>{const l=p[p.length-1];return l[0]+l[1]})));
-async function play(only=-1){const me=++turnNo;if(!ctx)setup();playing=true;solo=only;button();try{await ctx.resume()}catch(e){}
+async function play(only=-1){const me=++turnNo;if(!ctx)setup();playing=true;solo=only;button();Toys.lock();try{await ctx.resume()}catch(e){}
  await loaded;const v=[];
  for(const i of[0,1,2,3]){const t=only<0||only===i?chosen(i):null,x=t&&await soundOf(t);
   v[i]=only>=0&&only!==i?null:x?{t,chunk:Voice.player(x,t.sr,t.an,{pre:t.pre,rate:t.rate})}:'synth'}
  if(!playing||me!==turnNo)return;
- gates(true);begin(v,ctx.currentTime+.25)}
+ let at=0;if(only<0&&Toys.on()){at=await Toys.start(()=>playing&&me===turnNo);if(!playing||me!==turnNo){if(at&&!playing)Toys.stop();return}}
+ gates(true);applySound(true);
+ // the toys start a moment after they are told; the phone's sound leaves a little early to arrive together with theirs
+ const lead=at?(at-performance.now())/1000-(ctx.outputLatency||ctx.baseLatency||0):.25;begin(v,ctx.currentTime+lead)}
+// The gain that makes a recording as loud, on average, as the synthesized voice singing the same part.
+const loud=new Map();
+function match(t,i){if(!loud.has(t.id))loud.set(t.id,Voice.loudness(sounds.get(t.id),t.sr));let e=0,w=0;
+ for(const[,d,m]of SONGS.find(s=>s.id===t.song).parts[i]){const f=440*2**((m-69)/12);[1,.35,.15,.06].forEach((h,k)=>{const F=f*(k+1);e+=d*(h*WAVE_PEAK*Voice.ear(F)/Math.sqrt(1+(F/2600)**4))**2/2});w+=d}
+ return Math.min(40,GAIN[i]*Math.sqrt(e/w)/(loud.get(t.id)||1))}
 function begin(v,at){clearInterval(timer);cancelAnimationFrame(frame);
  anchor=0;anchorAt=at;next=[0,0,0,0];singersNow=v;
- v.forEach((x,i)=>{if(x&&x.chunk){x.k=0;x.t0=at-.1;x.out=ctx.createGain();x.out.gain.value=Math.min(30,.35/(x.t.an.level||.35));x.out.connect(takeGate[i])}});
+ v.forEach((x,i)=>{if(x&&x.chunk){x.k=0;x.t0=at-.1;x.out=ctx.createGain();const cut=ctx.createBiquadFilter();cut.type='highpass';cut.frequency.value=70; // breath thumps
+   x.out.gain.setValueAtTime(0,x.t0);x.out.gain.linearRampToValueAtTime(match(x.t,i),x.t0+.05);x.out.connect(cut).connect(takeGate[i])}});
  timer=setInterval(pump,40);pump();mouths()}
 function hush(){playing=false;clearInterval(timer);cancelAnimationFrame(frame);const t=ctx?ctx.currentTime:0;
  for(const n of live){n.g.gain.cancelScheduledValues(t);n.g.gain.setTargetAtTime(0,t,.03);n.osc.stop(t+.2)}
  for(const v of singersNow)if(v&&v.out){const o=v.out;o.gain.setTargetAtTime(0,t,.03);setTimeout(()=>o.disconnect(),400)}
  singersNow=[];singers.forEach(g=>g.classList.remove('sing'));$('doll').firstElementChild?.classList.remove('sing')}
-function stop(){hush();button();if(who>=0)slide()}
+function stop(){Toys.stop();hush();button();if(who>=0)slide()}
 function button(){for(const b of[$('play'),$('vplay'),$('replay')]){b.classList.toggle('on',playing);b.setAttribute('aria-label',playing?'Stop':'Play')}$('replay').lastElementChild.textContent=playing?'Stop':'Listen';showSingers()}
 $('play').onclick=()=>playing?stop():play();
 $('vplay').onclick=()=>playing?stop():play(who);

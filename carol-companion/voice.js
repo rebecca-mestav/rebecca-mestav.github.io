@@ -67,16 +67,19 @@ function align({f0,rms},notes,o){
  const A=[],idx=new Int16Array(n).fill(-1);
  seg.forEach((s,i)=>{const w=i?at[i]:exp[0];if(w===null)return;A.push([w,(w-o.pre-lag)*o.rate,s.s])});
  for(let i=0;i<K;i++)if(seg[i].m!==undefined){const a=i?at[i]:0,b=i+1<K&&at[i+1]!==null?at[i+1]:last;if(a!==null)for(let t=Math.round(a/HOP);t<Math.min(n,b/HOP);t++)idx[t]=i}
+ // a moment heard an octave off, while its note is heard right, is a slip of the pitch finder and not of the singer
+ for(let t=0;t<n;t++){if(idx[t]<0||st[t]!==st[t])continue;const e=st[t]-oct-seg[idx[t]].m,k=Math.round(e/12);if(k&&Math.abs(e-12*k)<2.5){st[t]-=12*k;f0[t]*=2**-k}}
  // how far each moment is from its note, leaving vibrato alone
  const sh=new Float32Array(n),raw=new Float32Array(n);
  for(let t=0;t<n;t++){if(idx[t]<0||st[t]!==st[t])continue;let s=0,c=0;for(let j=-9;j<=9;j++){const u=t+j;if(u>=0&&u<n&&idx[u]===idx[t]&&st[u]===st[u]){s+=st[u];c++}}raw[t]=clamp(seg[idx[t]].m+oct-s/c,-7,7)}
- for(let t=0;t<n;t++){let s=0,c=0;for(let j=-2;j<=2;j++){const u=t+j;if(u>=0&&u<n&&st[u]===st[u]&&idx[u]>=0){s+=raw[u];c++}}sh[t]=c?s/c:0}
+ for(let t=0;t<n;t++){let s=0,c=0;for(let j=-6;j<=6;j++){const u=t+j,w=7-Math.abs(j);if(u>=0&&u<n&&st[u]===st[u]&&idx[u]>=0){s+=w*raw[u];c+=w}}sh[t]=c?s/c:0}
  return{lag,oct,anchors:A,shift:sh}}
 
 // One mark per vocal cord pulse, so pieces can be moved without changing the voice's own colour.
 function marks(x,sr,f0){
  const pos=[],per=[],voiced=[],N=x.length,step=sr*.005;let p=0,on=false;
  const f=s=>f0[Math.min(f0.length-1,Math.round(s/sr/HOP))]||0;
+ f0=f0.slice();for(let t=1;t<f0.length;t++)if(!f0[t]&&f0[t-1]){let e=t;while(e<f0.length&&!f0[e])e++;if(e<f0.length&&e-t<=5&&Math.abs(Math.log2(f0[e]/f0[t-1]))<.12)for(let j=t;j<e;j++)f0[j]=f0[t-1]*(f0[e]/f0[t-1])**((j-t+1)/(e-t+1))}
  while(p<N){const h=f(p);
   if(!h){pos.push(p);per.push(step);voiced.push(0);p+=step;on=false;continue}
   const P=sr/h;
@@ -109,7 +112,7 @@ function player(x,sr,an,o){
  const {pos,per,voiced}=an.marks,M=Math.ceil(sr/50);let to=null,tail=new Float32Array(0),j=0,w=null,wc=-1;
  return function chunk(start,n,song,semi,c,t){
   if(wc!==t){w=warp(an,o,t);wc=t}
-  if(to===null||to<start)to=start;
+  if(to===null||to<start){to=start+M;tail=new Float32Array(0)} // a fresh start or a skipped piece: fade in, never cut in
   const acc=new Float32Array(n+3*M);acc.set(tail);
   while(to<start+n+M){
    const u=w(song(to))*sr;
@@ -121,5 +124,10 @@ function player(x,sr,an,o){
    to+=P/f}
   tail=acc.slice(n);return acc.subarray(0,n)}}
 
-root.Voice={analyse,player,warp,track,HOP};
+// How loud it seems to the ear (A-weighting), on average over the singing and not the rests.
+const EAR=[20.6,20.6,107.7,737.9],ear=f=>EAR.reduce((g,c)=>g*f/Math.hypot(f,c),1);
+function loudness(x,sr){const z=EAR.map(c=>[0,0,1/(1+2*Math.PI*c/sr)]),B=Math.round(sr*.1),e=[];let s=0;
+ for(let i=0;i<x.length;i++){let v=x[i];for(const q of z){const y=q[2]*(q[1]+v-q[0]);q[0]=v;q[1]=y;v=y}s+=v*v;if((i+1)%B===0){e.push(s/B);s=0}}
+ const mean=a=>a.length?a.reduce((p,q)=>p+q,0)/a.length:0,m=mean(e.filter(v=>v>1e-9));return Math.sqrt(mean(e.filter(v=>v>m*.1)))}
+root.Voice={ear,loudness,analyse,player,warp,track,HOP};
 })(typeof window==='undefined'?globalThis:window);
