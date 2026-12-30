@@ -52,9 +52,8 @@ output.show{opacity:1}
 #song h2{margin:0 0 4px;font-size:clamp(20px,2.6vw,30px);font-weight:700;text-align:center;line-height:1}
 .box{color:var(--ink);position:relative;border:4px solid var(--ink);border-radius:18px;overflow:hidden;background:linear-gradient(#c9d2f3,#fff 32%,#fff 68%,#c9d2f3)}
 .box::before{content:"";position:absolute;inset:33.33% 0;background:#ffdf8a;border-block:3px solid var(--ink)}
-.wheel{--h:clamp(40px,6.6vh,58px);position:relative;height:calc(var(--h)*3);overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;perspective:420px;padding-block:var(--h)}
-.wheel::-webkit-scrollbar{display:none}
-.wheel div{height:var(--h);scroll-snap-align:center;display:grid;place-items:center;text-align:center;padding:3px 8px 0;font-size:clamp(15px,1.75vw,20px);line-height:1.05;cursor:pointer;text-wrap:balance}
+.wheel{--h:clamp(40px,6.6vh,58px);position:relative;height:calc(var(--h)*3);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;perspective:420px;cursor:grab}
+.wheel div{position:absolute;inset:var(--h) 0 auto;height:var(--h);display:grid;place-items:center;text-align:center;padding:3px 8px 0;font-size:clamp(15px,1.75vw,20px);line-height:1.05;cursor:pointer;text-wrap:balance}
 .wheel [aria-selected=true]{font-weight:700}
 dialog{border:4px solid var(--ink);border-radius:24px;color:var(--ink);background:#fff;padding:22px 24px;width:min(360px,calc(100vw - 32px))}
 dialog::backdrop{background:#141c4ecc}
@@ -250,31 +249,41 @@ for(const s of SL){const e=$(s.k),o=$(s.k+'Out');let hide;
 
 let playing=false,recording=null,who=-1; // recording: the take being made; who: the singer whose voice page is open
 // ---- wheels: three rows, the middle one is the choice ----
-// A looping wheel repeats its list many times; once it rests, it moves back to the middle copy, which looks the same.
+// The page follows the finger itself rather than leaning on browser scrolling, which could ignore the first swipe on a phone.
 function Wheel(el,loop,pick){
- const COPIES=loop?21:1;let N=0,mid=0,rows=[],cur=0,sel=0,shown=[],raf=0,rest,held=false,lastH=0;
- const rowH=()=>rows[0]&&el.clientHeight?parseFloat(getComputedStyle(rows[0]).height)||0:0; // exact, since offsetHeight rounds and the error adds up
- const goto=(i,smooth)=>el.scrollTo({top:clamp(i,0,rows.length-1)*rowH(),behavior:smooth&&!calm()?'smooth':'instant'});
- function turn(){raf=0;const h=rowH();if(!h)return;const at=el.scrollTop/h;cur=clamp(Math.round(at),0,rows.length-1);
-  for(const r of shown){r.style.transform=r.style.opacity='';r.removeAttribute('aria-selected')}
-  const a=Math.max(0,cur-3);shown=rows.slice(a,cur+4);
-  shown.forEach((r,j)=>{const d=clamp(a+j-at,-2,2);r.style.transform=`rotateX(${-d*38}deg) scale(${1-Math.abs(d)*.06})`;r.style.opacity=1-Math.abs(d)*.35;r.setAttribute('aria-selected',a+j===cur)});
-  el.setAttribute('aria-activedescendant',rows[cur].id);
-  if(cur%N!==sel){sel=cur%N;pick(sel)}}
- function settle(){const h=rowH();if(held||!h||!loop)return;const at=el.scrollTop/h;
-  if(Math.abs(at-Math.round(at))>.05)return;
-  if(cur<mid||cur>=mid+N){goto(mid+cur%N);turn()}}
- const soon=()=>{clearTimeout(rest);rest=setTimeout(settle,200)};
- el.onscroll=()=>{raf=raf||requestAnimationFrame(turn);soon()};
- el.addEventListener('touchstart',()=>held=true,{passive:true});
- for(const t of['touchend','touchcancel'])el.addEventListener(t,()=>{held=false;soon()},{passive:true});
- el.onclick=e=>{const i=rows.indexOf(e.target.closest('[role=option]'));if(i>=0)goto(i,true)};
- el.onkeydown=e=>{const d={ArrowDown:1,ArrowUp:-1}[e.key];if(d){e.preventDefault();goto(cur+d)}};
- const place=()=>{if(!rowH())return;goto(mid+sel);turn()};
- const size=new ResizeObserver(()=>{const h=rowH();if(h!==lastH){lastH=h;if(h)place()}});size.observe(el);
- return{place,show(i){sel=i;place()},set(names,i){N=names.length;mid=N*(COPIES>>1);sel=i;shown=[];
-  el.textContent='';for(let k=0;k<N*COPIES;k++){const d=document.createElement('div');d.id=el.id+k;d.setAttribute('role','option');if(k<mid||k>=mid+N)d.setAttribute('aria-hidden','true');d.textContent=names[k%N];el.append(d)}
-  rows=[...el.children];place()}}}
+ let N=0,rows=[],at=0,sel=0,raf=0,drag=null,spun=0,spinRest;
+ const wrap=i=>(i%N+N)%N,fit=i=>loop?i:clamp(i,0,N-1);
+ const rowH=()=>el.clientHeight/3||1;
+ function draw(){
+  rows.forEach((r,k)=>{let d=k-at;if(loop)d-=Math.round(d/N)*N;const f=Math.abs(d);
+   r.style.visibility=f<2.4?'':'hidden';if(f>=2.4)return;
+   r.style.transform=`translateY(calc(var(--h)*${d.toFixed(4)})) rotateX(${(-clamp(d,-2,2)*38).toFixed(2)}deg) scale(${(1-Math.min(f,2)*.06).toFixed(4)})`;r.style.opacity=1-Math.min(f,2)*.35})}
+ function choose(i,quiet){i=wrap(i);const was=sel;sel=i;rows.forEach((r,k)=>r.setAttribute('aria-selected',k===i));el.setAttribute('aria-activedescendant',rows[i].id);if(!quiet&&was!==i)pick(i)}
+ function move(p){at=p;draw();choose(clamp(Math.round(at),loop?-Infinity:0,loop?Infinity:N-1))}
+ function halt(){cancelAnimationFrame(raf);raf=0}
+ function goto(to){halt();to=fit(to);const from=at,ms=calm()?0:clamp(260+Math.abs(to-from)*70,260,700),t0=performance.now();
+  if(!ms)return move(to);
+  const step=t=>{const u=clamp((t-t0)/ms,0,1);raf=u<1?requestAnimationFrame(step):0;move(u<1?from+(to-from)*(1-(1-u)**3):to)};raf=requestAnimationFrame(step)}
+ el.onpointerdown=e=>{if(drag||e.button)return;const moving=!!raf;halt();drag={id:e.pointerId,y:e.clientY,at,moving,moved:false,pts:[[e.timeStamp,e.clientY]]};try{el.setPointerCapture(e.pointerId)}catch(_){}};
+ el.onpointermove=e=>{if(!drag||e.pointerId!==drag.id)return;const dy=e.clientY-drag.y;
+  if(!drag.moved){if(Math.abs(dy)<5)return;drag.moved=true}
+  drag.pts.push([e.timeStamp,e.clientY]);while(drag.pts.length>2&&e.timeStamp-drag.pts[0][0]>90)drag.pts.shift();
+  let p=drag.at-dy/rowH();if(!loop){const q=clamp(p,0,N-1);p=q+(p-q)*.3}move(p)};
+ el.onpointerup=e=>{if(!drag||e.pointerId!==drag.id)return;const g=drag;drag=null;
+  if(!g.moved){if(g.moving)return goto(Math.round(at));const r=el.getBoundingClientRect();return goto(Math.round(at)+clamp(Math.floor((e.clientY-r.top)/rowH()),0,2)-1)}
+  const[t,y]=g.pts[0],dt=e.timeStamp-t,v=e.timeStamp-g.pts[g.pts.length-1][0]>80||dt<1?0:(e.clientY-y)/dt; // px per ms; 0 if the finger paused
+  let to=Math.round(at-clamp(v*170/rowH(),-6,6));
+  if(to===Math.round(g.at)&&Math.abs(e.clientY-g.y)>rowH()*.3)to-=Math.sign(e.clientY-g.y); // a short swipe still turns one row
+  goto(to)};
+ el.onpointercancel=e=>{if(drag&&e.pointerId===drag.id){drag=null;goto(Math.round(at))}};
+ el.onclick=e=>{if(e.detail)return;const i=rows.indexOf(e.target.closest('[role=option]'));if(i>=0)near(i)}; // screen readers click without a pointer
+ const near=i=>{let d=i-at;if(loop)d-=Math.round(d/N)*N;goto(Math.round(at+d))};
+ el.addEventListener('wheel',e=>{e.preventDefault();clearTimeout(spinRest);spinRest=setTimeout(()=>spun=0,200);spun+=e.deltaMode?e.deltaY*30:e.deltaY;
+  if(Math.abs(spun)>=50){const s=Math.sign(spun);spun=0;if(!raf)goto(Math.round(at)+s)}},{passive:false});
+ el.onkeydown=e=>{const d={ArrowDown:1,ArrowUp:-1}[e.key];if(d){e.preventDefault();goto(Math.round(at)+d)}};
+ const show=i=>{halt();drag=null;at=i;choose(i,true);draw()};
+ return{show,set(names,i){N=names.length;el.textContent='';
+  rows=names.map((n,k)=>{const d=document.createElement('div');d.id=el.id+k;d.setAttribute('role','option');d.textContent=n;el.append(d);return d});show(i)}}}
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const index=()=>SONGS.findIndex(s=>s.id===st.song);
 function pickSong(i,other){if(SONGS[i].id===st.song)return;st.song=SONGS[i].id;if(recording)cancelRec();else if(playing)stop();save();other.show(i);if(who>=0){voices();score()}}
@@ -513,7 +522,7 @@ for(const t of['fullscreenchange','webkitfullscreenchange'])document.addEventLis
 $('menu').onclick=()=>$('dlg').showModal();
 $('shut').onclick=()=>$('dlg').close();
 $('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
-showSingers();wheelMain.place();if(back)openVoice(back.i,true);
+showSingers();if(back)openVoice(back.i,true);
 }
 </script>
 </body>
