@@ -9,7 +9,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;700&display=swap">
 <style>
-:root{--ink:#1f2a6b;--sky:#1b2560;--snow:#fff;--ice:#dfe6fb;--red:#e4473f}
+:root{--ink:#1f2a6b;--sky:#1b2560;--snow:#fff;--ice:#dfe6fb;--red:#e4473f;--r:clamp(42px,7vmin,60px);--padY:clamp(8px,2.4dvh,24px);--padX:clamp(14px,2.6vw,36px)}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;color-scheme:light;background:var(--snow);color:var(--ink);font:500 18px/1.2 Grandstander,"Comic Neue","Trebuchet MS",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
@@ -29,15 +29,15 @@ main{min-height:100%;height:100%;display:grid;grid-template-rows:minmax(170px,1f
 .singer.sing .g{transform:scale(.985,1.025)}
 .singer .ring{fill:none;stroke:none}
 .singer:focus-visible .ring{stroke:#fff;stroke-width:9}
-#menu{position:absolute;top:max(12px,2vh);right:16px;width:clamp(48px,7vw,76px);aspect-ratio:1;border-radius:50%;border:4px solid var(--ink);background:#fff;display:grid;place-items:center;padding:0}
+#menu{position:absolute;top:var(--padY);right:var(--padX);width:var(--r);aspect-ratio:1;border-radius:50%;border:4px solid var(--ink);background:#fff;display:grid;place-items:center;padding:0}
 #menu svg{width:56%}
-#panel{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(170px,27%);gap:clamp(14px,3vw,44px);align-items:center;padding:clamp(4px,1vh,12px) clamp(16px,4vw,56px) clamp(12px,3vh,30px)}
+#panel{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(170px,27%);gap:clamp(14px,3vw,44px);align-items:center;padding:clamp(4px,1dvh,12px) clamp(16px,4vw,56px) clamp(12px,3dvh,30px)}
 #play{width:clamp(84px,13vw,150px);aspect-ratio:1;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;padding:0;box-shadow:0 6px 0 #a92b2c;transition:transform .08s,box-shadow .08s}
 #play:active{transform:translateY(5px);box-shadow:0 1px 0 #a92b2c}
 #play:disabled{background:#b3b7c9;box-shadow:0 6px 0 #8c91a8;cursor:default}
 #play svg{width:46%}
 #play .stop,#play.on .go{display:none}#play.on .stop{display:block}
-#sliders{display:grid;gap:clamp(4px,1.6vh,18px)}
+#sliders{display:grid;gap:clamp(4px,1.6dvh,18px)}
 .row{display:grid;grid-template-columns:clamp(36px,5.2vw,62px) minmax(0,1fr) clamp(36px,5.2vw,62px);gap:clamp(8px,1.4vw,18px);align-items:center;position:relative}
 .row svg{width:100%;height:clamp(28px,4.6vw,52px);display:block;fill:var(--ink)}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:none;cursor:pointer;touch-action:pan-y}
@@ -52,9 +52,10 @@ output.show{opacity:1}
 #song h2{margin:0 0 4px;font-size:clamp(20px,2.6vw,30px);font-weight:700;text-align:center;line-height:1}
 .box{color:var(--ink);position:relative;border:4px solid var(--ink);border-radius:18px;overflow:hidden;background:linear-gradient(#c9d2f3,#fff 32%,#fff 68%,#c9d2f3)}
 .box::before{content:"";position:absolute;inset:33.33% 0;background:#ffdf8a;border-block:3px solid var(--ink)}
-.wheel{--h:clamp(40px,6.6vh,58px);position:relative;height:calc(var(--h)*3);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;perspective:420px;cursor:grab}
+.wheel{--h:clamp(40px,6.6dvh,58px);position:relative;height:calc(var(--h)*3);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;perspective:420px;cursor:grab}
 .wheel div{position:absolute;inset:var(--h) 0 auto;height:var(--h);display:grid;place-items:center;text-align:center;padding:3px 8px 0;font-size:clamp(15px,1.75vw,20px);line-height:1.05;cursor:pointer;text-wrap:balance}
 .wheel [aria-selected=true]{font-weight:700}
+.wheel .long{font-size:min(clamp(14px,1.75vw,20px),calc(var(--h)*.43));line-height:1;padding-top:2px}
 dialog{border:4px solid var(--ink);border-radius:24px;color:var(--ink);background:#fff;padding:22px 24px;width:min(360px,calc(100vw - 32px))}
 dialog::backdrop{background:#141c4ecc}
 dialog h2{margin:0 0 6px;font-size:28px}
@@ -64,14 +65,15 @@ dialog li:first-child{border:0}
 dialog p{font-size:16px;margin:8px 0 16px}
 dialog button{border:0;border-radius:14px;background:var(--ink);color:#fff;padding:13px 24px 10px;min-height:44px}
 @media(max-width:640px) and (orientation:portrait){
- main{grid-template-rows:minmax(230px,1fr) auto}
+ main{grid-template-rows:minmax(180px,1fr) auto}
  #panel{grid-template-columns:auto minmax(0,1fr);row-gap:18px;padding-bottom:22px}
  #sliders{grid-column:1/-1;grid-row:2;gap:8px}
  #play{width:104px}
- .wheel div{font-size:18px}
+ .wheel div:not(.long){font-size:18px}.wheel .long{font-size:min(17px,calc(var(--h)*.43))}
  .row{grid-template-columns:44px minmax(0,1fr) 44px}.row svg{height:36px}
 }
-@media(max-height:460px){main{grid-template-rows:minmax(150px,1fr) auto}#song h2{font-size:18px;margin:0 0 2px}.wheel{--h:38px}input[type=range]{height:40px}#sliders{gap:2px}#play{width:92px}.row svg{height:30px}}
+@media(max-height:600px) and (orientation:portrait){.wheel{--h:34px!important}}
+@media(max-height:460px){main{grid-template-rows:minmax(110px,1fr) auto}#song h2{font-size:18px;margin:0 0 2px}.wheel{--h:min(38px,10.5dvh)}#panel{padding-bottom:8px}#sliders input[type=range]{height:min(40px,12dvh)}#sliders{gap:2px}#play{width:92px}.row svg{height:30px}}
 
 body.v main{pointer-events:none}
 /* one night sky and snow stays behind both pages; only the singers and controls fade */
@@ -79,25 +81,30 @@ body.v main{pointer-events:none}
 body.leave :is(#scene .singer,#menu,#panel){opacity:0}
 #voice{position:fixed;inset:0;z-index:2;display:none;color:#fff}
 body.v #voice{display:block}
-#vui{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,33%) minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,2vh,20px) clamp(12px,2.2vw,30px);padding:clamp(8px,2.4vh,24px) clamp(14px,2.6vw,36px);opacity:0;transition:opacity .25s}
+#vui{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,33%) minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,2dvh,20px) clamp(12px,2.2vw,30px);padding:var(--padY) var(--padX);opacity:0;transition:opacity .25s}
 body.vui #vui{opacity:1}
-#spot{grid-area:1/1/3/2;margin:clamp(20px,8vh,80px) 0 clamp(4px,3vh,30px)}
+#spot{grid-area:1/1/3/2;margin:calc(var(--r) + 10px) 0 clamp(4px,3dvh,30px)}
 #doll{position:fixed;z-index:3;overflow:visible;display:none;transform-origin:0 0;pointer-events:none}
 body.v #doll{display:block}
-.round{width:clamp(44px,6vw,64px);aspect-ratio:1;border-radius:50%;border:4px solid var(--ink);background:#fff;color:var(--ink);display:grid;place-items:center;padding:0}
+.round{width:var(--r);flex:none;aspect-ratio:1;border-radius:50%;border:4px solid var(--ink);background:#fff;color:var(--ink);display:grid;place-items:center;padding:0}
 .round svg{width:46%}
-#back{position:absolute;top:clamp(8px,2.4vh,24px);left:clamp(14px,2.6vw,36px);z-index:1}
-#full{position:fixed;z-index:4;top:max(12px,2vh);left:16px;transition:opacity .2s}
+#back{position:absolute;top:var(--padY);left:var(--padX);z-index:1}
+#full{position:fixed;z-index:4;top:var(--padY);left:var(--padX);transition:opacity .2s}
 #full[hidden]{display:none}#full .out,#full.on .in{display:none}#full.on .out{display:block}
-body.vbg #full{top:clamp(8px,2.4vh,24px);left:calc(clamp(14px,2.6vw,36px) + clamp(44px,6vw,64px) + 10px)}
+body.vbg #full{left:calc(var(--padX) + var(--r) + 10px)}
 body.v:not(.vui) #full{opacity:0;pointer-events:none}
-.pick h2{margin:0;font-size:clamp(20px,2.6vw,30px);font-weight:700;line-height:1;height:clamp(44px,6vw,64px);display:flex;align-items:center;justify-content:center;gap:12px}
+.pick h2{margin:0;font-size:clamp(20px,2.6vw,30px);font-weight:700;line-height:1;height:44px;display:flex;align-items:center;justify-content:center;gap:12px}
 .pick h2 span{padding-top:4px}
-#card{grid-area:2/2/3/4;color:var(--ink);display:grid;grid-template:minmax(0,1fr) auto/auto minmax(0,1fr);gap:clamp(6px,1.4vh,12px) clamp(8px,1.4vw,18px)}
-#side{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;width:clamp(56px,7.4vw,84px)}
+#add{width:34px;border-width:3px;position:relative}#add::after{content:"";position:absolute;inset:-8px}
+#card{grid-area:2/2/3/4;color:var(--ink);display:grid;grid-template:minmax(0,1fr)/auto minmax(0,1fr);gap:clamp(8px,1.4vw,18px)}
+#side{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.6dvh,14px);width:clamp(54px,8.4vmin,80px)}
 #side>[hidden]{display:none}
-#side #cancel{width:44px}
-#notes{background:#fff;border:4px solid var(--ink);border-radius:20px;position:relative;overflow:hidden;min-height:84px;color:#000;--fc:#d63b34}
+#side .round{width:clamp(40px,6.4vmin,56px)}#side .round:disabled{opacity:.4;cursor:default}
+#set svg{width:58%}
+#paper{position:relative;min-height:84px}
+#say{position:absolute;inset:0;margin:0;border:4px solid var(--ink);border-radius:20px;background:#fff;color:var(--ink);display:grid;place-items:center;text-align:center;padding:14px;font-size:18px;text-wrap:balance;overflow:auto}
+#say[hidden]{display:none}
+#notes{background:#fff;border:4px solid var(--ink);border-radius:20px;position:absolute;inset:0;overflow:hidden;color:#000;--fc:#d63b34}
 #notes svg{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none}
 #notes p{margin:0;padding:18px;color:var(--ink)}
 #notes g.now>g.notehead,#notes g.now>g.notehead use{fill:var(--fc)}
@@ -105,43 +112,64 @@ body.v:not(.vui) #full{opacity:0;pointer-events:none}
 #notes g.syl{transform-box:fill-box;transform-origin:50% 60%;transition:transform .12s}
 #notes g.now g.syl{transform:scale(1.12);fill:var(--fc)}
 #ball{position:absolute;left:0;top:0;border-radius:50%;background:var(--fc);z-index:1}
-#strip{grid-column:1/-1;border:4px solid var(--ink);border-radius:20px;background:#eef1fd;padding:clamp(6px,1.4vh,14px) clamp(10px,1.6vw,20px);display:flex;align-items:center;gap:8px clamp(12px,2vw,26px);flex-wrap:wrap}
-#strip[hidden]{display:none}
-#strip>[hidden]{display:none}
 #vplay,#rec{flex:none;width:100%;aspect-ratio:1;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;padding:0}
 #vplay svg{width:46%}#vplay .stop,#vplay.on .go{display:none}#vplay.on .stop{display:block}
 #rec{background:#fff;border:4px solid var(--ink);box-shadow:0 0 0 calc(var(--l,0)*12px) #e4473f55}
 #rec::before{content:"";width:58%;aspect-ratio:1;border-radius:50%;background:var(--red);transition:border-radius .15s,width .15s}
 #rec.on::before{border-radius:18%;width:42%}
-.fix{flex:1 1 150px;display:grid;grid-template-columns:1fr auto;font-size:16px}
+.fix{display:grid;grid-template-columns:1fr auto;font-size:16px}
 .fix input{grid-column:1/-1;height:40px}
 .fix b{font-weight:700}
 .link{border:0;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-size:16px;min-height:44px;padding:4px 6px}
 .solid{border:0;border-radius:14px;background:var(--ink);color:#fff;padding:13px 20px 10px;min-height:44px}
-#guide{display:flex;align-items:center;gap:12px;flex:1 1 200px;cursor:pointer;min-height:44px}
+#guide{display:flex;align-items:center;gap:12px;cursor:pointer;min-height:44px}
 #guide input{appearance:none;-webkit-appearance:none;flex:none;width:54px;height:32px;margin:0;border:3px solid var(--ink);border-radius:16px;background:radial-gradient(circle at 13px 50%,var(--ink) 9px,#fff 9.5px);cursor:pointer}
 #guide input:checked{background:radial-gradient(circle at 35px 50%,#fff 9px,#2f9e62 9.5px)}
 #guide small{display:block;font-size:15px}
-#micBox{flex:1 1 200px;font-size:15px;display:grid;gap:3px}
+#micBox{font-size:15px;display:grid;gap:3px}
 #mic{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:12px;min-height:44px;padding:4px 8px;width:100%}
-#say{flex:1 1 130px;margin:0;font-size:17px}
 .singer.hold .g{transform:scale(1.04,.96)}
 #name{font:inherit;font-size:18px;width:100%;border:3px solid var(--ink);border-radius:12px;padding:11px 12px 8px;margin:10px 0 16px;color:var(--ink);background:#fff}
-dialog .row2{display:flex;gap:10px}
+dialog .row2{display:flex;gap:10px;flex-wrap:wrap}
+dialog{max-height:calc(100dvh - 16px);overflow:auto;overscroll-behavior:contain}
+dialog .plain{background:none;color:var(--ink);border:3px solid var(--ink);padding:10px 20px 7px}
+#setDlg{width:min(640px,calc(100vw - 20px));padding:0 clamp(14px,3vw,24px) 16px}
+#setDlg header{position:sticky;top:0;z-index:1;background:#fff;display:flex;align-items:center;gap:10px;padding:14px 0 8px}
+#setDlg header h2{margin:0 auto 0 0;padding-top:4px}
+#setDlg .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px 26px;align-items:end}
+#setDlg h3{grid-column:1/-1;font-size:18px;margin:6px 0 -4px;padding-top:12px;border-top:2px solid var(--ice);overflow-wrap:anywhere}
+#setDlg .trio{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:6px 22px;padding-top:12px;border-top:2px solid var(--ice)}
+#takeRow{grid-column:1/-1;display:flex;gap:10px}#takeRow[hidden]{display:none}
+#nameDlg h2{line-height:1.05}
+@media(max-width:640px) and (max-height:699px){#setDlg .fix input{height:36px}#setDlg .grid{gap:5px}#setDlg .trio{gap:0}#setDlg header{padding:8px 0 0}}
+#replay{display:flex;align-items:center;gap:12px;margin:12px 0 4px;background:var(--red)}#replay[hidden]{display:none}
+#replay svg{width:22px}#replay .stop,#replay.on .go{display:none}#replay.on .stop{display:block}
+#nameNote{margin:-6px 0 14px;font-weight:700}#nameNote:empty{display:none}
+#nameDlg>[hidden]{display:none}
+@media(max-height:460px),(max-width:640px){#setDlg{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;border:0;border-radius:0}}
+@media(max-width:640px) and (min-height:700px){#setDlg .grid,#setDlg .trio{gap:18px}#setDlg .fix input{height:48px}}
+@media(max-width:560px){#trio :last-child:is(label){grid-column:1/-1}}
+@media(max-height:460px){#setDlg .grid{gap:4px 26px}#setDlg h3{margin:2px 0 -4px;padding-top:6px}#setDlg .trio{padding-top:6px}#setDlg #mic{min-height:40px}#micBox{grid-template-columns:auto 1fr;align-items:center;gap:10px}dialog{padding:12px 20px}dialog h2{font-size:22px}#replay{margin:6px 0 0}#name{margin:8px 0 10px}#setDlg header{padding:8px 0 4px}}
 @media(orientation:portrait) and (max-width:900px){
  #vui{grid-template:auto auto minmax(0,1fr)/minmax(0,38%) minmax(0,1fr)}
- #spot{grid-area:1/1/3/2;margin:64px 0 0}#pickV{grid-area:1/2}#pickS{grid-area:2/2}#card{grid-area:3/1/4/3}
- @media(max-width:560px){.fix{flex-basis:100%}#strip{gap:2px 12px}#rename{margin-left:auto}}
+ #spot{grid-area:1/1/3/2}#pickV{grid-area:1/2}#pickS{grid-area:2/2}#card{grid-area:3/1/4/3}
 }
-@media(max-height:460px){.pick h2{height:44px}body.vbg #full{left:clamp(14px,2.6vw,36px);top:calc(clamp(8px,2.4vh,24px) + clamp(44px,6vw,64px) + 8px)}#voice .wheel{--h:28px}#strip{padding-block:2px}#micBox{grid-template-columns:auto 1fr;align-items:center;gap:8px}#mic{min-height:38px}.fix input{height:32px}.fix{font-size:14px}}
-@media(max-height:700px) and (orientation:portrait){#voice .wheel{--h:32px}.pick h2{height:44px}}
+@media(max-height:460px){
+ .pick h2{height:38px;font-size:20px}#voice .wheel{--h:28px}#vui{gap:6px clamp(12px,2.2vw,30px);--padY:8px}
+ /* the two round buttons stand in a column, with the singer beside them */
+ body.vbg #full{left:var(--padX);top:calc(var(--padY) + var(--r) + 8px)}
+ #spot{margin:6px 0 4px calc(var(--r) + 8px)}
+ /* recording takes over the whole height */
+ body.taking .pick{display:none}body.taking #card{grid-area:1/2/3/4}
+}
+@media(max-height:700px) and (orientation:portrait){#voice .wheel{--h:32px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.singer.sing .g{transform:none}}
 </style>
 </head>
 <body>
 <main>
  <div id="stage">
-  <svg id="scene" viewBox="215 60 1580 770" preserveAspectRatio="xMidYMax meet" role="group" aria-label="Singers"></svg>
+  <svg id="scene" viewBox="215 0 1580 830" preserveAspectRatio="xMidYMax meet" role="group" aria-label="Singers"></svg>
   <button id="menu" aria-label="Menu"><svg viewBox="0 0 40 34" stroke="#1f2a6b" stroke-width="5" stroke-linecap="round"><path d="M4 7 36 3M4 18 36 14M4 30 36 26"/></svg></button>
  </div>
  <div id="panel">
@@ -160,22 +188,30 @@ dialog .row2{display:flex;gap:10px}
    <div id="side">
     <button id="vplay" aria-label="Play"><svg class="go" viewBox="0 0 40 40" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M10 5 35 20 10 35z"/></svg><svg class="stop" viewBox="0 0 40 40" fill="#fff"><rect x="6" y="6" width="28" height="28" rx="5"/></svg></button>
     <button id="rec" aria-label="Start recording"></button>
+    <button id="set" class="round" aria-label="Settings"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"><path d="M4 10H20M30 10H36M4 20H8M18 20H36M4 30H22M32 30H36"/><circle cx="25" cy="10" r="4.5"/><circle cx="13" cy="20" r="4.5"/><circle cx="27" cy="30" r="4.5"/></svg></button>
     <button id="cancel" class="round" aria-label="Cancel"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><path d="M9 9 31 31M31 9 9 31"/></svg></button>
    </div>
-   <div id="notes"></div>
-   <div id="strip">
-    <label id="guide"><input type="checkbox" id="guideOn"><span>Play the notes while I sing<small>Earbuds recommended</small></span></label>
-    <label id="micBox">Microphone<select id="mic"><option value="own">Phone</option><option value="earbuds">Earbuds</option></select></label>
-    <p id="say" role="status"></p>
-    <label class="fix" id="fixP"><b>Pitch correction</b><span id="fixPv"></span><input type="range" id="cp" min="0" max="100" step="5" style="--f:#62b0f2"></label>
-    <label class="fix" id="fixT"><b>Timing correction</b><span id="fixTv"></span><input type="range" id="ct" min="0" max="100" step="5" style="--f:#53bd84"></label>
-    <button class="link" id="rename">Rename</button><button class="link" id="del">Delete</button>
-   </div></div>
+   <div id="paper"><div id="notes"></div><p id="say" role="status" hidden></p></div>
+  </div>
  </div>
 </div>
 <button id="full" class="round" aria-label="Full screen" hidden><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path class="in" d="M5 14V5H14M26 5H35V14M35 26V35H26M14 35H5V26"/><path class="out" d="M14 5V14H5M35 14H26V5M26 35V26H35M5 26H14V35"/></svg></button>
 <svg id="doll" aria-hidden="true"></svg>
-<dialog id="nameDlg" aria-labelledby="nT"><h2 id="nT">Rename</h2><input id="name" type="text" maxlength="24" aria-labelledby="nT"><div class="row2"><button id="nameOk">Save</button><button class="link" id="nameNo" style="background:none;color:var(--ink)">Cancel</button></div></dialog>
+<dialog id="setDlg" aria-labelledby="setT"><header><h2 id="setT">Settings</h2><button id="setDone">Done</button></header>
+ <div class="grid">
+  <label id="guide"><input type="checkbox" id="guideOn"><span>Play the notes while I sing<small>Earbuds recommended</small></span></label>
+  <label id="micBox">Microphone<select id="mic"><option value="own">Phone</option><option value="earbuds">Earbuds</option></select></label>
+  <h3 id="fixFor"></h3>
+  <label class="fix"><b>Pitch correction</b><span id="fixPv"></span><input type="range" id="cp" min="0" max="100" step="5" style="--f:#62b0f2"></label>
+  <label class="fix"><b>Timing correction</b><span id="fixTv"></span><input type="range" id="ct" min="0" max="100" step="5" style="--f:#53bd84"></label>
+  <div id="takeRow"><button class="plain" id="rename">Rename</button><button class="plain" id="del">Delete</button></div>
+  <div class="trio" id="trio"></div>
+ </div></dialog>
+<dialog id="nameDlg" aria-labelledby="nT"><h2 id="nT"></h2>
+ <button id="replay"><svg class="go" viewBox="0 0 40 40" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M10 5 35 20 10 35z"/></svg><svg class="stop" viewBox="0 0 40 40" fill="#fff"><rect x="6" y="6" width="28" height="28" rx="5"/></svg><span>Listen</span></button>
+ <div id="nameAsk"><input id="name" type="text" maxlength="24" aria-label="Name" autocomplete="off" enterkeyhint="done"><p id="nameNote" role="alert"></p>
+  <div class="row2"><button id="nameOk">Save</button><button class="plain" id="nameNo"></button></div></div>
+ <div id="nameSame" hidden><p id="sameText"></p><div class="row2"><button id="sameNo">Choose another name</button><button class="plain" id="sameYes">Replace it</button></div></div></dialog>
 <dialog id="dlg" aria-labelledby="dlgT"><h2 id="dlgT">Menu</h2>
  <ul><li>Connect to the toys</li><li>Add a song</li><li>Choose each toy's part</li><li>Update the toys</li></ul>
  <p>These don't work in this preview yet. They would move here from the current control page.</p>
@@ -194,14 +230,14 @@ const $=i=>document.getElementById(i);
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 
 // ---- remembered settings ----
-const st={on:[true,true,true,true],song:'silent-night',vol:60,tempo:100,pitch:0,voice:{},guide:true,mic:'own'};
+const st={on:[true,true,true,true],song:'silent-night',vol:60,tempo:100,pitch:0,voice:{},guide:true,mic:'own',cp:50,ct:50};
 try{const o=JSON.parse(localStorage.singers||'{}');
  if(Array.isArray(o.on)&&o.on.length===4)st.on=o.on.map(Boolean);
  if(SONGS.some(s=>s.id===o.song))st.song=o.song;
  if(o.voice&&typeof o.voice==='object')st.voice=o.voice;
  if(o.guide===false)st.guide=false;
  if(o.mic==='earbuds')st.mic='earbuds';
- for(const[k,a,b]of[['vol',0,100],['tempo',50,150],['pitch',-6,6]])if(Number.isFinite(o[k]))st[k]=clamp(o[k],a,b);
+ for(const[k,a,b]of[['vol',0,100],['tempo',50,150],['pitch',-6,6],['cp',0,100],['ct',0,100]])if(Number.isFinite(o[k]))st[k]=clamp(o[k],a,b);
 }catch(e){}
 const save=()=>{try{localStorage.singers=JSON.stringify(st)}catch(e){}};
 const song=()=>SONGS.find(s=>s.id===st.song);
@@ -239,11 +275,13 @@ const SL=[{k:'vol',l:'Volume',a:'quiet',b:'loud',min:0,max:100,step:2,f:'#f8c04a
  {k:'tempo',l:'Speed',a:'slow',b:'fast',min:50,max:150,step:5,f:'#53bd84',t:v=>v+'%',mid:1},
  {k:'pitch',l:'Pitch',a:'low',b:'high',min:-6,max:6,step:1,f:'#62b0f2',t:signed,mid:1}];
 $('sliders').innerHTML=SL.map(s=>`<div class="row">${icon(s.a)}<input type="range" id="${s.k}" class="${s.mid?'mid':''}" aria-label="${s.l}" min="${s.min}" max="${s.max}" step="${s.step}" style="--f:${s.f}">${icon(s.b)}<output id="${s.k}Out" for="${s.k}"></output></div>`).join('');
-for(const s of SL){const e=$(s.k),o=$(s.k+'Out');let hide;
- const paint=()=>{const p=(e.value-s.min)/(s.max-s.min);e.style.setProperty('--p',`calc(18px + (100% - 36px)*${p})`);e.setAttribute('aria-valuetext',s.t(+e.value));o.textContent=s.t(+e.value)};
- e.value=st[s.k];paint();
- e.oninput=()=>{const was=playing?position():0;st[s.k]=+e.value;paint();
-  o.classList.add('show');clearTimeout(hide);hide=setTimeout(()=>o.classList.remove('show'),900);
+// the same three sliders again, inside the settings of the voice page
+$('trio').innerHTML=SL.map(s=>`<label class="fix"><b>${s.l}</b><span id="${s.k}Is"></span><input type="range" id="${s.k}2" class="${s.mid?'mid':''}" min="${s.min}" max="${s.max}" step="${s.step}" style="--f:${s.f}"></label>`).join('');
+for(const s of SL){const both=[$(s.k),$(s.k+'2')],o=$(s.k+'Out');let hide;
+ const paint=()=>{const v=st[s.k],p=(v-s.min)/(s.max-s.min);for(const e of both){e.value=v;e.style.setProperty('--p',`calc(18px + (100% - 36px)*${p})`);e.setAttribute('aria-valuetext',s.t(v))}o.textContent=$(s.k+'Is').textContent=s.t(v)};
+ paint();
+ for(const e of both)e.oninput=()=>{const was=playing?position():0;st[s.k]=+e.value;paint();
+  if(e===both[0]){o.classList.add('show');clearTimeout(hide);hide=setTimeout(()=>o.classList.remove('show'),900)}
   if(playing&&s.k==='tempo'){anchor=was;anchorAt=ctx.currentTime;retime()}
   applySound();save()}}
 
@@ -283,7 +321,7 @@ function Wheel(el,loop,pick){
  el.onkeydown=e=>{const d={ArrowDown:1,ArrowUp:-1}[e.key];if(d){e.preventDefault();goto(Math.round(at)+d)}};
  const show=i=>{halt();drag=null;at=i;choose(i,true);draw()};
  return{show,set(names,i){N=names.length;el.textContent='';
-  rows=names.map((n,k)=>{const d=document.createElement('div');d.id=el.id+k;d.setAttribute('role','option');d.textContent=n;el.append(d);return d});show(i)}}}
+  rows=names.map((n,k)=>{const d=document.createElement('div');d.id=el.id+k;d.setAttribute('role','option');d.textContent=n;if(n.length>15)d.className='long';el.append(d);return d});show(i)}}}
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const index=()=>SONGS.findIndex(s=>s.id===st.song);
 function pickSong(i,other){if(SONGS[i].id===st.song)return;st.song=SONGS[i].id;if(recording)cancelRec();else if(playing)stop();save();other.show(i);if(who>=0){voices();score()}}
@@ -298,7 +336,8 @@ const loaded=store(false,t=>t.getAll()).then(a=>{takes=[...(Array.isArray(a)?a:[
 const keep=t=>store(true,s=>s.put(t));
 async function soundOf(t){if(!sounds.has(t.id)){const p=await store(false,(_,s)=>s.get(t.id));if(!(p instanceof Int16Array))return null;const x=new Float32Array(p.length);for(let i=0;i<x.length;i++)x[i]=p[i]/32767;sounds.set(t.id,x)}return sounds.get(t.id)}
 const slot=(i,s=st.song)=>PARTS[i]+'-'+s;
-const chosen=i=>takes.find(t=>t.id===st.voice[slot(i)]&&t.part===i&&t.song===st.song);
+let draft=null; // a finished recording that has not been kept yet
+const chosen=i=>draft&&draft.part===i&&draft.song===st.song?draft:takes.find(t=>t.id===st.voice[slot(i)]&&t.part===i&&t.song===st.song);
 
 // ---- sound: a soft "ooh", like the toys, or a recording ----
 let ctx,master,soft,wave,vib,synthGate=[],takeGate=[],solo=-1,anchor=0,anchorAt=0,next=[],live=[],singersNow=[],timer=0,frame=0,turnNo=0;
@@ -361,13 +400,13 @@ function hush(){playing=false;clearInterval(timer);cancelAnimationFrame(frame);c
  for(const v of singersNow)if(v&&v.out){const o=v.out;o.gain.setTargetAtTime(0,t,.03);setTimeout(()=>o.disconnect(),400)}
  singersNow=[];singers.forEach(g=>g.classList.remove('sing'));$('doll').firstElementChild?.classList.remove('sing')}
 function stop(){hush();button();if(who>=0)slide()}
-function button(){for(const b of[$('play'),$('vplay')]){b.classList.toggle('on',playing);b.setAttribute('aria-label',playing?'Stop':'Play')}showSingers()}
+function button(){for(const b of[$('play'),$('vplay'),$('replay')]){b.classList.toggle('on',playing);b.setAttribute('aria-label',playing?'Stop':'Play')}$('replay').lastElementChild.textContent=playing?'Stop':'Listen';showSingers()}
 $('play').onclick=()=>playing?stop():play();
 $('vplay').onclick=()=>playing?stop():play(who);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)return;if(recording)finishRec();else if(playing)stop()});
 
 // ---- voice page ----
-let moving=false,panel='idle',sheet=null,sheetNo=0;
+let moving=false,listening=false,panel='idle',sheet=null,sheetNo=0;
 const wait=ms=>new Promise(r=>setTimeout(r,calm()?0:ms));
 const cls=(c,on)=>document.body.classList.toggle(c,on);
 function spot(){const r=$('spot').getBoundingClientRect(),[x1,y1,x2,y2]=ART.singers[who].box,k=Math.min(r.width/(x2-x1),r.height/(y2-y1)),w=(x2-x1)*k,h=(y2-y1)*k;return{x:r.left+(r.width-w)/2,y:r.bottom-h,w,h}}
@@ -389,7 +428,7 @@ async function openVoice(i,setup){
  $('doll').getAnimations().forEach(a=>a.play());await go;
  cls('vui',true);score();$('back').focus({preventScroll:true});moving=false}
 async function closeVoice(){
- if(moving||who<0)return;moving=true;if(recording)cancelRec();else if(playing)stop();
+ if(moving||who<0||listening)return;moving=true;if(recording)cancelRec();else if(playing)stop();
  cls('vui',false);await wait(250);await glide(home(),true);
  cls('vbg',false);cls('leave',false);document.querySelector('main').inert=false;await wait(250);
  singers[who].style.visibility='';cls('v',false);$('doll').getAnimations().forEach(a=>a.cancel());wheelMain.show(index());
@@ -403,21 +442,57 @@ let list=[];
 const wheelVoice=Wheel($('wheelV'),false,i=>{const t=list[i];if(t)st.voice[slot(who)]=t.id;else delete st.voice[slot(who)];save();if(recording)cancelRec();else if(playing)stop();panel='idle';strip()});
 function voices(){list=[null,...takes.filter(t=>t.part===who&&t.song===st.song).sort((a,b)=>a.id-b.id)];
  wheelVoice.set(list.map(t=>t?t.name:'Synthesized'),Math.max(0,list.findIndex(t=>t&&t.id===st.voice[slot(who)])));strip()}
-function strip(say=''){if(who<0)return;const t=chosen(who),p=panel;
- const on={vplay:p==='idle',rec:p==='setup'||p==='rec',guide:p==='setup',micBox:p==='setup',cancel:p==='setup'||p==='rec',fixP:p==='idle'&&t,fixT:p==='idle'&&t,rename:p==='idle'&&t,del:p==='idle'&&t,say:!!say&&p!=='rec'};
+function strip(say=''){if(who<0)return;const p=panel,on={vplay:p==='idle',rec:p==='setup'||p==='rec',set:p!=='busy',cancel:p==='setup'||p==='rec'};
  for(const k in on)$(k).hidden=!on[k];
- $('strip').hidden=!(on.guide||on.fixP||on.say);
- $('say').textContent=say;$('rec').classList.toggle('on',p==='rec');$('rec').setAttribute('aria-label',p==='rec'?'Finish recording':'Start recording');
- $('add').disabled=p!=='idle';$('add').style.opacity=p==='idle'?'':.5;$('del').textContent='Delete';
- if(t)for(const[id,k]of[['cp','cp'],['ct','ct']]){$(id).value=t[k];fixPaint(id)}}
+ $('say').hidden=!say;$('say').textContent=say;$('rec').classList.toggle('on',p==='rec');$('rec').setAttribute('aria-label',p==='rec'?'Finish recording':'Start recording');
+ const busy=p==='rec'||p==='busy';$('set').disabled=busy;$('pickV').inert=$('pickS').inert=busy;$('back').inert=listening;
+ $('add').disabled=p!=='idle';$('add').style.opacity=p==='idle'?'':.5;
+ if(document.body.classList.contains('taking')!==(p!=='idle'))cls('taking',p!=='idle');
+ settings()}
+$('say').onclick=()=>{if(panel!=='busy')strip()};
+
+// ---- settings ----
+// The correction sliders belong to the recording in the wheel, or to the next recording when there is none.
+const mine=()=>panel==='idle'&&who>=0?chosen(who):null;
+function settings(){const t=mine();$('fixFor').textContent=t?t.name:'New recordings';$('takeRow').hidden=!t;$('del').textContent='Delete';
+ for(const id of['cp','ct']){$(id).value=(t||st)[id];fixPaint(id)}}
 function fixPaint(id){const e=$(id),v=+e.value,w=v?v===100?'Exact':v+'%':'As sung';e.style.setProperty('--p',`calc(18px + (100% - 36px)*${v/100})`);e.setAttribute('aria-valuetext',w);$(id==='cp'?'fixPv':'fixTv').textContent=w}
-for(const id of['cp','ct']){let later;$(id).oninput=()=>{const t=chosen(who);fixPaint(id);if(!t)return;t[id]=+$(id).value;clearTimeout(later);later=setTimeout(()=>keep(t),300)}}
-$('rename').onclick=()=>{const t=chosen(who);if(!t)return;$('name').value=t.name;$('nameDlg').showModal();$('name').select()};
-const rename=()=>{const t=chosen(who),n=$('name').value.trim();$('nameDlg').close();if(t&&n){t.name=n;keep(t);voices()}};
-$('nameOk').onclick=rename;$('nameNo').onclick=()=>$('nameDlg').close();$('name').onkeydown=e=>{if(e.key==='Enter')rename()};
-$('del').onclick=()=>{const t=chosen(who);if(!t)return;
- if($('del').textContent==='Delete'){$('del').textContent='Really delete?';setTimeout(()=>{$('del').textContent='Delete'},3500);return}
- if(playing)stop();takes=takes.filter(x=>x!==t);sounds.delete(t.id);delete st.voice[slot(who)];save();store(true,(a,b)=>{a.delete(t.id);b.delete(t.id)});voices()};
+for(const id of['cp','ct']){let later;$(id).oninput=()=>{const t=mine();fixPaint(id);(t||st)[id]=+$(id).value;if(t){clearTimeout(later);later=setTimeout(()=>keep(t),300)}else save()}}
+$('set').onclick=()=>{settings();$('setDlg').showModal();$('setDlg').scrollTop=0};
+$('setDone').onclick=()=>$('setDlg').close();
+$('setDlg').onclick=e=>{if(e.target===$('setDlg')){const r=$('setDlg').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('setDlg').close()}};
+function forget(t){takes=takes.filter(x=>x!==t);sounds.delete(t.id);const k=slot(t.part,t.song);if(st.voice[k]===t.id)delete st.voice[k];save();store(true,(a,b)=>{a.delete(t.id);b.delete(t.id)})}
+let sure=0;const twice=(b,word,ask)=>{if(b.textContent!==word)return true;b.textContent=ask;clearTimeout(sure);sure=setTimeout(()=>b.textContent=word,3500);return false};
+$('del').onclick=()=>{const t=mine();if(!t||!twice($('del'),'Delete','Really delete?'))return;if(playing)stop();forget(t);voices();$('setDlg').close()};
+
+// ---- naming: after a recording, and for a new name later ----
+const PREPACKAGED=[]; // names of the recordings that come with the app; nobody can record over them
+const same=(a,b)=>a.trim().replace(/\s+/g,' ').toLowerCase()===b.trim().replace(/\s+/g,' ').toLowerCase();
+let naming=null; // the recording being named
+function askName(t){naming=t;const fresh=t===draft;$('nT').textContent=fresh?'Keep this recording?':'Rename';$('replay').hidden=!fresh;
+ $('nameNo').textContent=fresh?'Discard':'Cancel';$('name').value=t.name;$('nameNote').textContent='';sameAsk(null);$('nameDlg').showModal();if(fresh)$('replay').focus();else $('name').select()}
+function sameAsk(t){$('nameAsk').hidden=!!t;$('nameSame').hidden=!t;if(t)$('sameText').textContent=`You already have a recording called “${t.name}” for this part and song. Replace it?`}
+const twin=n=>takes.find(t=>t!==naming&&t.part===naming.part&&t.song===naming.song&&same(t.name,n));
+function nameIt(sureOf){const n=$('name').value.trim().replace(/\s+/g,' '),note=x=>{$('nameNote').textContent=x;$('name').focus()};if(!naming)return;
+ if(!n)return note('Give it a name first.');
+ if(['Synthesized','Synthesised',...PREPACKAGED].some(x=>same(x,n)))return note(`“${n}” is taken by a built-in voice. Choose another name.`);
+ const old=twin(n);if(old&&!sureOf)return sameAsk(old);
+ const t=naming;naming=null;$('nameDlg').close();if(playing)stop();if(old)forget(old);t.name=n;
+ if(t===draft)keepDraft();else{keep(t);voices()}}
+$('name').oninput=()=>$('nameNote').textContent='';
+$('nameOk').onclick=()=>nameIt();$('name').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();nameIt()}};
+$('sameYes').onclick=()=>nameIt(true);$('sameNo').onclick=()=>{sameAsk(null);$('name').select()};
+$('nameNo').onclick=()=>{if(naming!==draft){naming=null;return $('nameDlg').close()}
+ if(!twice($('nameNo'),'Discard','Really discard?'))return;
+ naming=null;$('nameDlg').close();if(playing)stop();sounds.delete(draft.id);draft=null;panel='setup';strip()};
+// the phone's back button must not throw a new recording away
+$('nameDlg').oncancel=e=>{if(naming&&naming===draft)e.preventDefault()};
+$('nameDlg').onclose=()=>{if(naming&&naming===draft)$('nameDlg').showModal();else naming=null};
+$('replay').onclick=()=>playing?stop():draft&&play(draft.part);
+$('rename').onclick=()=>{const t=mine();if(t)askName(t)};
+async function keepDraft(){const t=draft,x=sounds.get(t.id),pcm=new Int16Array(x.length);for(let k=0;k<x.length;k++)pcm[k]=x[k]*32767;
+ draft=null;takes.push(t);st.voice[slot(t.part,t.song)]=t.id;save();panel='idle';voices();
+ const ok=await store(true,(a,b)=>{a.put(t);b.put(pcm,t.id)});if(!ok&&who>=0)strip("This recording works for now, but this browser didn't let me save it.")}
 
 // ---- sliding notes and words ----
 const sheets={},getSheet=id=>sheets[id]||(sheets[id]=fetch('music/'+id+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete sheets[id];throw e}));
@@ -498,19 +573,17 @@ function endRec(){const R=recording;recording=null;R.done=true;clearInterval(R.w
 function cancelRec(){endRec();panel='idle';strip()}
 async function finishRec(){if(!recording)return;const end=ctx.currentTime,R=endRec(),sr=ctx.sampleRate,secs=end-R.start;
  if(secs<2){panel='setup';strip('That was too short to keep. Try again?');return}
- panel='busy';strip('Listening to your recording…');
+ panel='busy';listening=true;strip('Listening to your recording…');
  const t0=R.start-PRE,x=new Float32Array(Math.ceil((secs+PRE)*sr));
  for(const[t,b]of R.parts){const a=Math.round((t-t0)*sr);for(let k=Math.max(0,-a);k<b.length&&a+k<x.length;k++)x[a+k]=b[k]}
  const S=SONGS.find(s=>s.id===R.song);let an;
  try{an=await Voice.analyse(x,sr,S.parts[R.i],{pre:PRE,rate:R.rate,tr:R.tr,lag:R.lag},p=>{if(panel==='busy')$('say').textContent=`Listening to your recording… ${Math.round(p*100)}%`})}catch(e){console.error(e)}
+ listening=false;
  if(!an||an.heard<1){if(who>=0){panel='setup';strip("I couldn't hear any singing. Check the microphone and try again.")}return}
- let peak=0;for(const v of x)peak=Math.max(peak,Math.abs(v));const g=.9/Math.max(peak,.01),pcm=new Int16Array(x.length);
- for(let k=0;k<x.length;k++){x[k]*=g;pcm[k]=x[k]*32767}an.level*=g;
- const same=takes.filter(t=>t.part===R.i&&t.song===R.song),n=1+Math.max(0,...same.map(t=>t.n));
- const t={id:Date.now(),part:R.i,song:R.song,n,name:'Recording #'+n,sr,rate:R.rate,tr:R.tr,pre:PRE,cp:50,ct:50,an};
- takes.push(t);sounds.set(t.id,x);st.voice[slot(R.i,R.song)]=t.id;save();
- const ok=await store(true,(a,b)=>{a.put(t);b.put(pcm,t.id)});
- if(who>=0){panel='idle';voices();if(!ok)strip("This recording works for now, but this browser didn't let me save it.")}}
+ let peak=0;for(const v of x)peak=Math.max(peak,Math.abs(v));const g=.9/Math.max(peak,.01);for(let k=0;k<x.length;k++)x[k]*=g;an.level*=g;
+ const id=Date.now(),near=takes.filter(t=>t.part===R.i&&t.song===R.song);let n=1+Math.max(0,...near.map(t=>t.n));while(near.some(t=>same(t.name,'Recording #'+n)))n++;
+ draft={id,part:R.i,song:R.song,n,name:'Recording #'+n,sr,rate:R.rate,tr:R.tr,pre:PRE,cp:st.cp,ct:st.ct,an};
+ sounds.set(id,x);panel='setup';strip();askName(draft)}
 let back=null;try{const b=JSON.parse(localStorage.singersBack||'null');delete localStorage.singersBack;if(b&&Date.now()-b.at<60000&&b.i>=0&&b.i<4)back=b}catch(e){}
 
 // ---- full screen ----
