@@ -226,7 +226,7 @@ dialog .plain{background:none;color:var(--ink);border:3px solid var(--ink);paddi
  <ul><li>Add a song</li><li>Choose each toy's part</li><li>Update the toys</li></ul>
  <p>These three don't work here yet.</p>
  <button id="shut">Close</button></dialog>
-<script src="data.js"></script><script src="link.js"></script><script src="voice.js"></script><script src="vox.js"></script>
+<script src="data.js"></script><script src="link.js"></script><script src="voice.js?v=2"></script><script src="vox.js"></script>
 <script>
 {
 const BASE={'silent-night':.75}; // same slower default as the toys
@@ -354,7 +354,22 @@ const base=new Promise(r=>{try{const q=indexedDB.open('singers',1);q.onupgradene
 async function store(write,f){const d=await base;if(!d)return null;return new Promise(r=>{try{const t=d.transaction(['takes','sound'],write?'readwrite':'readonly');let q=f(t.objectStore('takes'),t.objectStore('sound'));t.oncomplete=()=>r(q?q.result??true:true);t.onerror=t.onabort=()=>r(null)}catch(e){r(null)}})}
 const loaded=store(false,t=>t.getAll()).then(a=>{takes=[...(Array.isArray(a)?a:[]),...takes];if(who>=0)voices()});
 const keep=t=>store(true,s=>s.put(t));
-async function soundOf(t){if(!sounds.has(t.id)){const p=await store(false,(_,s)=>s.get(t.id));if(!(p instanceof Int16Array))return null;const x=new Float32Array(p.length);for(let i=0;i<x.length;i++)x[i]=p[i]/32767;sounds.set(t.id,x)}return sounds.get(t.id)}
+// The recording is kept exactly as the microphone heard it. What is played is a cleaned copy: holes mended, noise and rumble taken out.
+const raws=new Map(),busy=new Map(),toFloat=p=>{const x=new Float32Array(p.length);for(let i=0;i<x.length;i++)x[i]=p[i]/32767;return x},toPcm=x=>{const p=new Int16Array(x.length);for(let k=0;k<x.length;k++)p[k]=x[k]*32767;return p};
+async function tidy(raw,sr,part,song,o,oct,say){
+ const S=SONGS.find(s=>s.id===song),low=440*2**((Math.min(...S.parts[part].map(n=>n[2]))+o.tr-69)/12);
+ for(let turn=0;;turn++){const x=await Voice.clean(raw,sr,low*2**(Math.min(0,oct)/12)),an=await Voice.analyse(x,sr,S.parts[part],o,say);
+  if(turn||!an||!(an.oct<Math.min(0,oct)))return{x,an};oct=an.oct}} // sung an octave lower than expected: keep those low notes
+function soundOf(t){if(sounds.has(t.id))return Promise.resolve(sounds.get(t.id));if(!busy.has(t.id))busy.set(t.id,fetchSound(t).finally(()=>busy.delete(t.id)));return busy.get(t.id)}
+async function fetchSound(t){let x;
+ if(t.an.v===Voice.VERSION){const c=await store(false,(_,s)=>s.get('clean'+t.id));if(c instanceof Int16Array)x=toFloat(c)}
+ if(!x){const p=await store(false,(_,s)=>s.get(t.id));if(!(p instanceof Int16Array))return null;
+  // made by an older version of the app: clean it and listen to it again
+  const note=who>=0&&panel==='idle';if(note)strip('Cleaning up your recording…');
+  try{const c=await tidy(toFloat(p),t.sr,t.part,t.song,{pre:t.pre,rate:t.rate,tr:t.tr,lag:t.an.lag},t.an.oct||0);if(c.an&&c.an.heard>=1){x=c.x;t.an=c.an;if(takes.includes(t))store(true,(a,b)=>{a.put(t);b.put(toPcm(x),'clean'+t.id)})}}catch(e){console.error(e)}
+  if(note&&who>=0&&panel==='idle')strip();
+  if(!x)x=toFloat(p)}
+ sounds.set(t.id,x);return x}
 const slot=(i,s=st.song)=>PARTS[i]+'-'+s;
 let draft=null; // a finished recording that has not been kept yet
 const chosen=i=>draft&&draft.part===i&&draft.song===st.song?draft:takes.find(t=>t.id===st.voice[slot(i)]&&t.part===i&&t.song===st.song);
@@ -390,7 +405,7 @@ const Toys=(()=>{
  // The toys with this part already have this recording.
  const stored=(p,id)=>{const l=[info,...info.toys].filter(t=>t.part===p);return l.length>0&&l.every(t=>t.voices.includes(id))};
  const files=new Map(); // recordings made ready for the toys, with the correction, speed and key they are for
- async function ready(t,i,tempo,songId){const k=['v1',songId,t.id,t.cp,t.ct,tempo,st.pitch].join('|');
+ async function ready(t,i,tempo,songId){const k=['v'+Voice.VERSION,songId,t.id,t.cp,t.ct,tempo,st.pitch].join('|');
   if(t.toy&&t.toy.k===k&&stored(PARTS[i],t.toy.id))return{id:t.toy.id};
   if(!files.has(k)){const x=await soundOf(t),s=SONGS.find(s=>s.id===t.song);if(!x)return null;let e=0,w=0;
    for(const[,d,m]of s.parts[i]){const f=440*2**((m-69)/12);[1,.35,.15,.06].forEach((h,n)=>e+=d*(h*WAVE_PEAK*Voice.ear(f*(n+1)))**2/2);w+=d}
@@ -589,7 +604,7 @@ for(const id of['cp','ct']){let later;$(id).oninput=()=>{const t=mine();fixPaint
 $('set').onclick=()=>{settings();showDevices();$('setDlg').showModal();$('setDlg').scrollTop=0};
 $('setDone').onclick=()=>$('setDlg').close();
 $('setDlg').onclick=e=>{if(e.target===$('setDlg')){const r=$('setDlg').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('setDlg').close()}};
-function forget(t){takes=takes.filter(x=>x!==t);sounds.delete(t.id);const k=slot(t.part,t.song);if(st.voice[k]===t.id)delete st.voice[k];save();store(true,(a,b)=>{a.delete(t.id);b.delete(t.id)})}
+function forget(t){takes=takes.filter(x=>x!==t);sounds.delete(t.id);const k=slot(t.part,t.song);if(st.voice[k]===t.id)delete st.voice[k];save();store(true,(a,b)=>{a.delete(t.id);b.delete(t.id);b.delete('clean'+t.id)})}
 let sure=0;const twice=(b,word,ask)=>{if(b.textContent!==word)return true;b.textContent=ask;clearTimeout(sure);sure=setTimeout(()=>b.textContent=word,3500);return false};
 $('del').onclick=()=>{const t=mine();if(!t||!twice($('del'),'Delete','Really delete?'))return;if(playing)stop();forget(t);voices();$('setDlg').close()};
 
@@ -634,15 +649,15 @@ $('nameOk').onclick=()=>nameIt();$('name').onkeydown=e=>{if(e.key==='Enter'){e.p
 $('sameYes').onclick=()=>nameIt(true);$('sameNo').onclick=()=>{sameAsk(null);$('name').select()};
 $('nameNo').onclick=()=>{if(naming!==draft){naming=null;return $('nameDlg').close()}
  if(!twice($('nameNo'),'Discard','Really discard?'))return;
- naming=null;$('nameDlg').close();if(playing)stop();sounds.delete(draft.id);draft=null;panel='setup';strip()};
+ naming=null;$('nameDlg').close();if(playing)stop();sounds.delete(draft.id);raws.delete(draft.id);draft=null;panel='setup';strip()};
 // the phone's back button must not throw a new recording away
 $('nameDlg').oncancel=e=>{if(naming&&naming===draft)e.preventDefault()};
 $('nameDlg').onclose=()=>{if(naming&&naming===draft)$('nameDlg').showModal();else naming=null};
 $('replay').onclick=()=>playing?stop():draft&&play(draft.part);
 $('rename').onclick=()=>{const t=mine();if(t)askName(t)};
-async function keepDraft(){const t=draft,x=sounds.get(t.id),pcm=new Int16Array(x.length);for(let k=0;k<x.length;k++)pcm[k]=x[k]*32767;
+async function keepDraft(){const t=draft,pcm=toPcm(raws.get(t.id)),cleaned=toPcm(sounds.get(t.id));raws.delete(t.id);
  draft=null;takes.push(t);st.voice[slot(t.part,t.song)]=t.id;save();panel='idle';voices();
- const ok=await store(true,(a,b)=>{a.put(t);b.put(pcm,t.id)});if(!ok&&who>=0)strip("This recording works for now, but this browser didn't let me save it.")}
+ const ok=await store(true,(a,b)=>{a.put(t);b.put(pcm,t.id);b.put(cleaned,'clean'+t.id)});if(!ok&&who>=0)strip("This recording works for now, but this browser didn't let me save it.")}
 
 // ---- sliding notes and words ----
 const sheets={},getSheet=id=>sheets[id]||(sheets[id]=fetch('music/'+id+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete sheets[id];throw e}));
@@ -745,14 +760,14 @@ async function finishRec(){if(!recording)return;const end=ctx.currentTime,R=endR
  panel='busy';listening=true;strip('Listening to your recording…');
  const t0=R.start-PRE,x=new Float32Array(Math.ceil((secs+PRE)*sr));
  for(const[t,b]of R.parts){const a=Math.round((t-t0)*sr);for(let k=Math.max(0,-a);k<b.length&&a+k<x.length;k++)x[a+k]=b[k]}
- const S=SONGS.find(s=>s.id===R.song);let an;
- try{an=await Voice.analyse(x,sr,S.parts[R.i],{pre:PRE,rate:R.rate,tr:R.tr,lag:R.lag},p=>{if(panel==='busy')$('say').textContent=`Listening to your recording… ${Math.round(p*100)}%`})}catch(e){console.error(e)}
+ let peak=0;for(const v of x)peak=Math.max(peak,Math.abs(v));const g=.9/Math.max(peak,.01);for(let k=0;k<x.length;k++)x[k]*=g;
+ let an,y;
+ try{({x:y,an}=await tidy(x,sr,R.i,R.song,{pre:PRE,rate:R.rate,tr:R.tr,lag:R.lag},0,p=>{if(panel==='busy')$('say').textContent=`Listening to your recording… ${Math.round(p*100)}%`}))}catch(e){console.error(e)}
  listening=false;
  if(!an||an.heard<1){if(who>=0){panel='setup';strip("I couldn't hear any singing. Check the microphone and try again.")}return}
- let peak=0;for(const v of x)peak=Math.max(peak,Math.abs(v));const g=.9/Math.max(peak,.01);for(let k=0;k<x.length;k++)x[k]*=g;an.level*=g;
  const id=Date.now(),near=takes.filter(t=>t.part===R.i&&t.song===R.song);let n=1+Math.max(0,...near.map(t=>t.n));while(near.some(t=>same(t.name,'Recording #'+n)))n++;
  draft={id,part:R.i,song:R.song,n,name:'Recording #'+n,sr,rate:R.rate,tr:R.tr,pre:PRE,cp:st.cp,ct:st.ct,an};
- sounds.set(id,x);panel='setup';strip();askName(draft)}
+ raws.set(id,x);sounds.set(id,y);panel='setup';strip();askName(draft)}
 let back=null;try{const b=JSON.parse(localStorage.singersBack||'null');delete localStorage.singersBack;if(b&&Date.now()-b.at<60000&&b.i>=0&&b.i<4)back=b}catch(e){}
 
 // ---- full screen ----
