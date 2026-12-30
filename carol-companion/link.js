@@ -52,6 +52,20 @@
     }
   }
 
+  // Larger files: a few pieces without waiting, then one that waits, so the toy can keep up.
+  async function sendFast(bytes, onProgress, still) {
+    const piece = 480;
+    for (let off = 0, k = 1; off < bytes.length; off += piece, k++) {
+      const d = bytes.slice(off, off + piece);
+      if (k % 4 && dataChar.writeValueWithoutResponse) await dataChar.writeValueWithoutResponse(d);
+      else {
+        await dataChar.writeValueWithResponse(d);
+        if (!still()) throw new Error('Cancelled.');
+        if (onProgress) onProgress(Math.min(1, (off + piece) / bytes.length));
+      }
+    }
+  }
+
   window.link = {
     async connect(onDisconnect) {
       if (!navigator.bluetooth) throw new Error('This browser cannot use Bluetooth. Open this page in Chrome on Android or a Chromebook.');
@@ -73,6 +87,7 @@
       const map = {
         play: () => 'play ' + a.id, stop: () => 'stop', select: () => 'select ' + a.id, delete: () => 'delete ' + a.id,
         share: () => 'share', volume: () => 'volume ' + a.volume, tempo: () => 'tempo ' + a.id + ' ' + a.tempo, part: () => 'part ' + a.part,
+        mask: () => 'mask ' + a.mask, cast: () => ['cast', a.id, a.tempo, a.mask, a.semis, ...a.voices].join(' '),
       };
       return check(map[name]());
     },
@@ -80,6 +95,12 @@
       await check('song ' + bytes.length);
       await sendData(bytes);
       await check('songend');
+    },
+    // A recorded voice for the toy that sings this part. The connected toy passes it on if that is another toy.
+    async uploadVoice(part, bytes, onProgress, still) {
+      await check('voice ' + part + ' ' + bytes.length, 15000);
+      try { await sendFast(bytes, onProgress, still); } catch (e) { request('voiceend', 8000).catch(() => {}); throw e; }
+      return check('voiceend', 15000);
     },
     async uploadFirmware(bytes, onProgress) {
       await check('fw ' + bytes.length, 15000);  // making room for the new code takes a few seconds
