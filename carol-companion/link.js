@@ -22,6 +22,7 @@
   function request(text, timeoutMs = 5000) {
     const run = () => new Promise((resolve, reject) => {
       if (!cmdChar) return reject(new Error('Not connected.'));
+      buffer = '';  // whatever is left of an earlier reply is of no use now
       const w = { resolve, reject };
       waiting.push(w);
       const timer = setTimeout(() => {
@@ -82,7 +83,13 @@
     },
     close() { if (device && device.gatt.connected) device.gatt.disconnect(); },
     name() { return device ? device.name : ''; },
-    status() { return request('status'); },
+    async status() {
+      const old = () => new Error('The toy’s answer was garbled. Its code is probably older than version 3.2.');
+      let s;
+      try { s = await request('status'); } catch (e) { throw /Garbled/.test(e.message) ? old() : e; }
+      if (!s || !s.songs || !s.toys) throw old();
+      return s;
+    },
     cmd(name, a) {
       const map = {
         play: () => 'play ' + a.id, stop: () => 'stop', select: () => 'select ' + a.id, delete: () => 'delete ' + a.id,
