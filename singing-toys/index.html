@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Singing toys app</title>
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex">
+<meta name="description" content="Four snowy singers sing carols in harmony. Tap to choose who sings, or record your own part.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;700&display=swap">
+<style>
+:root{--ink:#1f2a6b;--sky:#1b2560;--snow:#fff;--ice:#dfe6fb;--red:#e4473f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color-scheme:light;background:var(--snow);color:var(--ink);font:500 18px/1.2 Grandstander,"Comic Neue","Trebuchet MS",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+button{font:inherit;color:inherit;cursor:pointer}
+main{min-height:100%;height:100%;display:grid;grid-template-rows:minmax(170px,1fr) auto}
+#stage{position:relative;background:linear-gradient(#141c4e,#2c3a86);overflow:hidden;min-height:0}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.singer{cursor:pointer;outline:none;touch-action:manipulation;-webkit-touch-callout:none}
+.singer .body{fill:#8c91a8;transition:fill .25s}
+.singer .face{stroke:var(--ink);fill:none;stroke-width:9;stroke-linecap:round;transition:opacity .25s}
+.singer .eye{fill:var(--ink);stroke:none}
+.singer .open{fill:var(--ink);stroke:none;display:none}
+.singer .g{transition:transform .14s;transform-box:fill-box;transform-origin:50% 100%}
+.singer[aria-checked=true] .body{fill:var(--c)}
+.singer[aria-checked=false] .face{opacity:.6}
+.singer.sing .open{display:block}.singer.sing .smile{display:none}
+.singer.sing .g{transform:scale(.985,1.025)}
+.singer .ring{fill:none;stroke:none}
+.singer:focus-visible .ring{stroke:#fff;stroke-width:9}
+#menu{position:absolute;top:max(12px,2vh);right:16px;width:clamp(48px,7vw,76px);aspect-ratio:1;border-radius:50%;border:4px solid var(--ink);background:#fff;display:grid;place-items:center;padding:0}
+#menu svg{width:56%}
+#panel{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(170px,27%);gap:clamp(14px,3vw,44px);align-items:center;padding:clamp(4px,1vh,12px) clamp(16px,4vw,56px) clamp(12px,3vh,30px)}
+#play{width:clamp(84px,13vw,150px);aspect-ratio:1;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;padding:0;box-shadow:0 6px 0 #a92b2c;transition:transform .08s,box-shadow .08s}
+#play:active{transform:translateY(5px);box-shadow:0 1px 0 #a92b2c}
+#play:disabled{background:#b3b7c9;box-shadow:0 6px 0 #8c91a8;cursor:default}
+#play svg{width:46%}
+#play .stop,#play.on .go{display:none}#play.on .stop{display:block}
+#sliders{display:grid;gap:clamp(4px,1.6vh,18px)}
+.row{display:grid;grid-template-columns:clamp(36px,5.2vw,62px) minmax(0,1fr) clamp(36px,5.2vw,62px);gap:clamp(8px,1.4vw,18px);align-items:center;position:relative}
+.row svg{width:100%;height:clamp(28px,4.6vw,52px);display:block;fill:var(--ink)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:none;cursor:pointer;touch-action:pan-y}
+input::-webkit-slider-runnable-track{height:24px;border-radius:12px;border:3px solid var(--ink);background:var(--mid,none),linear-gradient(90deg,var(--f) var(--p),var(--ice) var(--p))}
+input::-moz-range-track{height:18px;border-radius:12px;border:3px solid var(--ink);background:var(--mid,none),linear-gradient(90deg,var(--f) var(--p),var(--ice) var(--p))}
+.mid{--mid:linear-gradient(90deg,transparent calc(50% - 1.5px),var(--ink) 0,var(--ink) calc(50% + 1.5px),transparent 0)}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:36px;height:36px;margin-top:-9px;border-radius:50%;border:3px solid var(--ink);background:#fff}
+input::-moz-range-thumb{width:30px;height:30px;border-radius:50%;border:3px solid var(--ink);background:#fff}
+output{position:absolute;left:50%;top:-26px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:10px;padding:5px 10px 3px;font-size:16px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:2}
+output.show{opacity:1}
+:is(button,input,.wheel):focus-visible{outline:4px solid #5aa9ee;outline-offset:3px}
+#song h2{margin:0 0 4px;font-size:clamp(20px,2.6vw,30px);font-weight:700;text-align:center;line-height:1}
+.box{color:var(--ink);position:relative;border:4px solid var(--ink);border-radius:18px;overflow:hidden;background:linear-gradient(#c9d2f3,#fff 32%,#fff 68%,#c9d2f3)}
+.box::before{content:"";position:absolute;inset:33.33% 0;background:#ffdf8a;border-block:3px solid var(--ink)}
+.wheel{--h:clamp(40px,6.6vh,58px);position:relative;height:calc(var(--h)*3);overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;perspective:420px;padding-block:var(--h)}
+.wheel::-webkit-scrollbar{display:none}
+.wheel div{height:var(--h);scroll-snap-align:center;display:grid;place-items:center;text-align:center;padding:3px 8px 0;font-size:clamp(15px,1.75vw,20px);line-height:1.05;cursor:pointer;text-wrap:balance}
+.wheel [aria-selected=true]{font-weight:700}
+dialog{border:4px solid var(--ink);border-radius:24px;color:var(--ink);background:#fff;padding:22px 24px;width:min(360px,calc(100vw - 32px))}
+dialog::backdrop{background:#141c4ecc}
+dialog h2{margin:0 0 6px;font-size:28px}
+dialog ul{list-style:none;margin:0;padding:0}
+dialog li{padding:13px 0 10px;border-top:2px solid var(--ice)}
+dialog li:first-child{border:0}
+dialog p{font-size:16px;margin:8px 0 16px}
+dialog button{border:0;border-radius:14px;background:var(--ink);color:#fff;padding:13px 24px 10px;min-height:44px}
+@media(max-width:640px) and (orientation:portrait){
+ main{grid-template-rows:minmax(230px,1fr) auto}
+ #panel{grid-template-columns:auto minmax(0,1fr);row-gap:18px;padding-bottom:22px}
+ #sliders{grid-column:1/-1;grid-row:2;gap:8px}
+ #play{width:104px}
+ .wheel div{font-size:18px}
+ .row{grid-template-columns:44px minmax(0,1fr) 44px}.row svg{height:36px}
+}
+@media(max-height:460px){main{grid-template-rows:minmax(150px,1fr) auto}#song h2{font-size:18px;margin:0 0 2px}.wheel{--h:38px}input[type=range]{height:40px}#sliders{gap:2px}#play{width:92px}.row svg{height:30px}}
+
+body.v main{pointer-events:none}
+/* one night sky and snow stays behind both pages; only the singers and controls fade */
+#scene .singer,#menu,#panel{transition:opacity .25s}
+body.leave :is(#scene .singer,#menu,#panel){opacity:0}
+#voice{position:fixed;inset:0;z-index:2;display:none;color:#fff}
+body.v #voice{display:block}
+#vui{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,33%) minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,2vh,20px) clamp(12px,2.2vw,30px);padding:clamp(8px,2.4vh,24px) clamp(14px,2.6vw,36px);opacity:0;transition:opacity .25s}
+body.vui #vui{opacity:1}
+#spot{grid-area:1/1/3/2;margin:clamp(20px,8vh,80px) 0 clamp(4px,3vh,30px)}
+#doll{position:fixed;z-index:3;overflow:visible;display:none;transform-origin:0 0;pointer-events:none}
+body.v #doll{display:block}
+.round{width:clamp(44px,6vw,64px);aspect-ratio:1;border-radius:50%;border:4px solid var(--ink);background:#fff;color:var(--ink);display:grid;place-items:center;padding:0}
+.round svg{width:46%}
+#back{position:absolute;top:clamp(8px,2.4vh,24px);left:clamp(14px,2.6vw,36px);z-index:1}
+#full{position:fixed;z-index:4;top:max(12px,2vh);left:16px;transition:opacity .2s}
+#full[hidden]{display:none}#full .out,#full.on .in{display:none}#full.on .out{display:block}
+body.vbg #full{top:clamp(8px,2.4vh,24px);left:calc(clamp(14px,2.6vw,36px) + clamp(44px,6vw,64px) + 10px)}
+body.v:not(.vui) #full{opacity:0;pointer-events:none}
+.pick h2{margin:0;font-size:clamp(20px,2.6vw,30px);font-weight:700;line-height:1;height:clamp(44px,6vw,64px);display:flex;align-items:center;justify-content:center;gap:12px}
+.pick h2 span{padding-top:4px}
+#card{grid-area:2/2/3/4;color:var(--ink);display:grid;grid-template:minmax(0,1fr) auto/auto minmax(0,1fr);gap:clamp(6px,1.4vh,12px) clamp(8px,1.4vw,18px)}
+#side{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;width:clamp(56px,7.4vw,84px)}
+#side>[hidden]{display:none}
+#side #cancel{width:44px}
+#notes{background:#fff;border:4px solid var(--ink);border-radius:20px;position:relative;overflow:hidden;min-height:84px;color:#000;--fc:#d63b34}
+#notes svg{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none}
+#notes p{margin:0;padding:18px;color:var(--ink)}
+#notes g.now>g.notehead,#notes g.now>g.notehead use{fill:var(--fc)}
+#notes g.lyrcarrier>:not(g.verse){visibility:hidden}
+#notes g.syl{transform-box:fill-box;transform-origin:50% 60%;transition:transform .12s}
+#notes g.now g.syl{transform:scale(1.12);fill:var(--fc)}
+#ball{position:absolute;left:0;top:0;border-radius:50%;background:var(--fc);z-index:1}
+#strip{grid-column:1/-1;border:4px solid var(--ink);border-radius:20px;background:#eef1fd;padding:clamp(6px,1.4vh,14px) clamp(10px,1.6vw,20px);display:flex;align-items:center;gap:8px clamp(12px,2vw,26px);flex-wrap:wrap}
+#strip[hidden]{display:none}
+#strip>[hidden]{display:none}
+#vplay,#rec{flex:none;width:100%;aspect-ratio:1;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;padding:0}
+#vplay svg{width:46%}#vplay .stop,#vplay.on .go{display:none}#vplay.on .stop{display:block}
+#rec{background:#fff;border:4px solid var(--ink);box-shadow:0 0 0 calc(var(--l,0)*12px) #e4473f55}
+#rec::before{content:"";width:58%;aspect-ratio:1;border-radius:50%;background:var(--red);transition:border-radius .15s,width .15s}
+#rec.on::before{border-radius:18%;width:42%}
+.fix{flex:1 1 150px;display:grid;grid-template-columns:1fr auto;font-size:16px}
+.fix input{grid-column:1/-1;height:40px}
+.fix b{font-weight:700}
+.link{border:0;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-size:16px;min-height:44px;padding:4px 6px}
+.solid{border:0;border-radius:14px;background:var(--ink);color:#fff;padding:13px 20px 10px;min-height:44px}
+#guide{display:flex;align-items:center;gap:12px;flex:1 1 200px;cursor:pointer;min-height:44px}
+#guide input{appearance:none;-webkit-appearance:none;flex:none;width:54px;height:32px;margin:0;border:3px solid var(--ink);border-radius:16px;background:radial-gradient(circle at 13px 50%,var(--ink) 9px,#fff 9.5px);cursor:pointer}
+#guide input:checked{background:radial-gradient(circle at 35px 50%,#fff 9px,#2f9e62 9.5px)}
+#guide small{display:block;font-size:15px}
+#micBox{flex:1 1 200px;font-size:15px;display:grid;gap:3px}
+#mic{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:12px;min-height:44px;padding:4px 8px;width:100%}
+#say{flex:1 1 130px;margin:0;font-size:17px}
+.singer.hold .g{transform:scale(1.04,.96)}
+#name{font:inherit;font-size:18px;width:100%;border:3px solid var(--ink);border-radius:12px;padding:11px 12px 8px;margin:10px 0 16px;color:var(--ink);background:#fff}
+dialog .row2{display:flex;gap:10px}
+@media(orientation:portrait) and (max-width:900px){
+ #vui{grid-template:auto auto minmax(0,1fr)/minmax(0,38%) minmax(0,1fr)}
+ #spot{grid-area:1/1/3/2;margin:64px 0 0}#pickV{grid-area:1/2}#pickS{grid-area:2/2}#card{grid-area:3/1/4/3}
+ @media(max-width:560px){.fix{flex-basis:100%}#strip{gap:2px 12px}#rename{margin-left:auto}}
+}
+@media(max-height:460px){.pick h2{height:44px}body.vbg #full{left:clamp(14px,2.6vw,36px);top:calc(clamp(8px,2.4vh,24px) + clamp(44px,6vw,64px) + 8px)}#voice .wheel{--h:28px}#strip{padding-block:2px}#micBox{grid-template-columns:auto 1fr;align-items:center;gap:8px}#mic{min-height:38px}.fix input{height:32px}.fix{font-size:14px}}
+@media(max-height:700px) and (orientation:portrait){#voice .wheel{--h:32px}.pick h2{height:44px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.singer.sing .g{transform:none}}
+</style>
+</head>
+<body>
+<main>
+ <div id="stage">
+  <svg id="scene" viewBox="215 60 1580 770" preserveAspectRatio="xMidYMax meet" role="group" aria-label="Singers"></svg>
+  <button id="menu" aria-label="Menu"><svg viewBox="0 0 40 34" stroke="#1f2a6b" stroke-width="5" stroke-linecap="round"><path d="M4 7 36 3M4 18 36 14M4 30 36 26"/></svg></button>
+ </div>
+ <div id="panel">
+  <button id="play" aria-label="Play"><svg class="go" viewBox="0 0 40 40" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M10 5 35 20 10 35z"/></svg><svg class="stop" viewBox="0 0 40 40" fill="#fff"><rect x="6" y="6" width="28" height="28" rx="5"/></svg></button>
+  <div id="sliders"></div>
+  <div id="song"><h2 id="songLabel">Song</h2><div class="box"><div class="wheel" id="wheel" role="listbox" tabindex="0" aria-labelledby="songLabel"></div></div></div>
+ </div>
+</main>
+<div id="voice" role="region" aria-label="Voice">
+ <div id="vui">
+  <button id="back" class="round" aria-label="Back"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M26 6 11 20 26 34"/></svg></button>
+  <div id="spot"></div>
+  <div class="pick" id="pickV"><h2><span id="vLabel">Voice</span><button id="add" class="round" aria-label="New recording"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><path d="M20 5V35M5 20H35"/></svg></button></h2><div class="box"><div class="wheel" id="wheelV" role="listbox" tabindex="0" aria-labelledby="vLabel"></div></div></div>
+  <div class="pick" id="pickS"><h2><span id="sLabel">Song</span></h2><div class="box"><div class="wheel" id="wheelS" role="listbox" tabindex="0" aria-labelledby="sLabel"></div></div></div>
+  <div id="card">
+   <div id="side">
+    <button id="vplay" aria-label="Play"><svg class="go" viewBox="0 0 40 40" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M10 5 35 20 10 35z"/></svg><svg class="stop" viewBox="0 0 40 40" fill="#fff"><rect x="6" y="6" width="28" height="28" rx="5"/></svg></button>
+    <button id="rec" aria-label="Start recording"></button>
+    <button id="cancel" class="round" aria-label="Cancel"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><path d="M9 9 31 31M31 9 9 31"/></svg></button>
+   </div>
+   <div id="notes"></div>
+   <div id="strip">
+    <label id="guide"><input type="checkbox" id="guideOn"><span>Play the notes while I sing<small>Earbuds recommended</small></span></label>
+    <label id="micBox">Microphone<select id="mic"><option value="own">Phone</option><option value="earbuds">Earbuds</option></select></label>
+    <p id="say" role="status"></p>
+    <label class="fix" id="fixP"><b>Pitch correction</b><span id="fixPv"></span><input type="range" id="cp" min="0" max="100" step="5" style="--f:#62b0f2"></label>
+    <label class="fix" id="fixT"><b>Timing correction</b><span id="fixTv"></span><input type="range" id="ct" min="0" max="100" step="5" style="--f:#53bd84"></label>
+    <button class="link" id="rename">Rename</button><button class="link" id="del">Delete</button>
+   </div></div>
+ </div>
+</div>
+<button id="full" class="round" aria-label="Full screen" hidden><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path class="in" d="M5 14V5H14M26 5H35V14M35 26V35H26M14 35H5V26"/><path class="out" d="M14 5V14H5M35 14H26V5M26 35V26H35M5 26H14V35"/></svg></button>
+<svg id="doll" aria-hidden="true"></svg>
+<dialog id="nameDlg" aria-labelledby="nT"><h2 id="nT">Rename</h2><input id="name" type="text" maxlength="24" aria-labelledby="nT"><div class="row2"><button id="nameOk">Save</button><button class="link" id="nameNo" style="background:none;color:var(--ink)">Cancel</button></div></dialog>
+<dialog id="dlg" aria-labelledby="dlgT"><h2 id="dlgT">Menu</h2>
+ <ul><li>Connect to the toys</li><li>Add a song</li><li>Choose each toy's part</li><li>Update the toys</li></ul>
+ <p>These don't work in this preview yet. They would move here from the current control page.</p>
+ <button id="shut">Close</button></dialog>
+<script src="data.js"></script><script src="voice.js"></script>
+<script>
+{
+const BASE={'silent-night':.75}; // same slower default as the toys
+const LOOK={
+ S:{name:'Soprano',c:'#f0625a',eyes:[[356,239],[398,226]],m:[370,291,405,286,316]},
+ A:{name:'Alto',c:'#53bd84',eyes:[[705,338],[740,322]],m:[724,378,753,370,405]},
+ T:{name:'Tenor',c:'#f8c04a',eyes:[[1080,237],[1128,239]],m:[1096,274,1129,266,305]},
+ B:{name:'Bass',c:'#62b0f2',eyes:[[1483,221],[1525,215]],m:[1501,261,1533,259,283]}};
+const PARTS='SATB', GAIN=[1,1,1.25,1.6];
+const $=i=>document.getElementById(i);
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+
+// ---- remembered settings ----
+const st={on:[true,true,true,true],song:'silent-night',vol:60,tempo:100,pitch:0,voice:{},guide:true,mic:'own'};
+try{const o=JSON.parse(localStorage.singers||'{}');
+ if(Array.isArray(o.on)&&o.on.length===4)st.on=o.on.map(Boolean);
+ if(SONGS.some(s=>s.id===o.song))st.song=o.song;
+ if(o.voice&&typeof o.voice==='object')st.voice=o.voice;
+ if(o.guide===false)st.guide=false;
+ if(o.mic==='earbuds')st.mic='earbuds';
+ for(const[k,a,b]of[['vol',0,100],['tempo',50,150],['pitch',-6,6]])if(Number.isFinite(o[k]))st[k]=clamp(o[k],a,b);
+}catch(e){}
+const save=()=>{try{localStorage.singers=JSON.stringify(st)}catch(e){}};
+const song=()=>SONGS.find(s=>s.id===st.song);
+
+// ---- singers ----
+function figure(i){const a=ART.singers[i],L=LOOK[a.p],[l,t,r,rt,b]=L.m,mx=(l+r)/2;return `<g class="g"><path class="ring" d="${a.d}"/><path class="body" d="${a.d}"/><g class="face">${L.eyes.map(e=>`<circle class="eye" cx="${e[0]}" cy="${e[1]}" r="8"/>`).join('')}
+ <path class="smile" d="M${l} ${t}C${l} ${b+8} ${r} ${b+8} ${r} ${rt}"/><ellipse class="open" cx="${mx}" cy="${(t+b)/2+4}" rx="19" ry="24"/></g></g>`}
+const stars=[[250,120,5],[610,130,6],[585,300,4],[930,110,5],[905,250,4],[1290,150,6],[1275,330,4],[1760,420,5],[240,420,4],[840,190,3],[-60,200,5],[-250,340,4],[-420,140,6],[2050,220,5],[2240,120,4],[2400,350,6],[600,-60,5],[1000,-160,6],[1450,-90,4],[300,-200,5],[1300,-330,5],[700,-380,4],[1650,-260,5]];
+$('scene').innerHTML=`<g fill="#fff">${stars.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>
+<path fill="#aebbec" d="M-2000 760C-900 640-200 700 300 640S1200 720 1700 630 2900 680 4000 640V1400H-2000z"/>
+<path fill="#fff" d="M-2000 740C-800 760 0 700 600 728S1500 700 2000 722 3200 740 4000 720V1400H-2000z"/>`+
+ART.singers.map((a,i)=>{const L=LOOK[a.p],[x1,y1,x2,y2]=a.box;
+ return `<g class="singer" id="s${i}" role="switch" tabindex="0" aria-label="${L.name}" style="--c:${L.c}">
+ <ellipse cx="${(x1+x2)/2+18}" cy="${y2-6}" rx="${(x2-x1)*.5}" ry="20" fill="#b9c4ee"/>
+ <rect x="${x1-24}" y="${y1-24}" width="${x2-x1+48}" height="${y2-y1+48}" fill="transparent"/>
+ ${figure(i)}</g>`}).join('');
+const singers=[0,1,2,3].map(i=>$('s'+i));
+function showSingers(){singers.forEach((g,i)=>g.setAttribute('aria-checked',st.on[i]));$('play').disabled=!st.on.some(Boolean)&&!playing}
+singers.forEach((g,i)=>{
+ const flip=()=>{st.on[i]=!st.on[i];gates();save();showSingers()};
+ let timer,from,held=false;
+ const drop=()=>{clearTimeout(timer);g.classList.remove('hold')};
+ g.onpointerdown=e=>{if(e.button)return;held=false;from=[e.clientX,e.clientY];g.classList.add('hold');timer=setTimeout(()=>{held=true;drop();try{navigator.vibrate&&navigator.vibrate(15)}catch(x){}openVoice(i)},500)};
+ g.onpointermove=e=>{if(from&&Math.hypot(e.clientX-from[0],e.clientY-from[1])>12)drop()};
+ g.onpointerup=g.onpointercancel=g.onpointerleave=drop;
+ g.oncontextmenu=e=>e.preventDefault();
+ g.onclick=()=>{if(held){held=false;return}flip()};
+ g.setAttribute('aria-description','Press and hold, or press Shift and Enter, to choose a voice');
+ g.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();e.stopPropagation();e.shiftKey?openVoice(i):flip()}}});
+
+// ---- sliders ----
+const icon=k=>{const a=ART.icons[k];return `<svg viewBox="${(a.w-175)/2} ${Math.min(0,(a.h-118)/2)} 175 ${Math.max(a.h,118)}" aria-hidden="true"><path fill-rule="evenodd" d="${a.d}"/></svg>`};
+const signed=v=>v>0?'+'+v:v<0?'−'+-v:'0';
+const SL=[{k:'vol',l:'Volume',a:'quiet',b:'loud',min:0,max:100,step:2,f:'#f8c04a',t:v=>v+'%'},
+ {k:'tempo',l:'Speed',a:'slow',b:'fast',min:50,max:150,step:5,f:'#53bd84',t:v=>v+'%',mid:1},
+ {k:'pitch',l:'Pitch',a:'low',b:'high',min:-6,max:6,step:1,f:'#62b0f2',t:signed,mid:1}];
+$('sliders').innerHTML=SL.map(s=>`<div class="row">${icon(s.a)}<input type="range" id="${s.k}" class="${s.mid?'mid':''}" aria-label="${s.l}" min="${s.min}" max="${s.max}" step="${s.step}" style="--f:${s.f}">${icon(s.b)}<output id="${s.k}Out" for="${s.k}"></output></div>`).join('');
+for(const s of SL){const e=$(s.k),o=$(s.k+'Out');let hide;
+ const paint=()=>{const p=(e.value-s.min)/(s.max-s.min);e.style.setProperty('--p',`calc(18px + (100% - 36px)*${p})`);e.setAttribute('aria-valuetext',s.t(+e.value));o.textContent=s.t(+e.value)};
+ e.value=st[s.k];paint();
+ e.oninput=()=>{const was=playing?position():0;st[s.k]=+e.value;paint();
+  o.classList.add('show');clearTimeout(hide);hide=setTimeout(()=>o.classList.remove('show'),900);
+  if(playing&&s.k==='tempo'){anchor=was;anchorAt=ctx.currentTime;retime()}
+  applySound();save()}}
+
+let playing=false,recording=null,who=-1; // recording: the take being made; who: the singer whose voice page is open
+// ---- wheels: three rows, the middle one is the choice ----
+// A looping wheel repeats its list many times; once it rests, it moves back to the middle copy, which looks the same.
+function Wheel(el,loop,pick){
+ const COPIES=loop?21:1;let N=0,mid=0,rows=[],cur=0,sel=0,shown=[],raf=0,rest,held=false,lastH=0;
+ const rowH=()=>rows[0]&&el.clientHeight?parseFloat(getComputedStyle(rows[0]).height)||0:0; // exact, since offsetHeight rounds and the error adds up
+ const goto=(i,smooth)=>el.scrollTo({top:clamp(i,0,rows.length-1)*rowH(),behavior:smooth&&!calm()?'smooth':'instant'});
+ function turn(){raf=0;const h=rowH();if(!h)return;const at=el.scrollTop/h;cur=clamp(Math.round(at),0,rows.length-1);
+  for(const r of shown){r.style.transform=r.style.opacity='';r.removeAttribute('aria-selected')}
+  const a=Math.max(0,cur-3);shown=rows.slice(a,cur+4);
+  shown.forEach((r,j)=>{const d=clamp(a+j-at,-2,2);r.style.transform=`rotateX(${-d*38}deg) scale(${1-Math.abs(d)*.06})`;r.style.opacity=1-Math.abs(d)*.35;r.setAttribute('aria-selected',a+j===cur)});
+  el.setAttribute('aria-activedescendant',rows[cur].id);
+  if(cur%N!==sel){sel=cur%N;pick(sel)}}
+ function settle(){const h=rowH();if(held||!h||!loop)return;const at=el.scrollTop/h;
+  if(Math.abs(at-Math.round(at))>.05)return;
+  if(cur<mid||cur>=mid+N){goto(mid+cur%N);turn()}}
+ const soon=()=>{clearTimeout(rest);rest=setTimeout(settle,200)};
+ el.onscroll=()=>{raf=raf||requestAnimationFrame(turn);soon()};
+ el.addEventListener('touchstart',()=>held=true,{passive:true});
+ for(const t of['touchend','touchcancel'])el.addEventListener(t,()=>{held=false;soon()},{passive:true});
+ el.onclick=e=>{const i=rows.indexOf(e.target.closest('[role=option]'));if(i>=0)goto(i,true)};
+ el.onkeydown=e=>{const d={ArrowDown:1,ArrowUp:-1}[e.key];if(d){e.preventDefault();goto(cur+d)}};
+ const place=()=>{if(!rowH())return;goto(mid+sel);turn()};
+ const size=new ResizeObserver(()=>{const h=rowH();if(h!==lastH){lastH=h;if(h)place()}});size.observe(el);
+ return{place,show(i){sel=i;place()},set(names,i){N=names.length;mid=N*(COPIES>>1);sel=i;shown=[];
+  el.textContent='';for(let k=0;k<N*COPIES;k++){const d=document.createElement('div');d.id=el.id+k;d.setAttribute('role','option');if(k<mid||k>=mid+N)d.setAttribute('aria-hidden','true');d.textContent=names[k%N];el.append(d)}
+  rows=[...el.children];place()}}}
+const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+const index=()=>SONGS.findIndex(s=>s.id===st.song);
+function pickSong(i,other){if(SONGS[i].id===st.song)return;st.song=SONGS[i].id;if(recording)cancelRec();else if(playing)stop();save();other.show(i);if(who>=0){voices();score()}}
+const wheelMain=Wheel($('wheel'),true,i=>pickSong(i,wheelSong)),wheelSong=Wheel($('wheelS'),true,i=>pickSong(i,wheelMain));
+for(const w of[wheelMain,wheelSong])w.set(SONGS.map(s=>s.name),index());
+
+// ---- recordings, kept in this browser ----
+let takes=[];const sounds=new Map();
+const base=new Promise(r=>{try{const q=indexedDB.open('singers',1);q.onupgradeneeded=()=>{q.result.createObjectStore('takes',{keyPath:'id'});q.result.createObjectStore('sound')};q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)}catch(e){r(null)}});
+async function store(write,f){const d=await base;if(!d)return null;return new Promise(r=>{try{const t=d.transaction(['takes','sound'],write?'readwrite':'readonly');let q=f(t.objectStore('takes'),t.objectStore('sound'));t.oncomplete=()=>r(q?q.result??true:true);t.onerror=t.onabort=()=>r(null)}catch(e){r(null)}})}
+const loaded=store(false,t=>t.getAll()).then(a=>{takes=[...(Array.isArray(a)?a:[]),...takes];if(who>=0)voices()});
+const keep=t=>store(true,s=>s.put(t));
+async function soundOf(t){if(!sounds.has(t.id)){const p=await store(false,(_,s)=>s.get(t.id));if(!(p instanceof Int16Array))return null;const x=new Float32Array(p.length);for(let i=0;i<x.length;i++)x[i]=p[i]/32767;sounds.set(t.id,x)}return sounds.get(t.id)}
+const slot=(i,s=st.song)=>PARTS[i]+'-'+s;
+const chosen=i=>takes.find(t=>t.id===st.voice[slot(i)]&&t.part===i&&t.song===st.song);
+
+// ---- sound: a soft "ooh", like the toys, or a recording ----
+let ctx,master,soft,wave,vib,synthGate=[],takeGate=[],solo=-1,anchor=0,anchorAt=0,next=[],live=[],singersNow=[],timer=0,frame=0,turnNo=0;
+const rate=()=>st.tempo/100*(BASE[st.song]||1);
+const position=()=>anchor+(ctx.currentTime-anchorAt)*rate();
+const active=i=>solo>=0?i===solo:st.on[i];
+function setup(){
+ ctx=new(window.AudioContext||window.webkitAudioContext)();
+ master=ctx.createGain();soft=ctx.createBiquadFilter();soft.type='lowpass';soft.frequency.value=2600;
+ const comp=ctx.createDynamicsCompressor();soft.connect(master);master.connect(comp).connect(ctx.destination);
+ wave=ctx.createPeriodicWave(new Float32Array(5),new Float32Array([0,1,.35,.15,.06]));
+ vib=ctx.createOscillator();vib.frequency.value=5.3;const depth=ctx.createGain();depth.gain.value=9;vib.connect(depth);vib.start();vib.out=depth;
+ synthGate=GAIN.map(()=>{const n=ctx.createGain();n.gain.value=0;n.connect(soft);return n});
+ takeGate=GAIN.map(()=>{const n=ctx.createGain();n.gain.value=0;n.connect(master);return n});
+ gates(true);applySound(true)}
+function gates(now){if(!ctx)return;GAIN.forEach((g,i)=>{for(const[n,v]of[[synthGate[i],g],[takeGate[i],1]]){const w=active(i)?v:0;if(now)n.gain.value=w;else n.gain.setTargetAtTime(w,ctx.currentTime,.03)}})}
+function applySound(now){if(!ctx)return;const v=(st.vol/100)**1.6*.42;
+ if(now)master.gain.value=v;else master.gain.setTargetAtTime(v,ctx.currentTime,.03);
+ for(const n of live)n.osc.detune.setTargetAtTime(st.pitch*100,ctx.currentTime,.02)}
+function sound(i,[s,d,m]){const at=Math.max(ctx.currentTime,anchorAt+(s-anchor)/rate()),end=anchorAt+(s+d-anchor)/rate();
+ if(end-at<.03)return;
+ const osc=ctx.createOscillator(),g=ctx.createGain();osc.setPeriodicWave(wave);osc.frequency.value=440*2**((m-69)/12);osc.detune.value=st.pitch*100;vib.out.connect(osc.detune);
+ g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(1,at+Math.min(.04,(end-at)/3));
+ osc.connect(g).connect(synthGate[i]);osc.start(at);
+ const n={i,s,d,osc,g,at};fade(n,end);live.push(n);
+ osc.onended=()=>{vib.out.disconnect(osc.detune);g.disconnect();live=live.filter(x=>x!==n)}}
+function fade(n,end){const g=n.g.gain,t=ctx.currentTime,from=Math.max(end-.07,n.at+.01,t);
+ g.setValueAtTime(1,Math.max(from,n.at+.041));g.linearRampToValueAtTime(0,Math.max(end,from+.02,n.at+.06));n.osc.stop(Math.max(end,from+.02,n.at+.06)+.02)}
+// After a speed change, notes already sounding get a new ending; notes only queued are queued again.
+function retime(){const t=ctx.currentTime;
+ for(const n of [...live]){if(n.at>t){n.osc.stop(t);n.g.gain.cancelScheduledValues(0);n.g.gain.value=0;next[n.i]=Math.min(next[n.i],song().parts[n.i].findIndex(x=>x[0]===n.s))}
+  else{const end=anchorAt+(n.s+n.d-anchor)/rate();n.g.gain.cancelScheduledValues(t);if(end>t+.03)fade(n,end);else{n.g.gain.setTargetAtTime(0,t,.015);n.osc.stop(t+.1)}}}}
+function pump(){const ahead=position()+.2*rate();
+ song().parts.forEach((p,i)=>{if(singersNow[i]!=='synth')return;while(next[i]<p.length&&p[next[i]][0]<ahead)sound(i,p[next[i]++])});
+ // recordings are made in tenth-of-a-second pieces, just ahead of time
+ for(const v of singersNow)if(v&&v.chunk){const sr=v.t.sr,n=Math.round(sr*.1);
+  v.k=Math.max(v.k,Math.ceil((ctx.currentTime+.01-v.t0)*10));
+  while(v.t0+v.k/10<ctx.currentTime+.3){const b=ctx.createBuffer(1,n,sr),r=rate(),a=v.k*n;
+   b.copyToChannel(v.chunk(a,n,s=>anchor+(v.t0+s/sr-anchorAt)*r,st.pitch-v.t.tr,v.t.cp/100,v.t.ct/100),0);
+   const q=ctx.createBufferSource();q.buffer=b;q.connect(v.out);q.start(v.t0+a/sr);v.k++}}
+ if(!recording&&position()>song().len+.4)stop()}
+function mouths(){if(!playing)return;const t=position()+.03;
+ const sings=i=>active(i)&&song().parts[i].some(n=>n[0]<=t&&t<n[0]+n[1]-.07);
+ singers.forEach((g,i)=>g.classList.toggle('sing',sings(i)));
+ if(who>=0){$('doll').firstElementChild?.classList.toggle('sing',sings(who));slide()}
+ frame=requestAnimationFrame(mouths)}
+SONGS.forEach(s=>s.len=Math.max(...s.parts.map(p=>{const l=p[p.length-1];return l[0]+l[1]})));
+async function play(only=-1){const me=++turnNo;if(!ctx)setup();playing=true;solo=only;button();try{await ctx.resume()}catch(e){}
+ await loaded;const v=[];
+ for(const i of[0,1,2,3]){const t=only<0||only===i?chosen(i):null,x=t&&await soundOf(t);
+  v[i]=only>=0&&only!==i?null:x?{t,chunk:Voice.player(x,t.sr,t.an,{pre:t.pre,rate:t.rate})}:'synth'}
+ if(!playing||me!==turnNo)return;
+ gates(true);begin(v,ctx.currentTime+.25)}
+function begin(v,at){clearInterval(timer);cancelAnimationFrame(frame);
+ anchor=0;anchorAt=at;next=[0,0,0,0];singersNow=v;
+ v.forEach((x,i)=>{if(x&&x.chunk){x.k=0;x.t0=at-.1;x.out=ctx.createGain();x.out.gain.value=Math.min(30,.35/(x.t.an.level||.35));x.out.connect(takeGate[i])}});
+ timer=setInterval(pump,40);pump();mouths()}
+function hush(){playing=false;clearInterval(timer);cancelAnimationFrame(frame);const t=ctx?ctx.currentTime:0;
+ for(const n of live){n.g.gain.cancelScheduledValues(t);n.g.gain.setTargetAtTime(0,t,.03);n.osc.stop(t+.2)}
+ for(const v of singersNow)if(v&&v.out){const o=v.out;o.gain.setTargetAtTime(0,t,.03);setTimeout(()=>o.disconnect(),400)}
+ singersNow=[];singers.forEach(g=>g.classList.remove('sing'));$('doll').firstElementChild?.classList.remove('sing')}
+function stop(){hush();button();if(who>=0)slide()}
+function button(){for(const b of[$('play'),$('vplay')]){b.classList.toggle('on',playing);b.setAttribute('aria-label',playing?'Stop':'Play')}showSingers()}
+$('play').onclick=()=>playing?stop():play();
+$('vplay').onclick=()=>playing?stop():play(who);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)return;if(recording)finishRec();else if(playing)stop()});
+
+// ---- voice page ----
+let moving=false,panel='idle',sheet=null,sheetNo=0;
+const wait=ms=>new Promise(r=>setTimeout(r,calm()?0:ms));
+const cls=(c,on)=>document.body.classList.toggle(c,on);
+function spot(){const r=$('spot').getBoundingClientRect(),[x1,y1,x2,y2]=ART.singers[who].box,k=Math.min(r.width/(x2-x1),r.height/(y2-y1)),w=(x2-x1)*k,h=(y2-y1)*k;return{x:r.left+(r.width-w)/2,y:r.bottom-h,w,h}}
+function seat(){const p=spot();Object.assign($('doll').style,{left:p.x+'px',top:p.y+'px',width:p.w+'px',height:p.h+'px'});return p}
+// where this singer stands on the main menu, ignoring the squash while it is held
+const home=()=>{const m=$('scene').getScreenCTM(),[x1,y1,x2]=ART.singers[who].box;return{left:m.a*x1+m.e,top:m.d*y1+m.f,width:m.a*(x2-x1)}};
+const glide=(a,back)=>{const p=seat(),f=`translate(${a.left-p.x}px,${a.top-p.y}px) scale(${a.width/p.w})`;
+ return $('doll').animate([{transform:f},{transform:'none'}],{duration:calm()?1:520,easing:'cubic-bezier(.45,.05,.25,1)',direction:back?'reverse':'normal',fill:'both'}).finished};
+async function openVoice(i,setup){
+ if(moving||who>=0)return;moving=true;if(playing)stop();who=i;
+ const [x1,y1,x2,y2]=ART.singers[i].box,d=$('doll');d.setAttribute('viewBox',`${x1} ${y1} ${x2-x1} ${y2-y1}`);
+ d.innerHTML=`<g class="singer" aria-checked="true" style="--c:${LOOK[PARTS[i]].c}"><ellipse cx="${(x1+x2)/2+18}" cy="${y2-6}" rx="${(x2-x1)*.5}" ry="20" fill="#b9c4ee"/>${figure(i)}</g>`;
+ $('voice').setAttribute('aria-label',LOOK[PARTS[i]].name+' voice');
+ const from=home();cls('v',true);const go=glide(from);$('doll').getAnimations().forEach(a=>a.pause());
+ const pop=d.firstElementChild;pop.classList.add('hold');d.getBoundingClientRect();requestAnimationFrame(()=>pop.classList.remove('hold'));
+ singers[i].style.visibility='hidden';panel=setup?'setup':'idle';voices();wheelSong.show(index());strip();
+ document.querySelector('main').inert=true;
+ cls('leave',true);cls('vbg',true);await wait(250);
+ $('doll').getAnimations().forEach(a=>a.play());await go;
+ cls('vui',true);score();$('back').focus({preventScroll:true});moving=false}
+async function closeVoice(){
+ if(moving||who<0)return;moving=true;if(recording)cancelRec();else if(playing)stop();
+ cls('vui',false);await wait(250);await glide(home(),true);
+ cls('vbg',false);cls('leave',false);document.querySelector('main').inert=false;await wait(250);
+ singers[who].style.visibility='';cls('v',false);$('doll').getAnimations().forEach(a=>a.cancel());wheelMain.show(index());
+ singers[who].focus({preventScroll:true});who=-1;sheet=null;moving=false}
+$('back').onclick=closeVoice;
+addEventListener('keydown',e=>{if(e.key==='Escape'&&who>=0&&!isFull()&&!document.querySelector('dialog[open]'))closeVoice()});
+const area=new ResizeObserver(()=>{if(who>=0&&!moving){seat();if(sheet)score()}});area.observe($('notes'));area.observe($('spot'));
+
+// the voices for this part and song: the synthesized one, then the recordings
+let list=[];
+const wheelVoice=Wheel($('wheelV'),false,i=>{const t=list[i];if(t)st.voice[slot(who)]=t.id;else delete st.voice[slot(who)];save();if(recording)cancelRec();else if(playing)stop();panel='idle';strip()});
+function voices(){list=[null,...takes.filter(t=>t.part===who&&t.song===st.song).sort((a,b)=>a.id-b.id)];
+ wheelVoice.set(list.map(t=>t?t.name:'Synthesized'),Math.max(0,list.findIndex(t=>t&&t.id===st.voice[slot(who)])));strip()}
+function strip(say=''){if(who<0)return;const t=chosen(who),p=panel;
+ const on={vplay:p==='idle',rec:p==='setup'||p==='rec',guide:p==='setup',micBox:p==='setup',cancel:p==='setup'||p==='rec',fixP:p==='idle'&&t,fixT:p==='idle'&&t,rename:p==='idle'&&t,del:p==='idle'&&t,say:!!say&&p!=='rec'};
+ for(const k in on)$(k).hidden=!on[k];
+ $('strip').hidden=!(on.guide||on.fixP||on.say);
+ $('say').textContent=say;$('rec').classList.toggle('on',p==='rec');$('rec').setAttribute('aria-label',p==='rec'?'Finish recording':'Start recording');
+ $('add').disabled=p!=='idle';$('add').style.opacity=p==='idle'?'':.5;$('del').textContent='Delete';
+ if(t)for(const[id,k]of[['cp','cp'],['ct','ct']]){$(id).value=t[k];fixPaint(id)}}
+function fixPaint(id){const e=$(id),v=+e.value,w=v?v===100?'Exact':v+'%':'As sung';e.style.setProperty('--p',`calc(18px + (100% - 36px)*${v/100})`);e.setAttribute('aria-valuetext',w);$(id==='cp'?'fixPv':'fixTv').textContent=w}
+for(const id of['cp','ct']){let later;$(id).oninput=()=>{const t=chosen(who);fixPaint(id);if(!t)return;t[id]=+$(id).value;clearTimeout(later);later=setTimeout(()=>keep(t),300)}}
+$('rename').onclick=()=>{const t=chosen(who);if(!t)return;$('name').value=t.name;$('nameDlg').showModal();$('name').select()};
+const rename=()=>{const t=chosen(who),n=$('name').value.trim();$('nameDlg').close();if(t&&n){t.name=n;keep(t);voices()}};
+$('nameOk').onclick=rename;$('nameNo').onclick=()=>$('nameDlg').close();$('name').onkeydown=e=>{if(e.key==='Enter')rename()};
+$('del').onclick=()=>{const t=chosen(who);if(!t)return;
+ if($('del').textContent==='Delete'){$('del').textContent='Really delete?';setTimeout(()=>{$('del').textContent='Delete'},3500);return}
+ if(playing)stop();takes=takes.filter(x=>x!==t);sounds.delete(t.id);delete st.voice[slot(who)];save();store(true,(a,b)=>{a.delete(t.id);b.delete(t.id)});voices()};
+
+// ---- sliding notes and words ----
+const sheets={},getSheet=id=>sheets[id]||(sheets[id]=fetch('music/'+id+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete sheets[id];throw e}));
+async function score(){const no=++sheetNo,box=$('notes'),id=st.song,part=PARTS[who];sheet=null;
+ let d;try{d=await getSheet(id)}catch(e){if(no===sheetNo)box.innerHTML='<p>The notes could not be loaded. Check your connection.</p>';return}
+ if(no!==sheetNo||who<0)return;const p=d.parts[part];
+ box.innerHTML=p.svg+'<div id="ball"></div>';const svg=box.querySelector('svg'),W=box.clientWidth,H=box.clientHeight,widths=p.bars.slice(1).map(b=>b[2]-b[1]).sort((a,b)=>a-b),bar=widths[widths.length>>1];
+ const k=Math.max(.6,Math.min(H*.74/p.h,W/(1.5*bar),3.2)),els=new Map();
+ for(const q of p.pts)for(const i of q[2])if(!els.has(i))els.set(i,document.getElementById(i));
+ sheet={p,spq:d.spq,count:d.count,k,W,svg,els,top:Math.max(0,(H-p.h*k)*.62),hops:p.pts.filter(q=>q[1]!==null),lit:[],w:p.w};slide()}
+function slide(){const s=sheet;if(!s)return;const first=s.p.bars[0][0],q=playing?Math.max(recording?first:0,position()/s.spq):first;
+ const B=s.p.bars;let m=0;while(m+1<B.length&&B[m+1][0]<=q)m++;
+ // steady speed from bar line to bar line
+ const a=B[m],b=B[m+1]||[s.song=(song().len/s.spq),a[2]],x=a[1]+(b[1]-a[1])*clamp((q-a[0])/(b[0]-a[0]||1),0,1);
+ const X=clamp(x*s.k-s.W*.3,0,Math.max(0,s.w*s.k-s.W*.5));s.svg.style.transform=`translate(${-X}px,${s.top}px) scale(${s.k})`;
+ const P=s.p.pts;let i=-1;while(i+1<P.length&&P[i+1][0]<=q+1e-3)i++;
+ const lit=playing&&i>=0&&position()<song().len?P[i][2]:[];
+ if(lit!==s.lit){for(const e of s.lit)s.els.get(e)?.classList.remove('now');for(const e of lit)s.els.get(e)?.classList.add('now');s.lit=lit}
+ // the ball bounces from note to note; long notes make high bounces
+ const S=s.hops;let j=0;while(j+1<S.length&&S[j+1][0]<=q+1e-3)j++;const h0=S[j],h1=S[j+1],D=Math.max(9,Math.round(5*s.k)),y=s.top+s.p.base*s.k-D-4;let bx=h0[1],h=0;
+ if(h1&&playing){const du=h1[0]-h0[0],f=clamp((q-h0[0])/du,0,1);bx+=(h1[1]-h0[1])*f;h=4*f*(1-f)*Math.min(y-2,D*(1.2+1.3*Math.min(du,3)))}
+ Object.assign($('ball').style,{width:D+'px',height:D+'px',transform:`translate(${bx*s.k-X-D/2}px,${y-Math.max(0,h)}px)`})}
+
+// ---- recording ----
+const PRE=.5; // seconds kept before the song starts
+$('guideOn').checked=st.guide;$('guideOn').onchange=()=>{st.guide=$('guideOn').checked;save()};
+$('add').onclick=()=>{if(playing)stop();panel='setup';strip()};
+$('cancel').onclick=()=>recording?cancelRec():(panel='idle',strip());
+$('rec').onclick=()=>recording?finishRec():startRec();
+function tick(at,strong){const o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.setValueAtTime(strong?1320:880,at);o.frequency.exponentialRampToValueAtTime(strong?660:440,at+.05);g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(.7,at+.004);g.gain.exponentialRampToValueAtTime(.001,at+.09);o.connect(g).connect(master);o.start(at);o.stop(at+.1);return o}
+const micError=e=>({NotAllowedError:"The microphone isn't allowed here. If you're in the Claude app, open this page in Chrome instead.",NotFoundError:'No microphone was found.'})[e&&e.name]||"The microphone couldn't start.";
+// Which microphone: the phone's own unless the earbuds' is chosen. Left alone, Chrome on Android picks Bluetooth
+// earbuds, which also drops their sound to phone-call quality. It lists the phone's own microphone as "Speakerphone".
+// With all sound processing off, that choice moves only the microphone: the earbuds go on playing the music.
+const OWN=[/^speakerphone/i,/iphone|ipad|built-?in|internal/i,/macbook|array/i,/earpiece/i],WORN=[/bluetooth|airpods|buds|hands-?free/i,/wired|headset(?! earpiece)|headphone/i,/usb/i];
+function pickMic(devices,want){const m=devices.filter(d=>d.kind==='audioinput'&&d.label&&d.deviceId&&!/^(default|communications)$/.test(d.deviceId));
+ for(const r of want==='earbuds'?WORN:OWN){const d=m.find(d=>r.test(d.label)&&(want==='earbuds'||!/bluetooth|airpods|hands-?free/i.test(d.label)));if(d)return d.deviceId}return null}
+const soundMode=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}}; // Safari: keep the earbuds playing
+async function openMic(){
+ const md=navigator.mediaDevices,raw={echoCancellation:false,noiseSuppression:false,autoGainControl:false};
+ const find=async()=>pickMic(await md.enumerateDevices().catch(()=>[]),st.mic);
+ const ask=id=>md.getUserMedia({audio:id?{...raw,deviceId:{exact:id}}:raw});
+ soundMode('play-and-record');
+ let id=await find(),s;
+ try{s=await ask(id)}catch(e){if(!id||e.name==='NotAllowedError')throw e;id=null;s=await ask(null)}
+ // names are hidden until the microphone has been allowed once, so look again and switch if needed
+ if(!id&&(id=await find())&&s.getAudioTracks()[0].getSettings().deviceId!==id){
+  s.getTracks().forEach(t=>t.stop());await new Promise(r=>setTimeout(r,300));
+  try{s=await ask(id)}catch(e){s=await ask(null)}}
+ return s}
+$('mic').value=st.mic;$('mic').onchange=()=>{st.mic=$('mic').value;save()};
+async function startRec(){
+ if(recording||panel!=='setup')return;const i=who,s=st.song;panel='busy';strip('Starting the microphone…');
+ try{localStorage.singersBack=JSON.stringify({i,at:Date.now()})}catch(e){} // allowing the microphone can reload the page
+ let mic;try{if(!ctx)setup();const up=ctx.resume();if(!navigator.mediaDevices)throw{name:'NotAllowedError'};
+  mic=await openMic();await up}
+ catch(e){soundMode('auto');if(who===i){panel='setup';strip(micError(e))}return}
+ try{delete localStorage.singersBack}catch(e){}
+ const d=await getSheet(s).catch(()=>null);
+ if(who!==i||st.song!==s||panel!=='busy'||!d){soundMode('auto');mic.getTracks().forEach(t=>t.stop());if(who>=0&&panel==='busy'){panel='setup';strip(d?'':'The notes could not be loaded. Check your connection.')}return}
+ const R={i,song:s,mic,parts:[],nodes:[],ticks:[]};
+ const src=ctx.createMediaStreamSource(mic),mute=ctx.createGain();mute.gain.value=0;mute.connect(ctx.destination);
+ const take=(t,x)=>{if(R.done)return;R.parts.push([t,x]);let e=0;for(let k=0;k<x.length;k+=4)e+=x[k]*x[k];R.level=Math.max(Math.sqrt(e/x.length*4),(R.level||0)*.96)};
+ let node;try{await ctx.audioWorklet.addModule('recorder.js');node=new AudioWorkletNode(ctx,'recorder');node.port.onmessage=e=>take(e.data.t,e.data.x)}
+ catch(e){node=ctx.createScriptProcessor(2048,1,1);node.onaudioprocess=e=>take(e.playbackTime-2048/ctx.sampleRate,e.inputBuffer.getChannelData(0).slice())}
+ src.connect(node);node.connect(mute);R.nodes=[src,node,mute];
+ if(who!==i||st.song!==s||panel!=='busy'){R.nodes.forEach(n=>n.disconnect());mic.getTracks().forEach(t=>t.stop());return}
+ recording=R;panel='rec';playing=true;solo=i;++turnNo;gates(true);
+ // first note, then a bar of clicks, then the song
+ R.rate=rate();R.tr=st.pitch;R.lag=(ctx.outputLatency||0)+(ctx.baseLatency||0)+.02;
+ const gap=d.count.step*d.spq/R.rate,at=ctx.currentTime+.35,start=at+1.5+d.count.n*gap;R.start=start;
+ const o=ctx.createOscillator(),g=ctx.createGain();o.setPeriodicWave(wave);o.frequency.value=440*2**((song().parts[i][0][2]+st.pitch-69)/12);g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(.9,at+.05);g.gain.setValueAtTime(.9,at+.95);g.gain.linearRampToValueAtTime(0,at+1.2);o.connect(g).connect(synthGate[i]);o.start(at);o.stop(at+1.25);R.ticks.push(o);
+ for(let k=0;k<d.count.n;k++)R.ticks.push(tick(start-(d.count.n-k)*gap,k===0));
+ const v=[null,null,null,null];if(st.guide)v[i]='synth';begin(v,start);button();strip();
+ R.watch=setInterval(()=>{const p=position();$('rec').style.setProperty('--l',Math.min(1,(R.level||0)*6).toFixed(2));
+  if(p>song().len+.6*R.rate)finishRec()},100)}
+function endRec(){const R=recording;recording=null;R.done=true;clearInterval(R.watch);R.nodes.forEach(n=>n.disconnect());R.mic.getTracks().forEach(t=>t.stop());soundMode('auto');R.ticks.forEach(o=>{try{o.stop()}catch(e){}});$('rec').style.removeProperty('--l');hush();button();slide();return R}
+function cancelRec(){endRec();panel='idle';strip()}
+async function finishRec(){if(!recording)return;const end=ctx.currentTime,R=endRec(),sr=ctx.sampleRate,secs=end-R.start;
+ if(secs<2){panel='setup';strip('That was too short to keep. Try again?');return}
+ panel='busy';strip('Listening to your recording…');
+ const t0=R.start-PRE,x=new Float32Array(Math.ceil((secs+PRE)*sr));
+ for(const[t,b]of R.parts){const a=Math.round((t-t0)*sr);for(let k=Math.max(0,-a);k<b.length&&a+k<x.length;k++)x[a+k]=b[k]}
+ const S=SONGS.find(s=>s.id===R.song);let an;
+ try{an=await Voice.analyse(x,sr,S.parts[R.i],{pre:PRE,rate:R.rate,tr:R.tr,lag:R.lag},p=>{if(panel==='busy')$('say').textContent=`Listening to your recording… ${Math.round(p*100)}%`})}catch(e){console.error(e)}
+ if(!an||an.heard<1){if(who>=0){panel='setup';strip("I couldn't hear any singing. Check the microphone and try again.")}return}
+ let peak=0;for(const v of x)peak=Math.max(peak,Math.abs(v));const g=.9/Math.max(peak,.01),pcm=new Int16Array(x.length);
+ for(let k=0;k<x.length;k++){x[k]*=g;pcm[k]=x[k]*32767}an.level*=g;
+ const same=takes.filter(t=>t.part===R.i&&t.song===R.song),n=1+Math.max(0,...same.map(t=>t.n));
+ const t={id:Date.now(),part:R.i,song:R.song,n,name:'Recording #'+n,sr,rate:R.rate,tr:R.tr,pre:PRE,cp:50,ct:50,an};
+ takes.push(t);sounds.set(t.id,x);st.voice[slot(R.i,R.song)]=t.id;save();
+ const ok=await store(true,(a,b)=>{a.put(t);b.put(pcm,t.id)});
+ if(who>=0){panel='idle';voices();if(!ok)strip("This recording works for now, but this browser didn't let me save it.")}}
+let back=null;try{const b=JSON.parse(localStorage.singersBack||'null');delete localStorage.singersBack;if(b&&Date.now()-b.at<60000&&b.i>=0&&b.i<4)back=b}catch(e){}
+
+// ---- full screen ----
+const page=document.documentElement,isFull=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);
+$('full').hidden=!(document.fullscreenEnabled||document.webkitFullscreenEnabled);
+$('full').onclick=async()=>{try{await(isFull()?(document.exitFullscreen||document.webkitExitFullscreen).call(document):(page.requestFullscreen||page.webkitRequestFullscreen).call(page))}catch(e){}};
+for(const t of['fullscreenchange','webkitfullscreenchange'])document.addEventListener(t,()=>{$('full').classList.toggle('on',isFull());$('full').setAttribute('aria-label',isFull()?'Leave full screen':'Full screen')});
+
+$('menu').onclick=()=>$('dlg').showModal();
+$('shut').onclick=()=>$('dlg').close();
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+showSingers();wheelMain.place();if(back)openVoice(back.i,true);
+}
+</script>
+</body>
+</html>
