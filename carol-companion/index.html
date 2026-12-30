@@ -378,9 +378,8 @@ const Toys=(()=>{
   if(api.playing&&s.state==='idle'&&performance.now()-startedAt>2500&&position()<song().len-2){api.playing=false;stop()}}
  async function look(){if(!live||busy)return;busy=true;try{took(await link.status())}catch(e){}busy=false;if(live&&performance.now()-seen>15000)lost()}
  setInterval(look,2000);
- function lost(){live=false;parts.clear();const was=api.playing;api.playing=false;lock();paint();applySound();if(was)tell('The toys disconnected. The phone sings on.')}
+ function lost(){live=false;parts.clear();const was=api.playing;api.playing=false;paint();applySound();if(was)tell('The toys disconnected. The phone sings on.')}
  let hide;function tell(t){$('tip').textContent=t;$('tip').hidden=!t;clearTimeout(hide);if(t)hide=setTimeout(()=>$('tip').hidden=true,5000)}
- function lock(){for(const k of['tempo','pitch'])for(const e of[$(k),$(k+'2')])e.disabled=api.playing}
  const bits=()=>st.on.reduce((m,on,i)=>m|(on?1<<i:0),0);
  // The toys with this part already have this recording.
  const stored=(p,id)=>{const l=[info,...info.toys].filter(t=>t.part===p);return l.length>0&&l.every(t=>t.voices.includes(id))};
@@ -406,7 +405,7 @@ const Toys=(()=>{
    catch(e){if(!live)throw e;tell(`The recording did not reach the ${name}, so that toy sings with its own voice.`);await new Promise(r=>setTimeout(r,1500))}}
   return ids}
  const free=async()=>{for(let k=0;busy&&k<60;k++)await new Promise(r=>setTimeout(r,50))};
- const api={playing:false,has,lock,real,on:()=>live,
+ const api={playing:false,has,real,on:()=>live,
   cast(){if(api.playing&&real())free().then(()=>link.cmd('mask',{mask:bits()})).catch(()=>{})},
   async connect(){$('toysSay').textContent='';
    try{await link.connect(()=>{if(live)lost()});live=true;seen=performance.now();const s=await link.status();st.vol=clamp(Math.round(s.volume/.6*50)*2,0,100);repaint();save();took(s);if(playing)stop()}
@@ -429,13 +428,16 @@ const Toys=(()=>{
     const a=performance.now();
     if(ids)await link.cmd('cast',{id,tempo:want.toFixed(4),mask:bits(),semis:st.pitch,voices:ids});else await link.cmd('play',{id});const z=performance.now();
     // they start 1 s after hearing the order, and answer 0.11 to 0.15 s before that; the answer takes a little time to get here
-    api.playing=true;startedAt=z;lock();return Math.max(a+1000,z+110)+TOY_DELAY+st.toyFit}
+    api.playing=true;startedAt=z;return Math.max(a+1000,z+110)+TOY_DELAY+st.toyFit}
    catch(e){tell('The toys did not answer, so the phone sings.');return 0}
    finally{busy=false}},
-  stop(){if(!api.playing)return;api.playing=false;lock();free().then(()=>link.cmd('stop')).catch(()=>{});applySound()}};
+  stop(){if(!api.playing)return;api.playing=false;free().then(()=>link.cmd('stop')).catch(()=>{});applySound()}};
  $('toysGo').onclick=()=>live?api.drop():api.connect();
  $('fit').value=st.toyFit;const fit=()=>{const v=+$('fit').value;$('fitIs').textContent=v?(v>0?'+':'−')+Math.abs(v)/1000+' s':'0';$('fit').style.setProperty('--p',`calc(18px + (100% - 36px)*${(v+400)/800})`)};fit();
  $('fit').oninput=()=>{st.toyFit=+$('fit').value;fit();save()};
+ // The toys take speed and key only when a song starts, so a new setting starts the song again.
+ let redo;for(const k of['tempo','pitch'])for(const e of[$(k),$(k+'2')])e.addEventListener('change',()=>{clearTimeout(redo);if(!live||!playing||solo>=0||recording||(k==='pitch'&&!real()))return;
+  redo=setTimeout(()=>{if(!live||!playing||solo>=0)return;stop();tell(k==='tempo'?'Starting again at the new speed…':'Starting again at the new pitch…');play()},350)});
  paint();return api})();
 const rate=()=>st.tempo/100*(BASE[st.song]||1);
 const position=()=>anchor+(ctx.currentTime-anchorAt)*rate();
@@ -494,7 +496,7 @@ function mouths(){if(!playing)return;const t=shown()+.03;
  if(who>=0){$('doll').firstElementChild?.classList.toggle('sing',sings(who));slide()}
  frame=requestAnimationFrame(mouths)}
 SONGS.forEach(s=>s.len=Math.max(...s.parts.map(p=>{const l=p[p.length-1];return l[0]+l[1]})));
-async function play(only=-1){const me=++turnNo;if(!ctx)setup();playing=true;solo=only;button();Toys.lock();try{await ctx.resume()}catch(e){}
+async function play(only=-1){const me=++turnNo;if(!ctx)setup();playing=true;solo=only;button();try{await ctx.resume()}catch(e){}
  await loaded;const v=[];
  for(const i of[0,1,2,3]){const t=only<0||only===i?chosen(i):null,x=t&&await soundOf(t);
   v[i]=only>=0&&only!==i?null:x?{t,chunk:Voice.player(x,t.sr,t.an,{pre:t.pre,rate:t.rate})}:'synth'}
