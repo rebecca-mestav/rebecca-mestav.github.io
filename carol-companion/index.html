@@ -122,7 +122,7 @@ body.v:not(.vui) #full{opacity:0;pointer-events:none}
 #rec{background:#fff;border:4px solid var(--ink);box-shadow:0 0 0 calc(var(--l,0)*12px) #e4473f55}
 #rec::before{content:"";width:58%;aspect-ratio:1;border-radius:50%;background:var(--red);transition:border-radius .15s,width .15s}
 #rec.on::before{border-radius:18%;width:42%}
-.fix{display:grid;grid-template-columns:1fr auto;font-size:16px}
+.fix[hidden]{display:none}.fix{display:grid;grid-template-columns:1fr auto;font-size:16px}
 .fix input{grid-column:1/-1;height:40px}
 .fix b{font-weight:700}
 .link{border:0;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-size:16px;min-height:44px;padding:4px 6px}
@@ -220,6 +220,7 @@ dialog .plain{background:none;color:var(--ink);border:3px solid var(--ink);paddi
  <div id="nameSame" hidden><p id="sameText"></p><div class="row2"><button id="sameNo">Choose another name</button><button class="plain" id="sameYes">Replace it</button></div></div></dialog>
 <dialog id="dlg" aria-labelledby="dlgT"><h2 id="dlgT">Menu</h2>
  <button id="toysGo">Connect to the toys</button><p id="toysState" hidden></p><p id="toysSay" role="alert"></p>
+ <label class="fix" id="toysVol" hidden><b>Volume of this device</b><span id="ownIs"></span><input type="range" id="own" min="0" max="100" step="2" style="--f:#f8c04a"></label>
  <label class="fix" id="toysFit" hidden><b>Phone later or earlier</b><span id="fitIs"></span><input type="range" id="fit" class="mid" min="-400" max="400" step="20" style="--f:#62b0f2"></label>
  <ul><li>Add a song</li><li>Choose each toy's part</li><li>Update the toys</li></ul>
  <p>These three don't work here yet.</p>
@@ -238,14 +239,16 @@ const $=i=>document.getElementById(i);
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 
 // ---- remembered settings ----
-const st={on:[true,true,true,true],song:'silent-night',vol:60,tempo:100,pitch:0,voice:{},guide:true,mic:'own',cp:50,ct:50,toyFit:0};
+const st={on:[true,true,true,true],song:'silent-night',vol:60,tempo:100,pitch:0,voice:{},guide:true,mic:'own',cp:50,ct:50,toyFit:0,toyVol:32};
+let toysOn=false; // the main volume slider belongs to the toys while they are connected, and this device keeps its own volume
 try{const o=JSON.parse(localStorage.singers||'{}');
  if(Array.isArray(o.on)&&o.on.length===4)st.on=o.on.map(Boolean);
  if(SONGS.some(s=>s.id===o.song))st.song=o.song;
  if(o.voice&&typeof o.voice==='object')st.voice=o.voice;
  if(o.guide===false)st.guide=false;
  if(o.mic==='earbuds')st.mic='earbuds';
- for(const[k,a,b]of[['vol',0,100],['tempo',50,150],['pitch',-6,6],['cp',0,100],['ct',0,100],['toyFit',-400,400]])if(Number.isFinite(o[k]))st[k]=clamp(o[k],a,b);
+ for(const[k,a,b]of[['vol',0,100],['toyVol',0,100],['tempo',50,150],['pitch',-6,6],['cp',0,100],['ct',0,100],['toyFit',-400,400]])if(Number.isFinite(o[k]))st[k]=clamp(o[k],a,b);
+ if(o.toyVol===undefined&&st.vol<40)st.vol=60; // turned down only because the toys were so loud
 }catch(e){}
 const save=()=>{try{localStorage.singers=JSON.stringify(st)}catch(e){}};
 const song=()=>SONGS.find(s=>s.id===st.song);
@@ -290,13 +293,16 @@ const repaints=[],repaint=()=>repaints.forEach(f=>f());
 // the same three sliders again, inside the settings of the voice page
 $('trio').innerHTML=SL.map(s=>`<label class="fix"><b>${s.l}</b><span id="${s.k}Is"></span><input type="range" id="${s.k}2" class="${s.mid?'mid':''}" min="${s.min}" max="${s.max}" step="${s.step}" style="--f:${s.f}"></label>`).join('');
 for(const s of SL){const both=[$(s.k),$(s.k+'2')],o=$(s.k+'Out');let hide;
- const paint=()=>{const v=st[s.k],p=(v-s.min)/(s.max-s.min);for(const e of both){e.value=v;e.style.setProperty('--p',`calc(18px + (100% - 36px)*${p})`);e.setAttribute('aria-valuetext',s.t(v))}o.textContent=$(s.k+'Is').textContent=s.t(v)};
+ if(s.k==='vol')both.push($('own'));
+ const its=e=>s.k==='vol'&&toysOn&&e===both[0]?'toyVol':s.k; // which setting this slider moves
+ const paint=()=>{for(const e of both){const v=st[its(e)],p=(v-s.min)/(s.max-s.min);e.value=v;e.style.setProperty('--p',`calc(18px + (100% - 36px)*${p})`);e.setAttribute('aria-valuetext',s.t(v))}
+  o.textContent=s.t(st[its(both[0])]);$(s.k+'Is').textContent=s.t(st[s.k]);if(s.k==='vol'){$('ownIs').textContent=s.t(st.vol);both[0].setAttribute('aria-label',toysOn?'Volume of the toys':'Volume')}};
  paint();
  repaints.push(paint);
- for(const e of both)e.oninput=()=>{const was=playing?position():0;st[s.k]=+e.value;paint();
+ for(const e of both)e.oninput=()=>{const was=playing?position():0;const k=its(e);st[k]=+e.value;paint();
   if(e===both[0]){o.classList.add('show');clearTimeout(hide);hide=setTimeout(()=>o.classList.remove('show'),900)}
   if(playing&&s.k==='tempo'){anchor=was;anchorAt=ctx.currentTime;retime()}
-  if(s.k==='vol')Toys.volume();
+  if(k==='toyVol')Toys.volume();
   applySound();save()}}
 
 let playing=false,recording=null,who=-1; // recording: the take being made; who: the singer whose voice page is open
@@ -372,7 +378,7 @@ const Toys=(()=>{
  const real=()=>live&&!!info&&parseFloat(info.fw)>=3; // toys that can sing recordings, change key and switch singers off
  function paint(){singers.forEach((g,i)=>{g.classList.toggle('away',!has(i));g.setAttribute('aria-label',LOOK[PARTS[i]].name+(has(i)?', toy connected':', toy not connected'))});
   $('toysState').textContent=live?'Connected: '+[...PARTS].filter(p=>parts.has(p)).map(p=>LOOK[p].name.toLowerCase()).join(', '):'';$('toysState').hidden=!live;
-  $('toysGo').textContent=live?'Disconnect':'Connect to the toys';$('toysFit').hidden=!live;gates()}
+  $('toysGo').textContent=live?'Disconnect':'Connect to the toys';$('toysFit').hidden=$('toysVol').hidden=!live;if(toysOn!==live){toysOn=live;repaint()}gates()}
  function took(s){info=s;seen=performance.now();parts=new Set([s.part,...s.toys.map(t=>t.part)]);paint();
   // someone pressed the button on a toy
   if(api.playing&&s.state==='idle'&&performance.now()-startedAt>2500&&position()<song().len-2){api.playing=false;stop()}}
@@ -405,14 +411,15 @@ const Toys=(()=>{
    catch(e){if(!live)throw e;tell(`The recording did not reach the ${name}, so that toy sings with its own voice.`);await new Promise(r=>setTimeout(r,1500))}}
   return ids}
  const free=async()=>{for(let k=0;busy&&k<60;k++)await new Promise(r=>setTimeout(r,50))};
+ const LOUDEST=.3,loud=()=>LOUDEST*(st.toyVol/100)**2; // the toys are loud, so the quiet end of the slider gets most of the room
  const api={playing:false,has,real,on:()=>live,
   cast(){if(api.playing&&real())free().then(()=>link.cmd('mask',{mask:bits()})).catch(()=>{})},
   async connect(){$('toysSay').textContent='';
-   try{await link.connect(()=>{if(live)lost()});live=true;seen=performance.now();const s=await link.status();st.vol=clamp(Math.round(s.volume/.6*50)*2,0,100);repaint();save();took(s);if(playing)stop()}
+   try{await link.connect(()=>{if(live)lost()});live=true;seen=performance.now();const s=await link.status();if(Math.abs(loud()-s.volume)>.0051)st.toyVol=clamp(Math.round(Math.sqrt(s.volume/LOUDEST)*50)*2,0,100);took(s);save();if(playing)stop()}
    catch(e){if(live)lost();
     $('toysSay').textContent=e&&e.name==='NotFoundError'?'':self!==top?'Bluetooth only works at rebeccamestav.com/carol-companion, in Chrome.':e&&e.name==='SecurityError'?'This page isn’t allowed to use Bluetooth.':(e&&e.message)||'That did not work.'}},
   drop(){if(playing)stop();live=false;parts.clear();link.close();paint()},
-  volume(){if(!live)return;clearTimeout(volLater);volLater=setTimeout(async()=>{await free();if(live)link.cmd('volume',{volume:(st.vol/100*.6).toFixed(2)}).catch(()=>{})},250)},
+  volume(){if(!live)return;clearTimeout(volLater);volLater=setTimeout(async()=>{await free();if(live)link.cmd('volume',{volume:loud().toFixed(4)}).catch(()=>{})},250)},
   // Starts the song on the toys. Gives the moment (performance.now) their sound begins, or 0 if the phone sings alone.
   async start(still){const s=song();await free();busy=true;
    try{
