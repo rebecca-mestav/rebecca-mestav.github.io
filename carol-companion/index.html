@@ -224,7 +224,7 @@ dialog .plain{background:none;color:var(--ink);border:3px solid var(--ink);paddi
  <ul><li>Add a song</li><li>Choose each toy's part</li><li>Update the toys</li></ul>
  <p>These three don't work here yet.</p>
  <button id="shut">Close</button></dialog>
-<script src="data.js"></script><script src="link.js"></script><script src="voice.js"></script>
+<script src="data.js"></script><script src="link.js"></script><script src="voice.js"></script><script src="vox.js"></script>
 <script>
 {
 const BASE={'silent-night':.75}; // same slower default as the toys
@@ -268,7 +268,7 @@ ART.singers.map((a,i)=>{const L=LOOK[a.p],[x1,y1,x2,y2]=a.box;
 const singers=[0,1,2,3].map(i=>$('s'+i));
 function showSingers(){singers.forEach((g,i)=>g.setAttribute('aria-checked',st.on[i]));$('play').disabled=!st.on.some(Boolean)&&!playing}
 singers.forEach((g,i)=>{
- const flip=()=>{st.on[i]=!st.on[i];gates();save();showSingers()};
+ const flip=()=>{st.on[i]=!st.on[i];gates();Toys.cast();save();showSingers()};
  let timer,from,held=false;
  const drop=()=>{clearTimeout(timer);g.classList.remove('hold')};
  g.onpointerdown=e=>{if(e.button)return;held=false;from=[e.clientX,e.clientY];g.classList.add('hold');timer=setTimeout(()=>{held=true;drop();try{navigator.vibrate&&navigator.vibrate(15)}catch(x){}openVoice(i)},500)};
@@ -369,6 +369,7 @@ const Toys=(()=>{
  function file(s){const n=s.parts.reduce((a,p)=>a+p.length,0),b=new Uint8Array(56+8*n),d=new DataView(b.buffer);b.set([83,78,71,49]);b.set(new TextEncoder().encode(s.name).slice(0,39),4);d.setFloat32(44,BASE[s.id]||1,true);
   s.parts.forEach((p,i)=>d.setUint16(48+2*i,p.length,true));let o=56;for(const p of s.parts)for(const[at,len,m]of p){d.setUint32(o,Math.round(at*1000),true);d.setUint16(o+4,Math.round(len*1000),true);b[o+6]=m;o+=8}return b}
  const has=i=>live&&parts.has(PARTS[i]);
+ const real=()=>live&&!!info&&parseFloat(info.fw)>=3; // toys that can sing recordings, change key and switch singers off
  function paint(){singers.forEach((g,i)=>{g.classList.toggle('away',!has(i));g.setAttribute('aria-label',LOOK[PARTS[i]].name+(has(i)?', toy connected':', toy not connected'))});
   $('toysState').textContent=live?'Connected: '+[...PARTS].filter(p=>parts.has(p)).map(p=>LOOK[p].name.toLowerCase()).join(', '):'';$('toysState').hidden=!live;
   $('toysGo').textContent=live?'Disconnect':'Connect to the toys';$('toysFit').hidden=!live;gates()}
@@ -380,8 +381,33 @@ const Toys=(()=>{
  function lost(){live=false;parts.clear();const was=api.playing;api.playing=false;lock();paint();applySound();if(was)tell('The toys disconnected. The phone sings on.')}
  let hide;function tell(t){$('tip').textContent=t;$('tip').hidden=!t;clearTimeout(hide);if(t)hide=setTimeout(()=>$('tip').hidden=true,5000)}
  function lock(){for(const k of['tempo','pitch'])for(const e of[$(k),$(k+'2')])e.disabled=api.playing}
+ const bits=()=>st.on.reduce((m,on,i)=>m|(on?1<<i:0),0);
+ // The toys with this part already have this recording.
+ const stored=(p,id)=>{const l=[info,...info.toys].filter(t=>t.part===p);return l.length>0&&l.every(t=>t.voices.includes(id))};
+ const files=new Map(); // recordings made ready for the toys, with the correction, speed and key they are for
+ async function ready(t,i,tempo,songId){const k=['v1',songId,t.id,t.cp,t.ct,tempo,st.pitch].join('|');
+  if(t.toy&&t.toy.k===k&&stored(PARTS[i],t.toy.id))return{id:t.toy.id};
+  if(!files.has(k)){const x=await soundOf(t),s=SONGS.find(s=>s.id===t.song);if(!x)return null;let e=0,w=0;
+   for(const[,d,m]of s.parts[i]){const f=440*2**((m-69)/12);[1,.35,.15,.06].forEach((h,n)=>e+=d*(h*WAVE_PEAK*Voice.ear(f*(n+1)))**2/2);w+=d}
+   if(files.size>7)files.delete(files.keys().next().value);
+   files.set(k,await Vox.bake(x,t.sr,t.an,{pre:t.pre,rate:t.rate,songId:parseInt(songId,16),part:i,semis:st.pitch,shift:st.pitch-t.tr,cp:t.cp/100,ct:t.ct/100,tempo,len:s.len,loud:Math.sqrt(e/w)}))}
+  const f=files.get(k);if(!t.toy||t.toy.k!==k){t.toy={k,id:f.id};if(t!==draft)keep(t)}return f}
+ // Gives every singing toy its recording. Returns the ids to sing with; '0' is the toy's own voice.
+ async function hand(tempo,songId,still){const ids=['0','0','0','0'];
+  for(const i of[0,1,2,3]){const t=st.on[i]&&has(i)&&chosen(i);if(!t)continue;
+   const name=LOOK[PARTS[i]].name.toLowerCase(),say=x=>tell(`Sending your recording to the ${name}… ${x}%`);
+   try{const f=await ready(t,i,tempo,songId);if(!still())return ids;if(!f)continue;
+    for(let go=0;!stored(PARTS[i],f.id)&&go<2;go++){const mine=info.part===PARTS[i];say(0);
+     try{await link.uploadVoice(PARTS[i],f.bytes,p=>say(Math.round(p*(mine?100:60))),still)}catch(e){if(!still())return ids;if(go||!live)throw e;continue}
+     if(!still())return ids;
+     // a recording for another toy is passed on by radio
+     for(let k=0;k<90&&still();k++){info=await link.status();if(stored(PARTS[i],f.id)||info.sending===-2)break;if(info.sending>=0)say(60+Math.round(info.sending*.4));await new Promise(r=>setTimeout(r,400))}}
+    if(stored(PARTS[i],f.id))ids[i]=f.id;else throw 0}
+   catch(e){if(!live)throw e;tell(`The recording did not reach the ${name}, so that toy sings with its own voice.`);await new Promise(r=>setTimeout(r,1500))}}
+  return ids}
  const free=async()=>{for(let k=0;busy&&k<60;k++)await new Promise(r=>setTimeout(r,50))};
- const api={playing:false,has,lock,on:()=>live,
+ const api={playing:false,has,lock,real,on:()=>live,
+  cast(){if(api.playing&&real())free().then(()=>link.cmd('mask',{mask:bits()})).catch(()=>{})},
   async connect(){$('toysSay').textContent='';
    try{await link.connect(()=>{if(live)lost()});live=true;seen=performance.now();const s=await link.status();st.vol=clamp(Math.round(s.volume/.6*50)*2,0,100);repaint();save();took(s);if(playing)stop()}
    catch(e){if(live)lost();
@@ -391,15 +417,17 @@ const Toys=(()=>{
   // Starts the song on the toys. Gives the moment (performance.now) their sound begins, or 0 if the phone sings alone.
   async start(still){const s=song();await free();busy=true;
    try{
-    if(!info)info=await link.status();
+    if(!info||real())info=await link.status();
     const b=file(s),mine=idOf(b);let id=[mine,ALSO[s.id]].find(x=>info.songs.some(q=>q.id===x));
     if(!id){tell(`Sending “${s.name}” to the toys…`);await link.uploadSong(b);id=mine;info=await link.status();
      // the first toy hands the song on to the others; give them a moment
      for(let k=0;k<12&&info.toys.some(t=>!t.sameSongs)&&still();k++){await new Promise(r=>setTimeout(r,1000));info=await link.status()}tell('')}
     if(!still())return 0;
     const now=info.songs.find(q=>q.id===id),want=rate();if(!now||Math.abs(now.tempo-want)>.006)await link.cmd('tempo',{id,tempo:want.toFixed(4)});
-    const a=performance.now();if(!still())return 0;
-    await link.cmd('play',{id});const z=performance.now();
+    const ids=real()?await hand(+want.toFixed(4),id,still):null;if(!still()){tell('');return 0}
+    if(ids&&!$('tip').textContent.startsWith('The recording'))tell('');
+    const a=performance.now();
+    if(ids)await link.cmd('cast',{id,tempo:want.toFixed(4),mask:bits(),semis:st.pitch,voices:ids});else await link.cmd('play',{id});const z=performance.now();
     // they start 1 s after hearing the order, and answer 0.11 to 0.15 s before that; the answer takes a little time to get here
     api.playing=true;startedAt=z;lock();return Math.max(a+1000,z+110)+TOY_DELAY+st.toyFit}
    catch(e){tell('The toys did not answer, so the phone sings.');return 0}
@@ -428,7 +456,7 @@ function setup(){
  takeGate=GAIN.map(()=>{const n=ctx.createGain();n.gain.value=0;n.connect(master);return n});
  gates(true);applySound(true)}
 function gates(now){if(!ctx)return;GAIN.forEach((g,i)=>{for(const[n,v]of[[synthGate[i],g],[takeGate[i],1]]){const w=here(i)?v:0;if(now)n.gain.value=w;else n.gain.setTargetAtTime(w,ctx.currentTime,.03)}})}
-const key=()=>Toys.playing?0:st.pitch; // the toys can't change key, so the phone stays with them
+const key=()=>Toys.playing&&!Toys.real()?0:st.pitch; // toys with older code can't change key, so the phone stays with them
 function applySound(now){if(!ctx)return;const v=(st.vol/100)**1.6*.36;
  if(now)master.gain.value=v;else master.gain.setTargetAtTime(v,ctx.currentTime,.03);
  for(const n of live)n.osc.detune.setTargetAtTime(key()*100,ctx.currentTime,.02)}
