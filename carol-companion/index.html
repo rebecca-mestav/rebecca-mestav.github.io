@@ -360,15 +360,16 @@ for(const w of[wheelMain,wheelSong])w.set(SONGS.map(s=>s.name),index());
 // ---- recordings, kept in this browser ----
 let takes=[];const sounds=new Map();
 // Voices that come with the app. They are always fully corrected, and nobody can change, delete or record over them.
-const packs=[['Rebecca','silent-night']].flatMap(([name,song],k)=>[0,1,2,3].map(part=>({id:`pack-${name.toLowerCase()}-${song}-${PARTS[part]}`,pack:`voices/${name.toLowerCase()}-${song}-${PARTS[part]}`,part,song,name,n:k-100,sr:0,rate:1,tr:0,pre:0,cp:100,ct:100,an:null})));
+const packs=[['Rebecca','rebecca-silent-night-S'],['Rebecca','rebecca-silent-night-A'],['Gregory','gregory-silent-night-T'],['Michael','michael-silent-night-B-corrected','michael-silent-night-B']].map(([name,file,sound=file],part)=>({id:'pack-'+file,pack:'voices/'+file,sound:'voices/'+sound,part,song:'silent-night',name,n:-100,sr:0,rate:1,tr:0,pre:0,cp:100,ct:100,an:null}));
+for(const p of'TB')if(st.voice[p+'-silent-night']==='pack-rebecca-silent-night-'+p)st.voice[p+'-silent-night']=packs[PARTS.indexOf(p)].id; // these two used to be Rebecca's
 // A secret: tracing the "m" in the stars on the main menu makes these four tracks sing. They're finished recordings, used exactly as they are.
-packs.push(...[0,1,2,3].map(part=>({...packs[part],id:`pack-michael-silent-night-${PARTS[part]}`,pack:`voices/michael-silent-night-${PARTS[part]}`,name:'Michael',secret:true,n:-50,cp:0,ct:0})));
+packs.push(...[0,1,2,3].map(part=>({...packs[part],id:`pack-michael-silent-night-${PARTS[part]}`,pack:`voices/michael-silent-night-${PARTS[part]}`,sound:`voices/michael-silent-night-${PARTS[part]}`,name:'Michael',secret:true,n:-50,cp:0,ct:0})));
 let michael=false;
 try{const o=JSON.parse(localStorage.singersPacks||'{}');for(const t of packs){const q=o[t.id];if(q&&q.toy&&typeof q.toy.k==='string')t.toy=q.toy}}catch(e){}
 const keepPacks=()=>{try{localStorage.singersPacks=JSON.stringify(Object.fromEntries(packs.map(t=>[t.id,{toy:t.toy}])))}catch(e){}};
 async function fetchPack(t){
  const get=async(u,how)=>{const r=await fetch(u);if(!r.ok)throw 0;return r[how]()},note=who>=0&&panel==='idle';if(note)strip(`Loading ${t.name}…`);
- try{const[d,b]=await Promise.all([get(t.pack+'.json','json'),get(t.pack+'.flac','arrayBuffer')]),m=d.an.marks;
+ try{const[d,b]=await Promise.all([get(t.pack+'.json','json'),get(t.sound+'.flac','arrayBuffer')]),m=d.an.marks;
   const x=(await new OfflineAudioContext(1,1,d.sr).decodeAudioData(b)).getChannelData(0);
   t.an={...d.an,marks:{pos:Float32Array.from(m.pos),per:Float32Array.from(m.per),voiced:Uint8Array.from(m.voiced,Number)}};Object.assign(t,{sr:d.sr,pre:d.pre,rate:d.rate,tr:d.tr});
   if(note&&who>=0&&panel==='idle')strip();sounds.set(t.id,x);return x}
