@@ -714,11 +714,14 @@ const devices=async()=>{try{return await navigator.mediaDevices.enumerateDevices
 // Sends the sound to the chosen speaker, or back to the usual one while the chosen one is not there.
 async function route(){if(!ctx||!ctx.setSinkId)return;const d=st.out&&findDevice(listed(await devices(),'audiooutput'),st.out),id=d?d.deviceId:'';if(ctx.sinkId===id)return;
  try{await ctx.setSinkId(id)}catch(e){if(id)try{await ctx.setSinkId('')}catch(_){}}}
+// Chrome on Android doesn't tell pages the real names of devices, only their kind, in words that don't help much.
+const KINDS=[[/^speakerphone$/i,'This phone'],[/^headset earpiece$/i,'This phone, as in a phone call'],[/^usb audio$/i,'USB headset or microphone'],[/^wired headset$/i,'Headset with a cable'],[/^bluetooth headset$/i,'Bluetooth headset']];
+const plain=n=>{const k=/android/i.test(navigator.userAgent)&&KINDS.find(k=>k[0].test(n));return k?k[1]:n.replace(/ \([0-9a-f]{4}:[0-9a-f]{4}\)$/i,'')};
 async function showDevices(){const all=await devices(),canOut=!!(window.AudioContext&&AudioContext.prototype.setSinkId);
  for(const[box,k,kind,auto]of[['mic','mic','audioinput','Automatic (built-in)'],['out','out','audiooutput','Automatic']]){
   const l=k==='out'&&!canOut?[]:listed(all,kind),e=$(box),now=findDevice(l,st[k]);e.textContent='';e.options.add(new Option(auto,''));
-  for(const d of l)e.options.add(new Option(d.label.replace(/ \([0-9a-f]{4}:[0-9a-f]{4}\)$/i,''),d.deviceId));
-  if(st[k]&&!now)e.options.add(new Option(st[k].name+' (not connected)','gone'));
+  for(const d of l)e.options.add(new Option(plain(d.label),d.deviceId));
+  if(st[k]&&!now)e.options.add(new Option(plain(st[k].name)+' (not connected)','gone'));
   e.value=now?now.deviceId:st[k]?'gone':'';
   e.onchange=()=>{const d=l.find(d=>d.deviceId===e.value);if(e.value!=='gone')st[k]=d?{id:d.deviceId,name:d.label}:null;save();if(k==='out')route()}}
  const hiddenNames=all.some(d=>d.kind==='audioinput'&&!d.label)||(!all.length&&!!navigator.mediaDevices);
