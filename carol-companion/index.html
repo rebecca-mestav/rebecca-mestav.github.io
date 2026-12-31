@@ -350,10 +350,10 @@ for(const w of[wheelMain,wheelSong])w.set(SONGS.map(s=>s.name),index());
 
 // ---- recordings, kept in this browser ----
 let takes=[];const sounds=new Map();
-// Voices that come with the app. Nothing can be recorded over them or deleted, but their two corrections can be changed.
+// Voices that come with the app. They are always fully corrected, and nobody can change, delete or record over them.
 const packs=[['Rebecca','silent-night']].flatMap(([name,song],k)=>[0,1,2,3].map(part=>({id:`pack-${name.toLowerCase()}-${song}-${PARTS[part]}`,pack:`voices/${name.toLowerCase()}-${song}-${PARTS[part]}`,part,song,name,n:k-100,sr:0,rate:1,tr:0,pre:0,cp:100,ct:100,an:null})));
-try{const o=JSON.parse(localStorage.singersPacks||'{}');for(const t of packs){const q=o[t.id];if(q){for(const k of['cp','ct'])if(Number.isFinite(q[k]))t[k]=clamp(q[k],0,100);if(q.toy&&typeof q.toy.k==='string')t.toy=q.toy}}}catch(e){}
-const keepPacks=()=>{try{localStorage.singersPacks=JSON.stringify(Object.fromEntries(packs.map(t=>[t.id,{cp:t.cp,ct:t.ct,toy:t.toy}])))}catch(e){}};
+try{const o=JSON.parse(localStorage.singersPacks||'{}');for(const t of packs){const q=o[t.id];if(q&&q.toy&&typeof q.toy.k==='string')t.toy=q.toy}}catch(e){}
+const keepPacks=()=>{try{localStorage.singersPacks=JSON.stringify(Object.fromEntries(packs.map(t=>[t.id,{toy:t.toy}])))}catch(e){}};
 async function fetchPack(t){
  const get=async(u,how)=>{const r=await fetch(u);if(!r.ok)throw 0;return r[how]()},note=who>=0&&panel==='idle';if(note)strip(`Loading ${t.name}…`);
  try{const[d,b]=await Promise.all([get(t.pack+'.json','json'),get(t.pack+'.flac','arrayBuffer')]),m=d.an.marks;
@@ -607,7 +607,7 @@ $('say').onclick=()=>{if(panel!=='busy')strip()};
 
 // ---- settings ----
 // The correction sliders belong to the recording in the wheel, or to the next recording when there is none.
-const mine=()=>panel==='idle'&&who>=0?chosen(who):null;
+const mine=()=>{const t=panel==='idle'&&who>=0?chosen(who):null;return t&&!t.pack?t:null}; // built-in voices are always fully corrected
 function settings(){const t=mine();$('fixFor').textContent=t?t.name:'New recordings';$('takeRow').hidden=!t||!!t.pack;$('del').textContent='Delete';
  for(const id of['cp','ct']){$(id).value=(t||st)[id];fixPaint(id)}}
 function fixPaint(id){const e=$(id),v=+e.value,w=v?v===100?'Exact':v+'%':'As sung';e.style.setProperty('--p',`calc(18px + (100% - 36px)*${v/100})`);e.setAttribute('aria-valuetext',w);$(id==='cp'?'fixPv':'fixTv').textContent=w}
