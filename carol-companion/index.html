@@ -82,8 +82,10 @@ dialog button{border:0;border-radius:14px;background:var(--ink);color:#fff;paddi
 
 body.v main{pointer-events:none}
 /* one night sky and snow stays behind both pages; only the singers and controls fade */
-#scene .singer,#menu,#panel{transition:opacity .25s}
-body.leave :is(#scene .singer,#menu,#panel){opacity:0}
+#scene .singer,#menu,#panel,#sign{transition:opacity .25s}
+body.leave :is(#scene .singer,#menu,#panel,#sign){opacity:0}
+#scene{touch-action:none}#trail{stroke:#fff;stroke-width:9;opacity:0;transition:opacity .5s}#trail.on{opacity:.35;transition:none}#em{stroke:#ffe08a;stroke-width:9;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:opacity .5s,stroke-dashoffset 0s .5s}body.michael #em{opacity:.9;stroke-dashoffset:0;transition:stroke-dashoffset 1.2s}
+@media(prefers-reduced-motion:reduce){#trail,#em,body.michael #em{transition:none}}
 #voice{position:fixed;inset:0;z-index:2;display:none;color:#fff}
 body.v #voice{display:block}
 #vui{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,33%) minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,2dvh,20px) clamp(12px,2.2vw,30px);padding:var(--padY) var(--padX);opacity:0;transition:opacity .25s}
@@ -353,6 +355,9 @@ for(const w of[wheelMain,wheelSong])w.set(SONGS.map(s=>s.name),index());
 let takes=[];const sounds=new Map();
 // Voices that come with the app. They are always fully corrected, and nobody can change, delete or record over them.
 const packs=[['Rebecca','silent-night']].flatMap(([name,song],k)=>[0,1,2,3].map(part=>({id:`pack-${name.toLowerCase()}-${song}-${PARTS[part]}`,pack:`voices/${name.toLowerCase()}-${song}-${PARTS[part]}`,part,song,name,n:k-100,sr:0,rate:1,tr:0,pre:0,cp:100,ct:100,an:null})));
+// A secret: tracing the "m" in the stars on the main menu makes these four tracks sing. They're finished recordings, used exactly as they are.
+packs.push(...[0,1,2,3].map(part=>({...packs[part],id:`pack-michael-silent-night-${PARTS[part]}`,pack:`voices/michael-silent-night-${PARTS[part]}`,name:'Michael',secret:true,n:-50,cp:0,ct:0})));
+let michael=false;
 try{const o=JSON.parse(localStorage.singersPacks||'{}');for(const t of packs){const q=o[t.id];if(q&&q.toy&&typeof q.toy.k==='string')t.toy=q.toy}}catch(e){}
 const keepPacks=()=>{try{localStorage.singersPacks=JSON.stringify(Object.fromEntries(packs.map(t=>[t.id,{toy:t.toy}])))}catch(e){}};
 async function fetchPack(t){
@@ -384,7 +389,8 @@ async function fetchSound(t){if(t.pack)return fetchPack(t);let x;
  sounds.set(t.id,x);return x}
 const slot=(i,s=st.song)=>PARTS[i]+'-'+s;
 let draft=null; // a finished recording that has not been kept yet
-const chosen=i=>draft&&draft.part===i&&draft.song===st.song?draft:[...packs,...takes].find(t=>t.id===st.voice[slot(i)]&&t.part===i&&t.song===st.song);
+const chosen=i=>michael&&who<0?packs.find(t=>t.secret&&t.part===i&&t.song===st.song)||picked(i):picked(i);
+const picked=i=>draft&&draft.part===i&&draft.song===st.song?draft:[...packs,...takes].find(t=>t.id===st.voice[slot(i)]&&t.part===i&&t.song===st.song);
 
 // ---- sound: a soft "ooh", like the toys, or a recording ----
 let ctx,master,soft,wave,vib,synthGate=[],takeGate=[],solo=-1,anchor=0,anchorAt=0,next=[],live=[],singersNow=[],timer=0,frame=0,turnNo=0;
@@ -530,10 +536,13 @@ function mouths(){if(!playing)return;const t=shown()+.03;
  if(who>=0){$('doll').firstElementChild?.classList.toggle('sing',sings(who));slide()}
  frame=requestAnimationFrame(mouths)}
 SONGS.forEach(s=>s.len=Math.max(...s.parts.map(p=>{const l=p[p.length-1];return l[0]+l[1]})));
+// With the speed and pitch sliders in the middle, a finished track is played exactly as it is.
+const asIs=(p,x,t)=>(a,n,at,semi,...c)=>{if(semi||Math.abs(rate()-t.rate)>1e-6)return p(a,n,at,semi,...c);
+ const y=new Float32Array(n),o=Math.round((t.pre+at(a)/t.rate)*t.sr);for(let i=Math.max(0,-o);i<n&&o+i<x.length;i++)y[i]=x[o+i];return y};
 async function play(only=-1){const me=++turnNo;if(!ctx)setup();playing=true;solo=only;button();try{await ctx.resume()}catch(e){}
  await loaded;const v=[];
  for(const i of[0,1,2,3]){const t=only<0||only===i?chosen(i):null,x=t&&await soundOf(t);
-  v[i]=only>=0&&only!==i?null:x?{t,chunk:Voice.player(x,t.sr,t.an,{pre:t.pre,rate:t.rate})}:'synth'}
+  v[i]=only>=0&&only!==i?null:x?{t,chunk:(t.secret?asIs:p=>p)(Voice.player(x,t.sr,t.an,{pre:t.pre,rate:t.rate}),x,t)}:'synth'}
  if(!playing||me!==turnNo)return;
  let at=0;if(only<0&&Toys.on()){at=await Toys.start(()=>playing&&me===turnNo);if(!playing||me!==turnNo){if(at&&!playing)Toys.stop();return}}
  gates(true);applySound(true);
@@ -594,7 +603,7 @@ const area=new ResizeObserver(()=>{if(who>=0&&!moving){seat();if(sheet)score()}}
 // the voices for this part and song: the synthesized one, then the recordings
 let list=[];
 const wheelVoice=Wheel($('wheelV'),false,i=>{const t=list[i];if(t)st.voice[slot(who)]=t.id;else delete st.voice[slot(who)];save();if(recording)cancelRec();else if(playing)stop();panel='idle';strip()});
-function voices(){list=[null,...packs.filter(t=>t.part===who&&t.song===st.song),...takes.filter(t=>t.part===who&&t.song===st.song).sort((a,b)=>a.id-b.id)];
+function voices(){list=[null,...packs.filter(t=>!t.secret&&t.part===who&&t.song===st.song),...takes.filter(t=>t.part===who&&t.song===st.song).sort((a,b)=>a.id-b.id)];
  wheelVoice.set(list.map(t=>!t?'Synthesized':!t.pack&&PREPACKAGED.some(n=>same(n,t.name))?t.name+' (yours)':t.name),Math.max(0,list.findIndex(t=>t&&t.id===st.voice[slot(who)])));strip()}
 function strip(say=''){if(who<0)return;const p=panel,on={vplay:p==='idle',rec:p==='setup'||p==='rec',set:p!=='busy',cancel:p==='setup'||p==='rec'};
  for(const k in on)$(k).hidden=!on[k];
@@ -643,7 +652,7 @@ $('get').onclick=async()=>{const t=mine();if(!t||t.pack||saving)return;const me=
  if(saving===me)saving=null;if(who>=0&&panel==='idle')strip(here()?bad:'')};
 
 // ---- naming: after a recording, and for a new name later ----
-const PREPACKAGED=[...new Set(packs.map(t=>t.name))]; // names of the recordings that come with the app; nobody can record over them
+const PREPACKAGED=[...new Set(packs.filter(t=>!t.secret).map(t=>t.name))]; // names of the recordings that come with the app; nobody can record over them
 const same=(a,b)=>a.trim().replace(/\s+/g,' ').toLowerCase()===b.trim().replace(/\s+/g,' ').toLowerCase();
 let naming=null; // the recording being named
 function askName(t){naming=t;const fresh=t===draft;$('nT').textContent=fresh?'Keep this recording?':'Rename';$('replay').hidden=!fresh;
@@ -825,6 +834,36 @@ async function finishRec(){if(!recording)return;const end=ctx.currentTime,R=endR
  raws.set(id,x);sounds.set(id,y);panel='setup';strip();askName(draft)}
 let back=null;try{const b=JSON.parse(localStorage.singersBack||'null');delete localStorage.singersBack;if(b&&Date.now()-b.at<60000&&b.i>=0&&b.i<4)back=b}catch(e){}
 
+
+// ---- the secret "m" ----
+(()=>{
+ const M=[[600,-60],[700,-380],[1000,-160],[1300,-330],[1450,-90]],scene=$('scene'),sky=scene.firstElementChild; // five of the stars
+ sky.insertAdjacentHTML('afterend','<g id="sign" fill="none" stroke-linecap="round" stroke-linejoin="round"><path id="trail"/><path id="em" pathLength="1"/></g>');
+ const trail=$('trail'),em=$('em'),box=p=>{const x=p.map(q=>q[0]),y=p.map(q=>q[1]),l=Math.min(...x),t=Math.min(...y);return[l,t,Math.max(...x)-l,Math.max(...y)-t]},line=p=>'M'+p.map(q=>q.map(Math.round).join(' ')).join('L');
+ // a drawing as 64 points, evenly spread along it and squeezed into a square
+ function even(p){const[l,t,w,h]=box(p),L=[0];for(let i=1;i<p.length;i++)L.push(L[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]));
+  let j=0;return Array.from({length:64},(_,k)=>{const d=k/63*L[L.length-1];while(j<p.length-2&&L[j+1]<d)j++;const f=(d-L[j])/(L[j+1]-L[j]||1);return[(p[j][0]+(p[j+1][0]-p[j][0])*f-l)/w,(p[j][1]+(p[j+1][1]-p[j][1])*f-t)/h]})}
+ const goal=even(M),B=box(M);
+ // on a wide, low screen those stars are above the edge; then an "m" anywhere in the sky will do
+ const inView=()=>{const m=scene.getScreenCTM(),r=scene.getBoundingClientRect();return M.every(q=>m.d*q[1]+m.f>r.top)};
+ function isM(p){if(p.length<8)return false;const b=box(p),near=inView();if(b[2]<(near?450:180)||b[3]<b[2]*.15||b[3]>b[2]*1.3)return false;
+  if(near&&(b[2]>1500||Math.abs(b[0]+b[2]/2-B[0]-B[2]/2)>220||Math.abs(b[1]+b[3]/2-B[1]-B[3]/2)>220))return false;
+  const a=even(p),off=c=>c.reduce((s,q,i)=>s+Math.hypot(q[0]-goal[i][0],q[1]-goal[i][1]),0)/64;return Math.min(off(a),off([...a].reverse()))<.2}
+ function flip(p){michael=!michael;try{navigator.vibrate&&navigator.vibrate(michael?[20,60,20]:20)}catch(e){}
+  if(michael){const b=box(p);em.setAttribute('d',line(inView()?M:M.map(q=>[b[0]+(q[0]-B[0])/B[2]*b[2],b[1]+(q[1]-B[1])/B[3]*b[3]])))}
+  document.body.classList.toggle('michael',michael);
+  const was=playing;if(was)stop();
+  if(michael){const k=SONGS.findIndex(s=>s.id==='silent-night');if(st.song!=='silent-night'){pickSong(k,wheelSong);wheelMain.show(k)}for(const t of packs)if(t.secret)soundOf(t)}
+  const say=michael?'Michael mode':'Michael mode is off';$('tip').textContent=say;$('tip').hidden=false;setTimeout(()=>{if($('tip').textContent===say)$('tip').hidden=true},3000);
+  if(was)play()}
+ let p=null,id,caught,traced=false; // a drawing may start on a singer, but a tap or a long press there stays one
+ const at=e=>{const m=scene.getScreenCTM();return[(e.clientX-m.e)/m.a,(e.clientY-m.f)/m.d]};
+ scene.addEventListener('pointerdown',e=>{if(p||e.button||who>=0||moving)return;id=e.pointerId;p=[at(e)];caught=e.target.closest('.singer')?0:1;traced=false;trail.setAttribute('d','')});
+ scene.addEventListener('pointermove',e=>{if(!p||e.pointerId!==id)return;for(const q of e.getCoalescedEvents?.().length?e.getCoalescedEvents():[e]){const z=at(q),l=p[p.length-1];if(Math.hypot(z[0]-l[0],z[1]-l[1])>6)p.push(z)}const b=box(p);if(b[2]+b[3]<60)return;if(caught<2){caught=2;trail.classList.add('on');try{scene.setPointerCapture(id)}catch(x){}}trail.setAttribute('d',line(p))});
+ scene.addEventListener('click',e=>{if(traced){traced=false;e.stopPropagation()}},true);
+ const end=ok=>e=>{if(!p||e.pointerId!==id)return;const q=p;p=null;trail.classList.remove('on');if(ok&&who<0&&isM(q)){traced=true;setTimeout(()=>traced=false,50);flip(q)}};
+ scene.addEventListener('pointerup',end(true));scene.addEventListener('pointercancel',end(false));
+})();
 // ---- full screen ----
 const page=document.documentElement,isFull=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);
 $('full').hidden=!(document.fullscreenEnabled||document.webkitFullscreenEnabled);
