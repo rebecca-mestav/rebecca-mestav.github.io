@@ -89,9 +89,9 @@ body.leave :is(#scene .singer,#menu,#panel,.star .big,#em){opacity:0}
 @keyframes shine{from{transform:scale(.85) rotate(-6deg)}to{transform:scale(1.12) rotate(6deg)}}
 #joined,#pull{stroke:#fff3c4;stroke-width:9}#pull{opacity:.6}.gone #joined{opacity:0;transition:opacity .5s}
 #em{stroke:#ffe08a;stroke-width:9;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:opacity .5s,stroke-dashoffset 0s .5s}body.michael #em{opacity:.9;stroke-dashoffset:0;transition:none}
-.bald{opacity:0;pointer-events:none;transition:opacity .5s}body.michael .bald{opacity:1}.glint{transform:scale(0)}body.michael .glint{animation:glint 2.6s ease-in-out infinite}
-@keyframes glint{0%,55%,100%{transform:scale(0) rotate(-25deg)}72%{transform:scale(1.1) rotate(0)}88%{transform:scale(0) rotate(25deg)}}
-@media(prefers-reduced-motion:reduce){body.michael .glint{animation:none;transform:none}#em,.star .big,.star.lit .big,.gone #joined{transition:none}.star.lit .big path{animation:none}}
+.bald{opacity:0;pointer-events:none;transition:opacity .5s}body.michael .bald{opacity:1}.glint{transform:scale(0)}body.michael .glint.go{animation:glint 1.2s ease-in-out}
+@keyframes glint{0%,100%{transform:scale(0) rotate(-25deg)}40%{transform:scale(1.1) rotate(0)}99%{transform:scale(0) rotate(25deg)}}
+@media(prefers-reduced-motion:reduce){body.michael .glint,body.michael .glint.go{animation:none;transform:none}#em,.star .big,.star.lit .big,.gone #joined{transition:none}.star.lit .big path{animation:none}}
 #voice{position:fixed;inset:0;z-index:2;display:none;color:#fff}
 body.v #voice{display:block}
 #vui{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,33%) minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,2dvh,20px) clamp(12px,2.2vw,30px);padding:var(--padY) var(--padX);opacity:0;transition:opacity .25s}
@@ -902,7 +902,10 @@ let back=null;try{const b=JSON.parse(localStorage.singersBack||'null');delete lo
 ART.singers.forEach((a,i)=>{const body=singers[i].querySelector('.body'),y=a.box[1],p=$('scene').createSVGPoint(),edges=d=>{let l=null,r=0;p.y=y+d;for(p.x=a.box[0];p.x<a.box[2];p.x+=2)if(body.isPointInFill(p)){l??=p.x;r=p.x}return[l??a.box[0],r]};
  const[l,r]=edges(48),w=r-l,cx=(l+r)/2,e=singers[i].querySelector('.face');
  e.insertAdjacentHTML('beforebegin',`<clipPath id="head${i}"><path d="${a.d}"/></clipPath><g class="bald" clip-path="url(#head${i})"><ellipse cx="${cx}" cy="${y+34}" rx="${w*.46}" ry="42" fill="url(#gloss)"/><path d="M${cx-w*.3} ${y+50}Q${cx-w*.24} ${y+22} ${cx-w*.02} ${y+17}" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" opacity=".92"/><circle cx="${cx+w*.12}" cy="${y+20}" r="5.5" fill="#fff" opacity=".9"/></g>`);
- singers[i].querySelector('.g').insertAdjacentHTML('beforeend',`<g class="bald" transform="translate(${cx+w*.27} ${y+16})"><path class="glint" style="animation-delay:${i*.45}s" d="M0-46Q4-4 46 0Q4 4 0 46Q-4 4-46 0Q-4-4 0-46z" fill="#fff"/></g>`)});
+ singers[i].querySelector('.g').insertAdjacentHTML('beforeend',`<g class="bald" transform="translate(${cx+w*.27} ${y+16})"><path class="glint" d="M0-46Q4-4 46 0Q4 4 0 46Q-4 4-46 0Q-4-4 0-46z" fill="#fff"/></g>`);
+ // each head glints in its own time, after a different wait every time
+ const g=singers[i].querySelector('.glint'),again=()=>setTimeout(()=>{if(michael&&!document.hidden)g.classList.add('go');else again()},500+Math.random()**1.5*5000);
+ g.addEventListener('animationend',()=>{g.classList.remove('go');again()});again()});
 $('scene').insertAdjacentHTML('afterbegin','<defs><radialGradient id="gloss"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>');
 // ---- full screen ----
 const page=document.documentElement,isFull=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);
