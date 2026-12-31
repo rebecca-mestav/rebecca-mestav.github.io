@@ -717,7 +717,7 @@ async function route(){if(!ctx||!ctx.setSinkId)return;const d=st.out&&findDevice
 // Chrome on Android doesn't tell pages the real names of devices, only their kind, in words that don't help much.
 const KINDS=[[/^speakerphone$/i,'This phone'],[/^headset earpiece$/i,'This phone, as in a phone call'],[/^usb audio$/i,'USB headset or microphone'],[/^wired headset$/i,'Headset with a cable'],[/^bluetooth headset$/i,'Bluetooth headset']];
 const plain=n=>{const k=/android/i.test(navigator.userAgent)&&KINDS.find(k=>k[0].test(n));return k?k[1]:n.replace(/ \([0-9a-f]{4}:[0-9a-f]{4}\)$/i,'')};
-async function showDevices(){const all=await devices(),canOut=!!(window.AudioContext&&AudioContext.prototype.setSinkId);
+async function showDevices(){const all=await devices();shownDevices=print(all);const canOut=!!(window.AudioContext&&AudioContext.prototype.setSinkId);
  for(const[box,k,kind,auto]of[['mic','mic','audioinput','Automatic (built-in)'],['out','out','audiooutput','Automatic']]){
   const l=k==='out'&&!canOut?[]:listed(all,kind),e=$(box),now=findDevice(l,st[k]);e.textContent='';e.options.add(new Option(auto,''));
   for(const d of l)e.options.add(new Option(plain(d.label),d.deviceId));
@@ -727,6 +727,9 @@ async function showDevices(){const all=await devices(),canOut=!!(window.AudioCon
  const hiddenNames=all.some(d=>d.kind==='audioinput'&&!d.label)||(!all.length&&!!navigator.mediaDevices);
  $('known').hidden=!hiddenNames;
  $('out').disabled=!hiddenNames&&$('out').options.length<2;if($('out').disabled)$('out').options[0].text='Set in this device’s own settings'}
+// Chrome on Android doesn't say when something is plugged in or taken away, so an open settings menu looks again by itself.
+let shownDevices='';const print=l=>l.map(d=>d.kind+d.deviceId+d.label).join('|');
+setInterval(async()=>{if(!$('setDlg').open||document.hidden)return;const l=await devices(),p=print(l);if(p!==shownDevices&&$('setDlg').open){route();showDevices()}},1500);
 $('ask').onclick=async()=>{try{const s=await navigator.mediaDevices.getUserMedia({audio:true});s.getTracks().forEach(t=>t.stop());await showDevices()}catch(e){$('askSay').textContent=micError(e)}};
 if(navigator.mediaDevices)navigator.mediaDevices.addEventListener?.('devicechange',()=>{route();if($('setDlg').open)showDevices()});
 const soundMode=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}}; // Safari: keep the earbuds playing
