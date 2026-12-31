@@ -2,7 +2,7 @@
 // at any speed and key with as much pitch and timing correction as asked for.
 // No page or audio code here, so it can be tested on its own.
 (root=>{
-const HOP=.01,VERSION=3; // a new version number makes the app look at older recordings again
+const HOP=.01,VERSION=4; // a new version number makes the app look at older recordings again
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 const pause=()=>new Promise(r=>setTimeout(r));
 const median=a=>{const b=[...a].sort((x,y)=>x-y);return b.length?b[b.length>>1]:0};
@@ -31,12 +31,24 @@ async function track(x,sr,fmin,fmax,progress){
  // drop one-frame slips
  const g=f0.slice();for(let t=2;t<n-2;t++){const m=median([f0[t-2],f0[t-1],f0[t],f0[t+1],f0[t+2]]);if(f0[t]&&m&&Math.abs(12*Math.log2(f0[t]/m))>3)g[t]=m;else if(!m)g[t]=0}
  return{f0:g,rms}}
+// Where new sounds begin: how much each part of the voice's colour grows within a few hundredths of a second, 0 to 1.
+// Loudness alone misses soft beginnings such as n, l and m, sung on the same note as before.
+async function risings(x,sr,n){
+ const N=2**Math.round(Math.log2(sr*.032)),re=new Float64Array(N),im=new Float64Array(N),edge=[];for(let f=200;f<5200;f*=1.17)edge.push(Math.round(f/sr*N));
+ const M=edge.length-1,L=new Float32Array(n*M),win=Float64Array.from({length:N},(_,i)=>.5-.5*Math.cos(2*Math.PI*(i+.5)/N));let top=0;
+ for(let t=0;t<n;t++){const a=Math.round(t*HOP*sr)-N/2;for(let i=0;i<N;i++){re[i]=(x[a+i]||0)*win[i];im[i]=0}fft(re,im);
+  for(let k=0;k<M;k++){let e=0;const z=Math.max(edge[k]+1,edge[k+1]);for(let b=edge[k];b<z;b++)e+=re[b]*re[b]+im[b]*im[b];e/=z-edge[k];L[t*M+k]=e;if(e>top)top=e}
+  if(t%400===0)await pause()}
+ const all=Float32Array.from(L).sort(),ref=all[Math.floor(all.length*.9)]*.004+1e-12;for(let i=0;i<L.length;i++)L[i]=Math.log(L[i]+ref);
+ const raw=new Float32Array(n),out=new Float32Array(n);for(let t=3;t<n-3;t++){let s=0;for(let k=0;k<M;k++)s+=Math.max(0,L[(t+3)*M+k]-L[(t-3)*M+k]);raw[t]=s/M}
+ for(let t=2;t<n-2;t++)out[t]=(raw[t-2]+2*raw[t-1]+3*raw[t]+2*raw[t+1]+raw[t+2])/9;
+ const o=Float32Array.from(out).sort(),hi=o[Math.floor(n*.97)]||1;for(let t=0;t<n;t++)out[t]=clamp(out[t]/hi,0,1);return out}
 
 // Which moment of the recording belongs to which written note.
 // notes: [start, length, MIDI] in song seconds. Recording second 0 is `pre` seconds before the song starts;
 // one recorded second covers `rate` song seconds; tr = half steps the song was moved while recording.
-function align({f0,rms},notes,o){
- const n=f0.length,seg=[];let end=0;
+function align({f0,rms,rise},notes,o){
+ const n=f0.length,seg=[{s:-o.pre*o.rate,e:0}];let end=0;
  const last=n*HOP;notes=notes.filter(x=>o.pre+x[0]/o.rate<last-.1);
  for(const[s,d,m]of notes){if(s-end>.05)seg.push({s:end,e:s});seg.push({s,e:s+d,m});end=s+d}
  seg.push({s:end,e:1e9});
@@ -49,23 +61,26 @@ function align({f0,rms},notes,o){
  // sung an octave away? then stay there
  const off=[];{let k=0;for(let t=0;t<n;t++){const s=(t*HOP-o.pre-lag)*o.rate;while(k<seg.length-1&&seg[k].e<=s)k++;if(s>=0&&seg[k].m!==undefined&&st[t]===st[t])off.push(st[t]-seg[k].m)}}
  const oct=12*Math.round(median(off)/12);
- const db=new Float32Array(n);for(let t=0;t<n;t++)db[t]=20*Math.log10((rms[Math.max(0,t-1)]+rms[t]+rms[Math.min(n-1,t+1)])/3+1e-5);
- const onset=t=>{const rise=db[Math.min(n-1,t+3)]-db[Math.max(0,t-3)],voice=t>1&&t<n-2&&!f0[t-2]&&f0[t+2]?.5:0;return clamp(rise/12,0,1)+voice};
+ // How each note could be placed: its sound has to fit the pitch, its beginning should be where a new sound begins, and its
+ // length should be near the written one. Being early or late as such costs little: a singer who is late stays late for a while.
  const cost=(t,s)=>{const v=st[t]===st[t];return s.m===undefined?(v?.6:0):v?Math.min(Math.abs(st[t]-oct-s.m),3)/3:.35};
- const K=seg.length,B=.45,exp=seg.map(s=>src(s.s)+lag),from=new Uint8Array(n*K);
- let D=new Float64Array(K).fill(1/0);D[0]=0;let acc=0;
- for(let t=0;t<n;t++){const N=new Float64Array(K).fill(1/0),T=t*HOP;
-  for(let k=0;k<K;k++){let a=D[k],b=1/0;
-   if(k&&D[k-1]<1/0&&Math.abs(T-exp[k])<B){const x=T-exp[k];b=D[k-1]+30*x*x-(seg[k].m===undefined?0:1.5*onset(t))}
-   if(k+1<K&&T>exp[k+1]+B)a=1/0;
-   if(b<a){from[t*K+k]=1;a=b}
-   if(a<1/0)N[k]=a+cost(t,seg[k])}
-  D=N}
- let k=K-1;while(k&&D[k]===1/0)k--;
- const at=new Array(K).fill(null);for(let t=n-1;t>=0&&k>0;t--)if(from[t*K+k]){at[k]=t*HOP;k--}
+ const onset=t=>Math.max(rise[t],.6*rise[Math.max(0,t-1)],.6*rise[Math.min(n-1,t+1)]);
+ const K=seg.length,B=Math.round(1.3/HOP),W=2*B+1,exp=seg.map(s=>src(s.s)+lag),mid=exp.map(e=>Math.round(e/HOP)),at=new Array(K).fill(null);
+ {const best=[],back=[];best[0]=new Float64Array(W).fill(1/0);best[0][clamp(B-mid[0],0,W-1)]=0;let top=0;
+  for(let k=1;k<K;k++){const p=seg[k-1],sum=new Float64Array(n+1);for(let t=0;t<n;t++)sum[t+1]=sum[t]+cost(t,p);
+   const want=(p.e-p.s)/o.rate/HOP,least=Math.max(5,want*.2),D=best[k]=new Float64Array(W).fill(1/0),F=back[k]=new Int16Array(W).fill(-1),loose=k===1?1e9:12+want*.3;let any=false;
+   for(let b=0;b<W;b++){const t=mid[k]-B+b;if(t<=0||t>=n)continue;const x=(b-B)*HOP;let m=1/0,f=-1;
+    for(let a=0;a<W;a++){const q=best[k-1][a];if(q===1/0)continue;const u=mid[k-1]-B+a,L=t-u;if(L<(k===1?0:least))break;
+     const z=Math.abs(L-want)/loose,c=q+sum[t]-sum[Math.max(0,u)]+1.5*(z<1.5?z*z:3*z-2.25);if(c<m){m=c;f=a}}
+    if(f<0)continue;D[b]=m+2*x*x-(seg[k].m===undefined?0:9*onset(t));F[b]=f;any=true}
+   if(!any)break;top=k}
+  // the end of the recording: what is left belongs to the last note that was reached
+  const p=seg[top],sum=new Float64Array(n+1);for(let t=n-1;t>=0;t--)sum[t]=sum[t+1]+cost(t,p);
+  let b=-1,m=1/0;for(let a=0;a<W;a++){const c=best[top][a]+sum[clamp(mid[top]-B+a,0,n)];if(c<m){m=c;b=a}}
+  for(let k=top;k>0&&b>=0;k--){at[k]=(mid[k]-B+b)*HOP;b=back[k][b]}}
  // anchors: recorded second -> song second as sung -> song second as written
  const A=[],idx=new Int16Array(n).fill(-1);
- seg.forEach((s,i)=>{const w=i?at[i]:exp[0];if(w===null)return;A.push([w,(w-o.pre-lag)*o.rate,s.s])});
+ seg.forEach((s,i)=>{const w=at[i];if(!i||w===null)return;A.push([w,(w-o.pre-lag)*o.rate,s.s])});
  for(let i=0;i<K;i++)if(seg[i].m!==undefined){const a=i?at[i]:0,b=i+1<K&&at[i+1]!==null?at[i+1]:last;if(a!==null)for(let t=Math.round(a/HOP);t<Math.min(n,b/HOP);t++)idx[t]=i}
  // a moment heard an octave off, while its note is heard right, is a slip of the pitch finder and not of the singer
  for(let t=0;t<n;t++){if(idx[t]<0||st[t]!==st[t])continue;const e=st[t]-oct-seg[idx[t]].m,k=Math.round(e/12);if(k&&Math.abs(e-12*k)<2.5){st[t]-=12*k;f0[t]*=2**-k}}
@@ -104,7 +119,7 @@ function marks(x,sr,f0){
 async function analyse(x,sr,notes,o,progress){
  const ms=notes.map(n=>n[2]+o.tr),hz=m=>440*2**((m-69)/12);
  const tr=await track(x,sr,Math.max(55,hz(Math.min(...ms)-14)),Math.min(1400,hz(Math.max(...ms)+14)),progress);
- const a=align(tr,notes,o);await pause();const m=marks(x,sr,tr.f0);
+ tr.rise=await risings(x,sr,tr.f0.length);const a=align(tr,notes,o);await pause();const m=marks(x,sr,tr.f0);
  let e=0,c=0;tr.rms.forEach((r,i)=>{if(tr.f0[i]){e+=r*r;c++}});
  return{...a,v:VERSION,marks:m,level:c?Math.sqrt(e/c):0,heard:c*HOP}}
 
@@ -162,12 +177,32 @@ const tw={},twiddle=n=>tw[n]||(tw[n]=[Float64Array.from({length:n/2},(_,k)=>Math
 function holes(x,sr,quiet=1.6/32767,least=60){
  const out=[],W=Math.round(sr*.006),rms=(a,b)=>{let s=0,c=0;for(let i=Math.max(0,a);i<Math.min(x.length,b);i++){s+=x[i]*x[i];c++}return c?Math.sqrt(s/c):0};
  for(let i=0;i<x.length;i++){if(Math.abs(x[i])>quiet)continue;let e=i;while(e<x.length&&Math.abs(x[e])<=quiet)e++;
-  if(e-i>=least&&e-i<sr*.025&&Math.min(rms(i-W,i),rms(e,e+W))>Math.max(.004,quiet*8))out.push([i,e]);i=e}
+  if(e-i>=least&&e-i<sr*.06&&Math.min(rms(i-W,i),rms(e,e+W))>Math.max(.004,quiet*8)){
+   // a longer silence counts only when the sound is cut off; before a t or a p it dies away
+   const far=Math.round(sr*.03),cut=e-i<sr*.02||(rms(i-W/2|0,i)>.4*rms(i-far,i-W)&&rms(e,e+(W/2|0))>.4*rms(e+W,e+far));if(cut)out.push([i,e])};i=e}
  return out}
+// A held note repeats itself with every swing of the vocal cords. So the sound before the hole is carried on, swing by swing, at the
+// pace that fits the sound after it, the same is done backwards, and one fades into the other. Says no if there is no steady tone.
+function carry(y,sr,a,b){
+ const n=b-a,look=Math.round(sr*.02);if(a<look*2||b+look*2>y.length)return false;
+ const like=(p,q,L)=>{let s=0,u=0,v=0;for(let i=0;i<L;i++){const f=y[p+i],g=y[q+i];s+=f*g;u+=f*f;v+=g*g}return u*v?s/Math.sqrt(u*v):0};
+ const swing=(from,way)=>{let top=0,all=[];for(let P=Math.round(sr*.0009);P<sr*.0145;P++){const L=Math.max(P,Math.round(sr*.006)),c=way<0?like(from-L,from-L-P,L):like(from,from+P,L);all.push([P,c]);if(c>top)top=c}
+  if(top<.6)return 0;const i=all.findIndex((v,i)=>v[1]>top*.93&&(!i||v[1]>=all[i-1][1])&&(i+1>=all.length||v[1]>=all[i+1][1]));return i<0?0:all[i][0]};
+ const Pl=swing(a,-1),Pr=swing(b,1);if(!Pl||!Pr)return false;
+ // sound i samples past the edge, if each swing took Q samples instead of P
+ const at=t=>{const i=Math.floor(t),f=t-i;return y[i]+(y[i+1]-y[i])*f};
+ const on=(i,P,Q)=>{const w=i*P/Q;return at(a-P+((w%P)+P)%P)},back=(i,P,Q)=>{const w=i*P/Q;return at(b+P-1-((w%P)+P)%P)}; // i counts from the edge
+ const fit=(P,other,f)=>{const W=Math.round(Math.max(P,sr*.004)),turns=(n+W/2)/P,room=Math.min(.12,.55/turns);let best=P,top=-2;
+  for(let k=-40;k<=40;k++){const Q=P*(1+room*k/40);let s=0,u=0,v=0;for(let i=0;i<W;i+=2){const g=f(n+i,P,Q),h=other(i);s+=g*h;u+=g*g;v+=h*h}const c=(u*v?s/Math.sqrt(u*v):0)-.04*Math.abs(k/40);if(c>top){top=c;best=Q}}return[best,top]};
+ const[Ql,cl]=fit(Pl,i=>y[b+i],on),[Qr,cr]=fit(Pr,i=>y[a-1-i],back);if(Math.max(cl,cr)<.3)return false;
+ const z=new Float32Array(n);for(let i=0;i<n;i++){const w=.5-.5*Math.cos(Math.PI*(i+.5)/n),l=on(i,Pl,Ql),r=back(n-1-i,Pr,Qr);z[i]=cl<.3?r:cr<.3?l:l*(1-w)+r*w}
+ // no step at the edges
+ const e=Math.min(24,n>>2),dl=y[a-1]+(y[a-1]-y[a-2])-z[0],dr=y[b]-(y[b+1]-y[b])-z[n-1];for(let i=0;i<e;i++){z[i]+=dl*(1-i/e)**2;z[n-1-i]+=dr*(1-i/e)**2}
+ y.set(z,a);return true}
 function mend(x,sr,quiet,least){
  const list=holes(x,sr,quiet,least);if(!list.length)return x;const y=x.slice(),O=60;
  for(const[a0,b0]of list){
-  const a=Math.max(O,a0-4),b=Math.min(x.length-O,b0+4),n=b-a;if(n<1)continue;const side=Math.round(sr*.02),lo=Math.max(0,a-side),hi=Math.min(x.length,b+side);
+  const a=Math.max(O,a0-4),b=Math.min(x.length-O,b0+4),n=b-a;if(n<1||carry(y,sr,a,b))continue;const side=Math.round(sr*.02),lo=Math.max(0,a-side),hi=Math.min(x.length,b+side);
   for(let i=a;i<b;i++)y[i]=0;
   for(let turn=0;turn<4;turn++){
    // how this voice moves from sample to sample, first from the two sides only, then with the filled piece as well
