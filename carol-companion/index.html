@@ -82,10 +82,14 @@ dialog button{border:0;border-radius:14px;background:var(--ink);color:#fff;paddi
 
 body.v main{pointer-events:none}
 /* one night sky and snow stays behind both pages; only the singers and controls fade */
-#scene .singer,#menu,#panel,#sign{transition:opacity .25s}
-body.leave :is(#scene .singer,#menu,#panel,#sign){opacity:0}
-#scene{touch-action:none}#trail{stroke:#fff;stroke-width:9;opacity:0;transition:opacity .5s}#trail.on{opacity:.35;transition:none}#em{stroke:#ffe08a;stroke-width:9;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:opacity .5s,stroke-dashoffset 0s .5s}body.michael #em{opacity:.9;stroke-dashoffset:0;transition:stroke-dashoffset 1.2s}
-@media(prefers-reduced-motion:reduce){#trail,#em,body.michael #em{transition:none}}
+#scene .singer,#menu,#panel{transition:opacity .25s}
+body.leave :is(#scene .singer,#menu,#panel,.star .big,#em){opacity:0}
+#scene{touch-action:none}
+.star .big{transform:scale(0);opacity:0;transition:transform .25s,opacity .25s}.star.lit .big{transform:scale(1);opacity:1;transition:transform .3s cubic-bezier(.3,1.9,.5,1),opacity .1s}.star.lit .big path{animation:shine 1s ease-in-out infinite alternate}
+@keyframes shine{from{transform:scale(.85) rotate(-6deg)}to{transform:scale(1.12) rotate(6deg)}}
+#joined,#pull{stroke:#fff3c4;stroke-width:9}#pull{opacity:.6}.gone #joined{opacity:0;transition:opacity .5s}
+#em{stroke:#ffe08a;stroke-width:9;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:opacity .5s,stroke-dashoffset 0s .5s}body.michael #em{opacity:.9;stroke-dashoffset:0;transition:none}
+@media(prefers-reduced-motion:reduce){#em,.star .big,.star.lit .big,.gone #joined{transition:none}.star.lit .big path{animation:none}}
 #voice{position:fixed;inset:0;z-index:2;display:none;color:#fff}
 body.v #voice{display:block}
 #vui{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,33%) minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,2dvh,20px) clamp(12px,2.2vw,30px);padding:var(--padY) var(--padX);opacity:0;transition:opacity .25s}
@@ -835,34 +839,49 @@ async function finishRec(){if(!recording)return;const end=ctx.currentTime,R=endR
 let back=null;try{const b=JSON.parse(localStorage.singersBack||'null');delete localStorage.singersBack;if(b&&Date.now()-b.at<60000&&b.i>=0&&b.i<4)back=b}catch(e){}
 
 
-// ---- the secret "m" ----
+// ---- the stars: touch one and it shines, drag to join it to others with straight lines. An "m" is the secret. ----
 (()=>{
- const M=[[600,-60],[700,-380],[1000,-160],[1300,-330],[1450,-90]],scene=$('scene'),sky=scene.firstElementChild; // five of the stars
- sky.insertAdjacentHTML('afterend','<g id="sign" fill="none" stroke-linecap="round" stroke-linejoin="round"><path id="trail"/><path id="em" pathLength="1"/></g>');
- const trail=$('trail'),em=$('em'),box=p=>{const x=p.map(q=>q[0]),y=p.map(q=>q[1]),l=Math.min(...x),t=Math.min(...y);return[l,t,Math.max(...x)-l,Math.max(...y)-t]},line=p=>'M'+p.map(q=>q.map(Math.round).join(' ')).join('L');
- // a drawing as 64 points, evenly spread along it and squeezed into a square
- function even(p){const[l,t,w,h]=box(p),L=[0];for(let i=1;i<p.length;i++)L.push(L[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]));
-  let j=0;return Array.from({length:64},(_,k)=>{const d=k/63*L[L.length-1];while(j<p.length-2&&L[j+1]<d)j++;const f=(d-L[j])/(L[j+1]-L[j]||1);return[(p[j][0]+(p[j+1][0]-p[j][0])*f-l)/w,(p[j][1]+(p[j+1][1]-p[j][1])*f-t)/h]})}
- const goal=even(M),B=box(M);
- // on a wide, low screen those stars are above the edge; then an "m" anywhere in the sky will do
- const inView=()=>{const m=scene.getScreenCTM(),r=scene.getBoundingClientRect();return M.every(q=>m.d*q[1]+m.f>r.top)};
- function isM(p){if(p.length<8)return false;const b=box(p),near=inView();if(b[2]<(near?450:180)||b[3]<b[2]*.15||b[3]>b[2]*1.3)return false;
-  if(near&&(b[2]>1500||Math.abs(b[0]+b[2]/2-B[0]-B[2]/2)>220||Math.abs(b[1]+b[3]/2-B[1]-B[3]/2)>220))return false;
-  const a=even(p),off=c=>c.reduce((s,q,i)=>s+Math.hypot(q[0]-goal[i][0],q[1]-goal[i][1]),0)/64;return Math.min(off(a),off([...a].reverse()))<.2}
- function flip(p){michael=!michael;try{navigator.vibrate&&navigator.vibrate(michael?[20,60,20]:20)}catch(e){}
-  if(michael){const b=box(p);em.setAttribute('d',line(inView()?M:M.map(q=>[b[0]+(q[0]-B[0])/B[2]*b[2],b[1]+(q[1]-B[1])/B[3]*b[3]])))}
-  document.body.classList.toggle('michael',michael);
+ // The five stars of the "m". On a wide, low screen their places are above the edge, so they stand between the singers instead.
+ const TALL=[[600,-60],[700,-380],[1000,-160],[1300,-330],[1450,-90]],WIDE=[[545,330],[715,75],[890,330],[1085,75],[1285,330]];
+ const scene=$('scene'),sky=scene.firstElementChild,line=p=>p.length?'M'+p.map(q=>q.map(Math.round).join(' ')).join('L'):'';
+ sky.innerHTML='<defs><radialGradient id="shine"><stop offset="0" stop-color="#fff6cf" stop-opacity=".95"/><stop offset=".3" stop-color="#ffe08a" stop-opacity=".45"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></radialGradient></defs><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path id="em" pathLength="1"/><path id="joined"/><path id="pull"/></g>'
+  +stars.map(([x,y,r])=>`<g class="star" transform="translate(${x} ${y})"><circle r="${r}"/><g class="big"><circle r="120" fill="url(#shine)"/><path d="M0-72Q7-7 72 0Q7 7 0 72Q-7 7-72 0Q-7-7 0-72z"/></g></g>`).join('');
+ const all=[...sky.querySelectorAll('.star')].map((el,i)=>({el,x:stars[i][0],y:stars[i][1],m:TALL.findIndex(q=>q[0]===stars[i][0]&&q[1]===stars[i][1])})),five=TALL.map((_,k)=>all.find(q=>q.m===k));
+ const pos=l=>l.map(q=>[q.x,q.y]);
+ function place(){const m=scene.getScreenCTM();if(!m)return;const r=scene.getBoundingClientRect();if(!r.height)return;const low=TALL.some(q=>m.d*q[1]+m.f<r.top+8),at=low?WIDE:TALL;
+  five.forEach((q,k)=>{[q.x,q.y]=at[k];q.el.setAttribute('transform',`translate(${q.x} ${q.y})`)});
+  // no other star so close to the lines of the "m" that it would be caught by accident
+  const near=q=>at.some((a,k)=>{const b=at[k+1]||a,dx=b[0]-a[0],dy=b[1]-a[1],f=clamp(((q.x-a[0])*dx+(q.y-a[1])*dy)/(dx*dx+dy*dy||1),0,1);return Math.hypot(a[0]+dx*f-q.x,a[1]+dy*f-q.y)<150});
+  for(const q of all){q.off=q.m<0&&near(q);q.el.style.display=q.off?'none':''}
+  if(michael)$('em').setAttribute('d',line(pos(five)))}
+ new ResizeObserver(place).observe(scene);place();
+ function flip(){michael=!michael;try{navigator.vibrate&&navigator.vibrate(michael?[20,60,20]:20)}catch(e){}
+  $('em').setAttribute('d',line(pos(five)));document.body.classList.toggle('michael',michael);
   const was=playing;if(was)stop();
   if(michael){const k=SONGS.findIndex(s=>s.id==='silent-night');if(st.song!=='silent-night'){pickSong(k,wheelSong);wheelMain.show(k)}for(const t of packs)if(t.secret)soundOf(t)}
   const say=michael?'Michael mode':'Michael mode is off';$('tip').textContent=say;$('tip').hidden=false;setTimeout(()=>{if($('tip').textContent===say)$('tip').hidden=true},3000);
   if(was)play()}
- let p=null,id,caught,traced=false; // a drawing may start on a singer, but a tap or a long press there stays one
- const at=e=>{const m=scene.getScreenCTM();return[(e.clientX-m.e)/m.a,(e.clientY-m.f)/m.d]};
- scene.addEventListener('pointerdown',e=>{if(p||e.button||who>=0||moving)return;id=e.pointerId;p=[at(e)];caught=e.target.closest('.singer')?0:1;traced=false;trail.setAttribute('d','')});
- scene.addEventListener('pointermove',e=>{if(!p||e.pointerId!==id)return;for(const q of e.getCoalescedEvents?.().length?e.getCoalescedEvents():[e]){const z=at(q),l=p[p.length-1];if(Math.hypot(z[0]-l[0],z[1]-l[1])>6)p.push(z)}const b=box(p);if(b[2]+b[3]<60)return;if(caught<2){caught=2;trail.classList.add('on');try{scene.setPointerCapture(id)}catch(x){}}trail.setAttribute('d',line(p))});
- scene.addEventListener('click',e=>{if(traced){traced=false;e.stopPropagation()}},true);
- const end=ok=>e=>{if(!p||e.pointerId!==id)return;const q=p;p=null;trail.classList.remove('on');if(ok&&who<0&&isM(q)){traced=true;setTimeout(()=>traced=false,50);flip(q)}};
+ let chain=null,id,last,fade,ate=false;
+ // the star under the finger, within about a fingertip
+ const hit=(x,y,reach)=>{const m=scene.getScreenCTM();let best=null,d=Math.min(reach,130*m.a);for(const q of all){if(q.off)continue;const e=Math.hypot(q.x*m.a+m.e-x,q.y*m.d+m.f-y);if(e<d){d=e;best=q}}return best};
+ const draw=()=>{$('joined').setAttribute('d',chain.length>1?line(pos(chain)):'');for(const q of all)q.el.classList.toggle('lit',chain.includes(q))};
+ const clear=()=>{clearTimeout(fade);sky.classList.remove('gone');$('joined').setAttribute('d','');for(const q of all)q.el.classList.remove('lit')};
+ const pull=(x,y)=>{const m=scene.getScreenCTM(),q=chain[chain.length-1];$('pull').setAttribute('d',line([[q.x,q.y],[(x-m.e)/m.a,(y-m.f)/m.d]]))};
+ function over(x,y){const q=hit(x,y,30),n=chain.length;if(!q||q===chain[n-1])return;
+  if(q===chain[n-2])chain.pop(); // back to the star before: takes the last line away
+  else{if(chain.some((c,k)=>k&&(c===q&&chain[k-1]===chain[n-1]||c===chain[n-1]&&chain[k-1]===q)))return;chain.push(q);try{navigator.vibrate&&navigator.vibrate(8)}catch(e){}}
+  draw()}
+ scene.addEventListener('pointerdown',e=>{if(chain){if(e.pointerId!==id)e.stopPropagation();return}ate=false;if(e.button||who>=0||moving)return;
+  const q=hit(e.clientX,e.clientY,e.pointerType==='mouse'?18:26);if(!q||e.target.closest('.body,.face,.bang'))return;
+  e.stopPropagation();ate=true;clear();id=e.pointerId;chain=[q];last=[e.clientX,e.clientY];try{scene.setPointerCapture(id)}catch(x){}draw();pull(...last)},true);
+ scene.addEventListener('pointermove',e=>{if(!chain||e.pointerId!==id)return;
+  for(const q of e.getCoalescedEvents?.().length?e.getCoalescedEvents():[e]){const z=[q.clientX,q.clientY],n=Math.ceil(Math.hypot(z[0]-last[0],z[1]-last[1])/8)||1;for(let k=1;k<=n;k++)over(last[0]+(z[0]-last[0])*k/n,last[1]+(z[1]-last[1])*k/n);last=z}
+  pull(...last)});
+ const end=ok=>e=>{if(!chain||e.pointerId!==id)return;const c=chain.map(q=>q.m).join('');chain=null;$('pull').setAttribute('d','');
+  if(ok&&who<0&&(c==='01234'||c==='43210')){clear();flip();return}
+  sky.classList.add('gone');for(const q of all)q.el.classList.remove('lit');fade=setTimeout(clear,600)};
  scene.addEventListener('pointerup',end(true));scene.addEventListener('pointercancel',end(false));
+ scene.addEventListener('click',e=>{if(ate){ate=false;e.stopPropagation()}},true);
 })();
 // ---- full screen ----
 const page=document.documentElement,isFull=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);
