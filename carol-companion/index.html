@@ -350,10 +350,21 @@ for(const w of[wheelMain,wheelSong])w.set(SONGS.map(s=>s.name),index());
 
 // ---- recordings, kept in this browser ----
 let takes=[];const sounds=new Map();
+// Voices that come with the app. Nothing can be recorded over them or deleted, but their two corrections can be changed.
+const packs=[['Rebecca','silent-night']].flatMap(([name,song],k)=>[0,1,2,3].map(part=>({id:`pack-${name.toLowerCase()}-${song}-${PARTS[part]}`,pack:`voices/${name.toLowerCase()}-${song}-${PARTS[part]}`,part,song,name,n:k-100,sr:0,rate:1,tr:0,pre:0,cp:100,ct:100,an:null})));
+try{const o=JSON.parse(localStorage.singersPacks||'{}');for(const t of packs){const q=o[t.id];if(q){for(const k of['cp','ct'])if(Number.isFinite(q[k]))t[k]=clamp(q[k],0,100);if(q.toy&&typeof q.toy.k==='string')t.toy=q.toy}}}catch(e){}
+const keepPacks=()=>{try{localStorage.singersPacks=JSON.stringify(Object.fromEntries(packs.map(t=>[t.id,{cp:t.cp,ct:t.ct,toy:t.toy}])))}catch(e){}};
+async function fetchPack(t){
+ const get=async(u,how)=>{const r=await fetch(u);if(!r.ok)throw 0;return r[how]()},note=who>=0&&panel==='idle';if(note)strip(`Loading ${t.name}…`);
+ try{const[d,b]=await Promise.all([get(t.pack+'.json','json'),get(t.pack+'.flac','arrayBuffer')]),m=d.an.marks;
+  const x=(await new OfflineAudioContext(1,1,d.sr).decodeAudioData(b)).getChannelData(0);
+  t.an={...d.an,marks:{pos:Float32Array.from(m.pos),per:Float32Array.from(m.per),voiced:Uint8Array.from(m.voiced,Number)}};Object.assign(t,{sr:d.sr,pre:d.pre,rate:d.rate,tr:d.tr});
+  if(note&&who>=0&&panel==='idle')strip();sounds.set(t.id,x);return x}
+ catch(e){console.warn(e);if(note&&who>=0&&panel==='idle')strip(`${t.name} could not be loaded. Check your connection.`);return null}}
 const base=new Promise(r=>{try{const q=indexedDB.open('singers',1);q.onupgradeneeded=()=>{q.result.createObjectStore('takes',{keyPath:'id'});q.result.createObjectStore('sound')};q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)}catch(e){r(null)}});
 async function store(write,f){const d=await base;if(!d)return null;return new Promise(r=>{try{const t=d.transaction(['takes','sound'],write?'readwrite':'readonly');let q=f(t.objectStore('takes'),t.objectStore('sound'));t.oncomplete=()=>r(q?q.result??true:true);t.onerror=t.onabort=()=>r(null)}catch(e){r(null)}})}
 const loaded=store(false,t=>t.getAll()).then(a=>{takes=[...(Array.isArray(a)?a:[]),...takes];if(who>=0)voices()});
-const keep=t=>store(true,s=>s.put(t));
+const keep=t=>t.pack?keepPacks():store(true,s=>s.put(t));
 // The recording is kept exactly as the microphone heard it. What is played is a cleaned copy: holes mended, noise and rumble taken out.
 const raws=new Map(),busy=new Map(),toFloat=p=>{const x=new Float32Array(p.length);for(let i=0;i<x.length;i++)x[i]=p[i]/32767;return x},toPcm=x=>{const p=new Int16Array(x.length);for(let k=0;k<x.length;k++)p[k]=x[k]*32767;return p};
 async function tidy(raw,sr,part,song,o,say){
@@ -361,7 +372,7 @@ async function tidy(raw,sr,part,song,o,say){
  const S=SONGS.find(s=>s.id===song),m=Voice.mend(raw,sr),an=await Voice.analyse(m,sr,S.parts[part],o,say);if(!an)return{x:m,an};
  return{an,x:await Voice.clean(m,sr,440*2**((Math.min(...S.parts[part].map(n=>n[2]))+o.tr+Math.min(0,an.oct)-69)/12))}}
 function soundOf(t){if(sounds.has(t.id))return Promise.resolve(sounds.get(t.id));if(!busy.has(t.id))busy.set(t.id,fetchSound(t).finally(()=>busy.delete(t.id)));return busy.get(t.id)}
-async function fetchSound(t){let x;
+async function fetchSound(t){if(t.pack)return fetchPack(t);let x;
  if(t.an.v===Voice.VERSION){const c=await store(false,(_,s)=>s.get('clean'+t.id));if(c instanceof Int16Array)x=toFloat(c)}
  if(!x){const p=await store(false,(_,s)=>s.get(t.id));if(!(p instanceof Int16Array))return null;
   // made by an older version of the app: clean it and listen to it again
@@ -372,7 +383,7 @@ async function fetchSound(t){let x;
  sounds.set(t.id,x);return x}
 const slot=(i,s=st.song)=>PARTS[i]+'-'+s;
 let draft=null; // a finished recording that has not been kept yet
-const chosen=i=>draft&&draft.part===i&&draft.song===st.song?draft:takes.find(t=>t.id===st.voice[slot(i)]&&t.part===i&&t.song===st.song);
+const chosen=i=>draft&&draft.part===i&&draft.song===st.song?draft:[...packs,...takes].find(t=>t.id===st.voice[slot(i)]&&t.part===i&&t.song===st.song);
 
 // ---- sound: a soft "ooh", like the toys, or a recording ----
 let ctx,master,soft,wave,vib,synthGate=[],takeGate=[],solo=-1,anchor=0,anchorAt=0,next=[],live=[],singersNow=[],timer=0,frame=0,turnNo=0;
@@ -582,14 +593,14 @@ const area=new ResizeObserver(()=>{if(who>=0&&!moving){seat();if(sheet)score()}}
 // the voices for this part and song: the synthesized one, then the recordings
 let list=[];
 const wheelVoice=Wheel($('wheelV'),false,i=>{const t=list[i];if(t)st.voice[slot(who)]=t.id;else delete st.voice[slot(who)];save();if(recording)cancelRec();else if(playing)stop();panel='idle';strip()});
-function voices(){list=[null,...takes.filter(t=>t.part===who&&t.song===st.song).sort((a,b)=>a.id-b.id)];
- wheelVoice.set(list.map(t=>t?t.name:'Synthesized'),Math.max(0,list.findIndex(t=>t&&t.id===st.voice[slot(who)])));strip()}
+function voices(){list=[null,...packs.filter(t=>t.part===who&&t.song===st.song),...takes.filter(t=>t.part===who&&t.song===st.song).sort((a,b)=>a.id-b.id)];
+ wheelVoice.set(list.map(t=>!t?'Synthesized':!t.pack&&PREPACKAGED.some(n=>same(n,t.name))?t.name+' (yours)':t.name),Math.max(0,list.findIndex(t=>t&&t.id===st.voice[slot(who)])));strip()}
 function strip(say=''){if(who<0)return;const p=panel,on={vplay:p==='idle',rec:p==='setup'||p==='rec',set:p!=='busy',cancel:p==='setup'||p==='rec'};
  for(const k in on)$(k).hidden=!on[k];
  $('say').hidden=!say;$('say').textContent=say;$('rec').classList.toggle('on',p==='rec');$('rec').setAttribute('aria-label',p==='rec'?'Finish recording':'Start recording');
  const busy=p==='rec'||p==='busy';$('set').disabled=busy;$('pickV').inert=$('pickS').inert=busy;$('back').inert=listening;
  $('add').disabled=p!=='idle';$('add').style.opacity=p==='idle'?'':.5;
- const own=p==='idle'&&chosen(who);$('minus').hidden=$('get').hidden=!own;$('minus').disabled=$('get').disabled=!!saving;
+ const own=p==='idle'&&chosen(who)&&!chosen(who).pack;$('minus').hidden=$('get').hidden=!own;$('minus').disabled=$('get').disabled=!!saving;
  if(document.body.classList.contains('taking')!==(p!=='idle'))cls('taking',p!=='idle');
  settings()}
 $('say').onclick=()=>{if(panel!=='busy')strip()};
@@ -597,7 +608,7 @@ $('say').onclick=()=>{if(panel!=='busy')strip()};
 // ---- settings ----
 // The correction sliders belong to the recording in the wheel, or to the next recording when there is none.
 const mine=()=>panel==='idle'&&who>=0?chosen(who):null;
-function settings(){const t=mine();$('fixFor').textContent=t?t.name:'New recordings';$('takeRow').hidden=!t;$('del').textContent='Delete';
+function settings(){const t=mine();$('fixFor').textContent=t?t.name:'New recordings';$('takeRow').hidden=!t||!!t.pack;$('del').textContent='Delete';
  for(const id of['cp','ct']){$(id).value=(t||st)[id];fixPaint(id)}}
 function fixPaint(id){const e=$(id),v=+e.value,w=v?v===100?'Exact':v+'%':'As sung';e.style.setProperty('--p',`calc(18px + (100% - 36px)*${v/100})`);e.setAttribute('aria-valuetext',w);$(id==='cp'?'fixPv':'fixTv').textContent=w}
 for(const id of['cp','ct']){let later;$(id).oninput=()=>{const t=mine();fixPaint(id);(t||st)[id]=+$(id).value;if(t){clearTimeout(later);later=setTimeout(()=>keep(t),300)}else save()}}
@@ -606,11 +617,11 @@ $('setDone').onclick=()=>$('setDlg').close();
 $('setDlg').onclick=e=>{if(e.target===$('setDlg')){const r=$('setDlg').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('setDlg').close()}};
 function forget(t){takes=takes.filter(x=>x!==t);sounds.delete(t.id);const k=slot(t.part,t.song);if(st.voice[k]===t.id)delete st.voice[k];save();store(true,(a,b)=>{a.delete(t.id);b.delete(t.id);b.delete('clean'+t.id)})}
 let sure=0;const twice=(b,word,ask)=>{if(b.textContent!==word)return true;b.textContent=ask;clearTimeout(sure);sure=setTimeout(()=>b.textContent=word,3500);return false};
-$('del').onclick=()=>{const t=mine();if(!t||!twice($('del'),'Delete','Really delete?'))return;if(playing)stop();forget(t);voices();$('setDlg').close()};
+$('del').onclick=()=>{const t=mine();if(!t||t.pack||!twice($('del'),'Delete','Really delete?'))return;if(playing)stop();forget(t);voices();$('setDlg').close()};
 
 // ---- beside the plus: delete a recording, or save its singing as an MP3 ----
 let doomed=null,saving=null;
-$('minus').onclick=()=>{doomed=mine();if(!doomed)return;$('delT').textContent=`Delete “${doomed.name}”?`;$('delDlg').showModal();$('delNo').focus()};
+$('minus').onclick=()=>{doomed=mine();if(!doomed||doomed.pack)return;$('delT').textContent=`Delete “${doomed.name}”?`;$('delDlg').showModal();$('delNo').focus()};
 $('delNo').onclick=()=>$('delDlg').close();$('delDlg').onclose=()=>doomed=null;
 $('delYes').onclick=()=>{const t=doomed;$('delDlg').close();if(!t)return;if(playing)stop();forget(t);voices()};
 const lame=()=>window.lamejs?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='lame.js';s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.append(s)});
@@ -623,7 +634,7 @@ async function mp3(t,say){const x=await soundOf(t);if(!x)throw 0;await lame();
  const e=new lamejs.Mp3Encoder(1,hz,160),out=[],B=1152*20,pcm=new Int16Array(B);
  for(let k=0;k<y.length;k+=B){const m=Math.min(B,y.length-k);for(let j=0;j<m;j++)pcm[j]=Math.max(-1,Math.min(1,y[k+j]))*32767;const d=e.encodeBuffer(pcm.subarray(0,m));if(d.length)out.push(new Uint8Array(d));say(.5+k/y.length*.5);await new Promise(r=>setTimeout(r))}
  const d=e.flush();if(d.length)out.push(new Uint8Array(d));return new Blob(out,{type:'audio/mpeg'})}
-$('get').onclick=async()=>{const t=mine();if(!t||saving)return;const me=saving={},where=st.song+who,here=()=>panel==='idle'&&who>=0&&where===st.song+who&&mine()===t;if(playing)stop();
+$('get').onclick=async()=>{const t=mine();if(!t||t.pack||saving)return;const me=saving={},where=st.song+who,here=()=>panel==='idle'&&who>=0&&where===st.song+who&&mine()===t;if(playing)stop();
  const file=`${t.name} - ${song().name} (${LOOK[PARTS[who]].name.toLowerCase()}).mp3`.replace(/[\\/:*?"<>|]/g,'-');strip('Making the MP3… 0%');let bad='';
  try{const b=await mp3(t,p=>{if(here()&&!$('say').hidden)$('say').textContent=`Making the MP3… ${Math.round(p*100)}%`});
   const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=file;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)}
@@ -631,7 +642,7 @@ $('get').onclick=async()=>{const t=mine();if(!t||saving)return;const me=saving={
  if(saving===me)saving=null;if(who>=0&&panel==='idle')strip(here()?bad:'')};
 
 // ---- naming: after a recording, and for a new name later ----
-const PREPACKAGED=[]; // names of the recordings that come with the app; nobody can record over them
+const PREPACKAGED=[...new Set(packs.map(t=>t.name))]; // names of the recordings that come with the app; nobody can record over them
 const same=(a,b)=>a.trim().replace(/\s+/g,' ').toLowerCase()===b.trim().replace(/\s+/g,' ').toLowerCase();
 let naming=null; // the recording being named
 function askName(t){naming=t;const fresh=t===draft;$('nT').textContent=fresh?'Keep this recording?':'Rename';$('replay').hidden=!fresh;
@@ -654,7 +665,7 @@ $('nameNo').onclick=()=>{if(naming!==draft){naming=null;return $('nameDlg').clos
 $('nameDlg').oncancel=e=>{if(naming&&naming===draft)e.preventDefault()};
 $('nameDlg').onclose=()=>{if(naming&&naming===draft)$('nameDlg').showModal();else naming=null};
 $('replay').onclick=()=>playing?stop():draft&&play(draft.part);
-$('rename').onclick=()=>{const t=mine();if(t)askName(t)};
+$('rename').onclick=()=>{const t=mine();if(t&&!t.pack)askName(t)};
 async function keepDraft(){const t=draft,pcm=toPcm(raws.get(t.id)),cleaned=toPcm(sounds.get(t.id));raws.delete(t.id);
  draft=null;takes.push(t);st.voice[slot(t.part,t.song)]=t.id;save();panel='idle';voices();
  const ok=await store(true,(a,b)=>{a.put(t);b.put(pcm,t.id);b.put(cleaned,'clean'+t.id)});if(!ok&&who>=0)strip("This recording works for now, but this browser didn't let me save it.")}
