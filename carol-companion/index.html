@@ -89,7 +89,9 @@ body.leave :is(#scene .singer,#menu,#panel,.star .big,#em){opacity:0}
 @keyframes shine{from{transform:scale(.85) rotate(-6deg)}to{transform:scale(1.12) rotate(6deg)}}
 #joined,#pull{stroke:#fff3c4;stroke-width:9}#pull{opacity:.6}.gone #joined{opacity:0;transition:opacity .5s}
 #em{stroke:#ffe08a;stroke-width:9;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:opacity .5s,stroke-dashoffset 0s .5s}body.michael #em{opacity:.9;stroke-dashoffset:0;transition:none}
-@media(prefers-reduced-motion:reduce){#em,.star .big,.star.lit .big,.gone #joined{transition:none}.star.lit .big path{animation:none}}
+.bald{opacity:0;pointer-events:none;transition:opacity .5s}body.michael .bald{opacity:1}.glint{transform:scale(0)}body.michael .glint{animation:glint 2.6s ease-in-out infinite}
+@keyframes glint{0%,55%,100%{transform:scale(0) rotate(-25deg)}72%{transform:scale(1.1) rotate(0)}88%{transform:scale(0) rotate(25deg)}}
+@media(prefers-reduced-motion:reduce){body.michael .glint{animation:none;transform:none}#em,.star .big,.star.lit .big,.gone #joined{transition:none}.star.lit .big path{animation:none}}
 #voice{position:fixed;inset:0;z-index:2;display:none;color:#fff}
 body.v #voice{display:block}
 #vui{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,33%) minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,2dvh,20px) clamp(12px,2.2vw,30px);padding:var(--padY) var(--padX);opacity:0;transition:opacity .25s}
@@ -528,7 +530,7 @@ function retime(){const t=ctx.currentTime;
 function pump(){const ahead=position()+.2*rate();
  song().parts.forEach((p,i)=>{if(singersNow[i]!=='synth')return;while(next[i]<p.length&&p[next[i]][0]<ahead)sound(i,p[next[i]++])});
  // recordings are made in tenth-of-a-second pieces, just ahead of time
- for(const v of singersNow)if(v&&v.chunk){const sr=v.t.sr,n=Math.round(sr*.1);
+ for(const v of singersNow)if(v&&v.chunk){const sr=v.sr,n=Math.round(sr*.1);
   v.k=Math.max(v.k,Math.ceil((ctx.currentTime+.01-v.t0)*10));
   while(v.t0+v.k/10<ctx.currentTime+.45){const b=ctx.createBuffer(1,n,sr),r=rate(),a=v.k*n;
    b.copyToChannel(v.chunk(a,n,s=>anchor+(v.t0+s/sr-anchorAt)*r,key()-v.t.tr,v.t.cp/100,v.t.ct/100),0);
@@ -540,13 +542,26 @@ function mouths(){if(!playing)return;const t=shown()+.03;
  if(who>=0){$('doll').firstElementChild?.classList.toggle('sing',sings(who));slide()}
  frame=requestAnimationFrame(mouths)}
 SONGS.forEach(s=>s.len=Math.max(...s.parts.map(p=>{const l=p[p.length-1];return l[0]+l[1]})));
+// The browser converts each piece of sound to the speaker's sample rate by itself, and that leaves a click where two pieces
+// meet. So a recording with another sample rate is converted here first, all at once.
+const fitted=new Map();
+async function convert(x,from,to){let g=from,h=to;while(h)[g,h]=[h,g%h];const up=to/g,down=from/g,cut=Math.min(1,to/from)*.97,H=Math.ceil(12/cut),W=2*H,n=Math.floor(x.length*to/from),y=new Float32Array(n);
+ // every "up" samples the same positions between two old samples come round again, so their weights are worked out once
+ const T=new Float32Array(up*W);for(let p=0;p<up;p++)for(let k=0;k<W;k++){const u=Math.abs(p/up-(k-H+1));T[p*W+k]=u>=H?0:(u?Math.sin(Math.PI*cut*u)/(Math.PI*u):cut)*(.5+.5*Math.cos(Math.PI*u/H))}
+ const z=new Float32Array(x.length+W);z.set(x,H-1);let a=0,p=0;
+ const some=(i,e)=>{for(;i<e;i++){let v=0;const o=p*W;for(let k=0;k<W;k++)v+=z[a+k]*T[o+k];y[i]=v;p+=down;while(p>=up){p-=up;a++}}};
+ for(let i=0;i<n;i+=32768){some(i,Math.min(n,i+32768));if(i%131072===0)await new Promise(r=>setTimeout(r))}
+ return y}
+async function singer(t,x){const sr=ctx.sampleRate;let an=t.an;
+ if(sr!==t.sr){let f=fitted.get(t.id);if(!f||f.x!==x||f.an!==an||f.sr!==sr){const q=sr/t.sr,m=an.marks;f={x,an,sr,y:convert(x,t.sr,sr),fit:{...an,marks:{pos:m.pos.map(v=>v*q),per:m.per.map(v=>v*q),voiced:m.voiced}}};fitted.set(t.id,f)}x=await f.y;an=f.fit}
+ const p=Voice.player(x,sr,an,{pre:t.pre,rate:t.rate});return{t,sr,chunk:t.secret?asIs(p,x,t,sr):p}}
 // With the speed and pitch sliders in the middle, a finished track is played exactly as it is.
-const asIs=(p,x,t)=>(a,n,at,semi,...c)=>{if(semi||Math.abs(rate()-t.rate)>1e-6)return p(a,n,at,semi,...c);
- const y=new Float32Array(n),o=Math.round((t.pre+at(a)/t.rate)*t.sr);for(let i=Math.max(0,-o);i<n&&o+i<x.length;i++)y[i]=x[o+i];return y};
+const asIs=(p,x,t,sr)=>(a,n,at,semi,...c)=>{if(semi||Math.abs(rate()-t.rate)>1e-6)return p(a,n,at,semi,...c);
+ const y=new Float32Array(n),o=Math.round((t.pre+at(a)/t.rate)*sr);for(let i=Math.max(0,-o);i<n&&o+i<x.length;i++)y[i]=x[o+i];return y};
 async function play(only=-1){const me=++turnNo;if(!ctx)setup();playing=true;solo=only;button();try{await ctx.resume()}catch(e){}
  await loaded;const v=[];
  for(const i of[0,1,2,3]){const t=only<0||only===i?chosen(i):null,x=t&&await soundOf(t);
-  v[i]=only>=0&&only!==i?null:x?{t,chunk:(t.secret?asIs:p=>p)(Voice.player(x,t.sr,t.an,{pre:t.pre,rate:t.rate}),x,t)}:'synth'}
+  v[i]=only>=0&&only!==i?null:x?await singer(t,x):'synth'}
  if(!playing||me!==turnNo)return;
  let at=0;if(only<0&&Toys.on()){at=await Toys.start(()=>playing&&me===turnNo);if(!playing||me!==turnNo){if(at&&!playing)Toys.stop();return}}
  gates(true);applySound(true);
@@ -559,7 +574,7 @@ function match(t,i){if(!loud.has(t.id))loud.set(t.id,Voice.loudness(sounds.get(t
  return Math.min(40,GAIN[i]*Math.sqrt(e/w)/(loud.get(t.id)||1))}
 function begin(v,at){clearInterval(timer);cancelAnimationFrame(frame);
  anchor=0;anchorAt=at;next=[0,0,0,0];singersNow=v;
- v.forEach((x,i)=>{if(x&&x.chunk){x.k=0;x.t0=at-.1;x.out=ctx.createGain();const cut=ctx.createBiquadFilter();cut.type='highpass';cut.frequency.value=70; // breath thumps
+ v.forEach((x,i)=>{if(x&&x.chunk){x.k=0;x.t0=Math.round((at-.1)*x.sr)/x.sr;x.out=ctx.createGain();const cut=ctx.createBiquadFilter();cut.type='highpass';cut.frequency.value=70; // breath thumps
    x.out.gain.setValueAtTime(0,x.t0);x.out.gain.linearRampToValueAtTime(match(x.t,i),x.t0+.05);x.out.connect(cut).connect(takeGate[i])}});
  timer=setInterval(pump,40);pump();mouths()}
 function hush(){playing=false;clearInterval(timer);cancelAnimationFrame(frame);const t=ctx?ctx.currentTime:0;
@@ -858,7 +873,7 @@ let back=null;try{const b=JSON.parse(localStorage.singersBack||'null');delete lo
  function flip(){michael=!michael;try{navigator.vibrate&&navigator.vibrate(michael?[20,60,20]:20)}catch(e){}
   $('em').setAttribute('d',line(pos(five)));document.body.classList.toggle('michael',michael);
   const was=playing;if(was)stop();
-  if(michael){const k=SONGS.findIndex(s=>s.id==='silent-night');if(st.song!=='silent-night'){pickSong(k,wheelSong);wheelMain.show(k)}for(const t of packs)if(t.secret)soundOf(t)}
+  if(michael){const k=SONGS.findIndex(s=>s.id==='silent-night');if(st.song!=='silent-night'){pickSong(k,wheelSong);wheelMain.show(k)}if(!ctx)setup();for(const t of packs)if(t.secret)soundOf(t).then(x=>x&&singer(t,x))}
   const say=michael?'Michael mode':'Michael mode is off';$('tip').textContent=say;$('tip').hidden=false;setTimeout(()=>{if($('tip').textContent===say)$('tip').hidden=true},3000);
   if(was)play()}
  let chain=null,id,last,fade,ate=false;
@@ -883,6 +898,12 @@ let back=null;try{const b=JSON.parse(localStorage.singersBack||'null');delete lo
  scene.addEventListener('pointerup',end(true));scene.addEventListener('pointercancel',end(false));
  scene.addEventListener('click',e=>{if(ate){ate=false;e.stopPropagation()}},true);
 })();
+// ---- in Michael mode the singers have shiny bald heads ----
+ART.singers.forEach((a,i)=>{const body=singers[i].querySelector('.body'),y=a.box[1],p=$('scene').createSVGPoint(),edges=d=>{let l=null,r=0;p.y=y+d;for(p.x=a.box[0];p.x<a.box[2];p.x+=2)if(body.isPointInFill(p)){l??=p.x;r=p.x}return[l??a.box[0],r]};
+ const[l,r]=edges(48),w=r-l,cx=(l+r)/2,e=singers[i].querySelector('.face');
+ e.insertAdjacentHTML('beforebegin',`<clipPath id="head${i}"><path d="${a.d}"/></clipPath><g class="bald" clip-path="url(#head${i})"><ellipse cx="${cx}" cy="${y+34}" rx="${w*.46}" ry="42" fill="url(#gloss)"/><path d="M${cx-w*.3} ${y+50}Q${cx-w*.24} ${y+22} ${cx-w*.02} ${y+17}" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" opacity=".92"/><circle cx="${cx+w*.12}" cy="${y+20}" r="5.5" fill="#fff" opacity=".9"/></g>`);
+ singers[i].querySelector('.g').insertAdjacentHTML('beforeend',`<g class="bald" transform="translate(${cx+w*.27} ${y+16})"><path class="glint" style="animation-delay:${i*.45}s" d="M0-46Q4-4 46 0Q4 4 0 46Q-4 4-46 0Q-4-4 0-46z" fill="#fff"/></g>`)});
+$('scene').insertAdjacentHTML('afterbegin','<defs><radialGradient id="gloss"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>');
 // ---- full screen ----
 const page=document.documentElement,isFull=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);
 $('full').hidden=!(document.fullscreenEnabled||document.webkitFullscreenEnabled);
