@@ -118,8 +118,8 @@
 <staff n="1">
 <layer n="1">
 <note xml:id="e41" pname="c" oct="5" dur="2" accid.ges="s"><verse n="1"><syl wordpos="m" con="d">phan</syl></verse><verse n="2"><syl wordpos="t" con="u">rum,</syl></verse><verse n="3"><syl wordpos="t" con="u">na,</syl></verse></note>
-<note xml:id="e42" pname="b" oct="4" dur="4"><verse n="1"><syl wordpos="t" con="u">tes,</syl></verse></note>
-<note xml:id="e43" pname="a" oct="4" dur="4"></note>
+<note xml:id="e42" pname="b" oct="4" dur="4"><verse n="1"><syl wordpos="t">tes,</syl></verse></note>
+<note xml:id="e43" pname="a" oct="4" dur="4"><verse n="1"><syl wordpos="i" con="d">Ve</syl></verse></note>
 </layer>
 <layer n="2">
 <note xml:id="e44" pname="e" oct="4" dur="2"></note>
@@ -147,9 +147,9 @@
 <measure n="5">
 <staff n="1">
 <layer n="1">
-<note xml:id="e53" pname="a" oct="4" dur="2"><verse n="1"><syl wordpos="i" con="d">Ve</syl></verse><verse n="2"><syl wordpos="i" con="d">can</syl></verse><verse n="3"><syl wordpos="i" con="d">Je</syl></verse></note>
-<note xml:id="e54" pname="g" oct="4" dur="4" accid.ges="s"><verse n="1"><syl wordpos="m" con="d">ni</syl></verse><verse n="2"><syl wordpos="t">tet</syl></verse><verse n="3"><syl wordpos="t">su,</syl></verse></note>
-<note xml:id="e55" pname="f" oct="4" dur="4" accid.ges="s"><verse n="1"><syl wordpos="t">te,</syl></verse><verse n="2"><syl wordpos="s">nunc</syl></verse><verse n="3"><syl wordpos="i" con="d">ti</syl></verse></note>
+<note xml:id="e53" pname="a" oct="4" dur="2"><verse n="1"><syl wordpos="m" con="d">ni</syl></verse><verse n="2"><syl wordpos="i" con="d">can</syl></verse><verse n="3"><syl wordpos="i" con="d">Je</syl></verse></note>
+<note xml:id="e54" pname="g" oct="4" dur="4" accid.ges="s"><verse n="1"><syl wordpos="t">te,</syl></verse><verse n="2"><syl wordpos="t">tet</syl></verse><verse n="3"><syl wordpos="t">su,</syl></verse></note>
+<note xml:id="e55" pname="f" oct="4" dur="4" accid.ges="s"><verse n="1"><syl wordpos="i" con="d">ve</syl></verse><verse n="2"><syl wordpos="s">nunc</syl></verse><verse n="3"><syl wordpos="i" con="d">ti</syl></verse></note>
 </layer>
 <layer n="2">
 <note xml:id="e56" pname="c" oct="4" dur="4" accid.ges="s"></note>
@@ -175,8 +175,8 @@
 <measure n="6">
 <staff n="1">
 <layer n="1">
-<note xml:id="e66" pname="g" oct="4" dur="4" accid.ges="s"><verse n="1"><syl wordpos="i" con="d">ve</syl></verse><verse n="2"><syl wordpos="s" con="u">au</syl></verse><verse n="3"><syl wordpos="t" con="u">bi</syl></verse></note>
-<note xml:id="e67" pname="a" oct="4" dur="4"><verse n="1"><syl wordpos="m" con="d">ni</syl></verse></note>
+<note xml:id="e66" pname="g" oct="4" dur="4" accid.ges="s"><verse n="1"><syl wordpos="m" con="d">ni</syl></verse><verse n="2"><syl wordpos="s" con="u">au</syl></verse><verse n="3"><syl wordpos="t" con="u">bi</syl></verse></note>
+<note xml:id="e67" pname="a" oct="4" dur="4"></note>
 <note xml:id="e68" pname="b" oct="4" dur="4"><verse n="1"><syl wordpos="t">te</syl></verse><verse n="2"><syl wordpos="s">la</syl></verse><verse n="3"><syl wordpos="s" con="u">sit</syl></verse></note>
 <note xml:id="e69" pname="c" oct="5" dur="4" accid.ges="s"><verse n="1"><syl wordpos="s">in</syl></verse><verse n="2"><syl wordpos="i" con="d">cae</syl></verse></note>
 </layer>
