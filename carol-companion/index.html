@@ -130,7 +130,7 @@ body.v:not(.vui) #full{opacity:0;pointer-events:none}
 .link{border:0;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-size:16px;min-height:44px;padding:4px 6px}
 .solid{border:0;border-radius:14px;background:var(--ink);color:#fff;padding:13px 20px 10px;min-height:44px}
 .dev{font-size:15px;display:grid;gap:3px;min-width:0}
-#known{grid-column:1/-1;display:flex;align-items:center;gap:12px}#known[hidden]{display:none}#known button{flex:none}#known p{margin:0;font-size:15px}
+#known{grid-column:1/-1;display:flex;align-items:center;gap:12px}#known[hidden]{display:none}#tryRow{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}#tryRow button{flex:none}#tryRow progress{flex:1;min-width:120px;height:14px;accent-color:#f8c04a}#tryRow progress[hidden]{display:none}#tryRow p{flex:1 0 100%;margin:0;font-size:15px}#known button{flex:none}#known p{margin:0;font-size:15px}
 .dev select{text-overflow:ellipsis;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:12px;min-height:44px;padding:4px 8px;width:100%}
 .singer.hold .g{transform:scale(1.04,.96)}
 #name{font:inherit;font-size:18px;width:100%;border:3px solid var(--ink);border-radius:12px;padding:11px 12px 8px;margin:10px 0 16px;color:var(--ink);background:#fff}
@@ -207,6 +207,7 @@ dialog .plain{background:none;color:var(--ink);border:3px solid var(--ink);paddi
   <label class="dev">Microphone<select id="mic"></select></label>
   <label class="dev">Speaker<select id="out"></select></label>
   <div id="known" hidden><button class="plain" id="ask">Show my devices</button><p id="askSay" role="alert">Your browser shows their names after you allow the microphone.</p></div>
+  <div id="tryRow"><button class="plain" id="tryMic">Test the microphone</button><progress id="tryBar" max="1" value="0" aria-label="Test" hidden></progress><p id="trySay" role="status">Do your long notes fade or pulse? This looks for a setting that keeps them steady.</p></div>
   <h3 id="fixFor"></h3>
   <label class="fix"><b>Pitch correction</b><span id="fixPv"></span><input type="range" id="cp" min="0" max="100" step="5" style="--f:#62b0f2"></label>
   <label class="fix"><b>Timing correction</b><span id="fixTv"></span><input type="range" id="ct" min="0" max="100" step="5" style="--f:#53bd84"></label>
@@ -723,7 +724,7 @@ async function showDevices(){const all=await devices();shownDevices=print(all);c
   for(const d of l)e.options.add(new Option(plain(d.label),d.deviceId));
   if(st[k]&&!now)e.options.add(new Option(plain(st[k].name)+' (not connected)','gone'));
   e.value=now?now.deviceId:st[k]?'gone':'';
-  e.onchange=()=>{const d=l.find(d=>d.deviceId===e.value);if(e.value!=='gone')st[k]=d?{id:d.deviceId,name:d.label}:null;save();if(k==='out')route()}}
+  e.onchange=()=>{const d=l.find(d=>d.deviceId===e.value);if(e.value!=='gone'){st[k]=d?{id:d.deviceId,name:d.label}:null;if(k==='mic'){st.way=0;endTry?.();$('trySay').textContent=TRY}}save();if(k==='out')route()}}
  const hiddenNames=all.some(d=>d.kind==='audioinput'&&!d.label)||(!all.length&&!!navigator.mediaDevices);
  $('known').hidden=!hiddenNames;
  $('out').disabled=!hiddenNames&&$('out').options.length<2;if($('out').disabled)$('out').options[0].text='Set in this device’s own settings'}
@@ -733,9 +734,13 @@ setInterval(async()=>{if(!$('setDlg').open||document.hidden)return;const l=await
 $('ask').onclick=async()=>{try{const s=await navigator.mediaDevices.getUserMedia({audio:true});s.getTracks().forEach(t=>t.stop());await showDevices()}catch(e){$('askSay').textContent=micError(e)}};
 if(navigator.mediaDevices)navigator.mediaDevices.addEventListener?.('devicechange',()=>{route();if($('setDlg').open)showDevices()});
 const soundMode=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}}; // Safari: keep the earbuds playing
-async function openMic(){
- const md=navigator.mediaDevices,raw={echoCancellation:false,noiseSuppression:false,autoGainControl:false};
- const find=async()=>pickMic(await devices());
+// Some phones treat a held note as noise and turn it down, although every kind of processing is asked to be off. Which path
+// through the phone the sound takes depends on how the microphone is asked for, so there are a few ways, and a test that
+// listens to one long note through each of them. st.way is the one that is used.
+const WAYS=[{},{channelCount:{ideal:2}},{echoCancellation:true},{any:true}];
+async function openMic(way=st.way||0){
+ const md=navigator.mediaDevices,{any,...more}=WAYS[way]||{},raw={echoCancellation:false,noiseSuppression:false,autoGainControl:false,...more};
+ const find=async()=>any&&!st.mic?null:pickMic(await devices());
  const ask=id=>md.getUserMedia({audio:id?{...raw,deviceId:{exact:id}}:raw});
  soundMode('play-and-record');
  let id=await find(),s;
@@ -745,6 +750,39 @@ async function openMic(){
   s.getTracks().forEach(t=>t.stop());await new Promise(r=>setTimeout(r,300));
   try{s=await ask(id)}catch(e){s=await ask(null)}}
  return s}
+const TRY=$('trySay').textContent;let endTry=null;
+// How many dB a held note sinks: its first moments against the rest. l = [[seconds, dB]…], from = when singing was asked for. null: no long note heard.
+function sag(l,from){const mid=a=>a.sort((x,y)=>x-y)[a.length>>1],quiet=l.filter(q=>q[0]<from).map(q=>q[1]),after=l.filter(q=>q[0]>=from),top=Math.max(...after.map(q=>q[1])),
+  edge=Math.max(top-15,(quiet.length?mid(quiet):-90)+10),at=after.find(q=>q[1]>edge);if(!at||top<-60)return null;
+ const part=(a,b)=>after.filter(q=>q[0]>=at[0]+a&&q[0]<at[0]+b).map(q=>q[1]),a=part(.08,.3),b=part(.9,2.4);return a.length<2||b.length<12?null:mid(a)-mid(b)}
+async function tryMic(){
+ if(endTry)return endTry();
+ let off=false,mic=null;const say=t=>{if(!off)$('trySay').textContent=t},bar=$('tryBar'),wait=ms=>new Promise(r=>setTimeout(r,ms)),drop=()=>{mic?.getTracks().forEach(t=>t.stop());mic=null};
+ const end=endTry=()=>{if(off)return;$('trySay').textContent=TRY;off=true;close()};
+ const close=()=>{drop();soundMode('auto');bar.hidden=true;$('tryMic').textContent='Test the microphone';if(endTry===end)endTry=null};
+ if(playing)stop();$('tryMic').textContent='Stop the test';say('Starting the microphone…');
+ try{if(!ctx)setup();const up=ctx.resume();if(!navigator.mediaDevices)throw{name:'NotAllowedError'};
+  // letting the phone choose could mean the earbuds' microphone, so not when there are any
+  const ways=[0,1,2,3].filter(w=>w!==3||!st.mic),found=[];
+  for(let k=0;k<ways.length;k++){
+   if(ways[k]===3&&listed(await devices(),'audioinput').some(d=>/bluetooth|airpods|hands-?free/i.test(d.label)))continue;
+   let sink=null;
+   for(let again=0;again<2&&sink===null;again++){
+    if(again)say("I didn't hear a long note. Let's try that one again.");else say(k?'Breathe in…':'Get ready to sing one long, steady “ah”…');
+    bar.hidden=false;bar.value=0;drop();mic=await openMic(ways[k]);await up;if(off)return drop();
+    const src=ctx.createMediaStreamSource(mic),split=ctx.createChannelSplitter(2),an=ctx.createAnalyser(),x=new Float32Array(an.fftSize=2048),l=[];src.connect(split);split.connect(an,0);
+    const listen=async(s,show)=>{const t0=ctx.currentTime,stopAt=performance.now()+s*2000;while(!off&&ctx.currentTime<t0+s&&performance.now()<stopAt){an.getFloatTimeDomainData(x);let e=0;for(const v of x)e+=v*v;l.push([ctx.currentTime,10*Math.log10(e/x.length+1e-10)]);if(show)bar.value=(ctx.currentTime-t0)/s;await wait(45)}};
+    await listen(again?2.2:1.7);const from=ctx.currentTime;say('Sing “ah” now and hold it until the bar is full.');await listen(4,true);src.disconnect();if(off)return drop();
+    sink=sag(l,from)}
+   if(sink===null){say("I couldn't hear a long note. Check which microphone is chosen, then test again.");off=true;return close()}
+   found.push([ways[k],sink]);if(sink<8)break}
+  drop();const best=found.reduce((a,b)=>b[1]<a[1]?b:a),good=best[1]<8;
+  if(good||best[1]<found[0][1]-4)st.way=best[0];else st.way=0;save();
+  const n=Math.max(0,Math.round(best[1]));
+  say(good?(best[0]?'Found a setting that keeps your long notes steady. New recordings will use it.':'Long notes stay steady with this microphone. Nothing to change.')
+   :'This phone turns long notes down with every setting (by '+n+' dB at best). Choose another microphone above, or record on another device.');off=true;close()}
+ catch(e){say(micError(e));off=true;close()}}
+$('tryMic').onclick=tryMic;$('setDlg').addEventListener('close',()=>endTry?.());
 async function startRec(){
  if(recording||panel!=='setup')return;const i=who,s=st.song;panel='busy';strip('Starting the microphone…');
  try{localStorage.singersBack=JSON.stringify({i,at:Date.now()})}catch(e){} // allowing the microphone can reload the page
