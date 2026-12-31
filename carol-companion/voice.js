@@ -2,7 +2,7 @@
 // at any speed and key with as much pitch and timing correction as asked for.
 // No page or audio code here, so it can be tested on its own.
 (root=>{
-const HOP=.01,VERSION=2; // a new version number makes the app look at older recordings again
+const HOP=.01,VERSION=3; // a new version number makes the app look at older recordings again
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 const pause=()=>new Promise(r=>setTimeout(r));
 const median=a=>{const b=[...a].sort((x,y)=>x-y);return b.length?b[b.length>>1]:0};
@@ -75,8 +75,10 @@ function align({f0,rms},notes,o){
  for(let a=0;a<n;){if(idx[a]<0){a++;continue}let b=a;while(b<n&&idx[b]===idx[a])b++;
   const e=[],mid=[],goal=seg[idx[a]].m+oct;for(let t=a;t<b;t++)if(st[t]===st[t]){const v=goal-st[t];if(Math.abs(v)<4){e.push(v);if(t>=a+(b-a)*.25&&t<b-(b-a)*.12)mid.push(v)}}
   if(e.length>3){const whole=median(mid.length>3?mid:e);
-   for(let t=a;t<b;t++){if(st[t]!==st[t])continue;let q=0,c=0;for(let j=-10;j<=10;j++){const u=t+j;if(u>=a&&u<b&&st[u]===st[u]){const v=goal-st[u]-whole;if(Math.abs(v)<.9){q+=v;c++}}}
-    const own=Math.abs(goal-st[t]-whole),steady=clamp((1.3-own)/.6,0,1)*Math.min(1,c/12);raw[t]=clamp(whole+steady*(c?q/c:0),-4,4)}}
+   for(let t=a;t<b;t++){if(st[t]!==st[t])continue;let q=0,c=0,Q=0,C=0;for(let j=-10;j<=10;j++){const u=t+j;if(u>=a&&u<b&&st[u]===st[u]){const v=goal-st[u]-whole;Q+=v;C++;if(Math.abs(v)<.9){q+=v;c++}}}
+    const own=Math.abs(goal-st[t]-whole),steady=clamp((1.3-own)/.6,0,1)*Math.min(1,c/12);
+    // a slide may last a moment; after that the note has to be there, or it is heard as late
+    const due=clamp((t-a-4)/6,0,1)*clamp((b-t-2)/6,0,1),soft=steady*(c?q/c:0);raw[t]=clamp(whole+soft+due*(Q/C-soft),-7,7)}}
   a=b}
  // carried across the gaps, so a consonant doesn't bend back and forth, then rounded off
  {let p=-1;for(let t=0;t<n;t++)if(raw[t]===raw[t]){if(p>=0&&t-p>1&&t-p<=30)for(let u=p+1;u<t;u++)raw[u]=raw[p]+(raw[t]-raw[p])*(u-p)/(t-p);p=t}}
