@@ -1,0 +1,9 @@
+{
+  "name": "Singers",
+  "short_name": "Singers",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#7a2e3b",
+  "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]
+}
